@@ -10314,5 +10314,2212 @@
   ],
   "skill": "strutture",
   "id": "str060"
+ },
+ {
+  "type": "error",
+  "title_it": "Errori: scuola e università",
+  "title_en": "Errors: school and university",
+  "title_ru": "Ошибки: школа и университет",
+  "instr_it": "Ogni frase contiene un errore. Lo individui e scriva la forma corretta.",
+  "instr_en": "Each sentence contains one error. Find it and write the correct form.",
+  "instr_ru": "В каждом предложении есть одна ошибка. Найдите её и напишите правильную форму.",
+  "gloss": [
+   {
+    "w": "senato accademico",
+    "lemma": "senato accademico",
+    "en": "academic senate (university governing body)",
+    "ru": "учёный совет университета"
+   },
+   {
+    "w": "ricercatore",
+    "lemma": "ricercatore",
+    "en": "researcher, junior academic",
+    "ru": "научный сотрудник"
+   },
+   {
+    "w": "lezione frontale",
+    "lemma": "lezione frontale",
+    "en": "traditional lecture (teacher-centred)",
+    "ru": "традиционная лекция (учитель говорит, класс слушает)"
+   },
+   {
+    "w": "consiglio di facoltà",
+    "lemma": "consiglio di facoltà",
+    "en": "faculty board",
+    "ru": "совет факультета"
+   },
+   {
+    "w": "prove INVALSI",
+    "lemma": "prove INVALSI",
+    "en": "Italian national standardised school tests",
+    "ru": "общенациональные школьные тесты INVALSI"
+   }
+  ],
+  "items": [
+   {
+    "sentence": "Nonostante sia molto educato (due lauree e un dottorato), mio cugino non riesce a trovare un lavoro stabile.",
+    "wrong": "educato",
+    "correct": [
+     "istruito",
+     "colto"
+    ],
+    "explain_en": "False friend: 'educato' means 'polite, well-mannered'. Someone with a high level of education is 'istruito' or 'colto'.",
+    "explain_ru": "Ложный друг: «educato» значит «вежливый, воспитанный». Человек с высоким уровнем образования — «istruito» или «colto»."
+   },
+   {
+    "sentence": "Il rettore ha modificato il regolamento d'ateneo senza che il senato accademico ne è stato informato.",
+    "wrong": "ne è stato informato",
+    "correct": [
+     "ne fosse informato",
+     "ne fosse stato informato"
+    ],
+    "explain_en": "'Senza che' (without) always requires the subjunctive; with a past main clause: 'senza che ne fosse (stato) informato'.",
+    "explain_ru": "«Senza che» (без того чтобы) всегда требует сослагательного наклонения; при главном в прошедшем: «senza che ne fosse (stato) informato»."
+   },
+   {
+    "sentence": "Il rettore ha indotto un concorso per venti posti di ricercatore a tempo determinato.",
+    "wrong": "indotto",
+    "correct": [
+     "indetto",
+     "bandito"
+    ],
+    "explain_en": "Paronym error: a competition, an election or a referendum is 'indetto' (from 'indire') or 'bandito'. 'Indurre' (indotto) means 'to induce, lead someone to'.",
+    "explain_ru": "Ошибка-пароним: конкурс, выборы или референдум «indetto» (от «indire» — объявлять) или «bandito». «Indurre» (indotto) значит «побуждать, склонять»."
+   },
+   {
+    "sentence": "Molti studenti stranieri faticano ad abituarsi con il sistema di valutazione italiano, basato in larga parte sugli esami orali.",
+    "wrong": "abituarsi con il",
+    "correct": [
+     "abituarsi al"
+    ],
+    "explain_en": "'Abituarsi' governs 'a': 'abituarsi a qualcosa / a fare qualcosa'.",
+    "explain_ru": "«Abituarsi» управляет предлогом «a»: «abituarsi a qualcosa / a fare qualcosa»."
+   },
+   {
+    "sentence": "I due docenti hanno avuto un argomento molto acceso durante l'ultimo consiglio di facoltà.",
+    "wrong": "un argomento molto acceso",
+    "correct": [
+     "una discussione molto accesa",
+     "un diverbio molto acceso",
+     "un alterco molto acceso"
+    ],
+    "explain_en": "False friend: 'argomento' means 'topic, subject' or 'line of reasoning'. A heated argument (quarrel) is 'una discussione accesa', 'un diverbio', 'un alterco'.",
+    "explain_ru": "Ложный друг: «argomento» значит «тема» или «довод». Жаркий спор (ссора) — «una discussione accesa», «un diverbio», «un alterco»."
+   },
+   {
+    "sentence": "Secondo molti pedagogisti, imparare facendo è più efficace di ascoltare passivamente una lezione frontale.",
+    "wrong": "di ascoltare",
+    "correct": [
+     "che ascoltare"
+    ],
+    "explain_en": "When two infinitives (or two verbs, adjectives, adverbs) are compared, the second term is introduced by 'che', not 'di': 'imparare facendo è più efficace che ascoltare'.",
+    "explain_ru": "Когда сравниваются два инфинитива (или два глагола, прилагательных, наречия), второй член вводится через «che», а не «di»: «imparare facendo è più efficace che ascoltare»."
+   },
+   {
+    "sentence": "Magari il governo investirebbe davvero nella ricerca, invece di limitarsi agli annunci!",
+    "wrong": "investirebbe",
+    "correct": [
+     "investisse"
+    ],
+    "explain_en": "'Magari' expressing a wish ('if only') is followed by the imperfect (or pluperfect) subjunctive, never the conditional: 'magari investisse'.",
+    "explain_ru": "«Magari» в значении пожелания («вот бы, если бы») требует congiuntivo imperfetto (или trapassato), а не условного наклонения: «magari investisse»."
+   },
+   {
+    "sentence": "I risultati delle prove INVALSI non sono mica incoraggianti: in molte regioni del Sud quasi metà degli studenti non raggiunge la sufficienza in matematica.",
+    "wrong": "non sono mica",
+    "correct": [
+     "non sono affatto",
+     "non sono certo",
+     "non sono per nulla"
+    ],
+    "explain_en": "Register error: 'mica' as a reinforcement of negation is colloquial. In a formal report use 'affatto', 'certo' or 'per nulla'.",
+    "explain_ru": "Ошибка регистра: «mica» как усилитель отрицания — разговорное слово. В официальном тексте используются «affatto», «certo» или «per nulla»."
+   },
+   {
+    "sentence": "Dubito che il nuovo sistema di accesso a Medicina risolverà davvero il problema della carenza di medici.",
+    "wrong": "risolverà",
+    "correct": [
+     "risolva",
+     "possa risolvere"
+    ],
+    "explain_en": "'Dubitare che' expresses uncertainty and requires the subjunctive: 'dubito che risolva'. The future indicative after 'dubito che' is colloquial.",
+    "explain_ru": "«Dubitare che» выражает сомнение и требует сослагательного наклонения: «dubito che risolva». Будущее время после «dubito che» — разговорное."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str061"
+ },
+ {
+  "type": "error",
+  "title_it": "Errori: giornali e televisione",
+  "title_en": "Errors: newspapers and television",
+  "title_ru": "Ошибки: газеты и телевидение",
+  "instr_it": "Ogni frase contiene un errore. Lo individui e scriva la forma corretta.",
+  "instr_en": "Each sentence contains one error. Find it and write the correct form.",
+  "instr_ru": "В каждом предложении есть одна ошибка. Найдите её и напишите правильную форму.",
+  "gloss": [
+   {
+    "w": "redazione",
+    "lemma": "redazione",
+    "en": "editorial office, newsroom",
+    "ru": "редакция"
+   },
+   {
+    "w": "palinsesto",
+    "lemma": "palinsesto",
+    "en": "TV/radio schedule",
+    "ru": "сетка вещания"
+   },
+   {
+    "w": "testata",
+    "lemma": "testata",
+    "en": "newspaper, news outlet (masthead)",
+    "ru": "издание, газета"
+   },
+   {
+    "w": "diffamatorio",
+    "lemma": "diffamatorio",
+    "en": "defamatory",
+    "ru": "клеветнический"
+   },
+   {
+    "w": "cronista",
+    "lemma": "cronista",
+    "en": "reporter",
+    "ru": "репортёр, хроникёр"
+   }
+  ],
+  "items": [
+   {
+    "sentence": "Secondo alcuni rumori raccolti in redazione, il direttore starebbe per rassegnare le dimissioni.",
+    "wrong": "rumori",
+    "correct": [
+     "voci",
+     "indiscrezioni"
+    ],
+    "explain_en": "False friend: 'rumore' means 'noise'. English 'rumour' is 'voce' (corre voce che...) or, in journalism, 'indiscrezione'.",
+    "explain_ru": "Ложный друг: «rumore» значит «шум». Английское «rumour» (слух) — «voce» (corre voce che…) или, на журналистском языке, «indiscrezione»."
+   },
+   {
+    "sentence": "Per ricostruire la vicenda, il giornalista si è avvalso con fonti anonime vicine alla procura.",
+    "wrong": "con fonti anonime",
+    "correct": [
+     "di fonti anonime"
+    ],
+    "explain_en": "'Avvalersi' (to make use of) governs 'di': 'avvalersi di fonti, di un diritto, di una facoltà'.",
+    "explain_ru": "«Avvalersi» (воспользоваться) управляет предлогом «di»: «avvalersi di fonti, di un diritto, di una facoltà»."
+   },
+   {
+    "sentence": "La redazione ha deciso di non pubblicare la foto, ritenendo che avrebbe leduto la dignità della vittima.",
+    "wrong": "leduto",
+    "correct": [
+     "leso"
+    ],
+    "explain_en": "'Ledere' (to harm, infringe) has the irregular past participle 'leso' (cf. 'lesione', 'lesa maestà'). 'Leduto' does not exist.",
+    "explain_ru": "У «ledere» (наносить ущерб, ущемлять) неправильное причастие «leso» (ср. «lesione», «lesa maestà»). Формы «leduto» нет."
+   },
+   {
+    "sentence": "Nel suo primo editoriale, il direttore promise ai lettori che il giornale non li deluderà mai.",
+    "wrong": "non li deluderà mai",
+    "correct": [
+     "non li avrebbe mai delusi"
+    ],
+    "explain_en": "In reported speech after a past tense ('promise'), a future becomes a past conditional (future in the past): 'non li avrebbe mai delusi'.",
+    "explain_ru": "В косвенной речи после прошедшего времени («promise») будущее превращается в condizionale passato («будущее в прошедшем»): «non li avrebbe mai delusi»."
+   },
+   {
+    "sentence": "L'articolo diffamatorio ha subito gravi danni alla reputazione del sindaco, che ha annunciato querela.",
+    "wrong": "ha subito",
+    "correct": [
+     "ha arrecato",
+     "ha causato",
+     "ha provocato"
+    ],
+    "explain_en": "Lexical error: 'subire' means 'to suffer, undergo' (the mayor suffers the damage). The article is the cause, so it 'arreca', 'causa' or 'provoca' damage.",
+    "explain_ru": "Лексическая ошибка: «subire» значит «претерпевать, понести» (ущерб несёт мэр). Статья же — причина, поэтому она «arreca», «causa» или «provoca» ущерб."
+   },
+   {
+    "sentence": "Un'altro programma di approfondimento politico è stato cancellato dal palinsesto, ufficialmente per i bassi ascolti.",
+    "wrong": "Un'altro",
+    "correct": [
+     "Un altro"
+    ],
+    "explain_en": "The masculine indefinite article 'un' is a truncated form, not an elision, so it never takes an apostrophe: 'un altro'. The apostrophe is used only with the feminine: 'un'altra'.",
+    "explain_ru": "Неопределённый артикль мужского рода «un» — усечённая форма, а не элизия, поэтому апостроф не ставится: «un altro». Апостроф нужен только в женском роде: «un'altra»."
+   },
+   {
+    "sentence": "Fu l'unico cronista che osò di criticare apertamente l'editore, e per questo venne allontanato dalla testata.",
+    "wrong": "osò di criticare",
+    "correct": [
+     "osò criticare"
+    ],
+    "explain_en": "'Osare' (to dare) is followed directly by the infinitive, without a preposition: 'osò criticare'.",
+    "explain_ru": "После «osare» (осмелиться) инфинитив ставится без предлога: «osò criticare»."
+   },
+   {
+    "sentence": "Il quotidiano ha pubblicato la notizia senza verificarla: attualmente, la fonte era un profilo falso creato pochi giorni prima.",
+    "wrong": "attualmente",
+    "correct": [
+     "in realtà",
+     "in effetti",
+     "di fatto"
+    ],
+    "explain_en": "False friend: 'attualmente' means 'currently, at present'. English 'actually' (in reality) is 'in realtà', 'in effetti' or 'di fatto'.",
+    "explain_ru": "Ложный друг: «attualmente» значит «в настоящее время». Английское «actually» (на самом деле) — «in realtà», «in effetti» или «di fatto»."
+   },
+   {
+    "sentence": "Travolto dallo scandalo, il direttore ha dimesso dopo appena sei mesi alla guida della testata.",
+    "wrong": "ha dimesso",
+    "correct": [
+     "si è dimesso"
+    ],
+    "explain_en": "'To resign' is the pronominal verb 'dimettersi', which takes 'essere': 'si è dimesso'. Transitive 'dimettere' means 'to discharge' (dimettere un paziente dall'ospedale).",
+    "explain_ru": "«Уйти в отставку» — возвратный глагол «dimettersi» с «essere»: «si è dimesso». Переходный «dimettere» значит «выписать» (dimettere un paziente dall'ospedale)."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str062"
+ },
+ {
+  "type": "error",
+  "title_it": "Errori: migrazioni e società",
+  "title_en": "Errors: migration and society",
+  "title_ru": "Ошибки: миграция и общество",
+  "instr_it": "Ogni frase contiene un errore. Lo individui e scriva la forma corretta.",
+  "instr_en": "Each sentence contains one error. Find it and write the correct form.",
+  "instr_ru": "В каждом предложении есть одна ошибка. Найдите её и напишите правильную форму.",
+  "gloss": [
+   {
+    "w": "distretti calzaturieri",
+    "lemma": "distretto calzaturiero",
+    "en": "footwear industrial districts",
+    "ru": "обувные промышленные кластеры"
+   },
+   {
+    "w": "esauriente",
+    "lemma": "esauriente",
+    "en": "exhaustive, thorough",
+    "ru": "исчерпывающий"
+   },
+   {
+    "w": "sfruttatori",
+    "lemma": "sfruttatore",
+    "en": "exploiters",
+    "ru": "эксплуататоры"
+   },
+   {
+    "w": "trarre in salvo",
+    "lemma": "trarre in salvo",
+    "en": "to rescue",
+    "ru": "спасти"
+   },
+   {
+    "w": "barcone",
+    "lemma": "barcone",
+    "en": "large (overcrowded) boat",
+    "ru": "большая лодка, баркас"
+   }
+  ],
+  "items": [
+   {
+    "sentence": "Negli anni Duemila molte famiglie albanesi si sono stabilite in Marche, dove hanno trovato lavoro nei distretti calzaturieri.",
+    "wrong": "in Marche",
+    "correct": [
+     "nelle Marche"
+    ],
+    "explain_en": "Regions with a plural name take the article with 'in': 'nelle Marche', 'negli Abruzzi' (older usage), like countries such as 'negli Stati Uniti'.",
+    "explain_ru": "С названиями регионов во множественном числе предлог «in» сливается с артиклем: «nelle Marche», «negli Abruzzi» (устар.), как и «negli Stati Uniti»."
+   },
+   {
+    "sentence": "Centinaia di persone hanno partecipato nella manifestazione contro il razzismo organizzata dopo l'aggressione.",
+    "wrong": "nella manifestazione",
+    "correct": [
+     "alla manifestazione"
+    ],
+    "explain_en": "'Partecipare' governs 'a': 'partecipare a una manifestazione, a un concorso'.",
+    "explain_ru": "«Partecipare» управляет предлогом «a»: «partecipare a una manifestazione, a un concorso»."
+   },
+   {
+    "sentence": "Il rapporto, molto comprensivo, analizza tutti gli aspetti del fenomeno migratorio dal 1990 a oggi.",
+    "wrong": "comprensivo",
+    "correct": [
+     "esauriente",
+     "completo",
+     "esaustivo"
+    ],
+    "explain_en": "False friend: 'comprensivo' means 'understanding, tolerant' or 'inclusive of' (prezzo comprensivo di IVA). English 'comprehensive' (complete) is 'esauriente', 'completo', 'esaustivo'.",
+    "explain_ru": "Ложный друг: «comprensivo» значит «понимающий, снисходительный» или «включающий» (prezzo comprensivo di IVA). Английское «comprehensive» (всесторонний) — «esauriente», «completo», «esaustivo»."
+   },
+   {
+    "sentence": "Le ONG hanno denunciato le condizioni disumane nei carceri libici, dove i migranti vengono trattenuti per mesi.",
+    "wrong": "nei carceri libici",
+    "correct": [
+     "nelle carceri libiche"
+    ],
+    "explain_en": "'Il carcere' is masculine in the singular but its plural is feminine: 'le carceri'. Article and adjective must agree: 'nelle carceri libiche'.",
+    "explain_ru": "«Il carcere» в единственном числе мужского рода, но во множественном — женского: «le carceri». Артикль и прилагательное согласуются: «nelle carceri libiche»."
+   },
+   {
+    "sentence": "Ci è voluto anni perché la comunità locale accettasse pienamente le famiglie giunte dal Senegal.",
+    "wrong": "Ci è voluto",
+    "correct": [
+     "Ci sono voluti"
+    ],
+    "explain_en": "In 'volerci' (to take, be needed) the thing needed is the subject, so the verb agrees with it: 'ci vuole un anno', 'ci vogliono anni', 'ci sono voluti anni'.",
+    "explain_ru": "В конструкции «volerci» (требоваться) то, что требуется, является подлежащим, и глагол согласуется с ним: «ci vuole un anno», «ci vogliono anni», «ci sono voluti anni»."
+   },
+   {
+    "sentence": "Secondo l'INPS, i lavoratori stranieri contribuiscono il finanziamento delle pensioni con miliardi di euro ogni anno.",
+    "wrong": "contribuiscono il",
+    "correct": [
+     "contribuiscono al"
+    ],
+    "explain_en": "'Contribuire' is intransitive and governs 'a': 'contribuire al finanziamento'.",
+    "explain_ru": "«Contribuire» — непереходный глагол с предлогом «a»: «contribuire al finanziamento»."
+   },
+   {
+    "sentence": "Dopo mesi di colloqui, i volontari sono riusciti a convincere il giovane di denunciare i suoi sfruttatori.",
+    "wrong": "di denunciare",
+    "correct": [
+     "a denunciare"
+    ],
+    "explain_en": "'Convincere qualcuno a fare qualcosa' (to persuade someone to do) uses 'a'; 'convincere qualcuno di qualcosa' (to convince someone of a fact) uses 'di'.",
+    "explain_ru": "«Convincere qualcuno a fare qualcosa» (убедить сделать) — с «a»; «convincere qualcuno di qualcosa» (убедить в чём-то) — с «di»."
+   },
+   {
+    "sentence": "Secondo un imminente sociologo dell'Università di Padova, l'emigrazione dei giovani laureati costa al Paese miliardi di euro l'anno.",
+    "wrong": "imminente",
+    "correct": [
+     "eminente",
+     "insigne",
+     "illustre"
+    ],
+    "explain_en": "Paronym error: 'imminente' means 'about to happen'. A distinguished scholar is 'eminente', 'insigne' or 'illustre'.",
+    "explain_ru": "Ошибка-пароним: «imminente» значит «неминуемый, предстоящий». Выдающийся учёный — «eminente», «insigne» или «illustre»."
+   },
+   {
+    "sentence": "Dopo che il barcone si rovesciò, i soccorritori riuscirono a trarre in salvo soltanto una quarantina di naufragi.",
+    "wrong": "naufragi",
+    "correct": [
+     "naufraghi"
+    ],
+    "explain_en": "Paronym error: 'naufragio' (pl. 'naufragi') is a shipwreck; 'naufrago' (pl. 'naufraghi') is a shipwreck survivor. People are rescued, so 'naufraghi'.",
+    "explain_ru": "Ошибка-пароним: «naufragio» (мн. «naufragi») — кораблекрушение; «naufrago» (мн. «naufraghi») — потерпевший кораблекрушение. Спасают людей, значит «naufraghi»."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str063"
+ },
+ {
+  "type": "cloze_mc",
+  "title_it": "Temporale in laguna",
+  "title_en": "Storm on the lagoon",
+  "title_ru": "Гроза в лагуне",
+  "instr_it": "Legga il testo e scelga, per ogni spazio numerato, la parola o l'espressione adatta tra le quattro proposte.",
+  "instr_en": "Read the text and choose, for each numbered gap, the appropriate word or expression from the four options.",
+  "instr_ru": "Прочитайте текст и для каждого пронумерованного пропуска выберите подходящее слово или выражение из четырёх предложенных.",
+  "text": "Il vento si levò all'improvviso, come accade talvolta in laguna sul finire dell'estate, e in pochi minuti il cielo sopra Burano si fece {1} come una lastra di piombo. Nane, che aveva passato la vita sulle barene, capì subito che non avrebbero fatto in tempo a rientrare. Ordinò al ragazzo di ammainare la vela e prese i remi, {2} la prua contro le onde che già schiaffeggiavano la barca.\nPer un'ora che parve eterna lottarono contro la corrente. La pioggia cadeva {3}, cancellando i contorni delle isole, e soltanto il campanile storto, che di tanto in tanto {4} tra le raffiche, indicava loro la direzione. Il ragazzo, fradicio e terrorizzato, sgottava l'acqua con una latta arrugginita, mormorando preghiere di cui non ricordava che le prime parole.\nFu a quel punto che Nane, per la prima volta in quarant'anni di mestiere, ebbe paura. Non della morte, che aveva {5} più volte, ma dell'idea di dover riportare a sua sorella il corpo del figlio. Strinse i denti e remò con una forza che non sapeva più di avere, {6} che le braccia gli bruciavano come tizzoni.\nQuando finalmente la barca {7} contro il pontile, il temporale stava già passando, e un raggio di sole, quasi {8}, accese di riflessi dorati le case colorate. Sulla riva li aspettava una piccola folla. Nessuno disse nulla: in laguna, certe cose non si commentano. Una donna avvolse il ragazzo in una coperta, un'altra porse a Nane un bicchiere di grappa, che lui {9} d'un fiato.\nSolo più tardi, seduto da solo davanti all'osteria, si accorse che le mani gli tremavano. Le guardò a lungo, con una sorta di stupore, come se {10} a un altro.",
+  "items": [
+   {
+    "n": 1,
+    "options": [
+     "limpido",
+     "livido",
+     "lindo",
+     "lieve"
+    ],
+    "answer": 1,
+    "explain_en": "'Livido' = leaden, bruise-coloured, matching 'come una lastra di piombo'. 'Limpido' (clear) contradicts the storm; 'lindo' (spotless) and 'lieve' (light) do not fit.",
+    "explain_ru": "'Livido' — свинцовый, иссиня-серый, в согласии с 'come una lastra di piombo'. 'Limpido' (ясный) противоречит грозе; 'lindo' (опрятный) и 'lieve' (лёгкий) не подходят."
+   },
+   {
+    "n": 2,
+    "options": [
+     "appuntando",
+     "spuntando",
+     "puntando",
+     "impuntando"
+    ],
+    "answer": 2,
+    "explain_en": "'Puntare la prua contro le onde' = to point the bow into the waves. 'Appuntare' (pin, note down), 'spuntare' (emerge / tick off) and 'impuntarsi' (dig one's heels in) are wrong.",
+    "explain_ru": "'Puntare la prua contro le onde' — направить нос лодки против волн. 'Appuntare' (прикалывать, записывать), 'spuntare' (появляться / отмечать), 'impuntarsi' (упираться) не подходят."
+   },
+   {
+    "n": 3,
+    "options": [
+     "a dirotto",
+     "a rotta di collo",
+     "a vuoto",
+     "a rilento"
+    ],
+    "answer": 0,
+    "explain_en": "'Piovere a dirotto' = to pour down. 'A rotta di collo' = at breakneck speed (of running), 'a vuoto' = in vain, 'a rilento' = slowly.",
+    "explain_ru": "'Piovere a dirotto' — лить как из ведра. 'A rotta di collo' — сломя голову, 'a vuoto' — впустую, 'a rilento' — медленно."
+   },
+   {
+    "n": 4,
+    "options": [
+     "affogava",
+     "affiancava",
+     "affievoliva",
+     "affiorava"
+    ],
+    "answer": 3,
+    "explain_en": "'Affiorare' = to surface, emerge (into view) between gusts. 'Affogare' (drown), 'affiancare' (flank) and 'affievolire' (weaken, transitive) do not fit.",
+    "explain_ru": "'Affiorare' — проступать, показываться между порывами ветра. 'Affogare' (тонуть), 'affiancare' (стоять рядом), 'affievolire' (ослаблять) не подходят."
+   },
+   {
+    "n": 5,
+    "options": [
+     "sfogliato",
+     "sfiorato",
+     "sfoderato",
+     "sfrattato"
+    ],
+    "answer": 1,
+    "explain_en": "'Sfiorare la morte' = to come close to death. 'Sfogliare' (leaf through), 'sfoderare' (unsheathe) and 'sfrattare' (evict) are paronyms.",
+    "explain_ru": "'Sfiorare la morte' — быть на волосок от смерти. 'Sfogliare' (листать), 'sfoderare' (обнажать оружие), 'sfrattare' (выселять) — паронимы."
+   },
+   {
+    "n": 6,
+    "options": [
+     "benché",
+     "anche",
+     "tanto",
+     "pure"
+    ],
+    "answer": 2,
+    "explain_en": "'Tanto che' + indicative = so much so that (consequence). 'Benché' would need the subjunctive and expresses concession; 'anche che' and 'pure che' are ungrammatical.",
+    "explain_ru": "'Tanto che' + индикатив — так что, настолько что (следствие). 'Benché' требует congiuntivo и выражает уступку; 'anche che' и 'pure che' неграмматичны."
+   },
+   {
+    "n": 7,
+    "options": [
+     "urtava",
+     "urtasse",
+     "urtò",
+     "avrebbe urtato"
+    ],
+    "answer": 2,
+    "explain_en": "A single completed event in a passato remoto narrative after 'Quando finalmente': 'urtò'. The imperfect suggests repetition; the subjunctive and conditional are not justified.",
+    "explain_ru": "Однократное законченное событие в повествовании в passato remoto после 'Quando finalmente': 'urtò'. Imperfetto указывает на повторение; congiuntivo и condizionale не обоснованы."
+   },
+   {
+    "n": 8,
+    "options": [
+     "bendato",
+     "beffardo",
+     "bisunto",
+     "bigio"
+    ],
+    "answer": 1,
+    "explain_en": "'Quasi beffardo' = almost mocking: the sun appears just after the danger has passed. 'Bendato' (blindfolded), 'bisunto' (greasy) and 'bigio' (grey) are wrong.",
+    "explain_ru": "'Quasi beffardo' — почти насмешливый: солнце выглядывает, едва миновала опасность. 'Bendato' (с повязкой), 'bisunto' (засаленный), 'bigio' (серый) не подходят."
+   },
+   {
+    "n": 9,
+    "options": [
+     "sorseggiò",
+     "assaporò",
+     "centellinò",
+     "tracannò"
+    ],
+    "answer": 3,
+    "explain_en": "'Tracannare d'un fiato' = to gulp down in one go. The other three verbs mean drinking slowly, contradicting 'd'un fiato'.",
+    "explain_ru": "'Tracannare d'un fiato' — опрокинуть залпом. Остальные три глагола значат «пить медленно», что противоречит 'd'un fiato'."
+   },
+   {
+    "n": 10,
+    "options": [
+     "appartenessero",
+     "appartenevano",
+     "appartengano",
+     "sarebbero appartenute"
+    ],
+    "answer": 0,
+    "explain_en": "'Come se' always takes the subjunctive; simultaneity in the past → congiuntivo imperfetto 'appartenessero'.",
+    "explain_ru": "'Come se' всегда требует congiuntivo; одновременность в прошлом → congiuntivo imperfetto 'appartenessero'."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "si levò",
+    "lemma": "levarsi",
+    "en": "rose, got up (of wind)",
+    "ru": "поднялся"
+   },
+   {
+    "w": "barene",
+    "lemma": "barena",
+    "en": "salt marshes of the Venetian lagoon",
+    "ru": "солончаковые островки лагуны"
+   },
+   {
+    "w": "ammainare la vela",
+    "lemma": "ammainare",
+    "en": "to lower the sail",
+    "ru": "спустить парус"
+   },
+   {
+    "w": "schiaffeggiavano",
+    "lemma": "schiaffeggiare",
+    "en": "slapped",
+    "ru": "хлестали"
+   },
+   {
+    "w": "raffiche",
+    "lemma": "raffica",
+    "en": "gusts",
+    "ru": "порывы ветра"
+   },
+   {
+    "w": "fradicio",
+    "lemma": "fradicio",
+    "en": "soaked",
+    "ru": "промокший насквозь"
+   },
+   {
+    "w": "sgottava",
+    "lemma": "sgottare",
+    "en": "bailed out (water)",
+    "ru": "вычерпывал воду"
+   },
+   {
+    "w": "latta arrugginita",
+    "lemma": "latta",
+    "en": "rusty tin can",
+    "ru": "ржавая жестянка"
+   },
+   {
+    "w": "Strinse i denti",
+    "lemma": "stringere i denti",
+    "en": "gritted his teeth",
+    "ru": "стиснул зубы"
+   },
+   {
+    "w": "tizzoni",
+    "lemma": "tizzone",
+    "en": "embers, brands",
+    "ru": "головни, тлеющие угли"
+   },
+   {
+    "w": "pontile",
+    "lemma": "pontile",
+    "en": "jetty, pier",
+    "ru": "причал, пирс"
+   },
+   {
+    "w": "d'un fiato",
+    "lemma": "d'un fiato",
+    "en": "in one gulp",
+    "ru": "залпом"
+   }
+  ],
+  "skill": "strutture",
+  "id": "str064"
+ },
+ {
+  "type": "cloze_mc",
+  "title_it": "La banca dei Medici",
+  "title_en": "The Medici bank",
+  "title_ru": "Банк Медичи",
+  "instr_it": "Legga il testo e scelga, per ogni spazio numerato, la parola o l'espressione adatta tra le quattro proposte.",
+  "instr_en": "Read the text and choose, for each numbered gap, the appropriate word or expression from the four options.",
+  "instr_ru": "Прочитайте текст и для каждого пронумерованного пропуска выберите подходящее слово или выражение из четырёх предложенных.",
+  "text": "Quando, nel 1397, Giovanni di Bicci de' Medici fondò a Firenze la banca che avrebbe reso celebre il suo nome, nulla lasciava presagire che i suoi discendenti sarebbero diventati signori della città, papi e regine di Francia. La famiglia, di origini {1} modeste, apparteneva a quella borghesia mercantile che aveva fatto la fortuna della Repubblica, e Giovanni stesso si guardò bene dal {2} ambizioni politiche: preferiva, secondo un aneddoto forse apocrifo, restare «fuori dalla vista del popolo».\nIl segreto del successo mediceo fu, in primo luogo, la capacità di {3} la rete delle filiali – Roma, Venezia, Ginevra, Bruges, Londra – attraverso un sistema di società collegate ma giuridicamente autonome, in modo che il fallimento di una sede non {4} l'intero edificio. In secondo luogo, il legame privilegiato con la Curia papale, di cui i Medici divennero i banchieri di fiducia, assicurò loro un {5} costante di liquidità.\nFu tuttavia con Cosimo, figlio di Giovanni, che la ricchezza si tradusse in potere. Senza mai ricoprire cariche ufficiali di rilievo, Cosimo seppe tessere una rete di clientele e alleanze così {6} da controllare di fatto le istituzioni repubblicane. Al tempo stesso, {7} il proprio prestigio finanziando chiese, conventi e biblioteche, e proteggendo artisti come Donatello e Brunelleschi.\nParadossalmente, l'apogeo politico della famiglia coincise con il declino della banca. Sotto Lorenzo il Magnifico, più incline alla poesia che alla contabilità, le filiali furono affidate a direttori non sempre {8}, e alcune esposizioni sconsiderate verso sovrani insolventi ne {9} la solidità. Quando, nel 1494, i Medici furono cacciati da Firenze, la banca era ormai poco più di un {10}.",
+  "items": [
+   {
+    "n": 1,
+    "options": [
+     "per di più",
+     "tutto sommato",
+     "a maggior ragione",
+     "per giunta"
+    ],
+    "answer": 1,
+    "explain_en": "'Di origini tutto sommato modeste' = of fairly modest origins, all things considered. 'Per di più' and 'per giunta' (moreover) add information; 'a maggior ragione' (all the more) is illogical.",
+    "explain_ru": "'Di origini tutto sommato modeste' — в общем-то скромного происхождения. 'Per di più' и 'per giunta' (к тому же) добавляют информацию; 'a maggior ragione' (тем более) нелогично."
+   },
+   {
+    "n": 2,
+    "options": [
+     "paventare",
+     "palesare",
+     "pareggiare",
+     "patteggiare"
+    ],
+    "answer": 1,
+    "explain_en": "'Guardarsi bene dal palesare ambizioni' = to take care not to reveal ambitions. 'Paventare' (fear), 'pareggiare' (equalise) and 'patteggiare' (negotiate a deal) do not fit.",
+    "explain_ru": "'Guardarsi bene dal palesare ambizioni' — тщательно скрывать амбиции. 'Paventare' (опасаться), 'pareggiare' (уравнивать), 'patteggiare' (договариваться) не подходят."
+   },
+   {
+    "n": 3,
+    "options": [
+     "arginare",
+     "arringare",
+     "articolare",
+     "arrangiare"
+    ],
+    "answer": 2,
+    "explain_en": "'Articolare una rete' = to structure, organise a network. 'Arginare' (contain, stem), 'arringare' (harangue) and 'arrangiare' (arrange music / make do) are wrong.",
+    "explain_ru": "'Articolare una rete' — выстроить, структурировать сеть. 'Arginare' (сдерживать), 'arringare' (держать речь), 'arrangiare' (аранжировать / устраивать кое-как) не подходят."
+   },
+   {
+    "n": 4,
+    "options": [
+     "travisasse",
+     "traviasse",
+     "trapelasse",
+     "travolgesse"
+    ],
+    "answer": 3,
+    "explain_en": "'Travolgere' = to sweep away, overwhelm: the failure of one branch would not bring down the whole. 'Travisare' (distort), 'traviare' (lead astray) and 'trapelare' (leak out) do not fit.",
+    "explain_ru": "'Travolgere' — увлечь за собой, сокрушить: крах одного филиала не обрушил бы всё здание. 'Travisare' (искажать), 'traviare' (сбивать с пути), 'trapelare' (просачиваться) не подходят."
+   },
+   {
+    "n": 5,
+    "options": [
+     "afflusso",
+     "influsso",
+     "riflusso",
+     "deflusso"
+    ],
+    "answer": 0,
+    "explain_en": "'Afflusso di liquidità' = inflow of liquidity. 'Influsso' = influence, 'riflusso' = ebb, backflow, 'deflusso' = outflow.",
+    "explain_ru": "'Afflusso di liquidità' — приток ликвидности. 'Influsso' — влияние, 'riflusso' — отлив, 'deflusso' — отток."
+   },
+   {
+    "n": 6,
+    "options": [
+     "cavillosa",
+     "capillare",
+     "capziosa",
+     "caparbia"
+    ],
+    "answer": 1,
+    "explain_en": "'Una rete capillare' = a far-reaching, finely spread network. 'Cavillosa' (quibbling), 'capziosa' (captious, misleading) and 'caparbia' (stubborn) describe people or arguments.",
+    "explain_ru": "'Una rete capillare' — разветвлённая, густая сеть. 'Cavillosa' (придирчивая), 'capziosa' (каверзная) и 'caparbia' (упрямая) описывают людей или аргументы."
+   },
+   {
+    "n": 7,
+    "options": [
+     "consolò",
+     "condonò",
+     "consolidò",
+     "consacrò"
+    ],
+    "answer": 2,
+    "explain_en": "'Consolidare il proprio prestigio' = to strengthen one's prestige. 'Consolare' (console), 'condonare' (pardon a debt) and 'consacrare' (consecrate) do not fit.",
+    "explain_ru": "'Consolidare il proprio prestigio' — укрепить свой престиж. 'Consolare' (утешать), 'condonare' (прощать долг), 'consacrare' (освящать) не подходят."
+   },
+   {
+    "n": 8,
+    "options": [
+     "alla mano",
+     "alla lettera",
+     "all'erta",
+     "all'altezza"
+    ],
+    "answer": 3,
+    "explain_en": "'Non sempre all'altezza' = not always up to the task. 'Alla mano' (easy-going), 'alla lettera' (literally) and 'all'erta' (on the alert) do not fit.",
+    "explain_ru": "'Non sempre all'altezza' — не всегда на высоте, не всегда компетентные. 'Alla mano' (простой в общении), 'alla lettera' (буквально), 'all'erta' (настороже) не подходят."
+   },
+   {
+    "n": 9,
+    "options": [
+     "intaccarono",
+     "intagliarono",
+     "intavolarono",
+     "intascarono"
+    ],
+    "answer": 0,
+    "explain_en": "'Intaccare la solidità' = to erode, undermine soundness. 'Intagliare' (carve), 'intavolare' (open a discussion) and 'intascare' (pocket) are wrong.",
+    "explain_ru": "'Intaccare la solidità' — подорвать устойчивость. 'Intagliare' (вырезать), 'intavolare' (начать переговоры), 'intascare' (прикарманить) не подходят."
+   },
+   {
+    "n": 10,
+    "options": [
+     "fiore all'occhiello",
+     "guscio vuoto",
+     "punto di forza",
+     "asso nella manica"
+    ],
+    "answer": 1,
+    "explain_en": "'Un guscio vuoto' = an empty shell, consistent with the decline described. The other idioms (pride and joy, strength, ace up one's sleeve) are positive and contradict the text.",
+    "explain_ru": "'Un guscio vuoto' — пустая оболочка, в согласии с описанным упадком. Остальные идиомы (предмет гордости, сильная сторона, козырь в рукаве) положительны и противоречат тексту."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "lasciava presagire",
+    "lemma": "lasciar presagire",
+    "en": "suggested, foreshadowed",
+    "ru": "предвещало"
+   },
+   {
+    "w": "apocrifo",
+    "lemma": "apocrifo",
+    "en": "apocryphal",
+    "ru": "апокрифический, недостоверный"
+   },
+   {
+    "w": "filiali",
+    "lemma": "filiale",
+    "en": "branches",
+    "ru": "филиалы"
+   },
+   {
+    "w": "giuridicamente",
+    "lemma": "giuridicamente",
+    "en": "legally",
+    "ru": "юридически"
+   },
+   {
+    "w": "Curia papale",
+    "lemma": "Curia",
+    "en": "papal Curia",
+    "ru": "папская курия"
+   },
+   {
+    "w": "di fiducia",
+    "lemma": "di fiducia",
+    "en": "trusted",
+    "ru": "доверенные"
+   },
+   {
+    "w": "ricoprire cariche",
+    "lemma": "ricoprire una carica",
+    "en": "to hold office",
+    "ru": "занимать должности"
+   },
+   {
+    "w": "tessere una rete di clientele",
+    "lemma": "tessere",
+    "en": "to weave a network of patronage",
+    "ru": "сплести сеть клиентелы"
+   },
+   {
+    "w": "apogeo",
+    "lemma": "apogeo",
+    "en": "apex, height",
+    "ru": "апогей"
+   },
+   {
+    "w": "contabilità",
+    "lemma": "contabilità",
+    "en": "bookkeeping",
+    "ru": "бухгалтерия"
+   },
+   {
+    "w": "esposizioni sconsiderate",
+    "lemma": "esposizione",
+    "en": "reckless (financial) exposures",
+    "ru": "безрассудные займы, рискованные обязательства"
+   },
+   {
+    "w": "insolventi",
+    "lemma": "insolvente",
+    "en": "insolvent",
+    "ru": "неплатёжеспособные"
+   }
+  ],
+  "skill": "strutture",
+  "id": "str065"
+ },
+ {
+  "type": "cloze_mc",
+  "title_it": "La riforma di Goldoni",
+  "title_en": "Goldoni's reform",
+  "title_ru": "Реформа Гольдони",
+  "instr_it": "Legga il testo e scelga, per ogni spazio numerato, la parola o l'espressione adatta tra le quattro proposte.",
+  "instr_en": "Read the text and choose, for each numbered gap, the appropriate word or expression from the four options.",
+  "instr_ru": "Прочитайте текст и для каждого пронумерованного пропуска выберите подходящее слово или выражение из четырёх предложенных.",
+  "text": "Quando Carlo Goldoni cominciò a scrivere per il teatro, la scena italiana era dominata dalla commedia dell'arte: compagnie di attori girovaghi che, {1} un semplice canovaccio, improvvisavano dialoghi e lazzi, indossando le maschere fisse di Arlecchino, Pantalone, il Dottore. Il genere aveva conosciuto una stagione gloriosa, ma ormai era {2} alla ripetizione di trovate sempre uguali, spesso volgari, che il pubblico colto disprezzava.\nLa riforma goldoniana non fu una rivoluzione improvvisa, ma un processo graduale, condotto con {3} prudenza. Goldoni sapeva che non avrebbe potuto abolire le maschere da un giorno all'altro senza {4} gli attori e il pubblico; cominciò quindi scrivendo per intero soltanto la parte del protagonista, e solo in un secondo tempo giunse a una commedia interamente scritta. Il suo obiettivo dichiarato era {5} dal vero la società veneziana del tempo, con i suoi mercanti, le sue serve, i suoi nobili decaduti.\nNon mancarono le resistenze. Carlo Gozzi, campione della tradizione, lo accusò di aver {6} la dignità del teatro mettendo in scena la gente comune, e gli contrappose le sue fiabe teatrali, ricche di magia. La polemica fu così {7} che nel 1762 Goldoni, amareggiato, lasciò Venezia per Parigi, da dove non sarebbe più tornato.\nLa posterità gli ha dato ragione. Le sue commedie sono tuttora tra le più rappresentate del repertorio italiano, e personaggi come la Locandiera {8} una freschezza che il tempo non ha scalfito. Eppure, a ben vedere, anche Gozzi aveva colto qualcosa di vero: il realismo, {9} non temperato dall'immaginazione, rischia di scivolare nella cronaca. Goldoni lo sapeva bene, ed è forse per questo che le sue opere migliori non si limitano a fotografare la realtà, ma la {10} con un'ironia lieve e affettuosa.",
+  "items": [
+   {
+    "n": 1,
+    "options": [
+     "alla volta di",
+     "in vista di",
+     "sulla scorta di",
+     "a scapito di"
+    ],
+    "answer": 2,
+    "explain_en": "'Sulla scorta di' = on the basis of, guided by (a plot outline). 'Alla volta di' = heading for, 'in vista di' = in view of, 'a scapito di' = to the detriment of.",
+    "explain_ru": "'Sulla scorta di' — на основе, опираясь на (сюжетную канву). 'Alla volta di' — по направлению к, 'in vista di' — ввиду, 'a scapito di' — в ущерб."
+   },
+   {
+    "n": 2,
+    "options": [
+     "indotto",
+     "ridotto",
+     "dedotto",
+     "sedotto"
+    ],
+    "answer": 1,
+    "explain_en": "'Essere ridotto a' = to be reduced to (mere repetition). 'Indotto' (induced), 'dedotto' (deduced) and 'sedotto' (seduced) do not fit.",
+    "explain_ru": "'Essere ridotto a' — свестись к (простому повторению). 'Indotto' (побуждённый), 'dedotto' (выведенный), 'sedotto' (соблазнённый) не подходят."
+   },
+   {
+    "n": 3,
+    "options": [
+     "accorata",
+     "accordata",
+     "accostata",
+     "accorta"
+    ],
+    "answer": 3,
+    "explain_en": "'Accorta prudenza' = shrewd caution. 'Accorata' (heartfelt, sorrowful), 'accordata' (tuned, granted) and 'accostata' (moved close) are paronyms.",
+    "explain_ru": "'Accorta prudenza' — расчётливая осмотрительность. 'Accorata' (скорбная), 'accordata' (настроенная, предоставленная), 'accostata' (придвинутая) — паронимы."
+   },
+   {
+    "n": 4,
+    "options": [
+     "spiazzare",
+     "spaziare",
+     "spianare",
+     "spiare"
+    ],
+    "answer": 0,
+    "explain_en": "'Spiazzare' = to wrong-foot, disorient (actors and audience). 'Spaziare' (range widely), 'spianare' (level) and 'spiare' (spy on) do not fit.",
+    "explain_ru": "'Spiazzare' — застать врасплох, сбить с толку (актёров и публику). 'Spaziare' (охватывать широкий круг), 'spianare' (выравнивать), 'spiare' (шпионить) не подходят."
+   },
+   {
+    "n": 5,
+    "options": [
+     "ritrattare",
+     "ritrarre",
+     "ritirare",
+     "ritagliare"
+    ],
+    "answer": 1,
+    "explain_en": "'Ritrarre dal vero' = to portray from life. 'Ritrattare' is a false friend (to retract a statement); 'ritirare' (withdraw) and 'ritagliare' (cut out) are wrong.",
+    "explain_ru": "'Ritrarre dal vero' — изображать с натуры. 'Ritrattare' — ложный друг (отказаться от своих слов); 'ritirare' (забирать) и 'ritagliare' (вырезать) не подходят."
+   },
+   {
+    "n": 6,
+    "options": [
+     "svelato",
+     "sviato",
+     "svilito",
+     "svolto"
+    ],
+    "answer": 2,
+    "explain_en": "'Svilire la dignità' = to debase, cheapen dignity. 'Svelare' (reveal), 'sviare' (divert) and 'svolgere' (carry out) do not fit.",
+    "explain_ru": "'Svilire la dignità' — унизить, принизить достоинство. 'Svelare' (раскрыть), 'sviare' (отклонить), 'svolgere' (выполнять) не подходят."
+   },
+   {
+    "n": 7,
+    "options": [
+     "astrusa",
+     "aspra",
+     "asettica",
+     "assidua"
+    ],
+    "answer": 1,
+    "explain_en": "'Una polemica aspra' = a bitter, harsh controversy, justifying Goldoni's departure. 'Astrusa' (abstruse), 'asettica' (detached) and 'assidua' (assiduous) do not collocate.",
+    "explain_ru": "'Una polemica aspra' — ожесточённая полемика, объясняющая отъезд Гольдони. 'Astrusa' (заумная), 'asettica' (бесстрастная), 'assidua' (усердная) не сочетаются."
+   },
+   {
+    "n": 8,
+    "options": [
+     "consentono",
+     "contendono",
+     "consumano",
+     "conservano"
+    ],
+    "answer": 3,
+    "explain_en": "'Conservare una freschezza' = to retain a freshness. 'Consentire' (allow), 'contendere' (contend for) and 'consumare' (consume) contradict or do not fit.",
+    "explain_ru": "'Conservare una freschezza' — сохранять свежесть. 'Consentire' (позволять), 'contendere' (оспаривать), 'consumare' (расходовать) не подходят или противоречат смыслу."
+   },
+   {
+    "n": 9,
+    "options": [
+     "se",
+     "benché",
+     "anche",
+     "purché"
+    ],
+    "answer": 0,
+    "explain_en": "Elliptical conditional 'se non temperato' = if not tempered. 'Benché' (although) and 'purché' (provided that) give the wrong logic; 'anche non temperato' is ungrammatical.",
+    "explain_ru": "Эллиптическое условие 'se non temperato' — если не смягчён. 'Benché' (хотя) и 'purché' (при условии что) нарушают логику; 'anche non temperato' неграмматично."
+   },
+   {
+    "n": 10,
+    "options": [
+     "trasgrediscono",
+     "trasfigurano",
+     "tramandano",
+     "travasano"
+    ],
+    "answer": 1,
+    "explain_en": "'Trasfigurare la realtà' = to transfigure reality, in contrast with merely photographing it. 'Trasgredire' (transgress), 'tramandare' (hand down) and 'travasare' (decant) do not fit.",
+    "explain_ru": "'Trasfigurare la realtà' — преображать реальность, в противоположность простому её «фотографированию». 'Trasgredire' (нарушать), 'tramandare' (передавать потомкам), 'travasare' (переливать) не подходят."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "girovaghi",
+    "lemma": "girovago",
+    "en": "itinerant, wandering",
+    "ru": "странствующие"
+   },
+   {
+    "w": "canovaccio",
+    "lemma": "canovaccio",
+    "en": "plot outline (scenario)",
+    "ru": "сюжетная канва, сценарий"
+   },
+   {
+    "w": "lazzi",
+    "lemma": "lazzo",
+    "en": "comic gags",
+    "ru": "комические трюки, шутки"
+   },
+   {
+    "w": "trovate",
+    "lemma": "trovata",
+    "en": "gimmicks, tricks",
+    "ru": "выдумки, трюки"
+   },
+   {
+    "w": "da un giorno all'altro",
+    "lemma": "da un giorno all'altro",
+    "en": "overnight",
+    "ru": "в одночасье"
+   },
+   {
+    "w": "in un secondo tempo",
+    "lemma": "in un secondo tempo",
+    "en": "later on",
+    "ru": "впоследствии"
+   },
+   {
+    "w": "nobili decaduti",
+    "lemma": "nobile decaduto",
+    "en": "impoverished nobles",
+    "ru": "обедневшие дворяне"
+   },
+   {
+    "w": "campione",
+    "lemma": "campione",
+    "en": "champion, defender",
+    "ru": "поборник"
+   },
+   {
+    "w": "amareggiato",
+    "lemma": "amareggiato",
+    "en": "embittered",
+    "ru": "огорчённый, раздосадованный"
+   },
+   {
+    "w": "scalfito",
+    "lemma": "scalfire",
+    "en": "scratched, dented",
+    "ru": "затронул, поцарапал"
+   },
+   {
+    "w": "a ben vedere",
+    "lemma": "a ben vedere",
+    "en": "on closer inspection",
+    "ru": "если присмотреться"
+   },
+   {
+    "w": "temperato",
+    "lemma": "temperare",
+    "en": "tempered, moderated",
+    "ru": "смягчённый"
+   }
+  ],
+  "skill": "strutture",
+  "id": "str066"
+ },
+ {
+  "type": "cloze_mc",
+  "title_it": "La vendita del palazzo",
+  "title_en": "The sale of the palazzo",
+  "title_ru": "Продажа палаццо",
+  "instr_it": "Legga il testo e scelga, per ogni spazio numerato, la parola o l'espressione adatta tra le quattro proposte.",
+  "instr_en": "Read the text and choose, for each numbered gap, the appropriate word or expression from the four options.",
+  "instr_ru": "Прочитайте текст и для каждого пронумерованного пропуска выберите подходящее слово или выражение из четырёх предложенных.",
+  "text": "Il principe ricevette il notaio nella sala degli specchi, l'unica che ancora conservasse qualcosa dell'antico {1}. Il resto del palazzo, da anni, era un susseguirsi di stanze chiuse, mobili coperti da lenzuola, soffitti su cui l'umidità disegnava mappe di continenti {2}.\nIl notaio, un uomo piccolo e cerimonioso, depose sul tavolo di marmo una cartella di cuoio e ne estrasse alcuni fogli, che {3} con una cura quasi religiosa. Il principe non li guardò. Teneva gli occhi fissi sulla finestra, oltre la quale si intravedevano le cime dei pini e, più lontano, il mare, {4} da un'afa che sembrava non dovesse finire mai.\n— Gli acquirenti, Eccellenza, sono persone serie — azzardò il notaio, schiarendosi la voce. — Intendono farne un albergo di lusso, ma si sono impegnati a {5} gli affreschi e la cappella.\nIl principe annuì {6}, come chi ascolti il racconto di una disgrazia altrui. Pensava a suo nonno, che in quella stessa sala aveva ricevuto Garibaldi senza alzarsi dalla poltrona; a suo padre, che vi aveva dissipato al gioco metà del patrimonio; a sé stesso, che non aveva saputo fare né l'una né l'altra cosa, e che ora si apprestava a {7} l'ultimo atto di una storia cominciata cinque secoli prima.\nPrese la penna che il notaio gli porgeva e, dopo un'esitazione impercettibile, firmò. La sua grafia, un tempo elegante, era diventata {8} e incerta.\nQuando il notaio se ne fu andato, il principe rimase a lungo seduto nella penombra. Non provava, con sua stessa sorpresa, né rimpianto né sollievo, ma soltanto una vaga {9}, come chi, giunto al termine di un lungo viaggio, si accorga di non ricordare più perché lo abbia intrapreso. Fuori, le cicale continuavano a cantare, {10} di tutto.",
+  "items": [
+   {
+    "n": 1,
+    "options": [
+     "spessore",
+     "sperpero",
+     "splendore",
+     "spavento"
+    ],
+    "answer": 2,
+    "explain_en": "'L'antico splendore' = former splendour, contrasted with the decay described next. 'Spessore' (thickness, depth), 'sperpero' (waste) and 'spavento' (fright) do not fit.",
+    "explain_ru": "'L'antico splendore' — былое великолепие, в контрасте с описанным далее упадком. 'Spessore' (толщина, глубина), 'sperpero' (расточительство), 'spavento' (испуг) не подходят."
+   },
+   {
+    "n": 2,
+    "options": [
+     "inesauditi",
+     "inesplorati",
+     "inespressivi",
+     "inesigibili"
+    ],
+    "answer": 1,
+    "explain_en": "'Continenti inesplorati' = unexplored continents, an image for damp stains on ceilings. 'Inesauditi' (unanswered, of prayers), 'inespressivi' (expressionless) and 'inesigibili' (uncollectable, of debts) are wrong.",
+    "explain_ru": "'Continenti inesplorati' — неисследованные континенты, образ сырых пятен на потолке. 'Inesauditi' (неуслышанные, о молитвах), 'inespressivi' (невыразительные), 'inesigibili' (безнадёжные, о долгах) не подходят."
+   },
+   {
+    "n": 3,
+    "options": [
+     "dispense",
+     "dissipò",
+     "disperse",
+     "dispose"
+    ],
+    "answer": 3,
+    "explain_en": "'Disporre i fogli' = to lay out, arrange the sheets with care. 'Dispensare' (hand out / exempt), 'dissipare' (squander) and 'disperdere' (scatter) contradict 'con una cura quasi religiosa'.",
+    "explain_ru": "'Disporre i fogli' — разложить листы. 'Dispensare' (раздавать / освобождать), 'dissipare' (растрачивать), 'disperdere' (рассеивать) противоречат 'con una cura quasi religiosa'."
+   },
+   {
+    "n": 4,
+    "options": [
+     "velato",
+     "svelato",
+     "vellutato",
+     "vietato"
+    ],
+    "answer": 0,
+    "explain_en": "'Il mare velato da un'afa' = the sea veiled by a sultry haze. 'Svelato' (revealed) is the opposite; 'vellutato' (velvety) and 'vietato' (forbidden) do not fit with 'da un'afa'.",
+    "explain_ru": "'Il mare velato da un'afa' — море, подёрнутое знойной дымкой. 'Svelato' (раскрытый) — противоположное; 'vellutato' (бархатистый) и 'vietato' (запрещённый) не сочетаются с 'da un'afa'."
+   },
+   {
+    "n": 5,
+    "options": [
+     "prevaricare",
+     "presagire",
+     "preservare",
+     "prescindere"
+    ],
+    "answer": 2,
+    "explain_en": "'Preservare gli affreschi' = to preserve the frescoes. 'Prevaricare' (abuse power), 'presagire' (foresee) and 'prescindere da' (disregard) do not fit.",
+    "explain_ru": "'Preservare gli affreschi' — сохранить фрески. 'Prevaricare' (злоупотреблять властью), 'presagire' (предвидеть), 'prescindere da' (не принимать во внимание) не подходят."
+   },
+   {
+    "n": 6,
+    "options": [
+     "calorosamente",
+     "distrattamente",
+     "precipitosamente",
+     "sfacciatamente"
+    ],
+    "answer": 1,
+    "explain_en": "'Annuì distrattamente' = nodded absent-mindedly, like someone hearing about another's misfortune. 'Calorosamente' (warmly), 'precipitosamente' (hastily) and 'sfacciatamente' (brazenly) clash with his detachment.",
+    "explain_ru": "'Annuì distrattamente' — рассеянно кивнул, как человек, слушающий о чужой беде. 'Calorosamente' (горячо), 'precipitosamente' (поспешно), 'sfacciatamente' (нагло) противоречат его отстранённости."
+   },
+   {
+    "n": 7,
+    "options": [
+     "sottintendere",
+     "sottostare",
+     "sottrarre",
+     "sottoscrivere"
+    ],
+    "answer": 3,
+    "explain_en": "'Sottoscrivere l'ultimo atto' = to sign the last deed, a pun on 'atto' (notarial deed / act of a story). 'Sottintendere' (imply), 'sottostare' (submit to) and 'sottrarre' (subtract) do not fit.",
+    "explain_ru": "'Sottoscrivere l'ultimo atto' — подписать последний акт, игра слов: 'atto' — нотариальный акт и акт истории. 'Sottintendere' (подразумевать), 'sottostare' (подчиняться), 'sottrarre' (вычитать) не подходят."
+   },
+   {
+    "n": 8,
+    "options": [
+     "tremenda",
+     "tremula",
+     "tempestiva",
+     "temeraria"
+    ],
+    "answer": 1,
+    "explain_en": "'Grafia tremula' = shaky handwriting, paired with 'incerta'. 'Tremenda' (terrible), 'tempestiva' (timely) and 'temeraria' (reckless) do not fit.",
+    "explain_ru": "'Grafia tremula' — дрожащий почерк, в паре с 'incerta'. 'Tremenda' (ужасный), 'tempestiva' (своевременный), 'temeraria' (дерзкий) не подходят."
+   },
+   {
+    "n": 9,
+    "options": [
+     "stanchezza",
+     "stizza",
+     "smania",
+     "baldanza"
+    ],
+    "answer": 0,
+    "explain_en": "'Una vaga stanchezza' = a vague weariness, explained by the image of the traveller who has forgotten why he set out. 'Stizza' (irritation), 'smania' (restlessness) and 'baldanza' (boldness) contradict the mood.",
+    "explain_ru": "'Una vaga stanchezza' — смутная усталость, поясняемая образом путника, забывшего цель пути. 'Stizza' (досада), 'smania' (беспокойство), 'baldanza' (удаль) противоречат настроению."
+   },
+   {
+    "n": 10,
+    "options": [
+     "ignave",
+     "ignote",
+     "ignare",
+     "ignobili"
+    ],
+    "answer": 2,
+    "explain_en": "'Ignare di tutto' = unaware of everything (takes 'di'). 'Ignave' (slothful), 'ignote' (unknown) and 'ignobili' (ignoble) do not take 'di' in this sense.",
+    "explain_ru": "'Ignare di tutto' — ни о чём не ведающие (управляет 'di'). 'Ignave' (малодушные), 'ignote' (неизвестные), 'ignobili' (низкие) в этом значении не управляют 'di'."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "susseguirsi",
+    "lemma": "susseguirsi",
+    "en": "succession, string",
+    "ru": "череда"
+   },
+   {
+    "w": "cerimonioso",
+    "lemma": "cerimonioso",
+    "en": "ceremonious, formal",
+    "ru": "церемонный"
+   },
+   {
+    "w": "depose",
+    "lemma": "deporre",
+    "en": "laid down",
+    "ru": "положил"
+   },
+   {
+    "w": "cartella di cuoio",
+    "lemma": "cartella",
+    "en": "leather folder",
+    "ru": "кожаная папка"
+   },
+   {
+    "w": "si intravedevano",
+    "lemma": "intravedere",
+    "en": "could be glimpsed",
+    "ru": "виднелись"
+   },
+   {
+    "w": "afa",
+    "lemma": "afa",
+    "en": "sultry, muggy heat",
+    "ru": "духота, зной"
+   },
+   {
+    "w": "azzardò",
+    "lemma": "azzardare",
+    "en": "ventured",
+    "ru": "осмелился сказать"
+   },
+   {
+    "w": "schiarendosi la voce",
+    "lemma": "schiarirsi la voce",
+    "en": "clearing his throat",
+    "ru": "откашлявшись"
+   },
+   {
+    "w": "dissipato al gioco",
+    "lemma": "dissipare",
+    "en": "squandered at gambling",
+    "ru": "промотал в азартных играх"
+   },
+   {
+    "w": "si apprestava",
+    "lemma": "apprestarsi",
+    "en": "was preparing",
+    "ru": "готовился"
+   },
+   {
+    "w": "penombra",
+    "lemma": "penombra",
+    "en": "half-light",
+    "ru": "полумрак"
+   },
+   {
+    "w": "rimpianto",
+    "lemma": "rimpianto",
+    "en": "regret",
+    "ru": "сожаление"
+   }
+  ],
+  "skill": "strutture",
+  "id": "str067"
+ },
+ {
+  "type": "cloze_mc",
+  "title_it": "Uno psicologo per tutti",
+  "title_en": "A psychologist for everyone",
+  "title_ru": "Психолог для всех",
+  "text": "Per molto tempo, in Italia, rivolgersi a uno psicologo è stato considerato un segno di debolezza o, nella migliore delle ipotesi, un {1} per pochi. La pandemia ha contribuito a {2} questo stigma: lockdown, isolamento e incertezza hanno fatto emergere un disagio diffuso, soprattutto tra i più giovani, che non era più possibile {3} come semplice malumore passeggero.\n\nIl cosiddetto bonus psicologo, introdotto nel 2022, ha {4} un successo superiore alle aspettative: le domande hanno superato di gran lunga le risorse stanziate, tanto che solo una piccola parte dei richiedenti ha potuto {5}. Un dato che, se da un lato conferma l'esistenza di un bisogno reale, dall'altro mette a {6} i limiti di un intervento episodico.\n\nMolti professionisti chiedono da tempo l'istituzione dello psicologo di base, una figura che affianchi il medico di famiglia e {7} il disagio prima che si trasformi in patologia. Alcune regioni hanno avviato sperimentazioni promettenti; a livello nazionale, però, la proposta è ancora {8} al palo, anche per il timore dei costi.\n\nEppure, osservano gli economisti sanitari, la prevenzione è un investimento, non una spesa: ogni euro destinato alla salute mentale ne {9} diversi in cure, assenze dal lavoro e ricoveri. Ignorare il problema, insomma, non lo fa sparire; semmai lo {10}, con tanto di interessi.",
+  "items": [
+   {
+    "n": 1,
+    "options": [
+     "lustro",
+     "lusso",
+     "lucro",
+     "lascito"
+    ],
+    "answer": 1,
+    "explain_en": "'Un lusso per pochi' = a luxury for the few. 'Lustro' = prestige or a five-year period, 'lascito' = bequest, 'lucro' = profit.",
+    "explain_ru": "«Un lusso per pochi» — роскошь для немногих. «Lustro» — блеск или пятилетие, «lascito» — завещанное имущество, «lucro» — нажива."
+   },
+   {
+    "n": 2,
+    "options": [
+     "scalfire",
+     "scandire",
+     "scaldare",
+     "scolpire"
+    ],
+    "answer": 0,
+    "explain_en": "'Scalfire' = to scratch, to begin to erode (a stigma, a certainty). 'Scolpire' = to sculpt, 'scaldare' = to warm, 'scandire' = to articulate clearly or mark (time).",
+    "explain_ru": "«Scalfire» — поцарапать, слегка поколебать (стигму, уверенность). «Scolpire» — высекать, «scaldare» — греть, «scandire» — чётко произносить, отмерять (время)."
+   },
+   {
+    "n": 3,
+    "options": [
+     "liquidare",
+     "liquefare",
+     "liberare",
+     "limare"
+    ],
+    "answer": 0,
+    "explain_en": "'Liquidare qualcosa come...' = to dismiss something as... 'Liquefare' = to liquefy, 'liberare' = to free, 'limare' = to file down or polish (a text).",
+    "explain_ru": "«Liquidare qualcosa come...» — отмахнуться, списать как... «Liquefare» — разжижать, «liberare» — освобождать, «limare» — подпиливать, шлифовать (текст)."
+   },
+   {
+    "n": 4,
+    "options": [
+     "riscosso",
+     "riscattato",
+     "rimosso",
+     "ricosso"
+    ],
+    "answer": 0,
+    "explain_en": "'Riscuotere un successo' = to meet with success. 'Riscattare' = to redeem or ransom, 'rimuovere' = to remove, 'ricosso' is not an Italian word.",
+    "explain_ru": "«Riscuotere un successo» — иметь успех. «Riscattare» — выкупать, искупать; «rimuovere» — удалять; «ricosso» — несуществующая форма."
+   },
+   {
+    "n": 5,
+    "options": [
+     "abusarne",
+     "usufruirne",
+     "usurparne",
+     "esaurirne"
+    ],
+    "answer": 1,
+    "explain_en": "'Usufruire di qualcosa' = to benefit from; with 'ne' (of the bonus): 'usufruirne'. 'Usurpare' = to usurp, 'abusare' = to abuse, 'esaurire' = to use up: none fits the applicants.",
+    "explain_ru": "«Usufruire di qualcosa» — воспользоваться; с «ne» (бонусом): «usufruirne». «Usurpare» — узурпировать, «abusare» — злоупотреблять, «esaurire» — исчерпать: к заявителям не подходят."
+   },
+   {
+    "n": 6,
+    "options": [
+     "nulla",
+     "nudo",
+     "nodo",
+     "nuovo"
+    ],
+    "answer": 1,
+    "explain_en": "'Mettere a nudo' = to lay bare, expose. 'Mettere a nuovo' = to renovate; 'a nodo' and 'a nulla' are not idioms.",
+    "explain_ru": "«Mettere a nudo» — обнажить, выявить. «Mettere a nuovo» — обновить, отремонтировать; «a nodo» и «a nulla» идиомами не являются."
+   },
+   {
+    "n": 7,
+    "options": [
+     "intercali",
+     "intercetti",
+     "interpelli",
+     "interceda"
+    ],
+    "answer": 1,
+    "explain_en": "'Intercettare il disagio' = to detect, catch distress early. 'Interpellare' = to consult someone, 'intercedere' = to intercede, 'intercalare' = to insert between.",
+    "explain_ru": "«Intercettare il disagio» — вовремя выявить, перехватить неблагополучие. «Interpellare» — запрашивать мнение, «intercedere» — заступаться, «intercalare» — вставлять."
+   },
+   {
+    "n": 8,
+    "options": [
+     "statica",
+     "fissa",
+     "ferma",
+     "salda"
+    ],
+    "answer": 2,
+    "explain_en": "The idiom is 'essere fermo al palo' (to be stuck at the starting post). 'Fissa', 'statica' and 'salda' (firm) do not form this idiom.",
+    "explain_ru": "Идиома — «essere fermo al palo» (застрять на старте). «Fissa», «statica», «salda» (прочная) эту идиому не образуют."
+   },
+   {
+    "n": 9,
+    "options": [
+     "fa sborsare",
+     "fa risparmiare",
+     "fa sprecare",
+     "fa spendere"
+    ],
+    "answer": 1,
+    "explain_en": "The logic of 'investment, not expense' requires savings: each euro saves several. The other options (make one pay out, waste, spend) reverse the argument.",
+    "explain_ru": "Логика «инвестиция, а не расход» требует экономии: каждый евро экономит несколько. Остальные варианты (заставляет выложить, растратить, потратить) переворачивают аргумент."
+   },
+   {
+    "n": 10,
+    "options": [
+     "rimanda",
+     "rimedia",
+     "rimuove",
+     "rinnova"
+    ],
+    "answer": 0,
+    "explain_en": "'Rimandare' = to postpone: ignoring the problem only puts it off, 'with interest' (it comes back bigger). 'Rimediare' = to remedy, 'rimuovere' = to remove, 'rinnovare' = to renew.",
+    "explain_ru": "«Rimandare» — откладывать: игнорирование лишь откладывает проблему «с процентами». «Rimediare» — исправлять, «rimuovere» — устранять, «rinnovare» — обновлять."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "nella migliore delle ipotesi",
+    "lemma": "nella migliore delle ipotesi",
+    "en": "at best",
+    "ru": "в лучшем случае"
+   },
+   {
+    "w": "stigma",
+    "lemma": "stigma",
+    "en": "stigma",
+    "ru": "клеймо, стигма"
+   },
+   {
+    "w": "disagio",
+    "lemma": "disagio",
+    "en": "distress, malaise",
+    "ru": "неблагополучие, дискомфорт"
+   },
+   {
+    "w": "malumore passeggero",
+    "lemma": "malumore",
+    "en": "passing bad mood",
+    "ru": "мимолётное дурное настроение"
+   },
+   {
+    "w": "di gran lunga",
+    "lemma": "di gran lunga",
+    "en": "by far",
+    "ru": "намного, значительно"
+   },
+   {
+    "w": "stanziate",
+    "lemma": "stanziare",
+    "en": "allocated (funds)",
+    "ru": "выделенный (о средствах)"
+   },
+   {
+    "w": "episodico",
+    "lemma": "episodico",
+    "en": "one-off, sporadic",
+    "ru": "эпизодический"
+   },
+   {
+    "w": "affianchi",
+    "lemma": "affiancare",
+    "en": "works alongside",
+    "ru": "работать бок о бок"
+   },
+   {
+    "w": "ricoveri",
+    "lemma": "ricovero",
+    "en": "hospital admissions",
+    "ru": "госпитализации"
+   },
+   {
+    "w": "con tanto di interessi",
+    "lemma": "con tanto di",
+    "en": "complete with interest",
+    "ru": "да ещё и с процентами"
+   }
+  ],
+  "instr_it": "Completi il testo scegliendo per ogni spazio l'alternativa corretta tra le quattro proposte.",
+  "instr_en": "Complete the text by choosing the correct option for each gap from the four given.",
+  "instr_ru": "Дополните текст, выбрав для каждого пропуска правильный вариант из четырёх предложенных.",
+  "skill": "strutture",
+  "id": "str068"
+ },
+ {
+  "type": "cloze_mc",
+  "title_it": "Quattro giorni bastano?",
+  "title_en": "Are four days enough?",
+  "title_ru": "Хватит ли четырёх дней?",
+  "text": "Lavorare quattro giorni anziché cinque, a parità di {1}: fino a qualche anno fa la proposta sarebbe stata accolta con un'alzata di {2}. Oggi, invece, è al centro di sperimentazioni in mezza Europa, e anche in Italia alcuni grandi gruppi hanno deciso di {3} con la settimana corta.\n\nI primi risultati sono, a detta dei promotori, incoraggianti: meno assenze per malattia, maggiore soddisfazione dei dipendenti e una produttività rimasta {4} invariata. I lavoratori, in altre parole, avrebbero imparato a sbrigare in quattro giorni ciò che prima {5} in cinque, tagliando riunioni superflue e tempi morti.\n\nGli scettici, tuttavia, invitano a non {6}. Le sperimentazioni hanno riguardato soprattutto aziende del terziario avanzato, dove il lavoro è facilmente riorganizzabile; ben diverso è il caso di un ospedale, di una fabbrica a ciclo continuo o di un negozio, dove la presenza fisica è {7}. C'è poi chi teme che la compressione dell'orario si traduca in un'{8} dei ritmi, con il risultato di accrescere lo stress anziché ridurlo.\n\n{9}, il dibattito ha avuto il pregio di rimettere al centro una domanda che sembrava archiviata: il tempo liberato dal progresso tecnologico deve tradursi soltanto in maggiori profitti o anche in una migliore qualità della vita? Una questione che, a ben {10}, è antica quanto la rivoluzione industriale.",
+  "items": [
+   {
+    "n": 1,
+    "options": [
+     "ritenuta",
+     "riscossione",
+     "retribuzione",
+     "restituzione"
+    ],
+    "answer": 2,
+    "explain_en": "'A parità di retribuzione' = with the same pay. 'Ritenuta' = deduction (withholding tax), 'restituzione' = return of something, 'riscossione' = collection (of taxes).",
+    "explain_ru": "«A parità di retribuzione» — при той же зарплате. «Ritenuta» — удержание (налога), «restituzione» — возврат, «riscossione» — взимание (налогов)."
+   },
+   {
+    "n": 2,
+    "options": [
+     "braccia",
+     "spalle",
+     "testa",
+     "mani"
+    ],
+    "answer": 1,
+    "explain_en": "'Un'alzata di spalle' = a shrug, a sign of indifference or dismissal. 'Alzata di mano' is a show of hands (a vote); the others are not idioms.",
+    "explain_ru": "«Un'alzata di spalle» — пожатие плечами, знак безразличия. «Alzata di mano» — поднятие руки (голосование); остальные идиомами не являются."
+   },
+   {
+    "n": 3,
+    "options": [
+     "cementarsi",
+     "cimentarsi",
+     "commentarsi",
+     "comportarsi"
+    ],
+    "answer": 1,
+    "explain_en": "'Cimentarsi con qualcosa' = to try one's hand at, take on a challenge. 'Cementarsi' = to become cemented, 'commentarsi' does not exist as a reflexive here, 'comportarsi' = to behave.",
+    "explain_ru": "«Cimentarsi con qualcosa» — попробовать свои силы, взяться за трудное дело. «Cementarsi» — цементироваться, «commentarsi» в таком значении нет, «comportarsi» — вести себя."
+   },
+   {
+    "n": 4,
+    "options": [
+     "purché",
+     "perlopiù",
+     "perciò",
+     "pressoché"
+    ],
+    "answer": 3,
+    "explain_en": "'Pressoché invariata' = almost unchanged. 'Perlopiù' = mostly (frequency), 'purché' = provided that (conjunction), 'perciò' = therefore.",
+    "explain_ru": "«Pressoché invariata» — почти не изменившаяся. «Perlopiù» — в основном (о частоте), «purché» — при условии что (союз), «perciò» — поэтому."
+   },
+   {
+    "n": 5,
+    "options": [
+     "dileguavano",
+     "diluivano",
+     "diluviavano",
+     "dilapidavano"
+    ],
+    "answer": 1,
+    "explain_en": "'Diluire il lavoro' = to spread work thinly over more time. 'Diluviare' = to pour with rain, 'dilapidare' = to squander (money), 'dileguarsi' = to vanish.",
+    "explain_ru": "«Diluire il lavoro» — растягивать работу во времени. «Diluviare» — лить как из ведра, «dilapidare» — растранжиривать, «dileguarsi» — исчезать."
+   },
+   {
+    "n": 6,
+    "options": [
+     "generare",
+     "rigenerare",
+     "generalizzare",
+     "degenerare"
+    ],
+    "answer": 2,
+    "explain_en": "'Invitare a non generalizzare' = to warn against generalising. 'Generare' = to generate, 'degenerare' = to degenerate, 'rigenerare' = to regenerate: none has the sense of over-extending conclusions.",
+    "explain_ru": "«Invitare a non generalizzare» — призывать не обобщать. «Generare» — порождать, «degenerare» — вырождаться, «rigenerare» — восстанавливать: смысла «делать чрезмерные выводы» нет."
+   },
+   {
+    "n": 7,
+    "options": [
+     "imprevedibile",
+     "imprescindibile",
+     "impreciso",
+     "impraticabile"
+    ],
+    "answer": 1,
+    "explain_en": "'Imprescindibile' = indispensable: physical presence cannot be done without. 'Imprevedibile' = unpredictable, 'impraticabile' = impracticable, 'impreciso' = inaccurate.",
+    "explain_ru": "«Imprescindibile» — необходимый, неизбежный: без физического присутствия не обойтись. «Imprevedibile» — непредсказуемый, «impraticabile» — неосуществимый, «impreciso» — неточный."
+   },
+   {
+    "n": 8,
+    "options": [
+     "intenzione",
+     "intercessione",
+     "intensificazione",
+     "intestazione"
+    ],
+    "answer": 2,
+    "explain_en": "'Intensificazione dei ritmi' = a speeding up of the pace of work. 'Intestazione' = heading, 'intercessione' = intercession, 'intenzione' = intention.",
+    "explain_ru": "«Intensificazione dei ritmi» — ускорение темпа работы. «Intestazione» — заголовок, «intercessione» — заступничество, «intenzione» — намерение."
+   },
+   {
+    "n": 9,
+    "options": [
+     "Ad esempio",
+     "A tal fine",
+     "Ad ogni modo",
+     "A maggior ragione"
+    ],
+    "answer": 2,
+    "explain_en": "'Ad ogni modo' (in any case) closes the pros and cons and moves to a general conclusion. 'Ad esempio' introduces an example, 'a maggior ragione' (all the more) intensifies a previous argument, 'a tal fine' expresses purpose.",
+    "explain_ru": "«Ad ogni modo» (так или иначе) подводит итог «за» и «против» и переходит к общему выводу. «Ad esempio» вводит пример, «a maggior ragione» (тем более) усиливает предыдущий довод, «a tal fine» выражает цель."
+   },
+   {
+    "n": 10,
+    "options": [
+     "volere",
+     "vedere",
+     "sapere",
+     "potere"
+    ],
+    "answer": 1,
+    "explain_en": "The fixed phrase is 'a ben vedere' (on closer inspection). 'A ben sapere', 'a ben volere', 'a ben potere' do not exist.",
+    "explain_ru": "Устойчивое выражение — «a ben vedere» (если присмотреться). «A ben sapere», «a ben volere», «a ben potere» не существуют."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "a parità di",
+    "lemma": "a parità di",
+    "en": "with the same, all else equal",
+    "ru": "при равном, при том же"
+   },
+   {
+    "w": "sbrigare",
+    "lemma": "sbrigare",
+    "en": "to get through, deal with",
+    "ru": "справиться, управиться"
+   },
+   {
+    "w": "tempi morti",
+    "lemma": "tempo morto",
+    "en": "downtime, idle time",
+    "ru": "простои, пустое время"
+   },
+   {
+    "w": "terziario avanzato",
+    "lemma": "terziario avanzato",
+    "en": "knowledge-based services sector",
+    "ru": "сектор высокотехнологичных услуг"
+   },
+   {
+    "w": "a ciclo continuo",
+    "lemma": "a ciclo continuo",
+    "en": "running non-stop (24/7)",
+    "ru": "с непрерывным циклом"
+   },
+   {
+    "w": "compressione",
+    "lemma": "compressione",
+    "en": "squeezing, compression",
+    "ru": "сжатие"
+   },
+   {
+    "w": "pregio",
+    "lemma": "pregio",
+    "en": "merit, virtue",
+    "ru": "достоинство"
+   },
+   {
+    "w": "archiviata",
+    "lemma": "archiviare",
+    "en": "shelved, closed",
+    "ru": "закрытый, сданный в архив"
+   },
+   {
+    "w": "cimentarsi",
+    "lemma": "cimentarsi",
+    "en": "to take on, try one's hand",
+    "ru": "попробовать силы"
+   },
+   {
+    "w": "imprescindibile",
+    "lemma": "imprescindibile",
+    "en": "indispensable",
+    "ru": "необходимый"
+   }
+  ],
+  "instr_it": "Completi il testo scegliendo per ogni spazio l'alternativa corretta tra le quattro proposte.",
+  "instr_en": "Complete the text by choosing the correct option for each gap from the four given.",
+  "instr_ru": "Дополните текст, выбрав для каждого пропуска правильный вариант из четырёх предложенных.",
+  "skill": "strutture",
+  "id": "str069"
+ },
+ {
+  "type": "cloze_mc",
+  "title_it": "Cervelli in fuga",
+  "title_en": "Brain drain",
+  "title_ru": "Утечка мозгов",
+  "text": "Ogni anno decine di migliaia di giovani italiani, in gran parte laureati, prendono la {1} dell'estero. Il fenomeno, che i media hanno ribattezzato fuga dei cervelli, rappresenta per il paese una perdita {2}: lo Stato investe nella loro formazione per oltre vent'anni, e i frutti di questo investimento vengono poi {3} altrove.\n\nLe ragioni della partenza sono note. Stipendi d'ingresso che all'estero sono spesso il doppio, percorsi di carriera più trasparenti, meno {4} nella ricerca: in molti atenei italiani un giovane studioso può restare per oltre un decennio in un limbo, passando da un assegno all'altro. Non sorprende, quindi, che chi ne ha la possibilità {5} per laboratori stranieri.\n\nNegli ultimi anni i governi hanno tentato di {6} la tendenza con sgravi fiscali per chi rientra. Le misure hanno avuto un certo effetto, ma i critici obiettano che si tratta di {7}: senza una riforma profonda del mercato del lavoro qualificato, chi è tornato per uno sconto sulle tasse è pronto a ripartire non appena l'agevolazione {8}.\n\nC'è anche chi invita a guardare il fenomeno da un'altra {9}. In un'economia globale la mobilità è fisiologica, e il problema non è tanto che i giovani partano, quanto che pochissimi stranieri qualificati scelgano l'Italia. Più che di fuga, dunque, si dovrebbe parlare di mancata circolazione: un saldo negativo che, {10} nel tempo, impoverisce il capitale umano del paese.",
+  "items": [
+   {
+    "n": 1,
+    "options": [
+     "rotta",
+     "pista",
+     "scia",
+     "via"
+    ],
+    "answer": 3,
+    "explain_en": "'Prendere la via dell'estero' = to emigrate. 'Pista' = track/runway, 'rotta' = course (it would need 'fare rotta verso'), 'scia' = wake or trail.",
+    "explain_ru": "«Prendere la via dell'estero» — уехать за границу. «Pista» — трасса, полоса; «rotta» — курс (говорят «fare rotta verso»); «scia» — след, кильватер."
+   },
+   {
+    "n": 2,
+    "options": [
+     "incidente",
+     "intendente",
+     "indigente",
+     "ingente"
+    ],
+    "answer": 3,
+    "explain_en": "'Ingente' = huge, considerable (of losses, sums). 'Indigente' = destitute (of people), 'intendente' = an administrator, 'incidente' = accident (or, as adjective, incidental).",
+    "explain_ru": "«Ingente» — огромный, значительный (об ущербе, суммах). «Indigente» — нуждающийся (о людях), «intendente» — интендант, «incidente» — происшествие."
+   },
+   {
+    "n": 3,
+    "options": [
+     "sradicati",
+     "innaffiati",
+     "seminati",
+     "raccolti"
+    ],
+    "answer": 3,
+    "explain_en": "The agricultural metaphor: Italy sows (invests), others reap the fruits: 'i frutti vengono raccolti altrove'. One sows seeds, not fruits; 'sradicare' = to uproot; 'innaffiare' = to water.",
+    "explain_ru": "Сельскохозяйственная метафора: Италия сеет (инвестирует), плоды собирают другие: «i frutti vengono raccolti altrove». Сеют семена, а не плоды; «sradicare» — выкорчевать; «innaffiare» — поливать."
+   },
+   {
+    "n": 4,
+    "options": [
+     "precariato",
+     "prelievo",
+     "presidio",
+     "precedente"
+    ],
+    "answer": 0,
+    "explain_en": "'Precariato' = the condition of precarious, temporary employment. 'Prelievo' = withdrawal or levy, 'presidio' = garrison or safeguard, 'precedente' = precedent.",
+    "explain_ru": "«Precariato» — нестабильная, временная занятость. «Prelievo» — снятие (денег), взимание; «presidio» — гарнизон, оплот; «precedente» — прецедент."
+   },
+   {
+    "n": 5,
+    "options": [
+     "optò",
+     "opterebbe",
+     "optasse",
+     "opti"
+    ],
+    "answer": 3,
+    "explain_en": "'Non sorprende che' + subjunctive; the main verb is present, so the present subjunctive 'opti'. 'Optasse' breaks the concordanza, 'optò' and 'opterebbe' are not subjunctive.",
+    "explain_ru": "«Non sorprende che» + congiuntivo; главный глагол в настоящем, поэтому congiuntivo presente «opti». «Optasse» нарушает согласование времён, «optò» и «opterebbe» — не congiuntivo."
+   },
+   {
+    "n": 6,
+    "options": [
+     "convertire",
+     "sovvertire",
+     "invertire",
+     "divertire"
+    ],
+    "answer": 2,
+    "explain_en": "'Invertire la tendenza' = to reverse the trend (fixed collocation). 'Convertire' = to convert, 'sovvertire' = to subvert (an order), 'divertire' = to amuse.",
+    "explain_ru": "«Invertire la tendenza» — переломить тенденцию (устойчивое сочетание). «Convertire» — обращать, преобразовывать; «sovvertire» — ниспровергать (порядок); «divertire» — развлекать."
+   },
+   {
+    "n": 7,
+    "options": [
+     "palinsesti",
+     "paliotti",
+     "palliativi",
+     "palafitte"
+    ],
+    "answer": 2,
+    "explain_en": "'Palliativi' = stopgap remedies that relieve symptoms without curing. 'Palinsesti' = TV schedules, 'paliotti' = altar frontals, 'palafitte' = stilt houses.",
+    "explain_ru": "«Palliativi» — полумеры, облегчающие симптомы, но не лечащие. «Palinsesti» — телепрограммы, «paliotti» — алтарные покровы, «palafitte» — свайные постройки."
+   },
+   {
+    "n": 8,
+    "options": [
+     "accade",
+     "scade",
+     "recede",
+     "cade"
+    ],
+    "answer": 1,
+    "explain_en": "'Scadere' = to expire (of a deadline or benefit). 'Recedere' = to withdraw (from a contract), said of people; 'cadere' = to fall; 'accadere' = to happen.",
+    "explain_ru": "«Scadere» — истекать (о сроке, льготе). «Recedere» — расторгать (договор), о людях; «cadere» — падать; «accadere» — случаться."
+   },
+   {
+    "n": 9,
+    "options": [
+     "angolazione",
+     "inclinazione",
+     "incrinatura",
+     "declinazione"
+    ],
+    "answer": 0,
+    "explain_en": "'Da un'altra angolazione' = from another angle, perspective. 'Inclinazione' = slope or personal leaning, 'declinazione' = declension, 'incrinatura' = crack.",
+    "explain_ru": "«Da un'altra angolazione» — под другим углом. «Inclinazione» — наклон, склонность; «declinazione» — склонение; «incrinatura» — трещина."
+   },
+   {
+    "n": 10,
+    "options": [
+     "prostrandosi",
+     "proteggendosi",
+     "protraendosi",
+     "protestandosi"
+    ],
+    "answer": 2,
+    "explain_en": "'Protrarsi nel tempo' = to drag on, continue over time; the gerund expresses a condition (if it continues). 'Prostrarsi' = to prostrate oneself, 'proteggersi' = to protect oneself, 'protestarsi' = to declare oneself (innocent).",
+    "explain_ru": "«Protrarsi nel tempo» — затягиваться, продолжаться; герундий выражает условие (если продлится). «Prostrarsi» — падать ниц, «proteggersi» — защищаться, «protestarsi» — заявлять о себе (о невиновности)."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "ribattezzato",
+    "lemma": "ribattezzare",
+    "en": "dubbed, renamed",
+    "ru": "окрестить, переименовать"
+   },
+   {
+    "w": "atenei",
+    "lemma": "ateneo",
+    "en": "universities",
+    "ru": "университеты"
+   },
+   {
+    "w": "limbo",
+    "lemma": "limbo",
+    "en": "limbo, state of uncertainty",
+    "ru": "подвешенное состояние"
+   },
+   {
+    "w": "assegno",
+    "lemma": "assegno di ricerca",
+    "en": "short-term research grant",
+    "ru": "исследовательский грант (временный)"
+   },
+   {
+    "w": "sgravi fiscali",
+    "lemma": "sgravio fiscale",
+    "en": "tax breaks",
+    "ru": "налоговые льготы"
+   },
+   {
+    "w": "agevolazione",
+    "lemma": "agevolazione",
+    "en": "incentive, concession",
+    "ru": "льгота"
+   },
+   {
+    "w": "fisiologica",
+    "lemma": "fisiologico",
+    "en": "natural, normal",
+    "ru": "естественный, нормальный"
+   },
+   {
+    "w": "saldo negativo",
+    "lemma": "saldo",
+    "en": "negative balance",
+    "ru": "отрицательное сальдо"
+   },
+   {
+    "w": "capitale umano",
+    "lemma": "capitale umano",
+    "en": "human capital",
+    "ru": "человеческий капитал"
+   },
+   {
+    "w": "palliativi",
+    "lemma": "palliativo",
+    "en": "stopgap measures",
+    "ru": "полумеры"
+   }
+  ],
+  "instr_it": "Completi il testo scegliendo per ogni spazio l'alternativa corretta tra le quattro proposte.",
+  "instr_en": "Complete the text by choosing the correct option for each gap from the four given.",
+  "instr_ru": "Дополните текст, выбрав для каждого пропуска правильный вариант из четырёх предложенных.",
+  "skill": "strutture",
+  "id": "str070"
+ },
+ {
+  "type": "cloze_mc",
+  "title_it": "Il quartiere cambia volto",
+  "title_en": "The neighbourhood changes face",
+  "title_ru": "Район меняет облик",
+  "text": "Per decenni, nell'immaginario collettivo, la parola periferia ha {1} palazzoni grigi, servizi carenti e un senso diffuso di abbandono. Negli ultimi anni, però, alcuni quartieri un tempo considerati {2} sono diventati i più ambiti dalle giovani coppie e dai creativi: gallerie d'arte, locali alla moda e mercati biologici hanno preso il posto delle vecchie botteghe.\n\nGli amministratori tendono a salutare queste trasformazioni come un successo della {3} urbana. I sociologi, tuttavia, invitano a guardare l'altra faccia del fenomeno. Con l'arrivo dei nuovi residenti, gli affitti {4} e gli abitanti storici, spesso anziani o famiglie a basso reddito, sono costretti a trasferirsi in zone ancora più periferiche. Il quartiere, insomma, migliora, ma non per chi lo abitava: è questo il {5} della cosiddetta gentrificazione.\n\nNon si tratta, beninteso, di {6} il degrado. Nessuno sostiene che le periferie debbano restare abbandonate a se stesse per preservarne l'autenticità. Il punto è un altro: come fare in modo che il rinnovamento non {7} a scapito di chi ne avrebbe più bisogno?\n\nAlcune città europee hanno sperimentato soluzioni interessanti: quote obbligatorie di edilizia sociale nei nuovi interventi, tetti agli affitti, cooperative di abitanti che acquistano collettivamente gli immobili per {8} alla speculazione. Strumenti diversi, accomunati da un'idea di {9}: la città non è soltanto un insieme di immobili da valorizzare, ma un tessuto di relazioni che, una volta {10}, è difficilissimo ricucire.",
+  "items": [
+   {
+    "n": 1,
+    "options": [
+     "provocato",
+     "revocato",
+     "invocato",
+     "evocato"
+    ],
+    "answer": 3,
+    "explain_en": "'Evocare' = to call to mind: the word 'periferia' evokes grey tower blocks. 'Invocare' = to call upon, 'revocare' = to revoke, 'provocare' = to cause.",
+    "explain_ru": "«Evocare» — вызывать в памяти: слово «periferia» ассоциируется с серыми многоэтажками. «Invocare» — взывать, «revocare» — отменять, «provocare» — вызывать (последствия)."
+   },
+   {
+    "n": 2,
+    "options": [
+     "malfatti",
+     "malaccorti",
+     "malfamati",
+     "maldestri"
+    ],
+    "answer": 2,
+    "explain_en": "'Malfamato' = of ill repute (of a neighbourhood). 'Malfatto' = badly made, 'maldestro' = clumsy, 'malaccorto' = careless (both of people).",
+    "explain_ru": "«Malfamato» — пользующийся дурной славой (о районе). «Malfatto» — плохо сделанный, «maldestro» — неуклюжий, «malaccorto» — неосмотрительный (оба о людях)."
+   },
+   {
+    "n": 3,
+    "options": [
+     "risoluzione",
+     "ricapitalizzazione",
+     "ricollocazione",
+     "riqualificazione"
+    ],
+    "answer": 3,
+    "explain_en": "'Riqualificazione urbana' = urban regeneration. 'Ricollocazione' = relocation (of workers), 'ricapitalizzazione' = recapitalisation, 'risoluzione' = resolution or termination.",
+    "explain_ru": "«Riqualificazione urbana» — городская реновация. «Ricollocazione» — перераспределение (работников), «ricapitalizzazione» — рекапитализация, «risoluzione» — решение, расторжение."
+   },
+   {
+    "n": 4,
+    "options": [
+     "levitano",
+     "sollevano",
+     "allievano",
+     "lievitano"
+    ],
+    "answer": 3,
+    "explain_en": "'Lievitare' (to rise, like dough) is the standard verb for prices and rents going up. 'Levitare' = to levitate, 'sollevare' is transitive (to lift), 'allievare' does not exist.",
+    "explain_ru": "«Lievitare» (подниматься, как тесто) — стандартный глагол для роста цен и аренды. «Levitare» — левитировать, «sollevare» — переходный (поднимать), «allievare» не существует."
+   },
+   {
+    "n": 5,
+    "options": [
+     "nocciolo",
+     "seme",
+     "midollo",
+     "guscio"
+    ],
+    "answer": 0,
+    "explain_en": "'Il nocciolo della questione' = the heart of the matter. 'Guscio' = shell, 'seme' = seed, 'midollo' = marrow (as in 'fino al midollo', to the bone).",
+    "explain_ru": "«Il nocciolo della questione» — суть дела. «Guscio» — скорлупа, «seme» — семя, «midollo» — костный мозг («fino al midollo» — до мозга костей)."
+   },
+   {
+    "n": 6,
+    "options": [
+     "rimpinzare",
+     "rimpatriare",
+     "rimpiangere",
+     "rimpiazzare"
+    ],
+    "answer": 2,
+    "explain_en": "'Rimpiangere il degrado' = to feel nostalgia for the decay. 'Rimpinzare' = to stuff with food, 'rimpatriare' = to repatriate, 'rimpiazzare' = to replace.",
+    "explain_ru": "«Rimpiangere il degrado» — тосковать по былому запустению. «Rimpinzare» — пичкать едой, «rimpatriare» — репатриировать, «rimpiazzare» — заменять."
+   },
+   {
+    "n": 7,
+    "options": [
+     "vada",
+     "va",
+     "vadi",
+     "andrà"
+    ],
+    "answer": 0,
+    "explain_en": "'Fare in modo che' requires the subjunctive: 'non vada a scapito di'. 'Vadi' is a non-standard (dialectal) form; 'va' and 'andrà' are indicative.",
+    "explain_ru": "«Fare in modo che» требует congiuntivo: «non vada a scapito di». «Vadi» — ненормативная (диалектная) форма; «va» и «andrà» — индикатив."
+   },
+   {
+    "n": 8,
+    "options": [
+     "sottoscriverli",
+     "sottometterli",
+     "sottrarle",
+     "sottrarli"
+    ],
+    "answer": 3,
+    "explain_en": "'Sottrarre qualcosa a qualcosa' = to remove from, shield from; 'li' agrees with 'gli immobili' (masculine plural). 'Sottrarle' has the wrong gender; 'sottomettere' = to subjugate; 'sottoscrivere' = to sign.",
+    "explain_ru": "«Sottrarre qualcosa a qualcosa» — изъять из-под, уберечь от; «li» согласуется с «gli immobili» (м. р., мн. ч.). «Sottrarle» — неверный род; «sottomettere» — подчинять; «sottoscrivere» — подписывать."
+   },
+   {
+    "n": 9,
+    "options": [
+     "fondale",
+     "fondo",
+     "fondamento",
+     "fondazione"
+    ],
+    "answer": 1,
+    "explain_en": "'Un'idea di fondo' = an underlying idea. 'Fondale' = seabed or stage backdrop, 'fondazione' = foundation (institution), 'fondamento' = basis (it would need 'un'idea a fondamento').",
+    "explain_ru": "«Un'idea di fondo» — основополагающая идея. «Fondale» — дно, задник сцены; «fondazione» — фонд, основание (учреждения); «fondamento» — основа (требовало бы иной конструкции)."
+   },
+   {
+    "n": 10,
+    "options": [
+     "lacerato",
+     "lacunoso",
+     "laccato",
+     "lacrimato"
+    ],
+    "answer": 0,
+    "explain_en": "'Lacerare un tessuto' = to tear a fabric, continuing the metaphor with 'ricucire' (to sew back). 'Lacrimare' = to shed tears, 'laccato' = lacquered, 'lacunoso' = incomplete.",
+    "explain_ru": "«Lacerare un tessuto» — разорвать ткань; метафора продолжается словом «ricucire» (зашить). «Lacrimare» — слезиться, «laccato» — лакированный, «lacunoso» — неполный."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "immaginario collettivo",
+    "lemma": "immaginario collettivo",
+    "en": "collective imagination",
+    "ru": "коллективное воображение"
+   },
+   {
+    "w": "palazzoni",
+    "lemma": "palazzone",
+    "en": "large tower blocks",
+    "ru": "огромные многоэтажки"
+   },
+   {
+    "w": "ambiti",
+    "lemma": "ambito",
+    "en": "sought-after",
+    "ru": "желанный, востребованный"
+   },
+   {
+    "w": "salutare",
+    "lemma": "salutare",
+    "en": "to hail, welcome",
+    "ru": "приветствовать"
+   },
+   {
+    "w": "beninteso",
+    "lemma": "beninteso",
+    "en": "of course, mind you",
+    "ru": "разумеется"
+   },
+   {
+    "w": "a scapito",
+    "lemma": "a scapito di",
+    "en": "at the expense of",
+    "ru": "в ущерб"
+   },
+   {
+    "w": "tetti agli affitti",
+    "lemma": "tetto",
+    "en": "rent caps",
+    "ru": "потолки арендной платы"
+   },
+   {
+    "w": "accomunati",
+    "lemma": "accomunare",
+    "en": "united by, sharing",
+    "ru": "объединённый общим"
+   },
+   {
+    "w": "tessuto di relazioni",
+    "lemma": "tessuto",
+    "en": "fabric of relationships",
+    "ru": "ткань отношений"
+   },
+   {
+    "w": "ricucire",
+    "lemma": "ricucire",
+    "en": "to stitch back together",
+    "ru": "зашить, восстановить"
+   }
+  ],
+  "instr_it": "Completi il testo scegliendo per ogni spazio l'alternativa corretta tra le quattro proposte.",
+  "instr_en": "Complete the text by choosing the correct option for each gap from the four given.",
+  "instr_ru": "Дополните текст, выбрав для каждого пропуска правильный вариант из четырёх предложенных.",
+  "skill": "strutture",
+  "id": "str071"
+ },
+ {
+  "type": "cloze_mc",
+  "title_it": "Il lavoro invisibile delle api",
+  "title_en": "The invisible work of bees",
+  "title_ru": "Невидимый труд пчёл",
+  "text": "Un terzo di ciò che mangiamo dipende, direttamente o indirettamente, dall'opera instancabile degli impollinatori. Api, bombi, farfalle e sirfidi {1} un servizio ecosistemico dal valore inestimabile, che diamo per {2} proprio perché è gratuito. Eppure negli ultimi decenni le loro popolazioni hanno subito un {3} preoccupante, al punto che in alcune regioni della Cina i frutteti vengono impollinati a mano.\n\nLe cause sono molteplici e si {4} tra loro: la perdita di habitat dovuta all'agricoltura intensiva, l'uso massiccio di pesticidi, i cambiamenti climatici, la diffusione di parassiti e specie invasive. Particolarmente controversi sono i neonicotinoidi, insetticidi che, anche a dosi minime, {5} la capacità delle api di orientarsi e fare ritorno all'alveare. Dopo anni di pressioni, l'Unione europea ne ha {6} l'uso in campo aperto, suscitando le proteste di una parte del mondo agricolo.\n\nLe soluzioni, {7}, esistono e non sono nemmeno particolarmente onerose: fasce di fiori spontanei ai margini dei campi, rotazione delle colture, riduzione degli sfalci nei parchi urbani. Alcune città hanno persino adottato regolamenti che {8} di lasciare incolte porzioni di verde pubblico durante la fioritura.\n\nResta da superare, però, un ostacolo culturale. Siamo abituati a considerare ordinato un prato rasato e {9} uno lasciato crescere liberamente; cambiare sguardo significa accettare un po' di disordine in {10} di un ecosistema più sano. Un prezzo, tutto sommato, modesto.",
+  "items": [
+   {
+    "n": 1,
+    "options": [
+     "rivolgono",
+     "avvolgono",
+     "svolgono",
+     "sciolgono"
+    ],
+    "answer": 2,
+    "explain_en": "'Svolgere un servizio / un ruolo' = to perform a service or role. 'Sciogliere' = to dissolve, 'avvolgere' = to wrap, 'rivolgere' = to address or turn towards.",
+    "explain_ru": "«Svolgere un servizio / un ruolo» — выполнять функцию. «Sciogliere» — растворять, «avvolgere» — обволакивать, «rivolgere» — обращать."
+   },
+   {
+    "n": 2,
+    "options": [
+     "sconto",
+     "scontrato",
+     "contato",
+     "scontato"
+    ],
+    "answer": 3,
+    "explain_en": "'Dare per scontato' = to take for granted. 'Sconto' is a noun (discount); 'dare per contato' and 'dare per scontrato' do not exist.",
+    "explain_ru": "«Dare per scontato» — принимать как должное. «Sconto» — существительное (скидка); «dare per contato» и «dare per scontrato» не существуют."
+   },
+   {
+    "n": 3,
+    "options": [
+     "tragitto",
+     "tracollo",
+     "travaso",
+     "traslato"
+    ],
+    "answer": 1,
+    "explain_en": "'Subire un tracollo' = to suffer a collapse. 'Tragitto' = journey, 'travaso' = decanting/transfer, 'traslato' = figurative (adjective).",
+    "explain_ru": "«Subire un tracollo» — пережить обвал, крах. «Tragitto» — путь, «travaso» — переливание, «traslato» — переносный (прил.)."
+   },
+   {
+    "n": 4,
+    "options": [
+     "intromettono",
+     "intrattengono",
+     "intrecciano",
+     "intercettano"
+    ],
+    "answer": 2,
+    "explain_en": "'Intrecciarsi' = to intertwine: the causes are interlinked. 'Intercettarsi' = to intercept each other, 'intrattenersi' = to linger, entertain oneself, 'intromettersi' = to interfere.",
+    "explain_ru": "«Intrecciarsi» — переплетаться: причины взаимосвязаны. «Intercettarsi» — перехватывать друг друга, «intrattenersi» — задерживаться, развлекаться, «intromettersi» — вмешиваться."
+   },
+   {
+    "n": 5,
+    "options": [
+     "compromettono",
+     "compongono",
+     "comprimono",
+     "comprovano"
+    ],
+    "answer": 0,
+    "explain_en": "'Compromettere una capacità' = to impair an ability. 'Comprimere' = to compress, 'comporre' = to compose, 'comprovare' = to prove.",
+    "explain_ru": "«Compromettere una capacità» — нарушить способность. «Comprimere» — сжимать, «comporre» — составлять, «comprovare» — подтверждать."
+   },
+   {
+    "n": 6,
+    "options": [
+     "vietato",
+     "vietate",
+     "vietati",
+     "vietata"
+    ],
+    "answer": 0,
+    "explain_en": "Here 'ne' means 'di essi' (the use of them) and is not a partitive object; the direct object is 'l'uso' (masculine singular) placed after the verb, so the participle stays 'vietato'. Agreement with 'ne' happens only when 'ne' is partitive.",
+    "explain_ru": "Здесь «ne» означает «di essi» (их применение) и не является партитивным дополнением; прямое дополнение — «l'uso» (м. р., ед. ч.) после глагола, поэтому причастие остаётся «vietato». Согласование с «ne» бывает лишь при партитивном значении."
+   },
+   {
+    "n": 7,
+    "options": [
+     "peraltro",
+     "purtroppo",
+     "perciò",
+     "pertanto"
+    ],
+    "answer": 0,
+    "explain_en": "'Peraltro' = moreover, what is more: it adds a positive note (solutions exist and are cheap). 'Pertanto' and 'perciò' (therefore) imply a consequence that does not follow; 'purtroppo' (unfortunately) contradicts the positive tone.",
+    "explain_ru": "«Peraltro» — к тому же, впрочем: добавляет позитивное замечание (решения есть, и они недороги). «Pertanto» и «perciò» (поэтому) предполагают несуществующее следствие; «purtroppo» (к сожалению) противоречит позитивному тону."
+   },
+   {
+    "n": 8,
+    "options": [
+     "impiegano",
+     "impongono",
+     "imprimono",
+     "impugnano"
+    ],
+    "answer": 1,
+    "explain_en": "'Imporre di + infinitive' = to require (by rule) to do something. 'Impugnare' = to grip or to challenge (a ruling), 'impiegare' = to employ, 'imprimere' = to impress, imprint.",
+    "explain_ru": "«Imporre di + инфинитив» — обязывать (по правилу). «Impugnare» — сжимать в руке, обжаловать; «impiegare» — использовать; «imprimere» — запечатлевать."
+   },
+   {
+    "n": 9,
+    "options": [
+     "trasandato",
+     "traslato",
+     "trascurabile",
+     "trasognato"
+    ],
+    "answer": 0,
+    "explain_en": "'Trasandato' = scruffy, unkempt, the opposite of 'ordinato'. 'Trasognato' = dreamy, 'trascurabile' = negligible, 'traslato' = figurative.",
+    "explain_ru": "«Trasandato» — неухоженный, неряшливый; противоположность «ordinato». «Trasognato» — мечтательный, «trascurabile» — незначительный, «traslato» — переносный."
+   },
+   {
+    "n": 10,
+    "options": [
+     "mutamento",
+     "ricambio",
+     "scambio",
+     "cambio"
+    ],
+    "answer": 3,
+    "explain_en": "'In cambio di' = in exchange for. 'Scambio' and 'ricambio' are nouns that do not form this preposition ('in scambio' is not used); 'mutamento' means change, not exchange.",
+    "explain_ru": "«In cambio di» — в обмен на. «Scambio» и «ricambio» такого предлога не образуют; «mutamento» — изменение, а не обмен."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "instancabile",
+    "lemma": "instancabile",
+    "en": "tireless",
+    "ru": "неутомимый"
+   },
+   {
+    "w": "impollinatori",
+    "lemma": "impollinatore",
+    "en": "pollinators",
+    "ru": "опылители"
+   },
+   {
+    "w": "sirfidi",
+    "lemma": "sirfide",
+    "en": "hoverflies",
+    "ru": "журчалки (мухи)"
+   },
+   {
+    "w": "servizio ecosistemico",
+    "lemma": "servizio ecosistemico",
+    "en": "ecosystem service",
+    "ru": "экосистемная услуга"
+   },
+   {
+    "w": "inestimabile",
+    "lemma": "inestimabile",
+    "en": "priceless",
+    "ru": "бесценный"
+   },
+   {
+    "w": "alveare",
+    "lemma": "alveare",
+    "en": "beehive",
+    "ru": "улей"
+   },
+   {
+    "w": "onerose",
+    "lemma": "oneroso",
+    "en": "costly, burdensome",
+    "ru": "обременительный, дорогостоящий"
+   },
+   {
+    "w": "sfalci",
+    "lemma": "sfalcio",
+    "en": "mowings",
+    "ru": "покосы, скашивание"
+   },
+   {
+    "w": "incolte",
+    "lemma": "incolto",
+    "en": "uncultivated, left wild",
+    "ru": "невозделанный"
+   },
+   {
+    "w": "tutto sommato",
+    "lemma": "tutto sommato",
+    "en": "all things considered",
+    "ru": "в конечном счёте"
+   }
+  ],
+  "instr_it": "Completi il testo scegliendo per ogni spazio l'alternativa corretta tra le quattro proposte.",
+  "instr_en": "Complete the text by choosing the correct option for each gap from the four given.",
+  "instr_ru": "Дополните текст, выбрав для каждого пропуска правильный вариант из четырёх предложенных.",
+  "skill": "strutture",
+  "id": "str072"
  }
 ]
