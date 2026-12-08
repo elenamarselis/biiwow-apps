@@ -3888,5 +3888,1395 @@
   ],
   "skill": "lettura",
   "id": "let026"
+ },
+ {
+  "type": "presence",
+  "title_it": "Elogio dell'intraducibile",
+  "title_en": "In praise of the untranslatable",
+  "title_ru": "Похвала непереводимому",
+  "instr_it": "Legga il testo. Poi individui le informazioni presenti nel testo.",
+  "instr_en": "Read the text. Then identify the information that is present in the text.",
+  "instr_ru": "Прочитайте текст. Затем отметьте информацию, которая содержится в тексте.",
+  "text": "Ogni traduttore conosce l'umiliazione della parola che resiste. La si gira e rigira, si consultano dizionari, si interrogano colleghi, si tentano perifrasi sempre più lunghe; e alla fine si ripiega su un compromesso, sapendo che qualcosa è andato perduto. Il vecchio adagio «traduttore, traditore», con la sua rima un po' facile, ha fatto di questa esperienza un luogo comune. Ma come tutti i luoghi comuni, nasconde un problema filosofico di prima grandezza, che il pensiero europeo ha affrontato almeno da Schleiermacher in poi.\n\nIl problema può essere formulato così: se le lingue fossero semplici nomenclature, etichette diverse applicate a un mondo identico per tutti, la traduzione sarebbe un'operazione meccanica, e l'intraducibile non esisterebbe. Il fatto che esista — che saudade, Gemütlichkeit o il nostro garbo non trovino equivalenti esatti altrove — suggerisce che ogni lingua ritagli il mondo a modo suo, istituendo distinzioni che altre ignorano e ignorando distinzioni che altre istituiscono. Da qui a sostenere che i parlanti di lingue diverse abitino mondi diversi, e non possano davvero comprendersi, il passo è breve. Ed è un passo che molti, nel Novecento, hanno compiuto con una certa leggerezza.\n\nEppure le traduzioni esistono, e funzionano. Leggiamo Dostoevskij e Cervantes, Omero e Murasaki, e per quanto consapevoli di ciò che ci sfugge, non abbiamo l'impressione di leggere testi del tutto opachi. Il relativismo radicale si scontra con un dato elementare: gli esseri umani, pur parlando lingue diverse, condividono un corpo, dei bisogni, una condizione mortale, e su questa base comune la comunicazione resta possibile, per quanto imperfetta. L'intraducibile, in questa prospettiva, non è un muro, ma un attrito: il punto in cui la traduzione rallenta e si fa più consapevole di sé.\n\nAlcuni filosofi hanno proposto di intendere l'intraducibile non come ciò che non si traduce, ma come ciò che non si smette di tradurre. La definizione è più di un gioco di parole. Essa sposta l'attenzione dal risultato al processo, e suggerisce che le parole più resistenti sono anche le più feconde: quelle che obbligano a ritornare, a confrontare soluzioni, a interrogarsi su ciò che una lingua vede e un'altra no. Le grandi opere vengono ritradotte a ogni generazione non perché le traduzioni precedenti fossero sbagliate, ma perché ogni epoca scopre nell'originale resistenze nuove.\n\nC'è, in tutto questo, una lezione che va oltre la traduzione in senso stretto. Viviamo in un'epoca che ha fatto della trasparenza un valore assoluto, e che tende a considerare ogni opacità come un difetto da correggere, un ritardo da colmare. L'esperienza dell'intraducibile ci ricorda che esistono zone di resistenza che non sono errori, ma ricchezze; che comprendere l'altro non significa ridurlo al proprio linguaggio, ma accettare che qualcosa di lui resti, per sempre, fuori portata. È una forma di rispetto, prima ancora che di conoscenza.",
+  "items": [
+   {
+    "s": "Il testo cita un proverbio sul rapporto tra tradurre e tradire.",
+    "present": true,
+    "explain_en": "The saying «traduttore, traditore» («il vecchio adagio») is quoted in the first paragraph.",
+    "explain_ru": "В первом абзаце приводится поговорка «traduttore, traditore» («переводчик — предатель»)."
+   },
+   {
+    "s": "Il proverbio viene attribuito a Schleiermacher.",
+    "present": false,
+    "explain_en": "Schleiermacher is named only as a starting point of the philosophical debate, not as the author of the saying.",
+    "explain_ru": "Шлейермахер назван лишь как отправная точка философской дискуссии, а не как автор поговорки."
+   },
+   {
+    "s": "Secondo il testo, se le lingue fossero semplici nomenclature la traduzione sarebbe un'operazione meccanica.",
+    "present": true,
+    "explain_en": "«Se le lingue fossero semplici nomenclature [...] la traduzione sarebbe un'operazione meccanica».",
+    "explain_ru": "Сказано: если бы языки были простыми номенклатурами, «la traduzione sarebbe un'operazione meccanica»."
+   },
+   {
+    "s": "Tra le parole prive di equivalenti esatti il testo ne cita una italiana.",
+    "present": true,
+    "explain_en": "«Il nostro garbo» is listed next to saudade and Gemütlichkeit.",
+    "explain_ru": "Наряду с saudade и Gemütlichkeit упомянуто «il nostro garbo» — итальянское слово."
+   },
+   {
+    "s": "L'autore sostiene che i parlanti di lingue diverse vivano in mondi incomunicabili.",
+    "present": false,
+    "explain_en": "He reports this view and criticises it as taken «con una certa leggerezza»; he insists translations «esistono, e funzionano».",
+    "explain_ru": "Автор излагает эту точку зрения и критикует её («con una certa leggerezza»); он настаивает, что переводы «esistono, e funzionano»."
+   },
+   {
+    "s": "Il testo presenta la traduzione automatica come una minaccia per la professione del traduttore.",
+    "present": false,
+    "explain_en": "Machine translation is never mentioned.",
+    "explain_ru": "Машинный перевод в тексте не упоминается."
+   },
+   {
+    "s": "La possibilità di comunicare viene fondata su una condizione corporea e mortale condivisa.",
+    "present": true,
+    "explain_en": "Humans «condividono un corpo, dei bisogni, una condizione mortale, e su questa base comune la comunicazione resta possibile».",
+    "explain_ru": "Люди «condividono un corpo, dei bisogni, una condizione mortale», и на этой общей основе общение остаётся возможным."
+   },
+   {
+    "s": "Secondo l'autore, le traduzioni del passato erano spesso piene di errori.",
+    "present": false,
+    "explain_en": "The opposite: works are retranslated «non perché le traduzioni precedenti fossero sbagliate».",
+    "explain_ru": "Наоборот: произведения переводят заново «non perché le traduzioni precedenti fossero sbagliate»."
+   },
+   {
+    "s": "Il bisogno di ritradurre i classici è spiegato con le nuove resistenze che ogni epoca scopre nell'originale.",
+    "present": true,
+    "explain_en": "«Ogni epoca scopre nell'originale resistenze nuove».",
+    "explain_ru": "Каждая эпоха находит в оригинале новые точки сопротивления: «ogni epoca scopre nell'originale resistenze nuove»."
+   },
+   {
+    "s": "L'autore raccomanda di leggere le opere straniere soltanto in lingua originale.",
+    "present": false,
+    "explain_en": "No such advice is given; the text defends the value of translation.",
+    "explain_ru": "Такого совета нет; текст, напротив, защищает ценность перевода."
+   },
+   {
+    "s": "L'autore critica la tendenza a considerare ogni opacità un difetto da correggere.",
+    "present": true,
+    "explain_en": "Our age «tende a considerare ogni opacità come un difetto da correggere», whereas such resistances «non sono errori, ma ricchezze».",
+    "explain_ru": "Наша эпоха «tende a considerare ogni opacità come un difetto da correggere», тогда как эти зоны сопротивления «non sono errori, ma ricchezze»."
+   },
+   {
+    "s": "L'autore racconta un episodio concreto della propria attività di traduttore.",
+    "present": false,
+    "explain_en": "The opening is a generalisation («Ogni traduttore conosce...»); no personal episode is narrated.",
+    "explain_ru": "Начало — обобщение («Ogni traduttore conosce...»); личного эпизода в тексте нет."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "perifrasi",
+    "lemma": "perifrasi",
+    "en": "paraphrases, circumlocutions",
+    "ru": "перифразы, описательные обороты"
+   },
+   {
+    "w": "si ripiega",
+    "lemma": "ripiegare",
+    "en": "one falls back on",
+    "ru": "довольствуются, отступают к"
+   },
+   {
+    "w": "adagio",
+    "lemma": "adagio",
+    "en": "adage, saying",
+    "ru": "поговорка, изречение"
+   },
+   {
+    "w": "di prima grandezza",
+    "lemma": "di prima grandezza",
+    "en": "of the first order, major",
+    "ru": "первостепенной важности"
+   },
+   {
+    "w": "ritagli",
+    "lemma": "ritagliare",
+    "en": "carves up, cuts out",
+    "ru": "вырезает, членит"
+   },
+   {
+    "w": "opachi",
+    "lemma": "opaco",
+    "en": "opaque, impenetrable",
+    "ru": "непрозрачные, непроницаемые"
+   },
+   {
+    "w": "attrito",
+    "lemma": "attrito",
+    "en": "friction",
+    "ru": "трение"
+   },
+   {
+    "w": "feconde",
+    "lemma": "fecondo",
+    "en": "fruitful, fertile",
+    "ru": "плодотворные"
+   },
+   {
+    "w": "colmare",
+    "lemma": "colmare",
+    "en": "to fill, make up for (a gap)",
+    "ru": "восполнить, устранить (отставание)"
+   },
+   {
+    "w": "fuori portata",
+    "lemma": "portata",
+    "en": "out of reach",
+    "ru": "вне досягаемости"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let027"
+ },
+ {
+  "type": "presence",
+  "title_it": "Matera, dalla vergogna alla vetrina",
+  "title_en": "Matera, from shame to showcase",
+  "title_ru": "Матера: от позора к витрине",
+  "instr_it": "Legga il testo. Poi individui le informazioni presenti nel testo.",
+  "instr_en": "Read the text. Then identify the information that is present in the text.",
+  "instr_ru": "Прочитайте текст. Затем отметьте информацию, которая содержится в тексте.",
+  "text": "Poche città italiane hanno conosciuto, nel giro di settant'anni, un rovesciamento d'immagine paragonabile a quello di Matera. Nel secondo dopoguerra i Sassi — i due quartieri scavati nel tufo che scendono a precipizio verso il torrente Gravina — erano il simbolo stesso dell'arretratezza meridionale: abitazioni ricavate nella roccia, spesso prive di finestre, dove intere famiglie convivevano con gli animali in condizioni igieniche drammatiche. Carlo Levi, che li aveva visitati negli anni del confino, ne aveva lasciato una descrizione rimasta celebre, paragonandoli all'Inferno dantesco. La politica nazionale li definì una «vergogna», e decise di svuotarli.\n\nLo sfollamento, avviato all'inizio degli anni Cinquanta con una legge speciale, fu un'operazione di ingegneria sociale di vasta portata. Migliaia di persone vennero trasferite in nuovi quartieri e borghi rurali progettati da alcuni dei migliori architetti e urbanisti del tempo, che vi riversarono le loro ambizioni riformatrici: case moderne, servizi, spazi comunitari pensati per ricreare, in forma razionale, la socialità del vicinato. L'esperimento suscitò l'interesse internazionale e fu studiato a lungo; ma il giudizio di molti degli abitanti trasferiti fu più ambivalente. Lasciare i Sassi significava abbandonare non solo l'insalubrità, ma anche un tessuto di relazioni e di gesti che nessun piano urbanistico poteva riprodurre.\n\nPer alcuni decenni i Sassi rimasero pressoché disabitati, affidati al degrado e all'oblio. Fu allora che, paradossalmente, cominciò la loro seconda vita. Registi in cerca di paesaggi arcaici vi ambientarono storie bibliche; studiosi e associazioni locali avviarono un lento lavoro di documentazione e di recupero; e nel 1993 l'UNESCO iscrisse i Sassi nella lista del patrimonio mondiale, riconoscendo in quell'habitat rupestre non un monumento all'arretratezza, ma un esempio straordinario di adattamento umano all'ambiente.\n\nIl culmine di questa trasformazione arrivò con la nomina a Capitale europea della cultura per il 2019. Nel giro di pochi anni, le grotte che un tempo ospitavano contadini e muli si sono trasformate in alberghi di charme, ristoranti, gallerie d'arte. Il turismo ha portato risorse e visibilità, ha arrestato il degrado, ha dato lavoro a molti giovani che altrimenti sarebbero partiti. Ma ha anche sollevato interrogativi che la città si trova ora a dover affrontare: a chi appartengono, oggi, i Sassi? E quale storia raccontano ai loro visitatori?\n\nIl rischio, denunciato da alcuni intellettuali locali, è che la narrazione turistica cancelli proprio ciò che rende Matera unica: la memoria della miseria. Le grotte arredate con gusto minimalista, illuminate da luci calde e profumate di essenze, raccontano una povertà addomesticata, estetizzata, ridotta a sfondo suggestivo. Chi vi soggiorna difficilmente immagina che cosa significasse viverci davvero. La vergogna di un tempo è diventata vetrina; ma una città che dimentica la propria vergogna rischia di perdere, insieme a essa, una parte della propria dignità.",
+  "items": [
+   {
+    "s": "I Sassi digradano verso un corso d'acqua.",
+    "present": true,
+    "explain_en": "They «scendono a precipizio verso il torrente Gravina».",
+    "explain_ru": "Кварталы «scendono a precipizio verso il torrente Gravina» — круто спускаются к речке Гравина."
+   },
+   {
+    "s": "Carlo Levi paragonò i Sassi a un luogo della Divina Commedia.",
+    "present": true,
+    "explain_en": "He described them «paragonandoli all'Inferno dantesco».",
+    "explain_ru": "Леви описал их, «paragonandoli all'Inferno dantesco» — сравнив с дантовским Адом."
+   },
+   {
+    "s": "Carlo Levi partecipò alla progettazione dei nuovi quartieri.",
+    "present": false,
+    "explain_en": "The new districts were designed by «alcuni dei migliori architetti e urbanisti»; Levi is mentioned only as a writer who visited the Sassi.",
+    "explain_ru": "Новые кварталы проектировали «alcuni dei migliori architetti e urbanisti»; Леви упомянут лишь как писатель, побывавший в Сасси."
+   },
+   {
+    "s": "Lo sgombero dei Sassi fu disposto per legge.",
+    "present": true,
+    "explain_en": "«Avviato all'inizio degli anni Cinquanta con una legge speciale».",
+    "explain_ru": "Выселение было начато «con una legge speciale» — по специальному закону."
+   },
+   {
+    "s": "Gli abitanti trasferiti accolsero unanimemente con entusiasmo le nuove case.",
+    "present": false,
+    "explain_en": "Their judgement was «più ambivalente»: leaving meant losing a web of relationships.",
+    "explain_ru": "Их оценка была «più ambivalente»: переезд означал потерю сети человеческих связей."
+   },
+   {
+    "s": "I nuovi insediamenti cercavano di ricreare in forma razionale la vita di vicinato.",
+    "present": true,
+    "explain_en": "Spaces were «pensati per ricreare, in forma razionale, la socialità del vicinato».",
+    "explain_ru": "Пространства были «pensati per ricreare, in forma razionale, la socialità del vicinato»."
+   },
+   {
+    "s": "Pier Paolo Pasolini girò a Matera un celebre film sulla vita di Cristo.",
+    "present": false,
+    "explain_en": "Historically true, but the text only mentions anonymous «registi» who set «storie bibliche» there; no name or film is given.",
+    "explain_ru": "Исторически верно, но в тексте говорится лишь о безымянных «registi», снимавших там «storie bibliche»; ни имя, ни фильм не названы."
+   },
+   {
+    "s": "L'UNESCO ha riconosciuto nei Sassi un esempio di adattamento umano all'ambiente.",
+    "present": true,
+    "explain_en": "UNESCO saw in them «un esempio straordinario di adattamento umano all'ambiente».",
+    "explain_ru": "ЮНЕСКО увидело в них «un esempio straordinario di adattamento umano all'ambiente»."
+   },
+   {
+    "s": "Il turismo ha contribuito a frenare l'emigrazione dei giovani.",
+    "present": true,
+    "explain_en": "It «ha dato lavoro a molti giovani che altrimenti sarebbero partiti».",
+    "explain_ru": "Туризм «ha dato lavoro a molti giovani che altrimenti sarebbero partiti» — дал работу молодым, которые иначе бы уехали."
+   },
+   {
+    "s": "Dopo il 2019 il numero annuo di visitatori è più che decuplicato.",
+    "present": false,
+    "explain_en": "No visitor figures are given.",
+    "explain_ru": "Никаких цифр о числе туристов в тексте нет."
+   },
+   {
+    "s": "Il comune ha fissato un limite al numero di alberghi nei Sassi.",
+    "present": false,
+    "explain_en": "The text raises questions about ownership and memory but mentions no municipal regulation.",
+    "explain_ru": "В тексте поднимаются вопросы о принадлежности и памяти, но никаких муниципальных ограничений не упоминается."
+   },
+   {
+    "s": "L'autore ritiene che il turismo abbia avuto esclusivamente effetti negativi.",
+    "present": false,
+    "explain_en": "He lists benefits (resources, visibility, halting decay, jobs) before raising concerns.",
+    "explain_ru": "Автор перечисляет и плюсы (ресурсы, известность, остановка разрушения, рабочие места), прежде чем высказать опасения."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "scavati nel tufo",
+    "lemma": "tufo",
+    "en": "carved into tuff (soft volcanic rock)",
+    "ru": "высеченные в туфе"
+   },
+   {
+    "w": "a precipizio",
+    "lemma": "a precipizio",
+    "en": "steeply, headlong",
+    "ru": "круто, обрывисто"
+   },
+   {
+    "w": "confino",
+    "lemma": "confino",
+    "en": "internal exile (under Fascism)",
+    "ru": "ссылка (при фашизме)"
+   },
+   {
+    "w": "sfollamento",
+    "lemma": "sfollamento",
+    "en": "evacuation, clearing of residents",
+    "ru": "выселение, эвакуация жителей"
+   },
+   {
+    "w": "riversarono",
+    "lemma": "riversare",
+    "en": "poured (their ambitions) into",
+    "ru": "вложили, излили"
+   },
+   {
+    "w": "insalubrità",
+    "lemma": "insalubrità",
+    "en": "unhealthiness, insalubrity",
+    "ru": "антисанитария, нездоровые условия"
+   },
+   {
+    "w": "oblio",
+    "lemma": "oblio",
+    "en": "oblivion",
+    "ru": "забвение"
+   },
+   {
+    "w": "rupestre",
+    "lemma": "rupestre",
+    "en": "rock-cut, cave (dwelling)",
+    "ru": "скальный, пещерный"
+   },
+   {
+    "w": "culmine",
+    "lemma": "culmine",
+    "en": "peak, culmination",
+    "ru": "кульминация, вершина"
+   },
+   {
+    "w": "addomesticata",
+    "lemma": "addomesticare",
+    "en": "tamed, sanitised",
+    "ru": "прирученная, приглаженная"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let028"
+ },
+ {
+  "type": "match",
+  "title_it": "La Corte e il legislatore assente",
+  "title_en": "The Court and the absent legislator",
+  "title_ru": "Конституционный суд и бездействующий законодатель",
+  "instr_it": "Legga il testo. Poi abbini a ciascun paragrafo il titolo corrispondente. Attenzione: c'è un titolo in più.",
+  "instr_en": "Read the text. Then match each paragraph with the corresponding heading. Note: there is one extra heading.",
+  "instr_ru": "Прочитайте текст. Затем подберите к каждому абзацу соответствующий заголовок. Внимание: один заголовок лишний.",
+  "paragraphs": [
+   "Nell'architettura immaginata dai costituenti, e prima ancora nella dottrina giuridica che aveva teorizzato il controllo accentrato di costituzionalità, la Corte costituzionale avrebbe dovuto agire come un «legislatore negativo»: un organo capace di espungere dall'ordinamento le norme contrarie alla Carta, ma non di sostituirle con altre. Il potere di scrivere le leggi restava saldamente nelle mani del Parlamento, unico depositario della sovranità popolare; ai giudici spettava soltanto il compito, delicato ma circoscritto, di cancellare.",
+   "La realtà si è incaricata ben presto di complicare lo schema. Annullare una norma, infatti, può lasciare un vuoto più dannoso della norma stessa. Di qui le cosiddette sentenze additive, con cui la Corte dichiara illegittima una disposizione «nella parte in cui non prevede» qualcosa e, così facendo, di fatto la integra. Per non trasformarsi in legislatore, la giurisprudenza si è data un limite: intervenire soltanto quando la soluzione è imposta dalla Costituzione stessa, quando esiste, secondo una celebre formula, una sola risposta possibile, «a rime obbligate».",
+   "Negli ultimi anni, tuttavia, quel limite ha mostrato la corda. Di fronte a questioni in cui le soluzioni costituzionalmente ammissibili sono molteplici, la Corte ha sperimentato una tecnica inedita: rilevare l'illegittimità, ma rinviare la decisione, concedendo alle Camere un termine per intervenire. È ciò che accadde in materia di fine vita, quando ai parlamentari fu dato un anno per disciplinare l'aiuto al suicidio nei casi più drammatici. L'anno trascorse senza che venisse approvata alcuna legge, e la Corte decise da sé.",
+   "Perché il Parlamento lascia cadere inviti tanto espliciti? Le ragioni non sono misteriose. Le questioni che approdano a Palazzo della Consulta sono spesso quelle che dividono trasversalmente l'elettorato e le stesse maggioranze: il fine vita, la procreazione assistita, il riconoscimento dei figli di coppie dello stesso sesso. Per un partito, prendere posizione significa scontentare una parte dei propri elettori; molto più comodo attendere che decida un altro, salvo poi commentarne la decisione, con approvazione o sdegno, a seconda della convenienza.",
+   "Questa dinamica preoccupa non pochi studiosi. Una Corte che colma regolarmente i vuoti lasciati dalla politica finisce per assumere decisioni di indirizzo che, in democrazia, dovrebbero spettare a organi eletti e politicamente responsabili. I giudici costituzionali non rispondono agli elettori, e proprio questa indipendenza, che è garanzia preziosa quando si tratta di proteggere le minoranze, diventa un problema quando si tratta di compiere scelte di valore su cui la società è profondamente divisa. Il rischio, si dice, è uno scivolamento verso un governo dei giudici.",
+   "Altri replicano che l'alternativa sarebbe peggiore. Quando un diritto fondamentale è leso da una norma incostituzionale, la persona che ne subisce le conseguenze non può attendere i tempi, talvolta biblici, della politica. Il malato che chiede di porre fine alle proprie sofferenze, il bambino privo di un legame giuridico con uno dei genitori che lo crescono, non sono astrazioni dottrinali. In questi casi, sostengono, l'intervento della Corte non è un'usurpazione ma l'adempimento della sua funzione essenziale: rendere effettiva la Costituzione.",
+   "Entrambe le posizioni colgono una parte di verità, e forse il problema va spostato. Il vero squilibrio non nasce da una Corte troppo intraprendente, ma da un legislatore che rinuncia a esercitare la propria funzione. La supplenza giudiziaria può essere necessaria come rimedio d'emergenza; diventa patologica quando si trasforma in un modo ordinario di governare i conflitti più laceranti. Restituire al Parlamento il coraggio delle scelte difficili è, in fondo, l'unico modo per restituire alla Corte i suoi confini."
+  ],
+  "headings": [
+   "La comoda arte del rinvio",
+   "Un giudice che non scrive le leggi",
+   "Come si diventa giudice costituzionale",
+   "Diritti che non possono attendere",
+   "Il limite delle soluzioni obbligate",
+   "Una supplenza da non rendere permanente",
+   "Un anno di tempo, trascorso invano",
+   "Il timore di un governo dei giudici"
+  ],
+  "items": [
+   {
+    "p": 0,
+    "answer": 1,
+    "explain_en": "The paragraph describes the original model: the Court as a 'legislatore negativo' that can strike down laws but not write them ('ai giudici spettava soltanto il compito… di cancellare').",
+    "explain_ru": "Абзац описывает исходную модель: суд как «legislatore negativo», который может отменять законы, но не писать их («ai giudici spettava soltanto il compito… di cancellare»)."
+   },
+   {
+    "p": 1,
+    "answer": 4,
+    "explain_en": "It introduces 'sentenze additive' and the self-imposed limit: the Court intervenes only when there is one possible answer, 'a rime obbligate'.",
+    "explain_ru": "Здесь вводятся «sentenze additive» и самоограничение: суд вмешивается, только когда возможен единственный ответ, «a rime obbligate»."
+   },
+   {
+    "p": 2,
+    "answer": 6,
+    "explain_en": "The new technique of deferred decisions: Parliament was given a year on end-of-life issues, 'L'anno trascorse senza che venisse approvata alcuna legge'.",
+    "explain_ru": "Новая техника отсроченного решения: парламенту дали год на вопрос о конце жизни, «L'anno trascorse senza che venisse approvata alcuna legge»."
+   },
+   {
+    "p": 3,
+    "answer": 0,
+    "explain_en": "It explains why Parliament ignores the Court's invitations: it is 'molto più comodo attendere che decida un altro' to avoid displeasing voters.",
+    "explain_ru": "Объясняется, почему парламент игнорирует призывы суда: «molto più comodo attendere che decida un altro», чтобы не огорчать избирателей."
+   },
+   {
+    "p": 4,
+    "answer": 7,
+    "explain_en": "Critics fear that unelected judges make value choices: 'Il rischio… è uno scivolamento verso un governo dei giudici'.",
+    "explain_ru": "Критики опасаются, что неизбранные судьи делают ценностный выбор: «Il rischio… è uno scivolamento verso un governo dei giudici»."
+   },
+   {
+    "p": 5,
+    "answer": 3,
+    "explain_en": "Defenders argue that a person whose fundamental right is violated 'non può attendere i tempi, talvolta biblici, della politica'.",
+    "explain_ru": "Сторонники считают, что человек, чьё основное право нарушено, «non può attendere i tempi, talvolta biblici, della politica»."
+   },
+   {
+    "p": 6,
+    "answer": 5,
+    "explain_en": "The conclusion: judicial substitution ('supplenza') may be an emergency remedy but becomes pathological if it turns into 'un modo ordinario' of governing. The extra heading 'Come si diventa giudice costituzionale' matches no paragraph: appointment procedures are never discussed.",
+    "explain_ru": "Вывод: судебное «замещение» («supplenza») допустимо как экстренная мера, но становится патологией, превращаясь в «un modo ordinario» управления. Лишний заголовок «Come si diventa giudice costituzionale» не подходит ни к одному абзацу: порядок назначения судей не обсуждается."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "controllo accentrato di costituzionalità",
+    "lemma": "controllo accentrato",
+    "en": "centralised constitutional review",
+    "ru": "централизованный конституционный контроль"
+   },
+   {
+    "w": "espungere",
+    "lemma": "espungere",
+    "en": "to expunge, remove",
+    "ru": "исключить, изъять"
+   },
+   {
+    "w": "depositario",
+    "lemma": "depositario",
+    "en": "holder, custodian",
+    "ru": "носитель, хранитель"
+   },
+   {
+    "w": "sentenze additive",
+    "lemma": "sentenza additiva",
+    "en": "additive rulings (that add content to a law)",
+    "ru": "«аддитивные» решения (дополняющие норму)"
+   },
+   {
+    "w": "a rime obbligate",
+    "lemma": "rime obbligate",
+    "en": "with a single compulsory solution (lit. 'set rhymes')",
+    "ru": "с единственно возможным решением (букв. «заданные рифмы»)"
+   },
+   {
+    "w": "ha mostrato la corda",
+    "lemma": "mostrare la corda",
+    "en": "has worn thin, shown its limits",
+    "ru": "обнаружил свою несостоятельность, износился"
+   },
+   {
+    "w": "approdano",
+    "lemma": "approdare",
+    "en": "end up at, reach",
+    "ru": "доходят до, попадают в"
+   },
+   {
+    "w": "sdegno",
+    "lemma": "sdegno",
+    "en": "indignation",
+    "ru": "негодование"
+   },
+   {
+    "w": "decisioni di indirizzo",
+    "lemma": "indirizzo",
+    "en": "policy-setting decisions",
+    "ru": "решения, задающие политический курс"
+   },
+   {
+    "w": "scivolamento",
+    "lemma": "scivolamento",
+    "en": "slide, drift",
+    "ru": "сползание"
+   },
+   {
+    "w": "leso",
+    "lemma": "ledere",
+    "en": "infringed, violated",
+    "ru": "нарушенный, ущемлённый"
+   },
+   {
+    "w": "supplenza",
+    "lemma": "supplenza",
+    "en": "substitution, stand-in role",
+    "ru": "замещение, исполнение чужих функций"
+   },
+   {
+    "w": "laceranti",
+    "lemma": "lacerante",
+    "en": "deeply divisive, agonising",
+    "ru": "раздирающие, мучительные"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let029"
+ },
+ {
+  "type": "match",
+  "title_it": "Il tramonto del contante",
+  "title_en": "The decline of cash",
+  "title_ru": "Закат наличных",
+  "instr_it": "Legga il testo. Poi abbini a ciascun paragrafo il titolo corrispondente. Attenzione: c'è un titolo in più.",
+  "instr_en": "Read the text. Then match each paragraph with the corresponding heading. Note: there is one extra heading.",
+  "instr_ru": "Прочитайте текст. Затем подберите к каждому абзацу соответствующий заголовок. Внимание: один заголовок лишний.",
+  "paragraphs": [
+   "In alcuni paesi del Nord Europa entrare in un negozio con una banconota in tasca è diventato un gesto quasi eccentrico: non pochi esercenti espongono cartelli che avvertono di non accettarla più, e la quota dei pagamenti in contanti si è ridotta a percentuali residuali. Altrove, e il nostro paese ne è un esempio eloquente, l'attaccamento alla moneta fisica resta tenace, benché anche qui la pandemia abbia impresso un'accelerazione all'uso delle carte e dei pagamenti tramite telefono. La ritirata del contante, insomma, è generale, ma procede a velocità molto diverse.",
+   "I fautori della transizione digitale non mancano di argomenti. Gestire il contante costa: stamparlo, trasportarlo, custodirlo, contarlo comporta oneri che gravano su banche, commercianti e, in ultima istanza, sui consumatori. Ma l'argomento più ricorrente, almeno nel dibattito italiano, è un altro: il contante non lascia tracce, e proprio per questo è lo strumento prediletto dell'economia sommersa e dell'evasione fiscale. Ridurne la circolazione significherebbe, in quest'ottica, far emergere una parte consistente di quella ricchezza che oggi sfugge al fisco.",
+   "È esattamente questa tracciabilità, tuttavia, a inquietare i difensori della banconota. Un pagamento elettronico registra chi ha speso, quanto, dove e quando; sommati, quei dati compongono un ritratto minuzioso delle abitudini, delle relazioni, perfino delle convinzioni di una persona. Non occorre immaginare scenari distopici per riconoscere che una società in cui ogni acquisto è registrato offre a chi detiene quei dati — imprese private o pubblici poteri — un potere di osservazione senza precedenti. Il contante, da questo punto di vista, è anche una forma di riservatezza.",
+   "C'è poi la questione, spesso trascurata, dell'inclusione. Una parte non trascurabile della popolazione — anziani poco avvezzi alla tecnologia, persone senza un conto corrente, chi vive in zone mal servite dalla rete — fa ancora affidamento sul contante per le spese quotidiane. Eliminarlo senza alternative accessibili significherebbe escluderli di fatto dalla vita economica. Né va dimenticata la vulnerabilità di un sistema interamente digitale: un'interruzione prolungata della corrente o un attacco informatico potrebbero paralizzare i pagamenti di un intero paese.",
+   "È anche per rispondere a questi timori che le banche centrali, compresa quella europea, studiano da anni l'introduzione di una valuta digitale pubblica. L'idea è offrire ai cittadini una forma di moneta emessa direttamente dall'autorità monetaria, come le banconote, ma utilizzabile elettronicamente, con garanzie di riservatezza superiori a quelle dei circuiti privati. Il progetto suscita entusiasmi e diffidenze in egual misura: c'è chi vi vede un baluardo di sovranità contro lo strapotere delle grandi piattaforme e chi teme, al contrario, uno strumento di controllo ancora più pervasivo.",
+   "Ciò che emerge da questo intreccio di argomenti è che la sorte del contante non può essere decisa sulla base di considerazioni puramente tecniche. Efficienza, legalità, riservatezza, inclusione sono beni tutti legittimi, che in parte si contraddicono. Stabilire quale peso attribuire a ciascuno è una scelta politica in senso pieno, che riguarda il tipo di società in cui vogliamo vivere. Forse la soluzione più saggia, per ora, è la coesistenza: lasciare che ciascuno scelga come pagare, purché la scelta resti davvero libera."
+  ],
+  "headings": [
+   "Ogni pagamento lascia un'impronta",
+   "Una scelta che non spetta ai tecnici",
+   "Una ritirata a velocità diverse",
+   "La falsificazione, un'arte in declino",
+   "Una moneta pubblica in forma digitale",
+   "Le ragioni dell'efficienza e della legalità",
+   "Chi resta fuori dal circuito"
+  ],
+  "items": [
+   {
+    "p": 0,
+    "answer": 2,
+    "explain_en": "The paragraph contrasts Northern Europe, where cash is almost gone, with countries like Italy: 'La ritirata del contante… è generale, ma procede a velocità molto diverse'.",
+    "explain_ru": "Абзац противопоставляет Северную Европу, где наличных почти не осталось, и страны вроде Италии: «La ritirata del contante… è generale, ma procede a velocità molto diverse»."
+   },
+   {
+    "p": 1,
+    "answer": 5,
+    "explain_en": "Two pro-digital arguments: the costs of handling cash (efficiency) and the fight against tax evasion (legality).",
+    "explain_ru": "Два аргумента в пользу цифровых платежей: издержки обращения наличных (эффективность) и борьба с уклонением от налогов (законность)."
+   },
+   {
+    "p": 2,
+    "answer": 0,
+    "explain_en": "Traceability as a threat to privacy: an electronic payment 'registra chi ha speso, quanto, dove e quando'.",
+    "explain_ru": "Отслеживаемость как угроза частной жизни: электронный платёж «registra chi ha speso, quanto, dove e quando»."
+   },
+   {
+    "p": 3,
+    "answer": 6,
+    "explain_en": "Inclusion: the elderly, the unbanked and people in poorly connected areas would be excluded 'dalla vita economica'.",
+    "explain_ru": "Инклюзивность: пожилые, люди без банковского счёта и жители плохо подключённых районов оказались бы исключены «dalla vita economica»."
+   },
+   {
+    "p": 4,
+    "answer": 4,
+    "explain_en": "Central bank digital currency: money 'emessa direttamente dall'autorità monetaria… ma utilizzabile elettronicamente'.",
+    "explain_ru": "Цифровая валюта центрального банка: деньги, «emessa direttamente dall'autorità monetaria… ma utilizzabile elettronicamente»."
+   },
+   {
+    "p": 5,
+    "answer": 1,
+    "explain_en": "The conclusion says the fate of cash 'non può essere decisa sulla base di considerazioni puramente tecniche' but is a political choice. The extra heading about counterfeiting matches nothing: forgery is never mentioned.",
+    "explain_ru": "В заключении сказано, что судьба наличных «non può essere decisa sulla base di considerazioni puramente tecniche» — это политический выбор. Лишний заголовок о подделке не подходит: о фальшивках в тексте нет ни слова."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "percentuali residuali",
+    "lemma": "residuale",
+    "en": "marginal, residual percentages",
+    "ru": "незначительные, остаточные доли"
+   },
+   {
+    "w": "tenace",
+    "lemma": "tenace",
+    "en": "tenacious, stubborn",
+    "ru": "стойкая, упорная"
+   },
+   {
+    "w": "ha impresso un'accelerazione",
+    "lemma": "imprimere",
+    "en": "gave a boost, accelerated",
+    "ru": "придала ускорение"
+   },
+   {
+    "w": "fautori",
+    "lemma": "fautore",
+    "en": "supporters, advocates",
+    "ru": "сторонники"
+   },
+   {
+    "w": "in ultima istanza",
+    "lemma": "in ultima istanza",
+    "en": "ultimately",
+    "ru": "в конечном счёте"
+   },
+   {
+    "w": "economia sommersa",
+    "lemma": "economia sommersa",
+    "en": "shadow economy",
+    "ru": "теневая экономика"
+   },
+   {
+    "w": "far emergere",
+    "lemma": "far emergere",
+    "en": "to bring to light (into the legal economy)",
+    "ru": "вывести из тени"
+   },
+   {
+    "w": "minuzioso",
+    "lemma": "minuzioso",
+    "en": "meticulous, detailed",
+    "ru": "скрупулёзный, подробный"
+   },
+   {
+    "w": "poco avvezzi",
+    "lemma": "avvezzo",
+    "en": "unaccustomed",
+    "ru": "непривычные, не приученные"
+   },
+   {
+    "w": "baluardo",
+    "lemma": "baluardo",
+    "en": "bulwark",
+    "ru": "оплот, бастион"
+   },
+   {
+    "w": "strapotere",
+    "lemma": "strapotere",
+    "en": "overweening power",
+    "ru": "всевластие, чрезмерная власть"
+   },
+   {
+    "w": "pervasivo",
+    "lemma": "pervasivo",
+    "en": "pervasive",
+    "ru": "всепроникающий"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let030"
+ },
+ {
+  "type": "match",
+  "title_it": "In difesa della lezione frontale",
+  "title_en": "In defence of the lecture",
+  "title_ru": "В защиту лекции",
+  "instr_it": "Legga il testo. Poi abbini a ciascun paragrafo il titolo corrispondente. Attenzione: c'è un titolo in più.",
+  "instr_en": "Read the text. Then match each paragraph with the corresponding heading. Note: there is one extra heading.",
+  "instr_ru": "Прочитайте текст. Затем подберите к каждому абзацу соответствующий заголовок. Внимание: один заголовок лишний.",
+  "paragraphs": [
+   "Di tutte le pratiche didattiche, nessuna gode oggi di una cattiva stampa paragonabile a quella della lezione frontale. Il docente che parla per un'ora e mezza davanti a un'aula silenziosa è diventato, nei documenti ministeriali come nei convegni sulla didattica, l'emblema stesso di un'università antiquata, verticale, refrattaria al cambiamento. Le si contrappongono, con un lessico spesso mutuato dall'inglese, la classe capovolta, l'apprendimento cooperativo, la didattica per progetti: formule diverse, accomunate dall'idea che lo studente debba essere protagonista, e non spettatore, della propria formazione.",
+   "Sarebbe disonesto negare che le critiche abbiano un fondamento. Chiunque abbia insegnato sa quanto rapidamente si dissolva l'attenzione di un uditorio dopo i primi venti minuti, e diversi studi hanno mostrato che, almeno in alcune discipline scientifiche, gli studenti coinvolti in attività di risoluzione dei problemi ottengono risultati migliori di quelli che si limitano ad ascoltare. Né si può ignorare che molte lezioni universitarie sono, effettivamente, monologhi svogliati, letture ad alta voce di diapositive che lo studente potrebbe scaricare e leggere da sé.",
+   "Ma la caricatura della lezione come semplice travaso di nozioni ne fraintende la natura. Una buona lezione non trasmette soltanto contenuti: mostra un pensiero mentre si forma. Lo studente vede il docente porre un problema, scartare una soluzione, tornare sui propri passi, costruire un argomento sotto i suoi occhi. È un tirocinio silenzioso, che nessun manuale può offrire, perché i manuali presentano il sapere già compiuto, depurato dalle esitazioni e dalle deviazioni che lo hanno reso possibile.",
+   "Non è un caso che le lezioni registrate, pur accessibili in qualsiasi momento, vengano spesso abbandonate dopo pochi minuti. Qualcosa, nel passaggio allo schermo, va perduto: la tensione di un'aula che reagisce, la domanda imprevista che costringe il docente a riformulare, perfino il silenzio carico di attesa prima di una conclusione. La presenza fisica crea un vincolo reciproco di attenzione che il video, per quanto ben confezionato, non riesce a riprodurre.",
+   "Il pericolo maggiore, del resto, non viene dalle metodologie attive in sé, molte delle quali sono preziose, ma dal modo in cui vengono imposte. Quando l'innovazione didattica diventa una casella da spuntare nei moduli di valutazione, i docenti imparano a dichiarare di adottare formati innovativi senza che nulla, nella sostanza, cambi. Si moltiplicano i lavori di gruppo privi di uno scopo chiaro, le piattaforme digitali usate come meri archivi di materiali, mentre il tempo dedicato alla preparazione dei contenuti si contrae.",
+   "La contrapposizione tra lezione frontale e didattica attiva è, in definitiva, mal posta. Esistono lezioni pessime e lezioni memorabili, così come esistono laboratori illuminanti e attività di gruppo che sono pura perdita di tempo. Ciò che fa la differenza non è il formato, ma la competenza, la passione e la serietà di chi insegna. Una riforma che volesse davvero migliorare l'università dovrebbe partire da qui, anziché dalla demonizzazione di uno strumento che, ben usato, resta tra i più potenti che la cultura abbia inventato."
+  ],
+  "headings": [
+   "Ciò che la registrazione non trattiene",
+   "Il calo delle iscrizioni ai corsi umanistici",
+   "Sul banco degli imputati",
+   "Non il formato, ma la qualità",
+   "Il pensiero mostrato mentre si forma",
+   "Quando l'innovazione diventa adempimento",
+   "Le ragioni degli accusatori"
+  ],
+  "items": [
+   {
+    "p": 0,
+    "answer": 2,
+    "explain_en": "The lecture is presented as the accused: it has 'una cattiva stampa' and is the 'emblema stesso di un'università antiquata', set against fashionable active methods.",
+    "explain_ru": "Лекция представлена как «обвиняемая»: у неё «una cattiva stampa», она — «emblema stesso di un'università antiquata» на фоне модных активных методов."
+   },
+   {
+    "p": 1,
+    "answer": 6,
+    "explain_en": "The author concedes that the critics have a point: 'Sarebbe disonesto negare che le critiche abbiano un fondamento' (short attention spans, better results from problem-solving).",
+    "explain_ru": "Автор признаёт правоту критиков: «Sarebbe disonesto negare che le critiche abbiano un fondamento» (быстро падает внимание, решение задач даёт лучшие результаты)."
+   },
+   {
+    "p": 2,
+    "answer": 4,
+    "explain_en": "The key idea: 'Una buona lezione… mostra un pensiero mentre si forma' — the student sees reasoning being built, unlike in a textbook.",
+    "explain_ru": "Ключевая мысль: «Una buona lezione… mostra un pensiero mentre si forma» — студент видит, как строится рассуждение, в отличие от учебника."
+   },
+   {
+    "p": 3,
+    "answer": 0,
+    "explain_en": "Recorded lectures lose something: 'Qualcosa, nel passaggio allo schermo, va perduto' — the reacting room, the unexpected question, the expectant silence.",
+    "explain_ru": "Записанные лекции что-то теряют: «Qualcosa, nel passaggio allo schermo, va perduto» — реакцию аудитории, неожиданный вопрос, выжидательную тишину."
+   },
+   {
+    "p": 4,
+    "answer": 5,
+    "explain_en": "Innovation turns into a bureaucratic formality: 'una casella da spuntare nei moduli di valutazione', with nothing changing 'nella sostanza'.",
+    "explain_ru": "Инновация превращается в бюрократическую формальность: «una casella da spuntare nei moduli di valutazione», а «nella sostanza» ничего не меняется."
+   },
+   {
+    "p": 5,
+    "answer": 3,
+    "explain_en": "The conclusion: 'Ciò che fa la differenza non è il formato, ma la competenza, la passione e la serietà di chi insegna'. The extra heading on falling enrolments in the humanities matches nothing in the text.",
+    "explain_ru": "Вывод: «Ciò che fa la differenza non è il formato, ma la competenza, la passione e la serietà di chi insegna». Лишний заголовок о падении набора на гуманитарные курсы не соответствует ничему в тексте."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "cattiva stampa",
+    "lemma": "cattiva stampa",
+    "en": "bad press, poor reputation",
+    "ru": "дурная слава"
+   },
+   {
+    "w": "refrattaria",
+    "lemma": "refrattario",
+    "en": "resistant, impervious",
+    "ru": "невосприимчивая, сопротивляющаяся"
+   },
+   {
+    "w": "mutuato",
+    "lemma": "mutuare",
+    "en": "borrowed",
+    "ru": "заимствованный"
+   },
+   {
+    "w": "accomunate",
+    "lemma": "accomunare",
+    "en": "united by, sharing",
+    "ru": "объединённые"
+   },
+   {
+    "w": "uditorio",
+    "lemma": "uditorio",
+    "en": "audience",
+    "ru": "аудитория, слушатели"
+   },
+   {
+    "w": "svogliati",
+    "lemma": "svogliato",
+    "en": "listless, half-hearted",
+    "ru": "вялые, без желания"
+   },
+   {
+    "w": "travaso di nozioni",
+    "lemma": "travaso",
+    "en": "decanting of facts, mere transfer of information",
+    "ru": "переливание знаний, механическая передача сведений"
+   },
+   {
+    "w": "tirocinio",
+    "lemma": "tirocinio",
+    "en": "apprenticeship, training",
+    "ru": "обучение, стажировка"
+   },
+   {
+    "w": "depurato",
+    "lemma": "depurare",
+    "en": "purged, cleansed",
+    "ru": "очищенный"
+   },
+   {
+    "w": "ben confezionato",
+    "lemma": "confezionare",
+    "en": "well packaged, well produced",
+    "ru": "хорошо сделанный, упакованный"
+   },
+   {
+    "w": "una casella da spuntare",
+    "lemma": "spuntare una casella",
+    "en": "a box to tick",
+    "ru": "пункт, в котором нужно поставить галочку"
+   },
+   {
+    "w": "si contrae",
+    "lemma": "contrarsi",
+    "en": "shrinks",
+    "ru": "сокращается"
+   },
+   {
+    "w": "mal posta",
+    "lemma": "mal posto",
+    "en": "wrongly framed",
+    "ru": "неверно поставленная"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let031"
+ },
+ {
+  "type": "match",
+  "title_it": "Il giallo italiano: una storia irregolare",
+  "title_en": "The Italian crime novel: an irregular history",
+  "title_ru": "Итальянский детектив: неровная история",
+  "instr_it": "Legga il testo. Poi abbini a ogni paragrafo il titolo adatto. Attenzione: c'è un titolo in più.",
+  "instr_en": "Read the text. Then match each paragraph with the right heading. Note: there is one extra heading.",
+  "instr_ru": "Прочитайте текст. Затем подберите к каждому абзацу подходящий заголовок. Внимание: один заголовок лишний.",
+  "paragraphs": [
+   "Per lungo tempo il romanzo poliziesco ha goduto in Italia di una reputazione ambigua. Letto avidamente da milioni di persone, era guardato con sufficienza dalla critica, che vi vedeva un prodotto d'importazione, confezionato secondo ricette anglosassoni e destinato a un consumo rapido e distratto. Lo stesso nome con cui lo si designa, «giallo», deriva non da una caratteristica del genere ma dal colore delle copertine di una celebre collana editoriale degli anni Venti e Trenta: come se, alle sue origini, il poliziesco italiano fosse riconoscibile più per la confezione che per la sostanza.",
+   "La svolta, se così la si può chiamare, venne da dove nessuno l'aspettava. Quando Carlo Emilio Gadda pubblicò in volume, nel 1957, il suo romanzo ambientato nella Roma fascista intorno a un furto di gioielli e a un omicidio, i lettori si trovarono davanti a un'opera che del poliziesco conservava l'impianto, ma ne sovvertiva tutte le regole. L'indagine si disperde in mille rivoli, la lingua mescola dialetti e registri in un impasto vertiginoso, e il colpevole, alla fine, non viene formalmente svelato. Il mondo, per Gadda, è un groviglio di cause che nessun detective potrà mai sciogliere del tutto.",
+   "Con Leonardo Sciascia il giallo diventa strumento di conoscenza civile. Nei suoi romanzi brevi e asciutti, l'indagine porta il lettore a scoprire non tanto chi abbia commesso il delitto, quanto il sistema di complicità e di silenzi che rende quel delitto possibile, e impunito. L'investigatore, spesso un uomo onesto e solitario, giunge alla verità solo per scoprire che la verità non serve: il potere ha già provveduto a renderla inoffensiva. È un giallo rovesciato, in cui la soluzione dell'enigma coincide con la sconfitta di chi l'ha risolto.",
+   "All'inizio degli anni Ottanta, un semiologo di fama internazionale decise di ambientare un'indagine in un'abbazia medievale, affidandola a un frate francescano dalla mente sottile. Il successo planetario del romanzo dimostrò che il poliziesco poteva farsi veicolo di erudizione, di riflessione filosofica e di gioco intertestuale senza perdere la sua presa sul grande pubblico. Le citazioni nascoste, i rimandi a Borges e a Conan Doyle, le dispute teologiche: tutto contribuiva a fare del giallo un labirinto colto, in cui il lettore poteva perdersi con piacere.",
+   "Negli anni successivi il genere si è frammentato in una geografia minuta. Ogni regione, quasi ogni città, ha trovato il suo commissario, il suo ispettore, il suo investigatore dilettante, spesso caratterizzato da un forte radicamento locale e da una lingua che accoglie inflessioni e parole dialettali. Il caso più clamoroso è quello dello scrittore siciliano che, già anziano, inventò un commissario destinato a diventare uno dei personaggi più popolari della narrativa italiana, e un idioletto ibrido che milioni di lettori impararono a decifrare.",
+   "Oggi il giallo occupa stabilmente le classifiche di vendita, e nessuno si sognerebbe più di negargli dignità letteraria. Ma il successo ha un rovescio. La moltiplicazione dei titoli, spesso costruiti su schemi ripetitivi, rischia di trasformare il radicamento locale in folclore da cartolina, e l'impegno civile in un ingrediente fra gli altri. Il genere che con Gadda e Sciascia aveva saputo interrogare il disordine del mondo sembra talvolta accontentarsi di rassicurare i lettori, restituendo a ogni volume l'ordine che la realtà nega."
+  ],
+  "headings": [
+   "Il prezzo del successo",
+   "Un'indagine che non si chiude",
+   "La censura di regime contro il poliziesco",
+   "Un genere guardato dall'alto in basso",
+   "Una mappa di commissari",
+   "La verità come sconfitta",
+   "Il giallo come labirinto erudito"
+  ],
+  "items": [
+   {
+    "p": 0,
+    "answer": 3,
+    "explain_en": "The paragraph describes the genre as read by millions but «guardato con sufficienza dalla critica», recognisable «più per la confezione che per la sostanza». The distractor about Fascist censorship is tempting because of the 1920s–30s reference, but censorship is never mentioned.",
+    "explain_ru": "Абзац описывает жанр, который читали миллионы, но критика смотрела на него «con sufficienza», узнавая его «più per la confezione che per la sostanza». Лишний заголовок о фашистской цензуре соблазнителен из-за упоминания 1920–30-х годов, но о цензуре в тексте нет ни слова."
+   },
+   {
+    "p": 1,
+    "answer": 1,
+    "explain_en": "Gadda keeps the structure but subverts it: the investigation disperses «in mille rivoli» and the culprit «non viene formalmente svelato». Hence an investigation that never closes.",
+    "explain_ru": "Гадда сохраняет схему детектива, но разрушает её: расследование рассыпается «in mille rivoli», а виновный «non viene formalmente svelato». Отсюда — расследование, которое не завершается."
+   },
+   {
+    "p": 2,
+    "answer": 5,
+    "explain_en": "In Sciascia «la soluzione dell'enigma coincide con la sconfitta di chi l'ha risolto»: truth is found but neutralised by power.",
+    "explain_ru": "У Шаши «la soluzione dell'enigma coincide con la sconfitta di chi l'ha risolto»: истина найдена, но власть делает её безвредной."
+   },
+   {
+    "p": 3,
+    "answer": 6,
+    "explain_en": "The medieval-abbey novel turns the genre into a «labirinto colto» full of erudition, philosophy and intertextual play.",
+    "explain_ru": "Роман о средневековом аббатстве превращает жанр в «labirinto colto», полный эрудиции, философии и интертекстуальной игры."
+   },
+   {
+    "p": 4,
+    "answer": 4,
+    "explain_en": "The genre fragments into «una geografia minuta»: every region and city has its own inspector, the most famous being the Sicilian one.",
+    "explain_ru": "Жанр распадается на «una geografia minuta»: у каждого региона и города свой комиссар, самый известный — сицилийский."
+   },
+   {
+    "p": 5,
+    "answer": 0,
+    "explain_en": "«Il successo ha un rovescio»: repetitive formulas, postcard folklore and reassuring endings are the price of commercial success.",
+    "explain_ru": "«Il successo ha un rovescio»: шаблонные сюжеты, открыточный фольклор и утешительные развязки — цена коммерческого успеха."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "con sufficienza",
+    "lemma": "sufficienza",
+    "en": "condescendingly",
+    "ru": "свысока, снисходительно"
+   },
+   {
+    "w": "collana",
+    "lemma": "collana",
+    "en": "book series",
+    "ru": "книжная серия"
+   },
+   {
+    "w": "sovvertiva",
+    "lemma": "sovvertire",
+    "en": "subverted, overturned",
+    "ru": "ниспровергал, переворачивал"
+   },
+   {
+    "w": "rivoli",
+    "lemma": "rivolo",
+    "en": "rivulets, small streams",
+    "ru": "ручейки"
+   },
+   {
+    "w": "impasto vertiginoso",
+    "lemma": "impasto",
+    "en": "dizzying blend, mixture",
+    "ru": "головокружительная смесь"
+   },
+   {
+    "w": "groviglio",
+    "lemma": "groviglio",
+    "en": "tangle",
+    "ru": "клубок, путаница"
+   },
+   {
+    "w": "impunito",
+    "lemma": "impunito",
+    "en": "unpunished",
+    "ru": "безнаказанный"
+   },
+   {
+    "w": "presa",
+    "lemma": "presa",
+    "en": "hold, grip (on the public)",
+    "ru": "власть, хватка (над публикой)"
+   },
+   {
+    "w": "idioletto",
+    "lemma": "idioletto",
+    "en": "idiolect, personal language",
+    "ru": "идиолект, индивидуальный язык"
+   },
+   {
+    "w": "rovescio",
+    "lemma": "rovescio",
+    "en": "downside, flip side",
+    "ru": "оборотная сторона"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let032"
+ },
+ {
+  "type": "match",
+  "title_it": "Sagre: tradizioni inventate?",
+  "title_en": "Village food festivals: invented traditions?",
+  "title_ru": "Сагры: изобретённые традиции?",
+  "instr_it": "Legga il testo. Poi abbini a ogni paragrafo il titolo adatto. Attenzione: c'è un titolo in più.",
+  "instr_en": "Read the text. Then match each paragraph with the right heading. Note: there is one extra heading.",
+  "instr_ru": "Прочитайте текст. Затем подберите к каждому абзацу подходящий заголовок. Внимание: один заголовок лишний.",
+  "paragraphs": [
+   "Tra maggio e ottobre, non c'è fine settimana in cui l'Italia non sia attraversata da una costellazione di sagre: della castagna e del cinghiale, del tartufo e della ranocchia, della polenta e del peperoncino. Basta percorrere una strada provinciale per vedere i cartelli artigianali che annunciano stand gastronomici, musica dal vivo, giochi per bambini. Si calcola che le manifestazioni di questo tipo siano diverse migliaia ogni anno, e che coinvolgano, tra organizzatori e visitatori, milioni di persone.",
+   "Chi le frequenta tende a pensare che si tratti di usanze antiche, tramandate di generazione in generazione. In molti casi non è così. Un numero considerevole di sagre è nato negli ultimi cinquant'anni, spesso per iniziativa di pro loco, parrocchie o amministrazioni comunali desiderose di animare la vita del paese e di attirare visitatori. Gli storici hanno coniato, per fenomeni di questo genere, l'espressione «tradizioni inventate»: pratiche che si presentano come radicate in un passato remoto e che invece rispondono a esigenze del tutto contemporanee.",
+   "Sarebbe tuttavia ingiusto bollare queste feste come semplici falsi. Anche quando la loro origine è recente, esse si nutrono di un patrimonio reale di saperi gastronomici, di ricette familiari, di prodotti del territorio. Il piatto servito alla sagra può essere stato «inventato» come attrazione, ma è cucinato da persone che hanno imparato a farlo dalle loro nonne. L'invenzione, in altre parole, non nasce dal nulla: seleziona, rielabora, mette in scena elementi preesistenti.",
+   "La funzione delle sagre va del resto ben oltre l'aspetto gastronomico. Nei paesi che si spopolano, la sagra è spesso l'unico momento dell'anno in cui la comunità si ritrova al completo: tornano gli emigrati, si riaprono le case chiuse, i giovani lavorano fianco a fianco con gli anziani ai fornelli o alla cassa. Per qualche giorno il paese torna a essere ciò che era, o ciò che crede di essere stato. È una rappresentazione, certo; ma è una rappresentazione che tiene insieme le persone.",
+   "Non mancano, naturalmente, le critiche. I ristoratori lamentano la concorrenza di manifestazioni che godono di agevolazioni fiscali e impiegano volontari, potendo così praticare prezzi con cui un esercizio commerciale non è in grado di competere. Altri denunciano la standardizzazione dell'offerta: la stessa salsiccia, le stesse patatine fritte, la stessa musica, dalle Alpi alla Sicilia, sotto insegne che promettono specialità locali. In alcune regioni sono state introdotte norme per distinguere le sagre di qualità da quelle puramente commerciali.",
+   "Forse il modo migliore di guardare alle sagre è rinunciare alla domanda sull'autenticità, che rischia di condurre in un vicolo cieco. Ogni tradizione, a ben vedere, è stata inventata in un certo momento, e ha cominciato ad apparire antica solo quando si è dimenticata la sua origine. Ciò che conta non è da quanto tempo esista una festa, ma che cosa faccia, oggi, per chi vi partecipa: se crei legami, se trasmetta saperi, se dia a un luogo una ragione per essere ricordato."
+  ],
+  "headings": [
+   "Antiche solo in apparenza",
+   "Oltre la questione dell'autenticità",
+   "Un calendario affollato",
+   "Le feste patronali e il ruolo della Chiesa",
+   "Concorrenza sleale e prodotti in serie",
+   "La comunità ritrovata",
+   "Un'invenzione che non parte da zero"
+  ],
+  "items": [
+   {
+    "p": 0,
+    "answer": 2,
+    "explain_en": "The paragraph stresses quantity and frequency: every weekend from May to October, thousands of events, millions of people.",
+    "explain_ru": "Абзац подчёркивает количество и частоту: каждые выходные с мая по октябрь, тысячи праздников, миллионы участников."
+   },
+   {
+    "p": 1,
+    "answer": 0,
+    "explain_en": "Many festivals seem ancient but were born «negli ultimi cinquant'anni»: «tradizioni inventate». The distractor about patron-saint feasts is tempting because «parrocchie» are mentioned, but the role of the Church is not the topic.",
+    "explain_ru": "Многие праздники кажутся древними, но возникли «negli ultimi cinquant'anni» — это «tradizioni inventate». Лишний заголовок о престольных праздниках соблазнителен из-за слова «parrocchie», но роль Церкви здесь не тема."
+   },
+   {
+    "p": 2,
+    "answer": 6,
+    "explain_en": "«L'invenzione [...] non nasce dal nulla: seleziona, rielabora, mette in scena elementi preesistenti» — real recipes and know-how.",
+    "explain_ru": "«L'invenzione [...] non nasce dal nulla: seleziona, rielabora, mette in scena elementi preesistenti» — настоящие рецепты и навыки."
+   },
+   {
+    "p": 3,
+    "answer": 5,
+    "explain_en": "In depopulating villages the festival is when «la comunità si ritrova al completo»: emigrants return, young and old work together.",
+    "explain_ru": "В пустеющих деревнях праздник — момент, когда «la comunità si ritrova al completo»: возвращаются эмигранты, молодые и старые работают вместе."
+   },
+   {
+    "p": 4,
+    "answer": 4,
+    "explain_en": "Restaurateurs complain of unfair competition (tax breaks, volunteers), and critics denounce standardised food «dalle Alpi alla Sicilia».",
+    "explain_ru": "Рестораторы жалуются на нечестную конкуренцию (налоговые льготы, волонтёры), а критики — на стандартную еду «dalle Alpi alla Sicilia»."
+   },
+   {
+    "p": 5,
+    "answer": 1,
+    "explain_en": "The author proposes «rinunciare alla domanda sull'autenticità» and asking instead what a festival does today.",
+    "explain_ru": "Автор предлагает «rinunciare alla domanda sull'autenticità» и спрашивать, что праздник даёт людям сегодня."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "cinghiale",
+    "lemma": "cinghiale",
+    "en": "wild boar",
+    "ru": "кабан"
+   },
+   {
+    "w": "ranocchia",
+    "lemma": "ranocchia",
+    "en": "frog",
+    "ru": "лягушка"
+   },
+   {
+    "w": "tramandate",
+    "lemma": "tramandare",
+    "en": "handed down",
+    "ru": "передаваемые из поколения в поколение"
+   },
+   {
+    "w": "pro loco",
+    "lemma": "pro loco",
+    "en": "local tourist/civic association",
+    "ru": "местное общество по развитию туризма"
+   },
+   {
+    "w": "coniato",
+    "lemma": "coniare",
+    "en": "coined (a term)",
+    "ru": "придумали, ввели (термин)"
+   },
+   {
+    "w": "bollare",
+    "lemma": "bollare",
+    "en": "to brand, label (negatively)",
+    "ru": "заклеймить"
+   },
+   {
+    "w": "fianco a fianco",
+    "lemma": "fianco a fianco",
+    "en": "side by side",
+    "ru": "бок о бок"
+   },
+   {
+    "w": "agevolazioni fiscali",
+    "lemma": "agevolazione",
+    "en": "tax breaks",
+    "ru": "налоговые льготы"
+   },
+   {
+    "w": "esercizio commerciale",
+    "lemma": "esercizio",
+    "en": "commercial establishment, business",
+    "ru": "торговое заведение"
+   },
+   {
+    "w": "vicolo cieco",
+    "lemma": "vicolo cieco",
+    "en": "dead end",
+    "ru": "тупик"
+   },
+   {
+    "w": "a ben vedere",
+    "lemma": "a ben vedere",
+    "en": "on closer inspection",
+    "ru": "если присмотреться"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let033"
+ },
+ {
+  "type": "match",
+  "title_it": "Machiavelli e la fortuna",
+  "title_en": "Machiavelli and fortune",
+  "title_ru": "Макиавелли и фортуна",
+  "instr_it": "Legga il testo. Poi abbini a ogni paragrafo il titolo adatto. Attenzione: c'è un titolo in più.",
+  "instr_en": "Read the text. Then match each paragraph with the right heading. Note: there is one extra heading.",
+  "instr_ru": "Прочитайте текст. Затем подберите к каждому абзацу подходящий заголовок. Внимание: один заголовок лишний.",
+  "paragraphs": [
+   "Nel penultimo capitolo del Principe, Machiavelli affronta una questione che i suoi contemporanei sentivano con particolare urgenza: in che misura le vicende umane dipendono dalla volontà degli uomini, e in che misura da forze che sfuggono al loro controllo? L'Italia dei primi decenni del Cinquecento, sconvolta dalle invasioni straniere, dal crollo di Stati che parevano solidissimi, dall'ascesa e dalla caduta repentina di signori e avventurieri, offriva a questa domanda un'evidenza drammatica.",
+   "La risposta di Machiavelli è celebre, e volutamente approssimativa: la fortuna sarebbe arbitra della metà delle nostre azioni, lasciando all'uomo il governo dell'altra metà, o poco meno. Più che una stima quantitativa, la formula esprime una presa di posizione: contro chi riteneva che tutto fosse governato dalla Provvidenza o dal caso, e che fosse dunque inutile affaticarsi, Machiavelli rivendica uno spazio irriducibile per l'azione umana.",
+   "Per illustrare il suo pensiero, Machiavelli ricorre a un'immagine di grande efficacia. La fortuna è simile a un fiume in piena, che quando si adira allaga le pianure, abbatte gli alberi e gli edifici, trascina via la terra. Nessuno può opporsi alla sua furia nel momento in cui si scatena; ma nei tempi quieti gli uomini possono costruire argini e ripari, in modo che, quando il fiume torni a crescere, le sue acque vengano incanalate o il loro impeto risulti meno dannoso. La virtù, dunque, è anzitutto previdenza.",
+   "Ma la previdenza non basta. Machiavelli osserva che gli uomini tendono a procedere sempre nello stesso modo, chi con cautela, chi con impeto, e che ciascuno ha successo finché i tempi si accordano con la sua natura. Quando i tempi cambiano, e l'uomo non cambia, la rovina è inevitabile. L'ideale sarebbe un individuo capace di mutare la propria condotta al mutare delle circostanze; ma Machiavelli dubita che un simile individuo possa esistere, perché nessuno sa allontanarsi da ciò a cui la natura lo inclina.",
+   "Il capitolo si chiude con un'immagine che ha fatto discutere generazioni di lettori: la fortuna è donna, e per tenerla sottomessa occorre batterla e urtarla; ed essa si lascia vincere più dai giovani, impetuosi e audaci, che dai prudenti. La metafora, che riflette i pregiudizi di un'epoca, appare oggi inaccettabile; ma al di là della sua brutalità, essa comunica un'idea precisa: di fronte all'incertezza, l'audacia è preferibile alla cautela, perché almeno tenta di piegare gli eventi invece di subirli.",
+   "Che cosa resta, per il lettore contemporaneo, di queste pagine? Forse la consapevolezza che l'imprevedibile non è un'eccezione, ma la condizione normale della vita collettiva, e che ogni progetto politico deve misurarsi con esso. Le crisi finanziarie, le pandemie, le guerre improvvise ci ricordano periodicamente quanto fragili siano le nostre previsioni. La lezione di Machiavelli non è un invito al fatalismo né all'onnipotenza, ma a un realismo vigile, che prepara gli argini senza illudersi di poter fermare il fiume."
+  ],
+  "headings": [
+   "Il difficile accordo con i tempi",
+   "La fortuna nella tradizione classica e medievale",
+   "Una lezione per il presente",
+   "Argini contro la piena",
+   "Una domanda nata dalla crisi",
+   "Un'immagine che oggi ci urta",
+   "Metà e metà: una proporzione polemica"
+  ],
+  "items": [
+   {
+    "p": 0,
+    "answer": 4,
+    "explain_en": "The question of human will versus external forces is rooted in the crisis of early sixteenth-century Italy (invasions, collapsing states). The extra heading on classical and medieval tradition is never developed in the text.",
+    "explain_ru": "Вопрос о воле человека и внешних силах вырастает из кризиса Италии начала XVI века (вторжения, крах государств). Лишний заголовок об античной и средневековой традиции в тексте не раскрывается."
+   },
+   {
+    "p": 1,
+    "answer": 6,
+    "explain_en": "The «half and half» formula is «volutamente approssimativa» and is «una presa di posizione» against fatalism: hence a polemical proportion.",
+    "explain_ru": "Формула «половина на половину» «volutamente approssimativa» и является «una presa di posizione» против фатализма — отсюда «полемическая пропорция»."
+   },
+   {
+    "p": 2,
+    "answer": 3,
+    "explain_en": "The river in flood and the dykes («argini e ripari») built in quiet times: virtue as foresight.",
+    "explain_ru": "Образ реки в половодье и плотин («argini e ripari»), построенных в спокойное время: доблесть как предусмотрительность."
+   },
+   {
+    "p": 3,
+    "answer": 0,
+    "explain_en": "Success depends on whether «i tempi si accordano con la sua natura», and people can hardly change their nature.",
+    "explain_ru": "Успех зависит от того, «i tempi si accordano con la sua natura», а изменить свою натуру человек почти не способен."
+   },
+   {
+    "p": 4,
+    "answer": 5,
+    "explain_en": "The «fortune is a woman» metaphor «appare oggi inaccettabile»; the heading's verb «urta» (offends) echoes Machiavelli's «urtarla».",
+    "explain_ru": "Метафора «фортуна — женщина» «appare oggi inaccettabile»; глагол «urta» (коробит) в заголовке перекликается с «urtarla» у Макиавелли."
+   },
+   {
+    "p": 5,
+    "answer": 2,
+    "explain_en": "The paragraph asks what remains «per il lettore contemporaneo», citing financial crises and pandemics.",
+    "explain_ru": "Абзац спрашивает, что остаётся «per il lettore contemporaneo», упоминая финансовые кризисы и пандемии."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "repentina",
+    "lemma": "repentino",
+    "en": "sudden",
+    "ru": "внезапная"
+   },
+   {
+    "w": "arbitra",
+    "lemma": "arbitro",
+    "en": "arbiter, judge",
+    "ru": "вершительница, судья"
+   },
+   {
+    "w": "irriducibile",
+    "lemma": "irriducibile",
+    "en": "irreducible",
+    "ru": "несводимое, неустранимое"
+   },
+   {
+    "w": "fiume in piena",
+    "lemma": "piena",
+    "en": "river in flood",
+    "ru": "река в половодье"
+   },
+   {
+    "w": "si adira",
+    "lemma": "adirarsi",
+    "en": "grows angry, rages",
+    "ru": "гневается, свирепеет"
+   },
+   {
+    "w": "argini",
+    "lemma": "argine",
+    "en": "embankments, dykes",
+    "ru": "дамбы, плотины"
+   },
+   {
+    "w": "impeto",
+    "lemma": "impeto",
+    "en": "force, impetuosity",
+    "ru": "напор, стремительность"
+   },
+   {
+    "w": "lo inclina",
+    "lemma": "inclinare",
+    "en": "inclines him, disposes him",
+    "ru": "склоняет его"
+   },
+   {
+    "w": "urtarla",
+    "lemma": "urtare",
+    "en": "to shove/strike her",
+    "ru": "толкать, теснить её"
+   },
+   {
+    "w": "vigile",
+    "lemma": "vigile",
+    "en": "watchful, alert",
+    "ru": "бдительный"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let034"
+ },
+ {
+  "type": "order",
+  "title_it": "Ciò che il cervello fa di notte",
+  "title_en": "What the brain does at night",
+  "title_ru": "Чем мозг занят ночью",
+  "instr_it": "Ricostruisca il testo mettendo nell'ordine corretto le parti proposte.",
+  "instr_en": "Reconstruct the text by putting the given parts in the correct order.",
+  "instr_ru": "Восстановите текст, расположив предложенные части в правильном порядке.",
+  "segments": [
+   "Per secoli il sonno è stato considerato una sorta di parentesi vuota nell'esistenza: un tempo sottratto alla vita attiva, necessario al riposo del corpo ma privo, in sé, di qualsiasi utilità per la mente. Persino alcuni filosofi lo descrivevano come un'anticamera della morte, un'interruzione quotidiana della coscienza da ridurre al minimo indispensabile.",
+   "Questa visione ha cominciato a vacillare a metà del Novecento, quando le registrazioni dell'attività elettrica cerebrale rivelarono che il cervello addormentato è tutt'altro che inerte. Esso attraversa, nel corso della notte, fasi distinte che si ripetono ciclicamente, ciascuna caratterizzata da un proprio ritmo: il sonno profondo, con le sue onde lente e ampie, e il cosiddetto sonno REM, associato ai movimenti rapidi degli occhi e ai sogni più vividi.",
+   "Ma perché tanta complessità, se il sonno servisse soltanto a riposare? La risposta che la ricerca ha delineato negli ultimi decenni è sorprendente: proprio mentre dormiamo, il cervello rielabora le esperienze della giornata, selezionando quelle da conservare e consolidandole nella memoria a lungo termine.",
+   "Un esperimento ormai classico ne offre una dimostrazione eloquente. A due gruppi di volontari viene chiesto di memorizzare una serie di coppie di parole; il primo gruppo trascorre poi una notte di sonno regolare, mentre il secondo resta sveglio. Il giorno seguente, i partecipanti che hanno dormito ricordano un numero di coppie significativamente superiore, anche quando il secondo gruppo ha avuto la possibilità di recuperare il sonno perduto.",
+   "Quest'ultimo dettaglio è decisivo. Esso indica che non è la stanchezza a peggiorare le prestazioni del gruppo privato di sonno, ma la mancanza di quella specifica notte, durante la quale il ricordo avrebbe dovuto essere consolidato. Quell'occasione, una volta persa, non si recupera.",
+   "Gli studi sugli animali hanno permesso di chiarire, almeno in parte, il meccanismo sottostante. Durante il sonno profondo, i neuroni dell'ippocampo, la struttura cerebrale che registra provvisoriamente le esperienze recenti, «riproducono» in forma accelerata le sequenze di attività osservate durante la veglia, come se il cervello ripassasse la lezione del giorno e la trasferisse alla corteccia per un'archiviazione duratura.",
+   "Le implicazioni pratiche sono evidenti, benché raramente se ne traggano le conseguenze. Lo studente che sacrifica il sonno per prepararsi a un esame compie, a ben vedere, un calcolo controproducente: le ore sottratte al riposo rischiano di cancellare proprio ciò che si è sforzato di imparare. E una società che considera la privazione di sonno un segno di dedizione al lavoro farebbe bene a domandarsi quanto le costi, in termini di apprendimento, quella forma di eroismo."
+  ],
+  "explain_en": "1) The text opens with the traditional view of sleep as an empty 'parentesi'. 2) 'Questa visione ha cominciato a vacillare' refers back to that view and introduces the discovery of sleep phases. 3) 'Ma perché tanta complessità' picks up the cyclic phases just described and gives the answer: memory consolidation. 4) 'Un esperimento… ne offre una dimostrazione' — 'ne' = of this consolidation. 5) 'Quest'ultimo dettaglio' points to the last sentence of the experiment (the chance to recover lost sleep). 6) After the evidence, the text explains 'il meccanismo sottostante' (hippocampal replay). 7) 'Le implicazioni pratiche' closes with the consequences for students and society.",
+  "explain_ru": "1) Текст открывается традиционным взглядом на сон как на пустую «parentesi». 2) «Questa visione ha cominciato a vacillare» отсылает к этому взгляду и вводит открытие фаз сна. 3) «Ma perché tanta complessità» подхватывает только что описанные циклические фазы и даёт ответ: консолидация памяти. 4) «Un esperimento… ne offre una dimostrazione» — «ne» = этой консолидации. 5) «Quest'ultimo dettaglio» указывает на последнюю фразу об эксперименте (возможность отоспаться). 6) После доказательств объясняется «il meccanismo sottostante» (повторное воспроизведение в гиппокампе). 7) «Le implicazioni pratiche» завершают текст выводами для студентов и общества.",
+  "gloss": [
+   {
+    "w": "anticamera",
+    "lemma": "anticamera",
+    "en": "antechamber, prelude",
+    "ru": "преддверие, прихожая"
+   },
+   {
+    "w": "vacillare",
+    "lemma": "vacillare",
+    "en": "to waver, falter",
+    "ru": "пошатнуться, поколебаться"
+   },
+   {
+    "w": "inerte",
+    "lemma": "inerte",
+    "en": "inert, inactive",
+    "ru": "инертный, бездеятельный"
+   },
+   {
+    "w": "ha delineato",
+    "lemma": "delineare",
+    "en": "has outlined",
+    "ru": "очертила"
+   },
+   {
+    "w": "rielabora",
+    "lemma": "rielaborare",
+    "en": "reprocesses",
+    "ru": "перерабатывает"
+   },
+   {
+    "w": "sottostante",
+    "lemma": "sottostante",
+    "en": "underlying",
+    "ru": "лежащий в основе"
+   },
+   {
+    "w": "veglia",
+    "lemma": "veglia",
+    "en": "wakefulness",
+    "ru": "бодрствование"
+   },
+   {
+    "w": "ripassasse",
+    "lemma": "ripassare",
+    "en": "were revising, going over again",
+    "ru": "повторял (урок)"
+   },
+   {
+    "w": "controproducente",
+    "lemma": "controproducente",
+    "en": "counterproductive",
+    "ru": "контрпродуктивный"
+   },
+   {
+    "w": "dedizione",
+    "lemma": "dedizione",
+    "en": "dedication",
+    "ru": "преданность, самоотдача"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let035"
+ },
+ {
+  "type": "order",
+  "title_it": "Il diritto di essere dimenticati",
+  "title_en": "The right to be forgotten",
+  "title_ru": "Право быть забытым",
+  "instr_it": "Ricostruisca il testo mettendo nell'ordine corretto le parti proposte.",
+  "instr_en": "Reconstruct the text by putting the given parts in the correct order.",
+  "instr_ru": "Восстановите текст, расположив предложенные части в правильном порядке.",
+  "segments": [
+   "Fino a pochi decenni fa, il passato di una persona comune svaniva con discrezione. Un articolo di cronaca che riferiva di un'imputazione, di un fallimento, di una lite giudiziaria finiva negli archivi dei giornali, consultabile soltanto da chi avesse la pazienza di cercarlo tra le annate rilegate di una biblioteca. Il tempo, senza bisogno di alcuna norma, esercitava la sua funzione di oblio.",
+   "Internet ha sovvertito questo equilibrio. Oggi quello stesso articolo, digitalizzato e indicizzato dai motori di ricerca, riaffiora tra i primi risultati ogni volta che qualcuno digita il nome della persona interessata: un potenziale datore di lavoro, un nuovo vicino di casa, il genitore di un compagno di scuola dei figli. Un episodio lontano, magari concluso con un'assoluzione, si trasforma così in un'etichetta perpetua.",
+   "È per far fronte a questa situazione che la giurisprudenza europea ha riconosciuto il cosiddetto diritto all'oblio, ossia la facoltà di ottenere che determinate informazioni personali, non più attuali né rilevanti per l'interesse pubblico, non siano più facilmente reperibili. In una sentenza destinata a fare scuola, la Corte di giustizia dell'Unione stabilì nel 2014 che i motori di ricerca possono essere tenuti a deindicizzare i collegamenti a pagine che contengono tali informazioni.",
+   "Va sottolineato che la deindicizzazione non comporta la cancellazione dell'articolo. Questo rimane al suo posto, nell'archivio online del giornale, e chi lo cerchi deliberatamente può ancora trovarlo; ciò che viene meno è soltanto l'associazione automatica tra il nome della persona e la notizia nei risultati di ricerca.",
+   "Proprio questa soluzione di compromesso, tuttavia, non ha placato le critiche. I giornalisti e gli storici temono che, attraverso richieste moltiplicate, si possa riscrivere surrettiziamente la memoria collettiva, sottraendo allo sguardo pubblico fatti scomodi ma veri. E fanno notare che la decisione su che cosa sia ancora di interesse pubblico viene affidata, in prima battuta, a imprese private, le quali hanno tutto l'interesse ad accogliere le richieste per evitare contenziosi.",
+   "Dall'altra parte, i sostenitori del diritto all'oblio ribattono che nessuna società civile ha mai preteso di inchiodare un individuo per sempre ai suoi errori. Lo stesso ordinamento penale prevede la riabilitazione, riconoscendo che una persona può cambiare e che il castigo non deve durare oltre la sua funzione.",
+   "Tra queste due esigenze, entrambe fondate, non esiste una formula che valga una volta per tutte. Il bilanciamento deve essere compiuto caso per caso, considerando il ruolo pubblico della persona, la gravità dei fatti, il tempo trascorso. È una soluzione meno rassicurante di una regola generale; ma forse è l'unica all'altezza di un problema che la tecnologia ha reso nuovo e la tradizione giuridica conosceva da sempre."
+  ],
+  "explain_en": "1) The opening describes the pre-internet situation, when time itself produced oblivion. 2) 'Internet ha sovvertito questo equilibrio' — 'questo equilibrio' refers to segment 1, and 'quello stesso articolo' to the newspaper article mentioned there. 3) 'È per far fronte a questa situazione' introduces the legal response (the 2014 EU Court ruling on de-indexing). 4) 'Va sottolineato che la deindicizzazione…' clarifies the term just introduced. 5) 'Proprio questa soluzione di compromesso, tuttavia' presents the critics. 6) 'Dall'altra parte, i sostenitori' gives the opposing view. 7) 'Tra queste due esigenze' sums up both positions and concludes.",
+  "explain_ru": "1) Вступление описывает доинтернетную эпоху, когда забвение обеспечивало само время. 2) «Internet ha sovvertito questo equilibrio» — «questo equilibrio» отсылает к сегменту 1, а «quello stesso articolo» — к упомянутой там статье. 3) «È per far fronte a questa situazione» вводит правовой ответ (решение Суда ЕС 2014 года о деиндексации). 4) «Va sottolineato che la deindicizzazione…» поясняет только что введённый термин. 5) «Proprio questa soluzione di compromesso, tuttavia» представляет критиков. 6) «Dall'altra parte, i sostenitori» излагает противоположную точку зрения. 7) «Tra queste due esigenze» обобщает обе позиции и подводит итог.",
+  "gloss": [
+   {
+    "w": "annate rilegate",
+    "lemma": "annata",
+    "en": "bound yearly volumes",
+    "ru": "переплетённые годовые подшивки"
+   },
+   {
+    "w": "oblio",
+    "lemma": "oblio",
+    "en": "oblivion",
+    "ru": "забвение"
+   },
+   {
+    "w": "ha sovvertito",
+    "lemma": "sovvertire",
+    "en": "has subverted, overturned",
+    "ru": "нарушил, перевернул"
+   },
+   {
+    "w": "riaffiora",
+    "lemma": "riaffiorare",
+    "en": "resurfaces",
+    "ru": "всплывает вновь"
+   },
+   {
+    "w": "reperibili",
+    "lemma": "reperibile",
+    "en": "retrievable, findable",
+    "ru": "доступные, находимые"
+   },
+   {
+    "w": "destinata a fare scuola",
+    "lemma": "fare scuola",
+    "en": "set to become a landmark / precedent",
+    "ru": "которому суждено стать прецедентом"
+   },
+   {
+    "w": "deindicizzare",
+    "lemma": "deindicizzare",
+    "en": "to de-index, delist",
+    "ru": "деиндексировать, исключить из выдачи"
+   },
+   {
+    "w": "surrettiziamente",
+    "lemma": "surrettizio",
+    "en": "surreptitiously",
+    "ru": "исподтишка, скрытно"
+   },
+   {
+    "w": "in prima battuta",
+    "lemma": "in prima battuta",
+    "en": "in the first instance",
+    "ru": "в первую очередь, на первом этапе"
+   },
+   {
+    "w": "contenziosi",
+    "lemma": "contenzioso",
+    "en": "litigation, legal disputes",
+    "ru": "судебные споры"
+   },
+   {
+    "w": "inchiodare",
+    "lemma": "inchiodare",
+    "en": "to nail, pin down",
+    "ru": "пригвоздить"
+   },
+   {
+    "w": "riabilitazione",
+    "lemma": "riabilitazione",
+    "en": "(legal) rehabilitation",
+    "ru": "реабилитация (юр.)"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let036"
+ },
+ {
+  "type": "order",
+  "title_it": "Il ritorno del lupo",
+  "title_en": "The return of the wolf",
+  "title_ru": "Возвращение волка",
+  "instr_it": "Ricostruisca il testo mettendo nell'ordine corretto le parti proposte.",
+  "instr_en": "Reconstruct the text by putting the given parts in the correct order.",
+  "instr_ru": "Восстановите текст, расположив предложенные части в правильном порядке.",
+  "segments": [
+   "Fino agli anni Settanta del secolo scorso, il lupo sembrava destinato a scomparire dalla penisola. Perseguitato per secoli come nemico delle greggi, avvelenato, cacciato con premi in denaro stanziati dalle stesse amministrazioni pubbliche, sopravviveva in poche centinaia di esemplari, confinati nelle zone più impervie dell'Appennino centrale e meridionale.",
+   "Da allora, la situazione si è capovolta in una misura che pochi avrebbero osato prevedere. Grazie alla protezione legale della specie, ma anche allo spopolamento delle montagne e alla conseguente espansione dei boschi, il predatore ha riconquistato gran parte del suo antico areale, risalendo la dorsale appenninica fino a raggiungere le Alpi.",
+   "Questo ritorno, che i naturalisti salutano come uno dei più notevoli successi della conservazione europea, non è stato però accolto ovunque con lo stesso entusiasmo. Negli alpeggi, dove per generazioni le greggi hanno pascolato senza sorveglianza notturna, le predazioni hanno colto impreparati allevatori che del lupo avevano perso perfino la memoria.",
+   "Per costoro, la convivenza con il predatore comporta costi concreti: non soltanto i capi uccisi, per i quali gli indennizzi arrivano spesso in ritardo e in misura giudicata insufficiente, ma anche l'investimento in recinzioni elettrificate, cani da guardiania, presenza costante dei pastori. Un modo di allevare che si credeva consolidato va, in pratica, reinventato.",
+   "Ne è nato un conflitto che travalica di gran lunga la questione zootecnica. Nelle valli, il lupo è diventato il simbolo di una frattura tra chi vive la montagna e chi la governa o la frequenta da lontano: tra le comunità locali, che si sentono abbandonate, e un ambientalismo percepito come urbano, pronto a tutelare la fauna selvatica ma indifferente alle difficoltà di chi ne paga il prezzo.",
+   "Eppure, dove si è scelto di investire nella prevenzione, i risultati sono incoraggianti. Le esperienze condotte in diverse aree alpine mostrano che l'uso combinato di recinti e cani da protezione riduce drasticamente gli attacchi, a patto che gli allevatori ricevano un sostegno tempestivo e non vengano lasciati soli a sostenerne gli oneri. In alcune valli, inoltre, sono comparse figure di consulenti che affiancano gli allevatori nella scelta delle misure più adatte e nella compilazione delle pratiche per ottenere i contributi, alleggerendo un carico burocratico che scoraggiava anche i più volenterosi.",
+   "La vicenda del lupo, insomma, insegna qualcosa che va oltre la biologia della conservazione. Proteggere una specie non è soltanto una questione di divieti e di censimenti: significa ricostruire un patto tra uomo e territorio, e ricordare che la natura selvatica, per sopravvivere, ha bisogno anche del consenso di chi le vive accanto."
+  ],
+  "explain_en": "1) The text starts with the historical low point (the 1970s, a few hundred wolves). 2) 'Da allora' refers back to that date and describes the recovery up to the Alps. 3) 'Questo ritorno' summarises segment 2 and introduces the problem in the Alpine pastures. 4) 'Per costoro' refers to the 'allevatori' just mentioned and lists their costs. 5) 'Ne è nato un conflitto' — 'ne' = from these costs and tensions; the conflict becomes symbolic. 6) 'Eppure' introduces a positive counterpoint (prevention works). 7) 'insomma' signals the general conclusion.",
+  "explain_ru": "1) Текст начинается с исторического минимума (1970-е, несколько сотен волков). 2) «Da allora» отсылает к этой дате и описывает восстановление вплоть до Альп. 3) «Questo ritorno» обобщает сегмент 2 и вводит проблему альпийских пастбищ. 4) «Per costoro» указывает на только что упомянутых «allevatori» и перечисляет их издержки. 5) «Ne è nato un conflitto» — «ne» = из этих издержек и напряжённости; конфликт становится символическим. 6) «Eppure» вводит позитивный контрапункт (профилактика работает). 7) «insomma» сигнализирует общий вывод.",
+  "gloss": [
+   {
+    "w": "greggi",
+    "lemma": "gregge",
+    "en": "flocks (of sheep)",
+    "ru": "стада (овец)"
+   },
+   {
+    "w": "impervie",
+    "lemma": "impervio",
+    "en": "inaccessible, rugged",
+    "ru": "труднодоступные"
+   },
+   {
+    "w": "areale",
+    "lemma": "areale",
+    "en": "(species) range",
+    "ru": "ареал"
+   },
+   {
+    "w": "dorsale appenninica",
+    "lemma": "dorsale",
+    "en": "Apennine ridge",
+    "ru": "Апеннинский хребет"
+   },
+   {
+    "w": "alpeggi",
+    "lemma": "alpeggio",
+    "en": "alpine summer pastures",
+    "ru": "высокогорные летние пастбища"
+   },
+   {
+    "w": "capi",
+    "lemma": "capo",
+    "en": "head (of livestock)",
+    "ru": "головы (скота)"
+   },
+   {
+    "w": "cani da guardiania",
+    "lemma": "cane da guardiania",
+    "en": "livestock guardian dogs",
+    "ru": "сторожевые пастушьи собаки"
+   },
+   {
+    "w": "zootecnica",
+    "lemma": "zootecnico",
+    "en": "relating to animal husbandry",
+    "ru": "зоотехнический, животноводческий"
+   },
+   {
+    "w": "tempestivo",
+    "lemma": "tempestivo",
+    "en": "timely",
+    "ru": "своевременный"
+   },
+   {
+    "w": "censimenti",
+    "lemma": "censimento",
+    "en": "censuses, population counts",
+    "ru": "переписи, учёты"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let037"
  }
 ]
