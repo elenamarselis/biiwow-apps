@@ -1482,6 +1482,257 @@
     "skill": "strutture",
     "id": "m1str4"
    }
+  ],
+  "scritta": [
+   {
+    "type": "writing",
+    "genre": "testo argomentativo",
+    "min_words": 250,
+    "max_words": 300,
+    "title_it": "Telecamere che riconoscono i volti",
+    "title_en": "Cameras that recognise faces",
+    "title_ru": "Камеры, распознающие лица",
+    "instr_it": "Svolga il compito proposto. Scriva un testo di 250-300 parole.",
+    "instr_en": "Carry out the task. Write a text of 250-300 words.",
+    "instr_ru": "Выполните задание. Напишите текст объёмом 250–300 слов.",
+    "task_it": "L'amministrazione della sua città ha annunciato l'installazione, nelle principali stazioni ferroviarie e della metropolitana, di telecamere dotate di sistemi di riconoscimento facciale, con l'obiettivo dichiarato di contrastare la criminalità. La notizia ha diviso l'opinione pubblica. Scriva un testo argomentativo per la rubrica «Opinioni» del quotidiano locale in cui: esprime la sua posizione sulla misura; la motiva con almeno due argomenti, sostenuti da esempi; confuta almeno un'obiezione contraria; conclude con una proposta. (250-300 parole)",
+    "task_en": "Your city council has announced the installation of cameras equipped with facial recognition in the main railway and underground stations, with the stated aim of fighting crime. The news has divided public opinion. Write an argumentative text for the «Opinions» column of the local newspaper in which you: state your position on the measure; support it with at least two arguments backed by examples; refute at least one opposing objection; conclude with a proposal. (250-300 words)",
+    "task_ru": "Администрация вашего города объявила об установке на главных железнодорожных станциях и станциях метро камер с системой распознавания лиц — с заявленной целью борьбы с преступностью. Новость разделила общественное мнение. Напишите аргументативный текст для рубрики «Мнения» местной газеты, в котором вы: выражаете свою позицию по поводу этой меры; обосновываете её как минимум двумя аргументами с примерами; опровергаете хотя бы одно возражение; завершаете текст предложением. (250–300 слов)",
+    "checklist_en": [
+     "Task fulfilment: a clear position, at least two supported arguments, one refuted objection and a final proposal",
+     "Text structure: title, introduction stating the thesis, argument paragraphs, counter-argument, conclusion",
+     "Cohesion: varied connectives (anzitutto, in secondo luogo, si obietterà che, del resto, ciò non significa che)",
+     "Range of lexis: precise vocabulary on technology, rights and security (biometrico, riservatezza, schedare, quadro normativo)",
+     "Grammatical accuracy: subjunctive after opinion verbs and concessives, hypothetical periods, impersonal and passive constructions",
+     "Register: formal, journalistic opinion style, no colloquialisms; length 250-300 words"
+    ],
+    "checklist_ru": [
+     "Выполнение задания: чёткая позиция, не менее двух обоснованных аргументов, опровергнутое возражение и итоговое предложение",
+     "Структура: заголовок, вступление с тезисом, абзацы с аргументами, контраргумент, заключение",
+     "Связность: разнообразные коннекторы (anzitutto, in secondo luogo, si obietterà che, del resto, ciò non significa che)",
+     "Лексический диапазон: точная лексика о технологиях, правах и безопасности (biometrico, riservatezza, schedare, quadro normativo)",
+     "Грамматическая точность: сослагательное наклонение после глаголов мнения и уступительных союзов, условные периоды, безличные и пассивные конструкции",
+     "Регистр: официальный публицистический стиль без разговорных выражений; объём 250–300 слов"
+    ],
+    "model_it": "Sicurezza o sorveglianza? Il prezzo di un volto riconosciuto\n\nL'annuncio che nelle stazioni cittadine verranno installate telecamere dotate di riconoscimento facciale è stato salutato da molti come una svolta nella lotta alla criminalità. Comprendo le ragioni di chi invoca maggiore sicurezza; ritengo tuttavia che una misura del genere, così come è stata concepita, rischi di costarci più di quanto prometta.\n\nAnzitutto, l'efficacia di questi sistemi è tutt'altro che dimostrata. Diverse sperimentazioni condotte all'estero hanno registrato tassi di errore non trascurabili, più elevati, peraltro, proprio per le persone appartenenti a minoranze. Un falso riconoscimento non è un banale incidente tecnico: significa un cittadino innocente fermato, interrogato, talvolta schedato.\n\nIn secondo luogo, c'è una questione di principio. Una telecamera tradizionale registra ciò che accade; un sistema biometrico identifica chi siamo, ovunque andiamo. Se ogni spostamento venisse tracciato, la sola consapevolezza di essere osservati finirebbe per scoraggiare comportamenti del tutto legittimi, dalla partecipazione a una manifestazione all'incontro con un giornalista.\n\nSi obietterà che chi non ha nulla da nascondere non ha nulla da temere. È un argomento seducente, ma fallace: la riservatezza non è il privilegio dei colpevoli, bensì una condizione della libertà di tutti. Del resto, dati raccolti oggi per uno scopo potrebbero domani servire a scopi ben diversi, nelle mani di governi meno scrupolosi.\n\nCiò non significa rinunciare alla sicurezza. Investire in illuminazione, personale di presidio e servizi sociali nelle zone più fragili produrrebbe, a mio avviso, risultati più duraturi. E qualora si volesse comunque ricorrere a queste tecnologie, sarebbe indispensabile un quadro normativo rigoroso, con limiti precisi e un controllo indipendente. Un volto, in fondo, non è una password.",
+    "phrases": [
+     {
+      "it": "Comprendo le ragioni di chi…; ritengo tuttavia che…",
+      "en": "I understand the reasons of those who…; however, I believe that…",
+      "ru": "Я понимаю доводы тех, кто…; тем не менее считаю, что…"
+     },
+     {
+      "it": "è tutt'altro che dimostrato",
+      "en": "is far from proven",
+      "ru": "далеко не доказано"
+     },
+     {
+      "it": "Si obietterà che…",
+      "en": "It will be objected that…",
+      "ru": "Возразят, что…"
+     },
+     {
+      "it": "È un argomento seducente, ma fallace",
+      "en": "It is an appealing but fallacious argument",
+      "ru": "Это соблазнительный, но ошибочный аргумент"
+     },
+     {
+      "it": "non è il privilegio di…, bensì…",
+      "en": "is not the privilege of…, but rather…",
+      "ru": "это не привилегия…, а…"
+     },
+     {
+      "it": "Ciò non significa rinunciare a…",
+      "en": "This does not mean giving up…",
+      "ru": "Это не значит отказаться от…"
+     },
+     {
+      "it": "a mio avviso",
+      "en": "in my opinion",
+      "ru": "на мой взгляд"
+     },
+     {
+      "it": "qualora si volesse comunque…",
+      "en": "should one nevertheless wish to…",
+      "ru": "если всё же захотеть…"
+     },
+     {
+      "it": "un quadro normativo rigoroso",
+      "en": "a strict regulatory framework",
+      "ru": "строгая нормативная база"
+     },
+     {
+      "it": "rischia di costarci più di quanto prometta",
+      "en": "risks costing us more than it promises",
+      "ru": "рискует обойтись нам дороже, чем обещает"
+     }
+    ],
+    "gloss": [
+     {
+      "w": "schedato",
+      "lemma": "schedare",
+      "en": "to put on file, register (police)",
+      "ru": "взять на учёт, внести в картотеку"
+     },
+     {
+      "w": "biometrico",
+      "lemma": "biometrico",
+      "en": "biometric",
+      "ru": "биометрический"
+     },
+     {
+      "w": "tracciato",
+      "lemma": "tracciare",
+      "en": "to track",
+      "ru": "отслеживать"
+     },
+     {
+      "w": "fallace",
+      "lemma": "fallace",
+      "en": "fallacious, misleading",
+      "ru": "ошибочный, обманчивый"
+     },
+     {
+      "w": "riservatezza",
+      "lemma": "riservatezza",
+      "en": "privacy, confidentiality",
+      "ru": "конфиденциальность, частная жизнь"
+     },
+     {
+      "w": "scrupolosi",
+      "lemma": "scrupoloso",
+      "en": "scrupulous",
+      "ru": "добросовестный, щепетильный"
+     },
+     {
+      "w": "presidio",
+      "lemma": "presidio",
+      "en": "staffed post, safeguard",
+      "ru": "пост, охрана, оплот"
+     },
+     {
+      "w": "quadro normativo",
+      "lemma": "quadro normativo",
+      "en": "regulatory framework",
+      "ru": "нормативная база"
+     }
+    ],
+    "skill": "scritta",
+    "id": "m1scr1"
+   },
+   {
+    "type": "writing",
+    "genre": "lettera formale",
+    "min_words": 150,
+    "max_words": 200,
+    "title_it": "La filiale che chiude",
+    "title_en": "The branch that is closing",
+    "title_ru": "Закрытие отделения банка",
+    "instr_it": "Svolga il compito proposto. Scriva un testo di 150-200 parole.",
+    "instr_en": "Carry out the task. Write a text of 150-200 words.",
+    "instr_ru": "Выполните задание. Напишите текст объёмом 150–200 слов.",
+    "task_it": "La banca di cui Lei è cliente da molti anni ha annunciato la chiusura della filiale del suo quartiere: da quel momento quasi tutte le operazioni potranno essere svolte soltanto tramite l'applicazione per smartphone. Scriva una lettera al direttore dell'area territoriale della banca in cui: si presenta e spiega il motivo della lettera; illustra le conseguenze della chiusura per i clienti, in particolare per le persone anziane; propone almeno due soluzioni alternative; chiede una risposta. (150-200 parole)",
+    "task_en": "The bank where you have been a customer for many years has announced the closure of the branch in your neighbourhood: from then on almost all operations will only be possible through the smartphone app. Write a letter to the bank's regional director in which you: introduce yourself and explain the reason for writing; describe the consequences of the closure for customers, especially elderly people; propose at least two alternative solutions; request a reply. (150-200 words)",
+    "task_ru": "Банк, клиентом которого вы являетесь много лет, объявил о закрытии отделения в вашем районе: после этого почти все операции можно будет выполнять только через мобильное приложение. Напишите письмо региональному директору банка, в котором вы: представляетесь и объясняете причину письма; описываете последствия закрытия для клиентов, особенно пожилых; предлагаете не менее двух альтернативных решений; просите ответить. (150–200 слов)",
+    "checklist_en": [
+     "Task fulfilment: all four points (introduction and purpose, consequences, two proposals, request for a reply)",
+     "Letter format: recipient, subject line (Oggetto), formal greeting, closing formula and signature",
+     "Register: consistent formal «Lei» (Le, Sua, capitalised where customary), courteous but firm tone",
+     "Cohesion: logical paragraphs and connectives (in merito a, tuttavia, inoltre, alla luce di quanto esposto)",
+     "Range of lexis: banking and administrative vocabulary (correntista, sportello, filiale, riscontro)",
+     "Accuracy: subjunctive and conditional in requests, correct prepositions; length 150-200 words"
+    ],
+    "checklist_ru": [
+     "Выполнение задания: все четыре пункта (представление и цель, последствия, два предложения, просьба об ответе)",
+     "Формат письма: адресат, тема (Oggetto), официальное обращение, заключительная формула и подпись",
+     "Регистр: последовательное обращение на «Lei» (Le, Sua, с прописной буквы, где принято), вежливый, но твёрдый тон",
+     "Связность: логичные абзацы и коннекторы (in merito a, tuttavia, inoltre, alla luce di quanto esposto)",
+     "Лексика: банковская и административная терминология (correntista, sportello, filiale, riscontro)",
+     "Точность: сослагательное и условное наклонение в просьбах, правильные предлоги; объём 150–200 слов"
+    ],
+    "model_it": "Alla cortese attenzione del Direttore dell'Area territoriale\n\nOggetto: chiusura della filiale di via Garibaldi e accesso ai servizi per la clientela anziana\n\nEgregio Direttore,\n\nsono cliente del Vostro istituto da oltre trent'anni e Le scrivo, anche a nome di numerosi correntisti del quartiere, in merito alla chiusura della filiale di via Garibaldi, annunciata per il prossimo marzo.\n\nComprendo le esigenze di razionalizzazione che hanno motivato tale scelta; mi permetto tuttavia di farLe presente che una parte consistente della clientela, composta in prevalenza da persone anziane, non dispone delle competenze né, talvolta, degli strumenti necessari per operare esclusivamente tramite l'applicazione. La filiale più vicina, inoltre, dista oltre sei chilometri e non è servita da mezzi pubblici diretti.\n\nAlla luce di quanto esposto, Le chiedo di valutare almeno una delle seguenti soluzioni: il mantenimento di uno sportello aperto due giorni alla settimana, oppure l'organizzazione di incontri gratuiti di formazione sull'uso dei servizi digitali, eventualmente in collaborazione con il centro anziani del quartiere.\n\nCerto della Sua attenzione e in attesa di un cortese riscontro, porgo distinti saluti.\n\nGiorgio Bellandi",
+    "phrases": [
+     {
+      "it": "Le scrivo in merito a…",
+      "en": "I am writing to you regarding…",
+      "ru": "Пишу Вам по поводу…"
+     },
+     {
+      "it": "anche a nome di…",
+      "en": "also on behalf of…",
+      "ru": "также от имени…"
+     },
+     {
+      "it": "mi permetto di farLe presente che…",
+      "en": "I take the liberty of pointing out to you that…",
+      "ru": "позволю себе обратить Ваше внимание на то, что…"
+     },
+     {
+      "it": "Comprendo le esigenze di…; tuttavia…",
+      "en": "I understand the need for…; however…",
+      "ru": "Я понимаю необходимость…; тем не менее…"
+     },
+     {
+      "it": "Alla luce di quanto esposto",
+      "en": "In the light of the above",
+      "ru": "В свете изложенного"
+     },
+     {
+      "it": "Le chiedo di valutare…",
+      "en": "I ask you to consider…",
+      "ru": "Прошу Вас рассмотреть…"
+     },
+     {
+      "it": "eventualmente in collaborazione con…",
+      "en": "possibly in cooperation with…",
+      "ru": "возможно, в сотрудничестве с…"
+     },
+     {
+      "it": "in attesa di un cortese riscontro",
+      "en": "awaiting your kind reply",
+      "ru": "в ожидании Вашего любезного ответа"
+     },
+     {
+      "it": "porgo distinti saluti",
+      "en": "yours sincerely (I send my regards)",
+      "ru": "с уважением"
+     }
+    ],
+    "gloss": [
+     {
+      "w": "correntisti",
+      "lemma": "correntista",
+      "en": "current-account holder",
+      "ru": "владелец текущего счёта, клиент банка"
+     },
+     {
+      "w": "razionalizzazione",
+      "lemma": "razionalizzazione",
+      "en": "streamlining, rationalisation",
+      "ru": "рационализация, оптимизация"
+     },
+     {
+      "w": "sportello",
+      "lemma": "sportello",
+      "en": "counter, service desk",
+      "ru": "окошко, касса (в банке)"
+     },
+     {
+      "w": "riscontro",
+      "lemma": "riscontro",
+      "en": "reply, feedback",
+      "ru": "ответ, отклик"
+     },
+     {
+      "w": "dista",
+      "lemma": "distare",
+      "en": "to be (a distance) away",
+      "ru": "находиться на расстоянии"
+     }
+    ],
+    "skill": "scritta",
+    "id": "m1scr2"
+   }
   ]
  }
 }

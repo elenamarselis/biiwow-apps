@@ -1927,6 +1927,226 @@
     "skill": "scritta",
     "id": "m4scr2"
    }
+  ],
+  "orale": [
+   {
+    "type": "speaking",
+    "kind": "monologo",
+    "title_it": "I dialetti oggi",
+    "title_en": "Dialects today",
+    "title_ru": "Диалекты сегодня",
+    "instr_it": "Parli dell'argomento proposto per circa tre minuti.",
+    "instr_en": "Speak about the given topic for about three minutes.",
+    "instr_ru": "Говорите на предложенную тему около трёх минут.",
+    "task_it": "Esponga le sue riflessioni sul tema: «I dialetti oggi: patrimonio da tutelare o retaggio destinato a scomparire?». Può fare riferimento alla situazione italiana e a quella del suo Paese, al ruolo della scuola e dei media, al rapporto delle nuove generazioni con le varietà locali e all'uso dei dialetti nella musica, nel cinema o sui social.",
+    "task_en": "Present your thoughts on the topic: «Dialects today: a heritage to protect or a legacy destined to disappear?». You may refer to the situation in Italy and in your own country, the role of schools and the media, young people's relationship with local varieties, and the use of dialects in music, cinema or on social media.",
+    "task_ru": "Изложите свои размышления на тему: «Диалекты сегодня: наследие, которое нужно беречь, или пережиток, обречённый на исчезновение?». Можете упомянуть ситуацию в Италии и в вашей стране, роль школы и СМИ, отношение молодёжи к местным говорам, а также использование диалектов в музыке, кино или соцсетях.",
+    "prep_sec": 120,
+    "speak_sec": 180,
+    "prompts_it": [
+     "Secondo Lei la scuola dovrebbe insegnare il dialetto locale, o rischierebbe di creare nuove barriere?",
+     "Come spiega il successo di canzoni e serie televisive recitate in dialetto presso un pubblico giovane?",
+     "Nel suo Paese esistono varietà regionali paragonabili ai dialetti italiani? Come vengono percepite?",
+     "Che differenza c'è, a suo avviso, tra tutelare una lingua e imbalsamarla?"
+    ],
+    "model_it": "Vorrei partire da un'osservazione quasi paradossale. Per buona parte del Novecento, in Italia, il dialetto è stato vissuto come un marchio di arretratezza: i genitori evitavano di parlarlo ai figli perché temevano che li penalizzasse a scuola e sul lavoro. Oggi, invece, assistiamo a una sorta di riscatto: ci sono rapper che scrivono in napoletano o in salentino, serie televisive di grande successo interamente sottotitolate, profili social che giocano con espressioni locali. Quindi, alla domanda se il dialetto sia destinato a scomparire, risponderei: dipende da che cosa intendiamo per «sopravvivere».\nÈ vero, infatti, che il numero di persone che usano il dialetto come lingua di tutti i giorni è in netto calo, soprattutto nelle città. Ma è altrettanto vero che il dialetto ha cambiato funzione: da lingua della necessità è diventato lingua dell'affetto, dell'ironia, dell'identità. Un ragazzo di Bari magari non lo parla correntemente, però ne usa decine di parole per sottolineare un'emozione o per segnalare l'appartenenza al gruppo.\nDetto questo, non credo che basti la moda a garantirne il futuro. Una lingua si conserva se viene trasmessa, e qui la scuola potrebbe avere un ruolo, non certo per sostituire l'italiano, ma per far capire che conoscere più varietà è una ricchezza e non un difetto. Nel mio Paese, per esempio, alcune parlate regionali sono state a lungo stigmatizzate e oggi vengono riscoperte proprio grazie a progetti scolastici e a festival locali.\nIl rischio opposto, però, è quello di trasformare il dialetto in un oggetto da museo, da esibire nelle sagre come un costume tradizionale. Personalmente penso che la tutela più efficace sia l'uso: finché ci sarà qualcuno che sceglie il dialetto per raccontare una storia o per fare una battuta, quel dialetto sarà vivo, anche se diverso da quello dei nonni.",
+    "phrases": [
+     {
+      "it": "Vorrei partire da un'osservazione quasi paradossale.",
+      "en": "I would like to start from an almost paradoxical observation.",
+      "ru": "Я хотел бы начать с почти парадоксального наблюдения."
+     },
+     {
+      "it": "assistiamo a una sorta di riscatto",
+      "en": "we are witnessing a kind of redemption",
+      "ru": "мы наблюдаем своего рода реабилитацию"
+     },
+     {
+      "it": "dipende da che cosa intendiamo per...",
+      "en": "it depends on what we mean by...",
+      "ru": "зависит от того, что мы понимаем под..."
+     },
+     {
+      "it": "è in netto calo",
+      "en": "is clearly declining",
+      "ru": "заметно сокращается"
+     },
+     {
+      "it": "è altrettanto vero che...",
+      "en": "it is equally true that...",
+      "ru": "столь же верно, что..."
+     },
+     {
+      "it": "Detto questo, ...",
+      "en": "That said, ...",
+      "ru": "При этом / Тем не менее..."
+     },
+     {
+      "it": "non certo per..., ma per...",
+      "en": "certainly not to..., but to...",
+      "ru": "вовсе не для того, чтобы..., а чтобы..."
+     },
+     {
+      "it": "Il rischio opposto è quello di...",
+      "en": "The opposite risk is that of...",
+      "ru": "Противоположный риск состоит в том, чтобы..."
+     },
+     {
+      "it": "la tutela più efficace è l'uso",
+      "en": "the most effective protection is use",
+      "ru": "лучшая защита — это употребление"
+     }
+    ],
+    "gloss": [
+     {
+      "w": "arretratezza",
+      "lemma": "arretratezza",
+      "en": "backwardness",
+      "ru": "отсталость"
+     },
+     {
+      "w": "riscatto",
+      "lemma": "riscatto",
+      "en": "redemption, comeback",
+      "ru": "реабилитация, возрождение"
+     },
+     {
+      "w": "stigmatizzate",
+      "lemma": "stigmatizzare",
+      "en": "stigmatised",
+      "ru": "заклеймённые, порицаемые"
+     },
+     {
+      "w": "sagre",
+      "lemma": "sagra",
+      "en": "local food festivals",
+      "ru": "местные праздники-ярмарки"
+     },
+     {
+      "w": "correntemente",
+      "lemma": "correntemente",
+      "en": "fluently",
+      "ru": "свободно, бегло"
+     },
+     {
+      "w": "imbalsamarla",
+      "lemma": "imbalsamare",
+      "en": "to embalm it (preserve it lifelessly)",
+      "ru": "забальзамировать её (законсервировать)"
+     }
+    ],
+    "skill": "orale",
+    "id": "m4ora1"
+   },
+   {
+    "type": "speaking",
+    "kind": "interazione",
+    "title_it": "Il futuro dell'ex caserma",
+    "title_en": "The future of the former barracks",
+    "title_ru": "Будущее бывших казарм",
+    "instr_it": "Interagisca con l'esaminatore nella situazione proposta.",
+    "instr_en": "Interact with the examiner in the given situation.",
+    "instr_ru": "Ведите диалог с экзаменатором в предложенной ситуации.",
+    "task_it": "Lei partecipa a un'assemblea pubblica nel suo quartiere. Il Comune deve decidere il destino di un'ex caserma dismessa da quindici anni. L'assessore all'urbanistica (l'esaminatore) è favorevole a cederla a un gruppo privato che vi realizzerebbe un albergo e un centro congressi, con un ritorno economico immediato per le casse comunali. Lei, a nome di un comitato di residenti, propone invece di trasformarla in alloggi a canone calmierato per studenti e giovani famiglie, con spazi comuni aperti al quartiere. Presenti la sua proposta, risponda alle obiezioni dell'assessore e cerchi di arrivare a un compromesso.",
+    "task_en": "You are attending a public meeting in your neighbourhood. The municipality must decide the future of a former army barracks that has been disused for fifteen years. The councillor for urban planning (the examiner) favours selling it to a private group that would build a hotel and conference centre, bringing immediate revenue to the city. On behalf of a residents' committee, you propose instead to turn it into affordable housing for students and young families, with shared spaces open to the neighbourhood. Present your proposal, respond to the councillor's objections and try to reach a compromise.",
+    "task_ru": "Вы участвуете в публичном собрании жителей вашего района. Муниципалитет должен решить судьбу бывших казарм, заброшенных пятнадцать лет назад. Советник по градостроительству (экзаменатор) выступает за передачу их частной группе, которая построит гостиницу и конгресс-центр, что даст городскому бюджету немедленный доход. Вы от имени комитета жителей предлагаете превратить их в жильё с регулируемой арендной платой для студентов и молодых семей с общественными пространствами, открытыми для района. Изложите своё предложение, ответьте на возражения советника и постарайтесь прийти к компромиссу.",
+    "prep_sec": 120,
+    "speak_sec": 240,
+    "prompts_it": [
+     "Lei si rende conto che il Comune non ha i fondi per ristrutturare un edificio di quelle dimensioni?",
+     "Un albergo porterebbe posti di lavoro: perché i residenti dovrebbero rinunciarvi?",
+     "Chi garantirebbe la gestione degli spazi comuni nel tempo?",
+     "Sarebbe disposto ad accettare una soluzione mista? A quali condizioni?"
+    ],
+    "model_it": "Candidato: Buonasera, assessore. Parlo a nome del comitato «Caserma Aperta», che in pochi mesi ha raccolto oltre milleduecento firme. La nostra proposta è semplice: quell'edificio è stato sottratto al quartiere per più di un secolo, prima come area militare e poi come rudere recintato. Chiediamo che venga restituito agli abitanti, con alloggi a canone calmierato per studenti e giovani famiglie e qualche spazio comune: una sala studio, un'aula per le associazioni, un cortile aperto.\nAssessore: Capisco lo spirito, ma il Comune non ha le risorse per ristrutturare quarantamila metri quadrati. L'offerta del gruppo privato è concreta e immediata.\nCandidato: Non lo metto in dubbio. Mi permetta però di osservare che esistono strumenti di finanziamento pensati proprio per l'edilizia sociale, sia regionali sia europei, e che diverse città li hanno già utilizzati con successo. Inoltre, un albergo in una zona già invasa dagli affitti brevi rischierebbe di accelerare l'espulsione dei residenti, che è esattamente il problema che lamentiamo.\nAssessore: L'albergo porterebbe però posti di lavoro.\nCandidato: Certo, e non sottovaluto l'argomento. Ma si tratterebbe in gran parte di impieghi stagionali e poco qualificati. Gli alloggi, invece, porterebbero in quartiere persone che ci vivono tutto l'anno, che frequentano i negozi, che mandano i figli a scuola.\nAssessore: E se trovassimo una via di mezzo?\nCandidato: Siamo disponibili a discuterne, purché sia chiaro un principio: la parte residenziale deve essere prevalente, diciamo almeno due terzi della superficie, e gli spazi comuni devono essere gestiti con un patto di collaborazione tra Comune e associazioni. A queste condizioni, un piccolo albergo o una foresteria universitaria nell'ala nord potrebbero persino contribuire a sostenere i costi. Le chiederei solo di mettere tutto questo nero su bianco prima della delibera.",
+    "phrases": [
+     {
+      "it": "Parlo a nome di...",
+      "en": "I am speaking on behalf of...",
+      "ru": "Я говорю от имени..."
+     },
+     {
+      "it": "Non lo metto in dubbio. Mi permetta però di osservare che...",
+      "en": "I don't doubt it. Allow me, however, to point out that...",
+      "ru": "Не сомневаюсь. Позвольте, однако, заметить, что..."
+     },
+     {
+      "it": "non sottovaluto l'argomento",
+      "en": "I don't underestimate the argument",
+      "ru": "я не недооцениваю этот довод"
+     },
+     {
+      "it": "rischierebbe di accelerare...",
+      "en": "would risk speeding up...",
+      "ru": "могло бы ускорить..."
+     },
+     {
+      "it": "Siamo disponibili a discuterne, purché...",
+      "en": "We are willing to discuss it, provided that...",
+      "ru": "Мы готовы это обсудить при условии, что..."
+     },
+     {
+      "it": "A queste condizioni...",
+      "en": "On these conditions...",
+      "ru": "На этих условиях..."
+     },
+     {
+      "it": "una via di mezzo",
+      "en": "a middle way",
+      "ru": "компромиссный вариант"
+     },
+     {
+      "it": "mettere nero su bianco",
+      "en": "to put it in writing",
+      "ru": "зафиксировать письменно"
+     },
+     {
+      "it": "la parte residenziale deve essere prevalente",
+      "en": "the residential part must be predominant",
+      "ru": "жилая часть должна преобладать"
+     }
+    ],
+    "gloss": [
+     {
+      "w": "canone calmierato",
+      "lemma": "canone calmierato",
+      "en": "capped/affordable rent",
+      "ru": "регулируемая (сниженная) арендная плата"
+     },
+     {
+      "w": "rudere",
+      "lemma": "rudere",
+      "en": "ruin",
+      "ru": "руины, развалина"
+     },
+     {
+      "w": "edilizia sociale",
+      "lemma": "edilizia sociale",
+      "en": "social housing",
+      "ru": "социальное жильё"
+     },
+     {
+      "w": "foresteria",
+      "lemma": "foresteria",
+      "en": "guest lodging (e.g. for visiting staff)",
+      "ru": "гостевое общежитие"
+     },
+     {
+      "w": "patto di collaborazione",
+      "lemma": "patto di collaborazione",
+      "en": "civic partnership agreement",
+      "ru": "соглашение о сотрудничестве (горожан и муниципалитета)"
+     },
+     {
+      "w": "delibera",
+      "lemma": "delibera",
+      "en": "council resolution",
+      "ru": "постановление (совета)"
+     }
+    ],
+    "skill": "orale",
+    "id": "m4ora2"
+   }
   ]
  }
 }
