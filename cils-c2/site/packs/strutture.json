@@ -4411,5 +4411,1816 @@
   ],
   "skill": "strutture",
   "id": "str025"
+ },
+ {
+  "type": "transform",
+  "title_it": "Dal gerundio alla frase esplicita",
+  "title_en": "From gerund to explicit clause",
+  "title_ru": "От герундия к развёрнутому придаточному",
+  "instr_it": "Riformuli le frasi sostituendo il gerundio con una frase esplicita introdotta dal connettivo indicato. Completi la frase a partire dall'inizio dato.",
+  "instr_en": "Rewrite the sentences, replacing the gerund with an explicit clause introduced by the given connector. Complete the sentence from the given beginning.",
+  "instr_ru": "Перефразируйте предложения, заменив герундий развёрнутым придаточным с указанным союзом. Продолжите предложение с данного начала.",
+  "gloss": [
+   {
+    "w": "interdetto",
+    "lemma": "interdetto",
+    "en": "closed off, prohibited",
+    "ru": "закрытый для доступа, запрещённый"
+   },
+   {
+    "w": "fuori le mura",
+    "lemma": "fuori le mura",
+    "en": "outside the city walls",
+    "ru": "за городскими стенами"
+   },
+   {
+    "w": "dehors",
+    "lemma": "dehors",
+    "en": "outdoor seating area of a bar or restaurant",
+    "ru": "уличная веранда кафе"
+   },
+   {
+    "w": "via libera",
+    "lemma": "via libera",
+    "en": "green light, go-ahead",
+    "ru": "зелёный свет, разрешение"
+   },
+   {
+    "w": "Soprintendenza",
+    "lemma": "Soprintendenza",
+    "en": "state heritage protection authority",
+    "ru": "управление по охране культурного наследия"
+   },
+   {
+    "w": "ricorso al TAR",
+    "lemma": "ricorso al TAR",
+    "en": "appeal to the regional administrative court",
+    "ru": "жалоба в региональный административный суд"
+   }
+  ],
+  "items": [
+   {
+    "source": "I residenti sono costretti a parcheggiare fuori le mura, essendo il centro storico interdetto al traffico privato.",
+    "task": "Esplicita la causale con «poiché».",
+    "start": "I residenti sono costretti a parcheggiare fuori le mura, poiché",
+    "answers": [
+     "il centro storico è interdetto al traffico privato"
+    ],
+    "explain_en": "«Essendo il centro storico…» is an absolute gerund (it has its own subject) with causal value. The explicit form is poiché + indicative in the same tense as the main clause: «è interdetto».",
+    "explain_ru": "«Essendo il centro storico…» — абсолютный герундий (со своим подлежащим) с причинным значением. Развёрнутая форма: poiché + индикатив в том же времени, что и главное предложение: «è interdetto»."
+   },
+   {
+    "source": "I dehors restringono i marciapiedi, pur essendo molto amati dai turisti.",
+    "task": "Esplicita la concessiva con «anche se».",
+    "start": "I dehors restringono i marciapiedi, anche se",
+    "answers": [
+     "sono molto amati dai turisti"
+    ],
+    "explain_en": "Pur + gerund expresses concession. «Anche se» takes the indicative (unlike benché/sebbene, which require the subjunctive): «anche se sono molto amati».",
+    "explain_ru": "Pur + герундий выражает уступку. После «anche se» ставится индикатив (в отличие от benché/sebbene, требующих конъюнктива): «anche se sono molto amati»."
+   },
+   {
+    "source": "L'assessore è stato investito da un monopattino tornando a casa in bicicletta.",
+    "task": "Esplicita la temporale con «mentre».",
+    "start": "L'assessore è stato investito da un monopattino mentre",
+    "answers": [
+     "tornava a casa in bicicletta",
+     "stava tornando a casa in bicicletta"
+    ],
+    "explain_en": "The simple gerund expresses simultaneity in the past. «Mentre» + imperfetto (or stare + gerund) describes the ongoing background action; a perfective tense («è tornato») would present it as completed.",
+    "explain_ru": "Простой герундий выражает одновременность в прошлом. «Mentre» + imperfetto (или stare + герундий) описывает длящееся фоновое действие; совершенное время («è tornato») представило бы его как законченное."
+   },
+   {
+    "source": "Gli incidenti gravi si dimezzerebbero riducendo i limiti di velocità a 30 km/h.",
+    "task": "Esplicita l'ipotetica con «se».",
+    "start": "Gli incidenti gravi si dimezzerebbero se",
+    "answers": [
+     "si riducessero i limiti di velocità a 30 km/h",
+     "i limiti di velocità si riducessero a 30 km/h",
+     "si riducessero a 30 km/h i limiti di velocità",
+     "venissero ridotti i limiti di velocità a 30 km/h",
+     "i limiti di velocità venissero ridotti a 30 km/h",
+     "fossero ridotti i limiti di velocità a 30 km/h",
+     "i limiti di velocità fossero ridotti a 30 km/h"
+    ],
+    "explain_en": "The gerund has hypothetical value and a generic subject. With a conditional in the main clause the protasis needs the congiuntivo imperfetto: si passivante «se si riducessero» (agreeing with «i limiti») or a passive «se i limiti venissero/fossero ridotti».",
+    "explain_ru": "Герундий имеет условное значение и обобщённое подлежащее. При кондиционале в главном нужен congiuntivo imperfetto: si passivante «se si riducessero» (согласование с «i limiti») или пассив «se i limiti venissero/fossero ridotti»."
+   },
+   {
+    "source": "La giunta ha avviato i lavori in piazza avendo ottenuto il via libera della Soprintendenza.",
+    "task": "Esplicita con «dopo che».",
+    "start": "La giunta ha avviato i lavori in piazza dopo che",
+    "answers": [
+     "aveva ottenuto il via libera della Soprintendenza"
+    ],
+    "explain_en": "The compound gerund (avendo ottenuto) marks anteriority. With a past main clause «dopo che» takes the trapassato prossimo: «aveva ottenuto». The trapassato remoto (ebbe ottenuto) would require a passato remoto in the main clause.",
+    "explain_ru": "Сложный герундий (avendo ottenuto) обозначает предшествование. При прошедшем времени в главном после «dopo che» нужен trapassato prossimo: «aveva ottenuto». Trapassato remoto (ebbe ottenuto) возможен только при passato remoto в главном."
+   },
+   {
+    "source": "Il Comune estenderà la ZTL al lungomare, permettendolo il bilancio.",
+    "task": "Esplicita l'ipotetica con «se».",
+    "start": "Il Comune estenderà la ZTL al lungomare se",
+    "answers": [
+     "il bilancio lo permetterà",
+     "il bilancio lo permette",
+     "lo permetterà il bilancio",
+     "lo permette il bilancio",
+     "il bilancio lo consentirà",
+     "il bilancio lo consente"
+    ],
+    "explain_en": "«Permettendolo il bilancio» is an absolute gerund with conditional value (subject: il bilancio; lo = the extension). With a future in the main clause, a real condition uses the indicative, present or future: «se il bilancio lo permette/permetterà».",
+    "explain_ru": "«Permettendolo il bilancio» — абсолютный герундий с условным значением (подлежащее il bilancio; lo = расширение зоны). При будущем времени в главном реальное условие выражается индикативом: «se il bilancio lo permette/permetterà»."
+   },
+   {
+    "source": "Gli abitanti hanno occupato l'ex mercato, sentendosi esclusi dalle decisioni.",
+    "task": "Esplicita la causale con «dato che».",
+    "start": "Gli abitanti hanno occupato l'ex mercato, dato che",
+    "answers": [
+     "si sentivano esclusi dalle decisioni"
+    ],
+    "explain_en": "The reflexive gerund «sentendosi» expresses a cause simultaneous with the past action. Explicit form: dato che + imperfetto, with the pronoun moved before the verb: «si sentivano esclusi».",
+    "explain_ru": "Возвратный герундий «sentendosi» выражает причину, одновременную с прошлым действием. Развёрнуто: dato che + imperfetto, местоимение ставится перед глаголом: «si sentivano esclusi»."
+   },
+   {
+    "source": "Si può raggiungere il lungolago anche con la funicolare, volendo.",
+    "task": "Esplicita l'ipotetica con «se».",
+    "start": "Si può raggiungere il lungolago anche con la funicolare, se",
+    "answers": [
+     "si vuole",
+     "lo si vuole",
+     "si desidera",
+     "lo si desidera"
+    ],
+    "explain_en": "Idiomatic «volendo» = 'if one wishes'. Since the subject is generic, the explicit form uses impersonal si: «se si vuole» (or «se lo si desidera»).",
+    "explain_ru": "Идиоматичное «volendo» = «при желании». Подлежащее обобщённое, поэтому в развёрнутой форме используется безличное si: «se si vuole» (или «se lo si desidera»)."
+   },
+   {
+    "source": "I commercianti del mercato hanno dovuto chiudere, pur avendo vinto il ricorso al TAR.",
+    "task": "Esplicita la concessiva con «benché».",
+    "start": "I commercianti del mercato hanno dovuto chiudere, benché",
+    "answers": [
+     "avessero vinto il ricorso al TAR",
+     "abbiano vinto il ricorso al TAR"
+    ],
+    "explain_en": "Pur + compound gerund = concession with anteriority. Benché requires the subjunctive; anteriority to a past main clause gives the congiuntivo trapassato «avessero vinto» (the congiuntivo passato «abbiano vinto» is also accepted after a passato prossimo with present relevance).",
+    "explain_ru": "Pur + сложный герундий = уступка с предшествованием. Benché требует конъюнктива; предшествование прошедшему действию — congiuntivo trapassato «avessero vinto» (допустим и congiuntivo passato «abbiano vinto» после passato prossimo, связанного с настоящим)."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str026"
+ },
+ {
+  "type": "transform",
+  "title_it": "Dalla frase esplicita al participio",
+  "title_en": "From explicit clause to participle",
+  "title_ru": "От развёрнутого придаточного к причастию",
+  "instr_it": "Trasformi la frase subordinata esplicita in una costruzione implicita con il participio passato, come indicato.",
+  "instr_en": "Turn the explicit subordinate clause into an implicit construction with the past participle, as indicated.",
+  "instr_ru": "Замените развёрнутое придаточное неявной конструкцией с причастием прошедшего времени (participio passato), как указано.",
+  "gloss": [
+   {
+    "w": "sisma",
+    "lemma": "sisma",
+    "en": "earthquake",
+    "ru": "землетрясение"
+   },
+   {
+    "w": "puntellata",
+    "lemma": "puntellare",
+    "en": "shored up, propped",
+    "ru": "укреплённая подпорками"
+   },
+   {
+    "w": "abside",
+    "lemma": "abside",
+    "en": "apse",
+    "ru": "апсида"
+   },
+   {
+    "w": "armistizio",
+    "lemma": "armistizio",
+    "en": "armistice",
+    "ru": "перемирие"
+   },
+   {
+    "w": "congedato",
+    "lemma": "congedare",
+    "en": "dismissed, took leave of",
+    "ru": "отпустил, распрощался"
+   },
+   {
+    "w": "si erano resi conto",
+    "lemma": "rendersi conto",
+    "en": "had realised",
+    "ru": "осознали"
+   }
+  ],
+  "items": [
+   {
+    "source": "Dopo che furono terminati gli scavi, l'area venne aperta al pubblico.",
+    "task": "Usa il participio con valore temporale.",
+    "answers": [
+     "Terminati gli scavi, l'area venne aperta al pubblico",
+     "Terminati gli scavi l'area venne aperta al pubblico",
+     "Una volta terminati gli scavi, l'area venne aperta al pubblico",
+     "Una volta terminati gli scavi l'area venne aperta al pubblico",
+     "Conclusi gli scavi, l'area venne aperta al pubblico",
+     "Conclusi gli scavi l'area venne aperta al pubblico",
+     "Una volta conclusi gli scavi, l'area venne aperta al pubblico",
+     "Una volta conclusi gli scavi l'area venne aperta al pubblico"
+    ],
+    "explain_en": "An absolute past participle (with its own subject, «gli scavi») expresses a completed earlier action. It agrees with that subject (terminati, masc. plural); «una volta» may reinforce the temporal meaning.",
+    "explain_ru": "Абсолютное причастие (со своим подлежащим «gli scavi») выражает завершённое предшествующее действие и согласуется с этим подлежащим (terminati, м. р. мн. ч.); «una volta» может усилить временное значение."
+   },
+   {
+    "source": "Poiché era stata danneggiata dal sisma, la torre campanaria fu puntellata.",
+    "task": "Usa il participio con valore causale (stesso soggetto).",
+    "answers": [
+     "Danneggiata dal sisma, la torre campanaria fu puntellata",
+     "Danneggiata dal sisma la torre campanaria fu puntellata"
+    ],
+    "explain_en": "When the subordinate and the main clause share the subject, the participle alone (agreeing with it: danneggiata) carries the causal meaning; the conjunction and the auxiliary «era stata» disappear.",
+    "explain_ru": "При общем подлежащем одно причастие (согласованное с ним: danneggiata) передаёт причинное значение; союз и вспомогательный глагол «era stata» опускаются."
+   },
+   {
+    "source": "Sebbene fosse stato ignorato dai contemporanei, il manoscritto fu riscoperto nell'Ottocento.",
+    "task": "Usa il participio mantenendo una congiunzione concessiva.",
+    "answers": [
+     "Sebbene ignorato dai contemporanei, il manoscritto fu riscoperto nell'Ottocento",
+     "Sebbene ignorato dai contemporanei il manoscritto fu riscoperto nell'Ottocento",
+     "Benché ignorato dai contemporanei, il manoscritto fu riscoperto nell'Ottocento",
+     "Benché ignorato dai contemporanei il manoscritto fu riscoperto nell'Ottocento",
+     "Ancorché ignorato dai contemporanei, il manoscritto fu riscoperto nell'Ottocento",
+     "Ancorché ignorato dai contemporanei il manoscritto fu riscoperto nell'Ottocento",
+     "Seppure ignorato dai contemporanei, il manoscritto fu riscoperto nell'Ottocento",
+     "Seppure ignorato dai contemporanei il manoscritto fu riscoperto nell'Ottocento",
+     "Seppur ignorato dai contemporanei, il manoscritto fu riscoperto nell'Ottocento",
+     "Seppur ignorato dai contemporanei il manoscritto fu riscoperto nell'Ottocento",
+     "Quantunque ignorato dai contemporanei, il manoscritto fu riscoperto nell'Ottocento",
+     "Quantunque ignorato dai contemporanei il manoscritto fu riscoperto nell'Ottocento"
+    ],
+    "explain_en": "Concessive conjunctions such as sebbene, benché, ancorché can be followed directly by a participle: «Sebbene ignorato…». The subjunctive auxiliary is dropped; the participle agrees with «il manoscritto».",
+    "explain_ru": "После уступительных союзов sebbene, benché, ancorché может стоять одно причастие: «Sebbene ignorato…». Вспомогательный глагол в конъюнктиве опускается; причастие согласуется с «il manoscritto»."
+   },
+   {
+    "source": "Dopo che i tecnici avranno restaurato l'affresco, lo ricollocheranno nell'abside.",
+    "task": "Usa il participio assoluto con valore temporale.",
+    "answers": [
+     "Restaurato l'affresco, i tecnici lo ricollocheranno nell'abside",
+     "Restaurato l'affresco i tecnici lo ricollocheranno nell'abside",
+     "Una volta restaurato l'affresco, i tecnici lo ricollocheranno nell'abside",
+     "Una volta restaurato l'affresco i tecnici lo ricollocheranno nell'abside"
+    ],
+    "explain_en": "The participle of a transitive verb agrees with its object, which becomes the subject of the absolute construction: «Restaurato l'affresco». «I tecnici» moves to the main clause; the futuro anteriore is absorbed by the participle.",
+    "explain_ru": "Причастие переходного глагола согласуется с дополнением, которое становится подлежащим абсолютной конструкции: «Restaurato l'affresco». «I tecnici» переходит в главное предложение; futuro anteriore поглощается причастием."
+   },
+   {
+    "source": "Quando fu firmato l'armistizio, le truppe si ritirarono oltre il fiume.",
+    "task": "Usa il participio assoluto.",
+    "answers": [
+     "Firmato l'armistizio, le truppe si ritirarono oltre il fiume",
+     "Firmato l'armistizio le truppe si ritirarono oltre il fiume",
+     "Una volta firmato l'armistizio, le truppe si ritirarono oltre il fiume",
+     "Una volta firmato l'armistizio le truppe si ritirarono oltre il fiume"
+    ],
+    "explain_en": "The passive «fu firmato» becomes the bare participle «firmato», agreeing with «l'armistizio» (masc. sing.) and placed before it, as is usual in absolute constructions.",
+    "explain_ru": "Пассив «fu firmato» превращается в причастие «firmato», которое согласуется с «l'armistizio» (м. р. ед. ч.) и стоит перед ним, как обычно в абсолютной конструкции."
+   },
+   {
+    "source": "Dopo che ebbe congedato gli ambasciatori, il doge convocò il Senato.",
+    "task": "Usa il participio assoluto (attenzione all'accordo).",
+    "answers": [
+     "Congedati gli ambasciatori, il doge convocò il Senato",
+     "Congedati gli ambasciatori il doge convocò il Senato",
+     "Una volta congedati gli ambasciatori, il doge convocò il Senato",
+     "Una volta congedati gli ambasciatori il doge convocò il Senato"
+    ],
+    "explain_en": "The trapassato remoto signals immediate anteriority. In the participial construction the participle agrees with the object, not with the doge: «congedati gli ambasciatori». *«Congedato gli ambasciatori» is a typical error.",
+    "explain_ru": "Trapassato remoto обозначает непосредственное предшествование. В причастной конструкции причастие согласуется с дополнением, а не с дожем: «congedati gli ambasciatori». *«Congedato gli ambasciatori» — типичная ошибка."
+   },
+   {
+    "source": "Dopo che le fu negato il permesso di pubblicare, la studiosa emigrò a Parigi.",
+    "task": "Usa il participio con il pronome enclitico.",
+    "answers": [
+     "Negatole il permesso di pubblicare, la studiosa emigrò a Parigi",
+     "Negatole il permesso di pubblicare la studiosa emigrò a Parigi",
+     "Una volta negatole il permesso di pubblicare, la studiosa emigrò a Parigi",
+     "Una volta negatole il permesso di pubblicare la studiosa emigrò a Parigi"
+    ],
+    "explain_en": "Clitic pronouns attach to the absolute participle: «le fu negato» → «negatole». The participle agrees with «il permesso» (masc. sing.), not with the woman.",
+    "explain_ru": "Безударные местоимения присоединяются к абсолютному причастию: «le fu negato» → «negatole». Причастие согласуется с «il permesso» (м. р. ед. ч.), а не с женщиной."
+   },
+   {
+    "source": "Siccome si erano resi conto dell'errore di datazione, gli archeologi riscrissero la relazione.",
+    "task": "Usa il participio del verbo riflessivo.",
+    "answers": [
+     "Resisi conto dell'errore di datazione, gli archeologi riscrissero la relazione",
+     "Resisi conto dell'errore di datazione gli archeologi riscrissero la relazione"
+    ],
+    "explain_en": "With a reflexive verb the pronoun becomes enclitic: «si erano resi conto» → «resisi conto». The participle keeps its agreement with the subject (resi, masc. plural).",
+    "explain_ru": "У возвратного глагола местоимение становится энклитикой: «si erano resi conto» → «resisi conto». Причастие сохраняет согласование с подлежащим (resi, м. р. мн. ч.)."
+   },
+   {
+    "source": "Non appena furono scoperte le prime tombe, la Soprintendenza bloccò il cantiere.",
+    "task": "Usa il participio con valore temporale.",
+    "answers": [
+     "Scoperte le prime tombe, la Soprintendenza bloccò il cantiere",
+     "Scoperte le prime tombe la Soprintendenza bloccò il cantiere",
+     "Appena scoperte le prime tombe, la Soprintendenza bloccò il cantiere",
+     "Appena scoperte le prime tombe la Soprintendenza bloccò il cantiere",
+     "Non appena scoperte le prime tombe, la Soprintendenza bloccò il cantiere",
+     "Non appena scoperte le prime tombe la Soprintendenza bloccò il cantiere",
+     "Una volta scoperte le prime tombe, la Soprintendenza bloccò il cantiere",
+     "Una volta scoperte le prime tombe la Soprintendenza bloccò il cantiere"
+    ],
+    "explain_en": "«Non appena» may be kept or dropped before the participle. The participle agrees with «le prime tombe» (fem. plural): «scoperte».",
+    "explain_ru": "«Non appena» можно сохранить или опустить перед причастием. Причастие согласуется с «le prime tombe» (ж. р. мн. ч.): «scoperte»."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str027"
+ },
+ {
+  "type": "transform",
+  "title_it": "Dalla frase esplicita all'infinito",
+  "title_en": "From explicit clause to infinitive",
+  "title_ru": "От развёрнутого придаточного к инфинитиву",
+  "instr_it": "Riformuli le frasi usando una costruzione implicita con l'infinito (presente o passato), a partire dall'inizio dato.",
+  "instr_en": "Rewrite the sentences using an implicit construction with the infinitive (present or past), starting from the given beginning.",
+  "instr_ru": "Перефразируйте предложения, используя неявную конструкцию с инфинитивом (настоящего или прошедшего времени), начиная с данного начала.",
+  "gloss": [
+   {
+    "w": "malcontento",
+    "lemma": "malcontento",
+    "en": "discontent",
+    "ru": "недовольство"
+   },
+   {
+    "w": "straordinari",
+    "lemma": "straordinario",
+    "en": "overtime (hours)",
+    "ru": "сверхурочные часы"
+   },
+   {
+    "w": "clausola di non concorrenza",
+    "lemma": "clausola di non concorrenza",
+    "en": "non-compete clause",
+    "ru": "пункт о запрете конкуренции"
+   },
+   {
+    "w": "brevettato",
+    "lemma": "brevettare",
+    "en": "patented",
+    "ru": "запатентовал"
+   },
+   {
+    "w": "settimana corta",
+    "lemma": "settimana corta",
+    "en": "four-day working week",
+    "ru": "сокращённая рабочая неделя"
+   }
+  ],
+  "items": [
+   {
+    "source": "Molti lavoratori temono che perderanno il posto a causa dell'automazione.",
+    "task": "Usa l'infinito (stesso soggetto).",
+    "start": "Molti lavoratori temono di",
+    "answers": [
+     "perdere il posto a causa dell'automazione"
+    ],
+    "explain_en": "When the main and the subordinate clause share the subject, verbs of fear, opinion and wish take di + infinitive. The present infinitive refers to a simultaneous or later event.",
+    "explain_ru": "Если подлежащее главного и придаточного совпадает, после глаголов страха, мнения и желания используется di + инфинитив. Инфинитив настоящего относится к одновременному или последующему событию."
+   },
+   {
+    "source": "La direttrice ammette che ha sottovalutato il malcontento del personale.",
+    "task": "Usa l'infinito passato.",
+    "start": "La direttrice ammette di",
+    "answers": [
+     "aver sottovalutato il malcontento del personale",
+     "avere sottovalutato il malcontento del personale"
+    ],
+    "explain_en": "Anteriority with the same subject is expressed by the past infinitive (aver/avere + participle): «ammette di aver sottovalutato».",
+    "explain_ru": "Предшествование при общем подлежащем передаётся инфинитивом прошедшего времени (aver/avere + причастие): «ammette di aver sottovalutato»."
+   },
+   {
+    "source": "Il sindacato ha firmato l'accordo dopo che aveva ottenuto garanzie sugli straordinari.",
+    "task": "Usa «dopo» + infinito.",
+    "start": "Il sindacato ha firmato l'accordo dopo",
+    "answers": [
+     "aver ottenuto garanzie sugli straordinari",
+     "avere ottenuto garanzie sugli straordinari"
+    ],
+    "explain_en": "«Dopo» + past infinitive replaces «dopo che» + trapassato when the subject is the same. In standard Italian «dopo» never takes a present infinitive (*dopo ottenere).",
+    "explain_ru": "«Dopo» + инфинитив прошедшего времени заменяет «dopo che» + trapassato при общем подлежащем. Инфинитив настоящего после «dopo» в нормативном языке невозможен (*dopo ottenere)."
+   },
+   {
+    "source": "Leggete attentamente la clausola di non concorrenza prima che firmiate il contratto.",
+    "task": "Usa «prima di» + infinito.",
+    "start": "Leggete attentamente la clausola di non concorrenza prima di",
+    "answers": [
+     "firmare il contratto"
+    ],
+    "explain_en": "«Prima che» + subjunctive is used only with different subjects; with the same subject (voi) the norm is «prima di» + present infinitive.",
+    "explain_ru": "«Prima che» + конъюнктив употребляется только при разных подлежащих; при одном и том же (voi) нормой является «prima di» + инфинитив настоящего."
+   },
+   {
+    "source": "L'azienda ha licenziato venti dipendenti e non ha consultato i rappresentanti sindacali.",
+    "task": "Usa «senza» + infinito.",
+    "start": "L'azienda ha licenziato venti dipendenti senza",
+    "answers": [
+     "consultare i rappresentanti sindacali",
+     "aver consultato i rappresentanti sindacali",
+     "avere consultato i rappresentanti sindacali"
+    ],
+    "explain_en": "A negated coordinate clause with the same subject becomes «senza» + infinitive (present or past). «Senza che» + subjunctive would require a different subject.",
+    "explain_ru": "Отрицательное сочинённое предложение с тем же подлежащим превращается в «senza» + инфинитив (настоящего или прошедшего времени). «Senza che» + конъюнктив требует другого подлежащего."
+   },
+   {
+    "source": "È indispensabile che si aggiornino le competenze digitali dei dipendenti pubblici.",
+    "task": "Usa l'infinito retto dall'espressione impersonale.",
+    "start": "È indispensabile",
+    "answers": [
+     "aggiornare le competenze digitali dei dipendenti pubblici"
+    ],
+    "explain_en": "Impersonal expressions (è indispensabile, è necessario, occorre) take a bare infinitive when the subject is generic: «che si aggiornino» becomes «aggiornare».",
+    "explain_ru": "Безличные выражения (è indispensabile, è necessario, occorre) при обобщённом подлежащем требуют инфинитива без предлога: «che si aggiornino» → «aggiornare»."
+   },
+   {
+    "source": "Il ricercatore è stato premiato perché aveva brevettato un sensore innovativo.",
+    "task": "Usa «per» + infinito con valore causale.",
+    "start": "Il ricercatore è stato premiato per",
+    "answers": [
+     "aver brevettato un sensore innovativo",
+     "avere brevettato un sensore innovativo"
+    ],
+    "explain_en": "Causal «per» + past infinitive is a formal implicit equivalent of «perché» + indicative. The past infinitive is compulsory: «per» + present infinitive would be read as purpose.",
+    "explain_ru": "Причинное «per» + инфинитив прошедшего времени — книжный эквивалент «perché» + индикатив. Прошедший инфинитив обязателен: «per» + инфинитив настоящего читалось бы как цель."
+   },
+   {
+    "source": "Sembra che la settimana corta abbia aumentato la produttività.",
+    "task": "Fai di «la settimana corta» il soggetto di «sembrare».",
+    "start": "La settimana corta sembra",
+    "answers": [
+     "aver aumentato la produttività",
+     "avere aumentato la produttività"
+    ],
+    "explain_en": "With «sembrare» the subject of the subordinate clause can become the subject of «sembra», followed by a bare infinitive; the congiuntivo passato becomes a past infinitive.",
+    "explain_ru": "При «sembrare» подлежащее придаточного может стать подлежащим «sembra», за которым следует инфинитив без предлога; congiuntivo passato превращается в инфинитив прошедшего времени."
+   },
+   {
+    "source": "Le aziende offrono lo smart working affinché trattengano i talenti.",
+    "task": "Correggi con una finale implicita.",
+    "start": "Le aziende offrono lo smart working",
+    "answers": [
+     "per trattenere i talenti",
+     "al fine di trattenere i talenti",
+     "allo scopo di trattenere i talenti",
+     "così da trattenere i talenti",
+     "in modo da trattenere i talenti",
+     "onde trattenere i talenti"
+    ],
+    "explain_en": "Affinché + subjunctive with the same subject is clumsy; an implicit purpose clause (per, al fine di, allo scopo di, onde + infinitive) is required.",
+    "explain_ru": "Affinché + конъюнктив при общем подлежащем звучит неуклюже; нужна неявная конструкция цели (per, al fine di, allo scopo di, onde + инфинитив)."
+   },
+   {
+    "source": "La giovane ingegnera si trasferì a Torino dopo che fu assunta.",
+    "task": "Usa l'infinito passato passivo.",
+    "start": "La giovane ingegnera si trasferì a Torino dopo",
+    "answers": [
+     "essere stata assunta",
+     "esser stata assunta"
+    ],
+    "explain_en": "A passive anterior action becomes the past passive infinitive «essere stata assunta», with the participle agreeing with the feminine subject.",
+    "explain_ru": "Предшествующее действие в пассиве передаётся пассивным инфинитивом прошедшего времени «essere stata assunta»; причастие согласуется с подлежащим женского рода."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str028"
+ },
+ {
+  "type": "transform",
+  "title_it": "Dalla forma attiva alla passiva",
+  "title_en": "From active to passive",
+  "title_ru": "Из действительного залога в страдательный",
+  "instr_it": "Trasformi le frasi dalla forma attiva alla forma passiva, mantenendo tempo e modo del verbo e usando l'ausiliare indicato.",
+  "instr_en": "Turn the sentences from active into passive, keeping the tense and mood of the verb and using the auxiliary indicated.",
+  "instr_ru": "Преобразуйте предложения из действительного залога в страдательный, сохраняя время и наклонение глагола и используя указанный вспомогательный глагол.",
+  "gloss": [
+   {
+    "w": "ricorrente",
+    "lemma": "ricorrente",
+    "en": "appellant, claimant",
+    "ru": "заявитель (по жалобе)"
+   },
+   {
+    "w": "istanza",
+    "lemma": "istanza",
+    "en": "petition, application",
+    "ru": "ходатайство"
+   },
+   {
+    "w": "scarcerato",
+    "lemma": "scarcerare",
+    "en": "released from prison",
+    "ru": "освобождён из-под стражи"
+   },
+   {
+    "w": "ordinanza",
+    "lemma": "ordinanza",
+    "en": "ordinance, order",
+    "ru": "распоряжение, постановление"
+   },
+   {
+    "w": "padri costituenti",
+    "lemma": "padre costituente",
+    "en": "framers of the Constitution",
+    "ru": "авторы конституции"
+   },
+   {
+    "w": "fascicoli",
+    "lemma": "fascicolo",
+    "en": "case files",
+    "ru": "дела, папки с документами"
+   }
+  ],
+  "items": [
+   {
+    "source": "La Corte costituzionale ha dichiarato illegittima la norma.",
+    "task": "Volgi al passivo.",
+    "start": "La norma",
+    "answers": [
+     "è stata dichiarata illegittima dalla Corte costituzionale"
+    ],
+    "explain_en": "In compound tenses only «essere» can form the passive (*è venuta dichiarata is wrong). The participle agrees with the new subject: «stata dichiarata»; the agent is introduced by «da».",
+    "explain_ru": "В сложных временах пассив образуется только с «essere» (*è venuta dichiarata — ошибка). Причастие согласуется с новым подлежащим: «stata dichiarata»; деятель вводится предлогом «da»."
+   },
+   {
+    "source": "Il Parlamento approverà la riforma entro la fine dell'anno.",
+    "task": "Volgi al passivo con l'ausiliare «venire».",
+    "start": "La riforma",
+    "answers": [
+     "verrà approvata dal Parlamento entro la fine dell'anno",
+     "verrà approvata entro la fine dell'anno dal Parlamento"
+    ],
+    "explain_en": "«Venire» is possible only in simple tenses and stresses the action (dynamic passive): future «verrà approvata».",
+    "explain_ru": "«Venire» возможен только в простых временах и подчёркивает процесс (динамический пассив): будущее «verrà approvata»."
+   },
+   {
+    "source": "Il ricorrente deve depositare la documentazione entro trenta giorni.",
+    "task": "Usa il passivo con «andare» (valore di obbligo).",
+    "start": "La documentazione",
+    "answers": [
+     "va depositata entro trenta giorni",
+     "va depositata dal ricorrente entro trenta giorni",
+     "va depositata entro trenta giorni dal ricorrente"
+    ],
+    "explain_en": "«Andare» + participle expresses obligation (= deve essere), typical of legal and administrative style. The agent is usually omitted.",
+    "explain_ru": "«Andare» + причастие выражает долженствование (= deve essere), что типично для юридического и административного стиля. Деятель обычно опускается."
+   },
+   {
+    "source": "L'imputato sarebbe stato scarcerato se il giudice avesse accolto l'istanza.",
+    "task": "Volgi al passivo la subordinata.",
+    "start": "L'imputato sarebbe stato scarcerato se l'istanza",
+    "answers": [
+     "fosse stata accolta dal giudice"
+    ],
+    "explain_en": "Passive congiuntivo trapassato: «fosse stata accolta». «Venire» is impossible in compound tenses, and the participle agrees with «l'istanza» (feminine).",
+    "explain_ru": "Пассив в congiuntivo trapassato: «fosse stata accolta». «Venire» в сложных временах невозможен; причастие согласуется с «l'istanza» (ж. р.)."
+   },
+   {
+    "source": "Pensavo che la commissione avesse già esaminato il ricorso.",
+    "task": "Volgi al passivo la subordinata.",
+    "start": "Pensavo che il ricorso",
+    "answers": [
+     "fosse già stato esaminato dalla commissione",
+     "fosse stato già esaminato dalla commissione"
+    ],
+    "explain_en": "The congiuntivo trapassato is kept, now passive: «fosse già stato esaminato». The adverb «già» may follow either auxiliary.",
+    "explain_ru": "Congiuntivo trapassato сохраняется, но в пассиве: «fosse già stato esaminato». Наречие «già» может стоять после любого из вспомогательных глаголов."
+   },
+   {
+    "source": "I carabinieri stavano interrogando i testimoni.",
+    "task": "Volgi al passivo (la perifrasi «stare + gerundio» non ammette il passivo).",
+    "start": "I testimoni",
+    "answers": [
+     "venivano interrogati dai carabinieri",
+     "erano interrogati dai carabinieri"
+    ],
+    "explain_en": "Stare + gerund has no passive form (*stavano venendo interrogati is non-standard). Use the imperfetto, preferably with «venire», which conveys the ongoing action.",
+    "explain_ru": "Конструкция stare + герундий не имеет пассива (*stavano venendo interrogati — ненормативно). Используется imperfetto, лучше с «venire», который передаёт длительность действия."
+   },
+   {
+    "source": "Bisogna che il prefetto firmi l'ordinanza entro domani.",
+    "task": "Volgi al passivo la subordinata.",
+    "start": "Bisogna che l'ordinanza",
+    "answers": [
+     "venga firmata dal prefetto entro domani",
+     "sia firmata dal prefetto entro domani",
+     "venga firmata entro domani dal prefetto",
+     "sia firmata entro domani dal prefetto"
+    ],
+    "explain_en": "The congiuntivo presente is kept in the passive: «venga/sia firmata». Both auxiliaries are possible in simple tenses.",
+    "explain_ru": "Congiuntivo presente сохраняется в пассиве: «venga/sia firmata». В простых временах возможны оба вспомогательных глагола."
+   },
+   {
+    "source": "I padri costituenti scrissero l'articolo 21 dopo un lungo dibattito.",
+    "task": "Volgi al passivo.",
+    "start": "L'articolo 21",
+    "answers": [
+     "fu scritto dai padri costituenti dopo un lungo dibattito",
+     "venne scritto dai padri costituenti dopo un lungo dibattito",
+     "fu scritto dopo un lungo dibattito dai padri costituenti",
+     "venne scritto dopo un lungo dibattito dai padri costituenti"
+    ],
+    "explain_en": "Passato remoto in the passive: «fu scritto» or «venne scritto». Da + i contracts to «dai».",
+    "explain_ru": "Passato remoto в пассиве: «fu scritto» или «venne scritto». Предлог da + i сливается в «dai»."
+   },
+   {
+    "source": "L'amministrazione non può ignorare le segnalazioni dei cittadini.",
+    "task": "Volgi al passivo.",
+    "start": "Le segnalazioni dei cittadini",
+    "answers": [
+     "non possono essere ignorate dall'amministrazione",
+     "non possono venire ignorate dall'amministrazione"
+    ],
+    "explain_en": "With a modal verb the passive infinitive follows it: «possono essere ignorate»; the modal agrees with the new plural subject.",
+    "explain_ru": "При модальном глаголе используется пассивный инфинитив: «possono essere ignorate»; модальный глагол согласуется с новым подлежащим во множественном числе."
+   },
+   {
+    "source": "Durante il trasloco dell'archivio qualcuno ha perso molti fascicoli.",
+    "task": "Usa «andare» con valore di perdita, senza agente.",
+    "start": "Durante il trasloco dell'archivio molti fascicoli",
+    "answers": [
+     "sono andati perduti",
+     "sono andati persi"
+    ],
+    "explain_en": "With verbs of loss and destruction (perdere, distruggere, smarrire) «andare» forms a passive meaning 'to get lost/destroyed', even in compound tenses: «sono andati perduti».",
+    "explain_ru": "С глаголами утраты и уничтожения (perdere, distruggere, smarrire) «andare» образует пассив со значением «пропасть, погибнуть», в том числе в сложных временах: «sono andati perduti»."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str029"
+ },
+ {
+  "type": "transform",
+  "title_it": "Il «si» passivante e impersonale",
+  "title_en": "Passive and impersonal «si»",
+  "title_ru": "Пассивное и безличное «si»",
+  "instr_it": "Riformuli le frasi usando la costruzione con «si» (passivante o impersonale), a partire dall'inizio dato.",
+  "instr_en": "Rewrite the sentences using the «si» construction (passive or impersonal), starting from the given beginning.",
+  "instr_ru": "Перефразируйте предложения с конструкцией «si» (пассивной или безличной), начиная с данного начала.",
+  "gloss": [
+   {
+    "w": "mortaio",
+    "lemma": "mortaio",
+    "en": "mortar (for pounding)",
+    "ru": "ступка"
+   },
+   {
+    "w": "seadas",
+    "lemma": "seadas",
+    "en": "Sardinian fried cheese pastries",
+    "ru": "сардинские жареные пирожки с сыром"
+   },
+   {
+    "w": "sagra",
+    "lemma": "sagra",
+    "en": "local food festival",
+    "ru": "деревенский праздник местного блюда"
+   },
+   {
+    "w": "formaggio di fossa",
+    "lemma": "formaggio di fossa",
+    "en": "cheese matured in underground pits",
+    "ru": "сыр, выдержанный в ямах"
+   },
+   {
+    "w": "tramanda",
+    "lemma": "tramandare",
+    "en": "hands down (from generation to generation)",
+    "ru": "передаёт из поколения в поколение"
+   }
+  ],
+  "items": [
+   {
+    "source": "In Liguria il pesto viene preparato nel mortaio di marmo.",
+    "task": "Usa il «si» passivante.",
+    "start": "In Liguria il pesto",
+    "answers": [
+     "si prepara nel mortaio di marmo"
+    ],
+    "explain_en": "The si passivante replaces a passive with an unexpressed agent: «viene preparato» → «si prepara», the verb agreeing with «il pesto» (singular).",
+    "explain_ru": "Si passivante заменяет пассив без указания деятеля: «viene preparato» → «si prepara»; глагол согласуется с «il pesto» (ед. ч.)."
+   },
+   {
+    "source": "In Sardegna le seadas vengono servite con il miele amaro.",
+    "task": "Usa il «si» passivante.",
+    "start": "In Sardegna le seadas",
+    "answers": [
+     "si servono con il miele amaro",
+     "si servono col miele amaro"
+    ],
+    "explain_en": "With a plural subject the verb is plural: «si servono». *«Si serve le seadas» is a common error.",
+    "explain_ru": "При подлежащем во множественном числе глагол тоже во множественном: «si servono». *«Si serve le seadas» — частая ошибка."
+   },
+   {
+    "source": "Durante la sagra sono state vendute oltre tremila porzioni di arancini.",
+    "task": "Usa il «si» passivante nel tempo composto.",
+    "start": "Durante la sagra",
+    "answers": [
+     "si sono vendute oltre tremila porzioni di arancini"
+    ],
+    "explain_en": "In compound tenses the si passivante takes «essere» and the participle agrees with the subject: «si sono vendute» (porzioni, fem. plural).",
+    "explain_ru": "В сложных временах si passivante употребляется с «essere», причастие согласуется с подлежащим: «si sono vendute» (porzioni, ж. р. мн. ч.)."
+   },
+   {
+    "source": "Alle feste di paese la gente si diverte fino all'alba.",
+    "task": "Usa la costruzione impersonale.",
+    "start": "Alle feste di paese",
+    "answers": [
+     "ci si diverte fino all'alba"
+    ],
+    "explain_en": "Reflexive verbs cannot have «si si»: the impersonal form is «ci si» + 3rd person singular: «ci si diverte».",
+    "explain_ru": "У возвратных глаголов невозможно «si si»: безличная форма — «ci si» + 3-е лицо ед. ч.: «ci si diverte»."
+   },
+   {
+    "source": "Quando uno è giovane, è curioso di tutto.",
+    "task": "Usa la costruzione impersonale con «essere».",
+    "start": "Quando",
+    "answers": [
+     "si è giovani, si è curiosi di tutto",
+     "si è giovani si è curiosi di tutto"
+    ],
+    "explain_en": "With impersonal si, adjectives and nouns after «essere» go into the masculine plural: «si è giovani, si è curiosi».",
+    "explain_ru": "При безличном si именная часть после «essere» ставится в мужском роде множественного числа: «si è giovani, si è curiosi»."
+   },
+   {
+    "source": "Ieri le persone sono arrivate tardi alla processione.",
+    "task": "Usa la costruzione impersonale nel tempo composto.",
+    "start": "Ieri",
+    "answers": [
+     "si è arrivati tardi alla processione"
+    ],
+    "explain_en": "Impersonal si in compound tenses always takes «essere». With verbs that normally take «essere» (arrivare) the participle is masculine plural: «si è arrivati».",
+    "explain_ru": "Безличное si в сложных временах всегда употребляется с «essere». У глаголов, обычно спрягающихся с «essere» (arrivare), причастие стоит в м. р. мн. ч.: «si è arrivati»."
+   },
+   {
+    "source": "In quella trattoria abbiamo mangiato benissimo.",
+    "task": "Usa la costruzione impersonale nel tempo composto.",
+    "start": "In quella trattoria",
+    "answers": [
+     "si è mangiato benissimo"
+    ],
+    "explain_en": "With verbs that normally take «avere» (mangiare without an object) the impersonal compound form uses «essere» but a masculine singular participle: «si è mangiato» (not *mangiati).",
+    "explain_ru": "У глаголов, обычно спрягающихся с «avere» (mangiare без дополнения), безличная сложная форма образуется с «essere», но причастие остаётся в м. р. ед. ч.: «si è mangiato» (не *mangiati)."
+   },
+   {
+    "source": "La gente tramanda questa ricetta di madre in figlia.",
+    "task": "Usa il «si» con il pronome di ripresa.",
+    "start": "Questa ricetta",
+    "answers": [
+     "la si tramanda di madre in figlia",
+     "si tramanda di madre in figlia"
+    ],
+    "explain_en": "With a left-dislocated object the resumptive clitic precedes si: «la si tramanda» (never *si la). The simple si passivante «si tramanda» is also correct.",
+    "explain_ru": "При вынесенном влево дополнении местоимение-повтор стоит перед si: «la si tramanda» (никогда *si la). Простое si passivante «si tramanda» тоже правильно."
+   },
+   {
+    "source": "Il formaggio di fossa deve essere stagionato almeno tre mesi.",
+    "task": "Usa il «si» passivante con il verbo modale.",
+    "start": "Il formaggio di fossa",
+    "answers": [
+     "si deve stagionare almeno tre mesi",
+     "si deve stagionare per almeno tre mesi"
+    ],
+    "explain_en": "With modal verbs si precedes the modal and the infinitive is active: «si deve stagionare» (= deve essere stagionato).",
+    "explain_ru": "При модальных глаголах si ставится перед модальным глаголом, а инфинитив — в действительном залоге: «si deve stagionare» (= deve essere stagionato)."
+   },
+   {
+    "source": "La gente parla molto dei vini locali, ma pochi li conoscono davvero.",
+    "task": "Usa la costruzione impersonale con «ne».",
+    "start": "Dei vini locali",
+    "answers": [
+     "se ne parla molto, ma pochi li conoscono davvero",
+     "se ne parla molto ma pochi li conoscono davvero"
+    ],
+    "explain_en": "Before «ne», «si» becomes «se»: «se ne parla». «Ne» resumes the dislocated complement «dei vini locali» (parlare di).",
+    "explain_ru": "Перед «ne» «si» превращается в «se»: «se ne parla». «Ne» повторяет вынесенное дополнение «dei vini locali» (parlare di)."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str030"
+ },
+ {
+  "type": "cloze_mc",
+  "title_it": "L'ironia di Zeno",
+  "title_en": "Zeno's irony",
+  "title_ru": "Ирония Дзено",
+  "instr_it": "Legga il testo e scelga, per ogni spazio numerato, la parola o l'espressione adatta tra le quattro proposte.",
+  "instr_en": "Read the text and choose, for each numbered gap, the appropriate word or expression from the four options.",
+  "instr_ru": "Прочитайте текст и для каждого пронумерованного пропуска выберите подходящее слово или выражение из четырёх предложенных.",
+  "text": "Quando La coscienza di Zeno uscì, nel 1923, la critica italiana la accolse con un'indifferenza {1} gelida. Fu necessario l'intervento di Joyce, che dell'autore triestino era stato amico e in qualche misura allievo, perché in Francia se ne {2} il valore e, di riflesso, anche in patria si cominciasse a leggerlo con altri occhi.\nIl romanzo si presenta come il memoriale che il protagonista redige su invito del suo psicanalista. Zeno vi ripercorre le tappe della propria esistenza – il vizio del fumo, la morte del padre, il matrimonio, gli affari – con una sincerità soltanto {3}: a ogni pagina il lettore avverte che il narratore si concede attenuanti, {4} le proprie colpe, piega i fatti a proprio vantaggio.\nÈ qui che risiede la {5} modernità dell'opera. Svevo non giudica il suo personaggio; lo lascia parlare, e dal divario tra ciò che Zeno dice e ciò che lascia {6} nasce un'ironia sottile, mai sguaiata. L'«ultima sigaretta», più volte annunciata e mai davvero fumata, è diventata l'{7} di un'intera generazione di inetti, incapaci di trasformare i buoni propositi in azioni.\nEppure sarebbe riduttivo vedere in Zeno soltanto un perdente. Nelle ultime pagine egli si dichiara guarito, e lo fa con una sicurezza che ha qualcosa di {8}: la malattia, conclude, non è sua ma della vita stessa. Parole che, lette a un secolo di distanza, suonano come una {9} profezia, e che {10} chiunque abbia creduto di poter mettere ordine nella propria esistenza con un semplice atto di volontà.",
+  "items": [
+   {
+    "n": 1,
+    "options": [
+     "di gran lunga",
+     "a dir poco",
+     "a malapena",
+     "per sommi capi"
+    ],
+    "answer": 1,
+    "explain_en": "'A dir poco' (to say the least) intensifies the adjective: 'un'indifferenza a dir poco gelida'. 'Di gran lunga' modifies comparatives/superlatives; 'a malapena' (barely) contradicts the sense; 'per sommi capi' means 'in outline'.",
+    "explain_ru": "'A dir poco' (мягко говоря) усиливает прилагательное. 'Di gran lunga' употребляется со сравнительной/превосходной степенью; 'a malapena' (едва) противоречит смыслу; 'per sommi capi' — «в общих чертах»."
+   },
+   {
+    "n": 2,
+    "options": [
+     "riscontrasse",
+     "rivendicasse",
+     "riconoscesse",
+     "ricambiasse"
+    ],
+    "answer": 2,
+    "explain_en": "'Riconoscere il valore' is the natural collocation (to acknowledge the worth). 'Riscontrare' = to find/detect (errors, data), 'rivendicare' = to claim, 'ricambiare' = to return (a favour).",
+    "explain_ru": "'Riconoscere il valore' — устойчивое сочетание «признать ценность». 'Riscontrare' — обнаружить (ошибки, данные), 'rivendicare' — требовать, отстаивать, 'ricambiare' — отвечать взаимностью."
+   },
+   {
+    "n": 3,
+    "options": [
+     "apparente",
+     "disarmante",
+     "proverbiale",
+     "assoluta"
+    ],
+    "answer": 0,
+    "explain_en": "'Soltanto apparente' (only apparent) is confirmed by what follows: the narrator makes excuses and bends facts. 'Disarmante', 'proverbiale' and 'assoluta' would praise his sincerity, contradicting the text.",
+    "explain_ru": "'Soltanto apparente' (лишь кажущаяся) подтверждается дальнейшим: рассказчик оправдывается и искажает факты. 'Disarmante', 'proverbiale', 'assoluta' хвалили бы его искренность, что противоречит тексту."
+   },
+   {
+    "n": 4,
+    "options": [
+     "rivendica",
+     "espia",
+     "confessa",
+     "minimizza"
+    ],
+    "answer": 3,
+    "explain_en": "'Minimizza le proprie colpe' (plays down his faults) fits the list of self-serving strategies. 'Confessa' and 'espia' (atones for) go in the opposite direction; 'rivendica' (claims proudly) is illogical.",
+    "explain_ru": "'Minimizza le proprie colpe' (преуменьшает свою вину) вписывается в перечень самооправданий. 'Confessa' и 'espia' (искупает) — противоположный смысл; 'rivendica' (гордо отстаивает) нелогично."
+   },
+   {
+    "n": 5,
+    "options": [
+     "scontata",
+     "sconcertante",
+     "sconsiderata",
+     "sconsolata"
+    ],
+    "answer": 1,
+    "explain_en": "'Sconcertante modernità' = disconcerting, startling modernity. 'Scontata' (taken for granted) undermines the praise; 'sconsiderata' (reckless) and 'sconsolata' (disconsolate) do not collocate with 'modernità'.",
+    "explain_ru": "'Sconcertante modernità' — поразительная, озадачивающая современность. 'Scontata' (само собой разумеющаяся) обесценивает похвалу; 'sconsiderata' (безрассудная) и 'sconsolata' (безутешная) не сочетаются с 'modernità'."
+   },
+   {
+    "n": 6,
+    "options": [
+     "tralasciare",
+     "trascorrere",
+     "trasparire",
+     "trasalire"
+    ],
+    "answer": 2,
+    "explain_en": "'Lasciar trasparire' = to let show through, to betray. The other verbs look similar but mean 'to omit', 'to spend (time)', 'to startle'.",
+    "explain_ru": "'Lasciar trasparire' — позволить проступить, невольно выдать. Остальные глаголы похожи по форме, но значат «опустить», «проводить (время)», «вздрогнуть»."
+   },
+   {
+    "n": 7,
+    "options": [
+     "stemma",
+     "emblema",
+     "bollo",
+     "sigillo"
+    ],
+    "answer": 1,
+    "explain_en": "'Emblema' = symbol, emblem of a generation (and the elided article 'l'' requires a vowel). 'Stemma' is a coat of arms, 'bollo' a stamp, 'sigillo' a seal.",
+    "explain_ru": "'Emblema' — символ, эмблема поколения (к тому же усечённый артикль 'l'' требует гласной). 'Stemma' — герб, 'bollo' — штамп/марка, 'sigillo' — печать."
+   },
+   {
+    "n": 8,
+    "options": [
+     "sospeso",
+     "sospirato",
+     "sostenuto",
+     "sospetto"
+    ],
+    "answer": 3,
+    "explain_en": "'Avere qualcosa di sospetto' = to have something suspicious about it: Zeno's confidence is not to be trusted. The other words are near-homophones with unsuitable meanings (suspended, longed-for, haughty).",
+    "explain_ru": "'Avere qualcosa di sospetto' — в этом есть что-то подозрительное: уверенности Дзено нельзя доверять. Остальные слова созвучны, но значат «подвешенный», «долгожданный», «высокомерный»."
+   },
+   {
+    "n": 9,
+    "options": [
+     "beffarda",
+     "sbadata",
+     "bislacca",
+     "sbeffeggiata"
+    ],
+    "answer": 0,
+    "explain_en": "'Una beffarda profezia' = a mocking, ironic prophecy. 'Sbadata' (careless) and 'bislacca' (odd) do not fit; 'sbeffeggiata' (mocked) reverses the agent.",
+    "explain_ru": "'Una beffarda profezia' — насмешливое, ироничное пророчество. 'Sbadata' (рассеянная) и 'bislacca' (чудаковатая) не подходят; 'sbeffeggiata' (осмеянная) меняет смысл на противоположный."
+   },
+   {
+    "n": 10,
+    "options": [
+     "mettono in conto",
+     "danno adito a",
+     "chiamano in causa",
+     "fanno capo a"
+    ],
+    "answer": 2,
+    "explain_en": "'Chiamare in causa qualcuno' = to involve, implicate someone. 'Mettere in conto' = to take into account, 'dare adito a' = to give rise to, 'fare capo a' = to report to.",
+    "explain_ru": "'Chiamare in causa qualcuno' — затрагивать, касаться кого-либо. 'Mettere in conto' — учитывать, 'dare adito a' — давать повод, 'fare capo a' — подчиняться, сходиться к."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "in qualche misura",
+    "lemma": "in qualche misura",
+    "en": "to some extent",
+    "ru": "в какой-то мере"
+   },
+   {
+    "w": "di riflesso",
+    "lemma": "di riflesso",
+    "en": "as a knock-on effect",
+    "ru": "как следствие, косвенно"
+   },
+   {
+    "w": "memoriale",
+    "lemma": "memoriale",
+    "en": "memoir, written account",
+    "ru": "записки, мемуары"
+   },
+   {
+    "w": "redige",
+    "lemma": "redigere",
+    "en": "draws up, writes",
+    "ru": "составляет"
+   },
+   {
+    "w": "si concede attenuanti",
+    "lemma": "concedersi attenuanti",
+    "en": "grants himself mitigating circumstances",
+    "ru": "находит себе смягчающие обстоятельства"
+   },
+   {
+    "w": "piega i fatti",
+    "lemma": "piegare i fatti",
+    "en": "twists the facts",
+    "ru": "подгоняет факты"
+   },
+   {
+    "w": "divario",
+    "lemma": "divario",
+    "en": "gap",
+    "ru": "разрыв, расхождение"
+   },
+   {
+    "w": "sguaiata",
+    "lemma": "sguaiato",
+    "en": "coarse, vulgar",
+    "ru": "грубая, вульгарная"
+   },
+   {
+    "w": "inetti",
+    "lemma": "inetto",
+    "en": "inept people, 'unfit' men",
+    "ru": "неудачники, «неспособные»"
+   },
+   {
+    "w": "buoni propositi",
+    "lemma": "buon proposito",
+    "en": "good intentions, resolutions",
+    "ru": "благие намерения"
+   },
+   {
+    "w": "riduttivo",
+    "lemma": "riduttivo",
+    "en": "reductive",
+    "ru": "упрощённый, обедняющий"
+   }
+  ],
+  "skill": "strutture",
+  "id": "str031"
+ },
+ {
+  "type": "cloze_mc",
+  "title_it": "Disegno contro colore",
+  "title_en": "Drawing versus colour",
+  "title_ru": "Рисунок против цвета",
+  "instr_it": "Legga il testo e scelga, per ogni spazio numerato, la parola o l'espressione adatta tra le quattro proposte.",
+  "instr_en": "Read the text and choose, for each numbered gap, the appropriate word or expression from the four options.",
+  "instr_ru": "Прочитайте текст и для каждого пронумерованного пропуска выберите подходящее слово или выражение из четырёх предложенных.",
+  "text": "Nella seconda metà del Cinquecento, la storiografia artistica italiana si {1} attorno a una contrapposizione destinata a lunga fortuna: quella tra il disegno, vanto della scuola fiorentina, e il colore, prerogativa dei pittori veneziani. Giorgio Vasari, che di quella storiografia fu il padre riconosciuto, non nascose mai da quale parte {2} le sue simpatie. Pur riconoscendo a Tiziano un talento fuori dal comune, egli lamentava che il maestro cadorino non avesse studiato a {3} il disegno, e che dipingesse direttamente sulla tela senza un progetto preliminare.\nI veneziani, dal canto loro, non {4} le accuse. Ludovico Dolce rivendicò il primato del colorito, capace di restituire la morbidezza della carne e il {5} dell'aria in un modo che nessun contorno, per quanto esatto, avrebbe potuto eguagliare.\nOggi sappiamo che la contrapposizione era in larga parte {6}. Le indagini diagnostiche hanno rivelato che anche Tiziano disegnava, eccome: solo che lo faceva direttamente col pennello, correggendo e ripensando la composizione {7} lavorava. E d'altra parte non mancano, a Firenze, artisti di straordinaria sensibilità cromatica.\nResta il fatto che quel dibattito, per quanto schematico, {8} il segno di due modi diversi di concepire la pittura: l'uno fondato sull'idea, sulla progettazione intellettuale; l'altro sull'esperienza sensibile, sulla materia che prende forma sotto la mano. Una polarità che, {9} con altri nomi, ha attraversato l'intera storia dell'arte occidentale, e che non ha ancora {10} di interrogarci.",
+  "items": [
+   {
+    "n": 1,
+    "options": [
+     "sbilanciò",
+     "polarizzò",
+     "dilungò",
+     "ripiegò"
+    ],
+    "answer": 1,
+    "explain_en": "'Polarizzarsi attorno a' = to become polarised around (an opposition). 'Sbilanciarsi' = to commit oneself, 'dilungarsi' = to dwell at length, 'ripiegarsi' = to fold back / withdraw.",
+    "explain_ru": "'Polarizzarsi attorno a' — поляризоваться вокруг противопоставления. 'Sbilanciarsi' — высказаться определённо, 'dilungarsi' — распространяться, 'ripiegarsi' — сгибаться, замыкаться."
+   },
+   {
+    "n": 2,
+    "options": [
+     "penzolassero",
+     "sporgessero",
+     "pendessero",
+     "propendessero"
+    ],
+    "answer": 2,
+    "explain_en": "'Da quale parte pendessero le sue simpatie' = which way his sympathies leaned. 'Propendere' requires 'per' (propendere per); 'penzolare' (dangle) and 'sporgere' (stick out) are literal.",
+    "explain_ru": "'Da quale parte pendessero le sue simpatie' — на чью сторону склонялись его симпатии. 'Propendere' требует 'per'; 'penzolare' (болтаться) и 'sporgere' (выступать) — буквальные значения."
+   },
+   {
+    "n": 3,
+    "options": [
+     "oltranza",
+     "sufficienza",
+     "proposito",
+     "stento"
+    ],
+    "answer": 1,
+    "explain_en": "'A sufficienza' = enough. 'A oltranza' = to the bitter end, 'a proposito' = by the way / appropriately, 'a stento' = barely.",
+    "explain_ru": "'A sufficienza' — достаточно. 'A oltranza' — до последнего, 'a proposito' — кстати, 'a stento' — с трудом, едва."
+   },
+   {
+    "n": 4,
+    "options": [
+     "diedero adito",
+     "misero a tacere",
+     "fecero tesoro",
+     "incassarono in silenzio"
+    ],
+    "answer": 3,
+    "explain_en": "'Non incassarono in silenzio le accuse' = they did not take the accusations lying down, as the reply by Dolce shows. 'Dare adito a' and 'fare tesoro di' need a preposition; 'mettere a tacere' (silence) gives the wrong sense.",
+    "explain_ru": "'Non incassarono in silenzio le accuse' — не стали молча сносить обвинения (ответ Дольче это подтверждает). 'Dare adito a' и 'fare tesoro di' требуют предлога; 'mettere a tacere' (заглушить) даёт неверный смысл."
+   },
+   {
+    "n": 5,
+    "options": [
+     "vibrare",
+     "vagare",
+     "vacillare",
+     "valicare"
+    ],
+    "answer": 0,
+    "explain_en": "'Il vibrare dell'aria' = the shimmering of the air, a typical description of Venetian painting. 'Vagare' (wander), 'vacillare' (waver) and 'valicare' (cross a pass) do not fit.",
+    "explain_ru": "'Il vibrare dell'aria' — трепет, вибрация воздуха, типичное описание венецианской живописи. 'Vagare' (бродить), 'vacillare' (колебаться), 'valicare' (переходить перевал) не подходят."
+   },
+   {
+    "n": 6,
+    "options": [
+     "pretenziosa",
+     "pretestuosa",
+     "presuntuosa",
+     "premeditata"
+    ],
+    "answer": 1,
+    "explain_en": "'Pretestuosa' = specious, artificial: the text then shows the opposition was not real. 'Pretenziosa' (pretentious), 'presuntuosa' (arrogant) and 'premeditata' (premeditated) are false friends here.",
+    "explain_ru": "'Pretestuosa' — надуманная, натянутая: далее текст показывает, что противопоставление не было реальным. 'Pretenziosa' (претенциозная), 'presuntuosa' (самонадеянная), 'premeditata' (преднамеренная) — ложные друзья."
+   },
+   {
+    "n": 7,
+    "options": [
+     "a meno che",
+     "dal momento che",
+     "man mano che",
+     "nonostante che"
+    ],
+    "answer": 2,
+    "explain_en": "'Man mano che lavorava' = as he worked, progressively. 'A meno che' (unless) and 'nonostante che' (although) need the subjunctive and make no sense; 'dal momento che' (since) is causal.",
+    "explain_ru": "'Man mano che lavorava' — по ходу работы. 'A meno che' (если только не) и 'nonostante che' (хотя) требуют congiuntivo и нелогичны; 'dal momento che' (поскольку) — причинный союз."
+   },
+   {
+    "n": 8,
+    "options": [
+     "trae",
+     "pone",
+     "regge",
+     "porta"
+    ],
+    "answer": 3,
+    "explain_en": "'Portare il segno di' = to bear the mark of. 'Trarre', 'porre' and 'reggere' do not form this collocation.",
+    "explain_ru": "'Portare il segno di' — нести на себе отпечаток. 'Trarre', 'porre', 'reggere' не образуют этого сочетания."
+   },
+   {
+    "n": 9,
+    "options": [
+     "pur di",
+     "sia pure",
+     "anziché",
+     "semmai"
+    ],
+    "answer": 1,
+    "explain_en": "'Sia pure con altri nomi' = albeit under other names (concessive). 'Pur di' + infinitive = just to; 'anziché' = instead of; 'semmai' = if anything.",
+    "explain_ru": "'Sia pure con altri nomi' — пусть и под другими названиями (уступка). 'Pur di' + инфинитив — лишь бы; 'anziché' — вместо того чтобы; 'semmai' — разве что."
+   },
+   {
+    "n": 10,
+    "options": [
+     "smesso",
+     "concluso",
+     "esaurito",
+     "rinunciato"
+    ],
+    "answer": 0,
+    "explain_en": "'Non smettere di + infinitive' = not to stop doing. 'Concludere' and 'esaurire' do not take 'di' + infinitive; 'rinunciare' requires 'a'.",
+    "explain_ru": "'Non smettere di + инфинитив' — не переставать. 'Concludere' и 'esaurire' не управляют 'di' + инфинитив; 'rinunciare' требует 'a'."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "storiografia",
+    "lemma": "storiografia",
+    "en": "historiography",
+    "ru": "историография"
+   },
+   {
+    "w": "vanto",
+    "lemma": "vanto",
+    "en": "pride, boast",
+    "ru": "гордость"
+   },
+   {
+    "w": "prerogativa",
+    "lemma": "prerogativa",
+    "en": "prerogative, distinctive feature",
+    "ru": "прерогатива, отличительная черта"
+   },
+   {
+    "w": "fuori dal comune",
+    "lemma": "fuori dal comune",
+    "en": "out of the ordinary",
+    "ru": "незаурядный"
+   },
+   {
+    "w": "cadorino",
+    "lemma": "cadorino",
+    "en": "from Cadore (Titian's birthplace)",
+    "ru": "из Кадоре (родина Тициана)"
+   },
+   {
+    "w": "dal canto loro",
+    "lemma": "dal canto proprio",
+    "en": "for their part",
+    "ru": "со своей стороны"
+   },
+   {
+    "w": "colorito",
+    "lemma": "colorito",
+    "en": "colouring (painting technique)",
+    "ru": "колорит"
+   },
+   {
+    "w": "indagini diagnostiche",
+    "lemma": "indagine diagnostica",
+    "en": "diagnostic (scientific) analyses",
+    "ru": "технико-технологические исследования"
+   },
+   {
+    "w": "eccome",
+    "lemma": "eccome",
+    "en": "and how!, very much so",
+    "ru": "ещё как!"
+   },
+   {
+    "w": "schematico",
+    "lemma": "schematico",
+    "en": "schematic, oversimplified",
+    "ru": "схематичный"
+   },
+   {
+    "w": "polarità",
+    "lemma": "polarità",
+    "en": "polarity",
+    "ru": "полярность"
+   }
+  ],
+  "skill": "strutture",
+  "id": "str032"
+ },
+ {
+  "type": "cloze_mc",
+  "title_it": "Il ritorno dei dialetti",
+  "title_en": "The return of dialects",
+  "title_ru": "Возвращение диалектов",
+  "instr_it": "Legga il testo e scelga, per ogni spazio numerato, la parola o l'espressione adatta tra le quattro proposte.",
+  "instr_en": "Read the text and choose, for each numbered gap, the appropriate word or expression from the four options.",
+  "instr_ru": "Прочитайте текст и для каждого пронумерованного пропуска выберите подходящее слово или выражение из четырёх предложенных.",
+  "text": "Per gran parte del Novecento, parlare in dialetto è stato considerato un segno di arretratezza, quando non di vera e propria ignoranza. Generazioni di maestri elementari si sono {1} per sradicarlo dalle aule, convinti che l'unità linguistica fosse la {2} indispensabile dell'unità nazionale; e non pochi genitori, per risparmiare ai figli l'umiliazione che avevano subito, {3} di rivolgersi a loro soltanto in italiano.\nIl risultato è sotto gli occhi di tutti. Oggi i dialetti sono parlati prevalentemente dagli anziani e in contesti informali, e alcuni linguisti ne prevedono la scomparsa {4} pochi decenni. Eppure, a uno sguardo più attento, il quadro appare meno {5}. Da un lato, la ricerca sociolinguistica ha mostrato che l'abbandono del dialetto non ha prodotto un italiano uniforme, bensì una costellazione di italiani regionali, riconoscibili per l'intonazione, il lessico e persino certe {6} sintattiche. Dall'altro, si assiste da qualche anno a un ritorno del dialetto in ambiti dove nessuno se lo sarebbe aspettato: la canzone d'autore, il cinema, la narrativa, perfino la pubblicità.\nSi tratta, beninteso, di un dialetto diverso da quello dei nonni: meno legato alla comunicazione quotidiana e più {7} di valori espressivi, identitari, talvolta ludici. Chi lo usa non lo fa per necessità, ma per scelta, {8} il fatto di padroneggiare due codici non è più vissuto come un limite, ma come una ricchezza.\nSarebbe ingenuo, tuttavia, cantare vittoria. Un dialetto che si parla solo per gioco è già, in un certo senso, un dialetto {9}. La vera sfida, per chi ha a cuore questo patrimonio, è trovare il modo di trasmetterlo senza ridurlo a {10} folcloristico.",
+  "items": [
+   {
+    "n": 1,
+    "options": [
+     "adattati",
+     "adoperati",
+     "addossati",
+     "addentrati"
+    ],
+    "answer": 1,
+    "explain_en": "'Adoperarsi per' = to strive, make every effort to. 'Adattarsi' = to adapt, 'addossarsi' = to take on (a burden), 'addentrarsi' = to go deep into.",
+    "explain_ru": "'Adoperarsi per' — прилагать усилия, стараться. 'Adattarsi' — приспосабливаться, 'addossarsi' — взвалить на себя, 'addentrarsi' — углубляться."
+   },
+   {
+    "n": 2,
+    "options": [
+     "promessa",
+     "pretesa",
+     "premessa",
+     "presa"
+    ],
+    "answer": 2,
+    "explain_en": "'La premessa indispensabile' = the necessary precondition. 'Promessa' (promise), 'pretesa' (claim) and 'presa' (grip) are paronyms that do not fit.",
+    "explain_ru": "'La premessa indispensabile' — необходимое предварительное условие. 'Promessa' (обещание), 'pretesa' (претензия), 'presa' (хватка) — паронимы, которые не подходят."
+   },
+   {
+    "n": 3,
+    "options": [
+     "presero l'abitudine",
+     "fecero a meno",
+     "diedero per scontato",
+     "ebbero la meglio"
+    ],
+    "answer": 0,
+    "explain_en": "'Prendere l'abitudine di' + infinitive = to get into the habit of. 'Fare a meno di' (do without) reverses the meaning; 'dare per scontato' and 'avere la meglio' do not take 'di' + infinitive here.",
+    "explain_ru": "'Prendere l'abitudine di' + инфинитив — завести привычку. 'Fare a meno di' (обходиться без) переворачивает смысл; 'dare per scontato' и 'avere la meglio' здесь не управляют 'di' + инфинитив."
+   },
+   {
+    "n": 4,
+    "options": [
+     "sul filo di",
+     "nel giro di",
+     "alla stregua di",
+     "a ridosso di"
+    ],
+    "answer": 1,
+    "explain_en": "'Nel giro di pochi decenni' = within a few decades. 'Sul filo di' = on the edge of, 'alla stregua di' = on a par with, 'a ridosso di' = close behind / right next to.",
+    "explain_ru": "'Nel giro di pochi decenni' — в течение нескольких десятилетий. 'Sul filo di' — на грани, 'alla stregua di' — наравне с, 'a ridosso di' — вплотную к."
+   },
+   {
+    "n": 5,
+    "options": [
+     "losco",
+     "fioco",
+     "folto",
+     "fosco"
+    ],
+    "answer": 3,
+    "explain_en": "'Un quadro fosco' = a gloomy picture; 'meno fosco' = less bleak. 'Losco' = shady (dishonest), 'fioco' = faint (light/voice), 'folto' = thick (hair, crowd).",
+    "explain_ru": "'Un quadro fosco' — мрачная картина; 'meno fosco' — не столь мрачная. 'Losco' — тёмный (нечестный), 'fioco' — тусклый, 'folto' — густой."
+   },
+   {
+    "n": 6,
+    "options": [
+     "costrizioni",
+     "costruzioni",
+     "costituzioni",
+     "costernazioni"
+    ],
+    "answer": 1,
+    "explain_en": "'Costruzioni sintattiche' = syntactic constructions. The others are paronyms: constraints, constitutions, dismay.",
+    "explain_ru": "'Costruzioni sintattiche' — синтаксические конструкции. Остальные — паронимы: принуждения, конституции, смятение."
+   },
+   {
+    "n": 7,
+    "options": [
+     "incline",
+     "avvezzo",
+     "carico",
+     "propenso"
+    ],
+    "answer": 2,
+    "explain_en": "'Carico di valori' = charged with values (takes 'di'). 'Incline', 'avvezzo' and 'propenso' all take 'a' and refer to people's tendencies.",
+    "explain_ru": "'Carico di valori' — насыщенный ценностями (управляет 'di'). 'Incline', 'avvezzo', 'propenso' требуют 'a' и описывают склонности людей."
+   },
+   {
+    "n": 8,
+    "options": [
+     "ammesso che",
+     "tanto più che",
+     "purché",
+     "senza che"
+    ],
+    "answer": 1,
+    "explain_en": "'Tanto più che' (all the more so since) adds a reinforcing reason and takes the indicative ('non è più vissuto'). The other conjunctions require the subjunctive and give the wrong logic.",
+    "explain_ru": "'Tanto più che' (тем более что) вводит дополнительную причину и требует индикатива ('non è più vissuto'). Остальные союзы требуют congiuntivo и нарушают логику."
+   },
+   {
+    "n": 9,
+    "options": [
+     "imbalsamato",
+     "invasato",
+     "inamidato",
+     "insaporito"
+    ],
+    "answer": 0,
+    "explain_en": "'Imbalsamato' = embalmed: a dialect used only for fun is already, metaphorically, preserved but dead. 'Invasato' (possessed), 'inamidato' (starched), 'insaporito' (seasoned) do not fit.",
+    "explain_ru": "'Imbalsamato' — набальзамированный: диалект, на котором говорят лишь в шутку, уже как бы законсервирован, мёртв. 'Invasato' (одержимый), 'inamidato' (накрахмаленный), 'insaporito' (приправленный) не подходят."
+   },
+   {
+    "n": 10,
+    "options": [
+     "ordito",
+     "orlo",
+     "orpello",
+     "ormeggio"
+    ],
+    "answer": 2,
+    "explain_en": "'Orpello folcloristico' = folkloric tinsel, mere ornament. 'Ordito' = warp (weaving) / plot, 'orlo' = hem, edge, 'ormeggio' = mooring.",
+    "explain_ru": "'Orpello folcloristico' — фольклорная мишура, пустое украшение. 'Ordito' — основа (ткани) / замысел, 'orlo' — край, кайма, 'ormeggio' — швартовка."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "arretratezza",
+    "lemma": "arretratezza",
+    "en": "backwardness",
+    "ru": "отсталость"
+   },
+   {
+    "w": "quando non",
+    "lemma": "quando non",
+    "en": "if not (indeed)",
+    "ru": "а то и"
+   },
+   {
+    "w": "sradicarlo",
+    "lemma": "sradicare",
+    "en": "to uproot it",
+    "ru": "искоренить его"
+   },
+   {
+    "w": "è sotto gli occhi di tutti",
+    "lemma": "essere sotto gli occhi di tutti",
+    "en": "is plain for all to see",
+    "ru": "у всех на виду, очевиден"
+   },
+   {
+    "w": "costellazione",
+    "lemma": "costellazione",
+    "en": "constellation, array",
+    "ru": "созвездие, множество"
+   },
+   {
+    "w": "beninteso",
+    "lemma": "beninteso",
+    "en": "of course, mind you",
+    "ru": "разумеется"
+   },
+   {
+    "w": "identitari",
+    "lemma": "identitario",
+    "en": "related to identity",
+    "ru": "идентичностные"
+   },
+   {
+    "w": "ludici",
+    "lemma": "ludico",
+    "en": "playful",
+    "ru": "игровые"
+   },
+   {
+    "w": "padroneggiare",
+    "lemma": "padroneggiare",
+    "en": "to master",
+    "ru": "владеть в совершенстве"
+   },
+   {
+    "w": "cantare vittoria",
+    "lemma": "cantare vittoria",
+    "en": "to claim victory prematurely",
+    "ru": "праздновать победу"
+   },
+   {
+    "w": "ha a cuore",
+    "lemma": "avere a cuore",
+    "en": "cares about",
+    "ru": "принимает близко к сердцу"
+   }
+  ],
+  "skill": "strutture",
+  "id": "str033"
+ },
+ {
+  "type": "error",
+  "title_it": "Errori: la città che cambia",
+  "title_en": "Errors: the changing city",
+  "title_ru": "Ошибки: меняющийся город",
+  "instr_it": "Ogni frase contiene un errore. Lo individui e scriva la forma corretta.",
+  "instr_en": "Each sentence contains one error. Find it and write the correct form.",
+  "instr_ru": "В каждом предложении есть одна ошибка. Найдите её и напишите правильную форму.",
+  "gloss": [
+   {
+    "w": "piano regolatore",
+    "lemma": "piano regolatore",
+    "en": "zoning plan, master plan",
+    "ru": "генеральный план застройки"
+   },
+   {
+    "w": "riqualificazione",
+    "lemma": "riqualificazione",
+    "en": "urban regeneration",
+    "ru": "реконструкция, благоустройство"
+   },
+   {
+    "w": "hinterland",
+    "lemma": "hinterland",
+    "en": "outlying area around a city",
+    "ru": "пригородная зона"
+   },
+   {
+    "w": "a scapito della",
+    "lemma": "a scapito di",
+    "en": "to the detriment of",
+    "ru": "в ущерб"
+   },
+   {
+    "w": "stenta a decollare",
+    "lemma": "stentare a decollare",
+    "en": "struggles to take off",
+    "ru": "с трудом набирает обороты"
+   }
+  ],
+  "items": [
+   {
+    "sentence": "Benché il piano regolatore fosse stato approvato da anni, i lavori di riqualificazione non hanno mai cominciato, alimentando il malcontento dei residenti.",
+    "wrong": "non hanno mai cominciato",
+    "correct": [
+     "non sono mai cominciati"
+    ],
+    "explain_en": "When 'cominciare' is used intransitively (the works begin by themselves, no object), it takes 'essere' and the participle agrees with the subject: 'i lavori non sono mai cominciati'. 'Avere' is used only when someone begins something: 'l'impresa non ha mai cominciato i lavori'.",
+    "explain_ru": "Когда глагол «cominciare» употреблён непереходно (работы начинаются сами, без дополнения), он требует вспомогательного «essere», а причастие согласуется с подлежащим: «i lavori non sono mai cominciati». «Avere» нужен лишь тогда, когда кто-то начинает что-то: «l'impresa non ha mai cominciato i lavori»."
+   },
+   {
+    "sentence": "L'assessore ha dichiarato che il nuovo parco sarebbe stato inaugurato a giugno, a meno che il maltempo non lo impedisce.",
+    "wrong": "impedisce",
+    "correct": [
+     "impedisse"
+    ],
+    "explain_en": "'A meno che (non)' always requires the subjunctive. Since the main clause is in the past ('ha dichiarato... sarebbe stato'), the sequence of tenses requires the imperfect subjunctive: 'impedisse'.",
+    "explain_ru": "Союз «a meno che (non)» всегда требует сослагательного наклонения. Поскольку главное предложение в прошедшем времени («ha dichiarato… sarebbe stato»), по согласованию времён нужен congiuntivo imperfetto: «impedisse»."
+   },
+   {
+    "sentence": "Molti quartieri periferici, privi di servizi e di spazi verdi, sono diventati dormitori che la socialità stenta a decollare.",
+    "wrong": "che la socialità",
+    "correct": [
+     "in cui la socialità",
+     "dove la socialità",
+     "nei quali la socialità"
+    ],
+    "explain_en": "The relative pronoun expresses a place ('in those dormitory suburbs sociability struggles to take off'), so it must be introduced by a preposition: 'in cui', 'nei quali' or 'dove'. 'Che' can only be subject or direct object, and 'la socialità' is already the subject.",
+    "explain_ru": "Относительное местоимение выражает место («в этих спальных районах общение не складывается»), поэтому нужен предлог: «in cui», «nei quali» или «dove». «Che» может быть только подлежащим или прямым дополнением, а подлежащее здесь уже есть — «la socialità»."
+   },
+   {
+    "sentence": "Il rincaro degli affitti nel centro storico ha costretto molte famiglie di trasferirsi nell'hinterland, a scapito della coesione del tessuto sociale.",
+    "wrong": "di trasferirsi",
+    "correct": [
+     "a trasferirsi"
+    ],
+    "explain_en": "'Costringere qualcuno' governs the preposition 'a' before an infinitive: 'costringere a fare qualcosa'. The same applies to 'obbligare a', 'spingere a', 'indurre a'.",
+    "explain_ru": "Глагол «costringere qualcuno» управляет предлогом «a» перед инфинитивом: «costringere a fare qualcosa». Так же: «obbligare a», «spingere a», «indurre a»."
+   },
+   {
+    "sentence": "Gli urbanisti, di cui le proposte erano state ignorate per anni, sono stati finalmente consultati dalla giunta.",
+    "wrong": "di cui le proposte",
+    "correct": [
+     "le cui proposte"
+    ],
+    "explain_en": "To express possession ('whose proposals') Italian uses article + 'cui' + noun, with the article agreeing with the thing possessed: 'le cui proposte'. 'Di cui' means 'of which / about which' and cannot be followed by the possessed noun with its article.",
+    "explain_ru": "Для выражения принадлежности («чьи предложения») используется артикль + «cui» + существительное, причём артикль согласуется с тем, что принадлежит: «le cui proposte». «Di cui» значит «о котором / из которого» и не может стоять перед существительным-обладаемым с артиклем."
+   },
+   {
+    "sentence": "Se l'amministrazione avrebbe investito per tempo nel trasporto pubblico, oggi il traffico non paralizzerebbe la città ogni mattina.",
+    "wrong": "avrebbe investito",
+    "correct": [
+     "avesse investito"
+    ],
+    "explain_en": "In a hypothetical 'se' clause the conditional is never used: the past counterfactual requires the pluperfect subjunctive 'avesse investito'. The main clause correctly uses the present conditional because the consequence concerns the present (mixed conditional).",
+    "explain_ru": "В придаточном условия с «se» условное наклонение не употребляется: для нереального условия в прошлом нужен congiuntivo trapassato «avesse investito». В главном предложении condizionale presente верен, так как следствие относится к настоящему (смешанный тип)."
+   },
+   {
+    "sentence": "Dopo anni di rinvii e ricorsi, la metropolitana leggera è eventualmente entrata in funzione lo scorso dicembre, tra gli applausi dei pendolari.",
+    "wrong": "eventualmente",
+    "correct": [
+     "finalmente",
+     "alla fine",
+     "infine"
+    ],
+    "explain_en": "False friend: Italian 'eventualmente' means 'possibly, if need be', not 'eventually'. To say that something happened in the end after a long wait, use 'finalmente', 'alla fine' or 'infine'.",
+    "explain_ru": "Ложный друг переводчика: «eventualmente» значит «возможно, при необходимости», а не английское «eventually» (в конце концов). Чтобы сказать, что что-то наконец произошло, используют «finalmente», «alla fine» или «infine»."
+   },
+   {
+    "sentence": "Alcuni segnali di degrado, tipo l'abbandono degli edifici pubblici e la carenza di illuminazione, vengono sistematicamente sottovalutati dalle istituzioni.",
+    "wrong": "tipo",
+    "correct": [
+     "come",
+     "quali"
+    ],
+    "explain_en": "Register error: 'tipo' meaning 'such as' is colloquial and out of place in a formal text. The standard, formal equivalents are 'come' or 'quali'.",
+    "explain_ru": "Ошибка регистра: «tipo» в значении «такие как» — разговорное слово, неуместное в официальном тексте. Нормативные формальные варианты — «come» или «quali»."
+   },
+   {
+    "sentence": "Quando si è costretti a passare due ore al giorno nel traffico, si diventa inevitabilmente nervoso, e la qualità della vita ne risente.",
+    "wrong": "nervoso",
+    "correct": [
+     "nervosi"
+    ],
+    "explain_en": "With impersonal 'si' followed by a copular verb (essere, diventare, sembrare), the predicative adjective is masculine plural: 'si è stanchi', 'si diventa nervosi'. The first clause already shows the rule: 'si è costretti'.",
+    "explain_ru": "При безличном «si» с глаголом-связкой (essere, diventare, sembrare) именная часть сказуемого ставится в мужском роде множественного числа: «si è stanchi», «si diventa nervosi». В первой части фразы правило соблюдено: «si è costretti»."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str034"
+ },
+ {
+  "type": "error",
+  "title_it": "Errori: clima e ambiente",
+  "title_en": "Errors: climate and environment",
+  "title_ru": "Ошибки: климат и окружающая среда",
+  "instr_it": "Ogni frase contiene un errore. Lo individui e scriva la forma corretta.",
+  "instr_en": "Each sentence contains one error. Find it and write the correct form.",
+  "instr_ru": "В каждом предложении есть одна ошибка. Найдите её и напишите правильную форму.",
+  "gloss": [
+   {
+    "w": "messo in ginocchio",
+    "lemma": "mettere in ginocchio",
+    "en": "brought to its knees, crippled",
+    "ru": "поставил на колени, разорил"
+   },
+   {
+    "w": "stato di calamità naturale",
+    "lemma": "stato di calamità naturale",
+    "en": "state of natural disaster",
+    "ru": "режим стихийного бедствия"
+   },
+   {
+    "w": "trivellazioni",
+    "lemma": "trivellazione",
+    "en": "drilling (for oil or gas)",
+    "ru": "бурение (скважин)"
+   },
+   {
+    "w": "andati in fumo",
+    "lemma": "andare in fumo",
+    "en": "went up in smoke",
+    "ru": "сгорели, пошли прахом"
+   },
+   {
+    "w": "nutrono dubbi",
+    "lemma": "nutrire dubbi",
+    "en": "harbour doubts",
+    "ru": "питают сомнения"
+   }
+  ],
+  "items": [
+   {
+    "sentence": "Nonostante gli impegni assunti a Parigi, le emissioni globali di gas serra hanno continuato di aumentare, segno che le politiche finora adottate si sono rivelate insufficienti.",
+    "wrong": "continuato di aumentare",
+    "correct": [
+     "continuato ad aumentare",
+     "continuato a aumentare"
+    ],
+    "explain_en": "'Continuare' governs 'a' before an infinitive ('continuare a fare'); before a vowel the euphonic form 'ad' is normally used: 'hanno continuato ad aumentare'.",
+    "explain_ru": "Глагол «continuare» управляет предлогом «a» перед инфинитивом («continuare a fare»); перед гласной обычно используется благозвучная форма «ad»: «hanno continuato ad aumentare»."
+   },
+   {
+    "sentence": "Gli scienziati temono che il ghiacciaio della Marmolada potrebbe scomparire del tutto entro il 2050.",
+    "wrong": "potrebbe",
+    "correct": [
+     "possa"
+    ],
+    "explain_en": "Verbs of fear ('temere che', 'avere paura che') require the subjunctive in the subordinate clause. The conditional 'potrebbe' is a common colloquial substitute but is incorrect in standard Italian: 'temono che possa scomparire'.",
+    "explain_ru": "Глаголы страха («temere che», «avere paura che») требуют в придаточном сослагательного наклонения. Condizionale «potrebbe» — распространённая разговорная замена, но в нормативном языке это ошибка: «temono che possa scomparire»."
+   },
+   {
+    "sentence": "Di specie autoctone, in quel tratto di fiume, i biologi ne hanno censito appena tre.",
+    "wrong": "censito",
+    "correct": [
+     "censite"
+    ],
+    "explain_en": "When the partitive pronoun 'ne' precedes a compound tense with 'avere', the past participle must agree in gender and number with the noun 'ne' replaces (here 'specie', feminine plural): 'ne hanno censite tre'.",
+    "explain_ru": "Когда партитивное местоимение «ne» стоит перед сложным временем с «avere», причастие обязательно согласуется в роде и числе с существительным, которое «ne» заменяет (здесь «specie», ж. р. мн. ч.): «ne hanno censite tre»."
+   },
+   {
+    "sentence": "La siccità che ha colpito la pianura padana ha messo in ginocchio gli agricoltori, i quali chiedono che lo Stato dichiara lo stato di calamità naturale.",
+    "wrong": "dichiara",
+    "correct": [
+     "dichiari"
+    ],
+    "explain_en": "Verbs expressing a request or demand ('chiedere che', 'esigere che', 'pretendere che') require the subjunctive: 'chiedono che lo Stato dichiari'.",
+    "explain_ru": "Глаголы просьбы и требования («chiedere che», «esigere che», «pretendere che») требуют сослагательного наклонения: «chiedono che lo Stato dichiari»."
+   },
+   {
+    "sentence": "Gli ambientalisti hanno deciso di confrontare apertamente il governo sulla questione delle trivellazioni in Adriatico.",
+    "wrong": "confrontare",
+    "correct": [
+     "affrontare",
+     "sfidare"
+    ],
+    "explain_en": "False friend: 'confrontare' means 'to compare'. English 'to confront' someone is rendered by 'affrontare' or, more polemically, 'sfidare'.",
+    "explain_ru": "Ложный друг: «confrontare» значит «сравнивать». Английское «to confront» (выступить против кого-то) передаётся глаголом «affrontare» или, более полемично, «sfidare»."
+   },
+   {
+    "sentence": "Grazie all'ondata di calore, migliaia di ettari di bosco sono andati in fumo in pochi giorni.",
+    "wrong": "Grazie all'",
+    "correct": [
+     "A causa dell'",
+     "Per via dell'",
+     "In seguito all'"
+    ],
+    "explain_en": "'Grazie a' introduces a cause with a positive outcome. For a negative cause (the heatwave destroying forests) Italian uses 'a causa di', 'per via di' or 'in seguito a'; 'grazie a' here would sound sarcastic.",
+    "explain_ru": "«Grazie a» вводит причину с положительным результатом. Для отрицательной причины (жара уничтожила леса) используются «a causa di», «per via di» или «in seguito a»; «grazie a» здесь звучит как сарказм."
+   },
+   {
+    "sentence": "L'Unione europea ha varato un piano per ridurre le emissioni del 55% entro il 2030, ma molti esperti nutriscono dubbi sulla sua effettiva realizzabilità.",
+    "wrong": "nutriscono",
+    "correct": [
+     "nutrono"
+    ],
+    "explain_en": "'Nutrire' belongs to the third conjugation without the '-isc-' infix (like 'dormire', 'partire'): io nutro, loro nutrono. The collocation 'nutrire dubbi' means 'to harbour doubts'.",
+    "explain_ru": "Глагол «nutrire» спрягается без инфикса «-isc-» (как «dormire», «partire»): io nutro, loro nutrono. Сочетание «nutrire dubbi» означает «питать сомнения»."
+   },
+   {
+    "sentence": "Qualora le previsioni degli scienziati si riveleranno corrette, intere aree costiere saranno sommerse entro la fine del secolo.",
+    "wrong": "si riveleranno",
+    "correct": [
+     "si rivelino",
+     "si rivelassero"
+    ],
+    "explain_en": "'Qualora' (if, in case) always takes the subjunctive, never the indicative future: 'qualora si rivelino' (with a future main clause) or 'qualora si rivelassero' (more hypothetical, ideally with a conditional main clause).",
+    "explain_ru": "Союз «qualora» (если, в случае если) всегда требует сослагательного наклонения, а не будущего времени: «qualora si rivelino» (при главном в будущем) или «qualora si rivelassero» (более гипотетично, лучше с условным наклонением в главном)."
+   },
+   {
+    "sentence": "Come ribadito al convegno, la tutela della biodiversità è esiziale per la sopravvivenza stessa degli ecosistemi e, in ultima analisi, della nostra specie.",
+    "wrong": "esiziale",
+    "correct": [
+     "essenziale",
+     "vitale",
+     "indispensabile",
+     "fondamentale"
+    ],
+    "explain_en": "Paronym error: 'esiziale' means 'fatal, deadly' (from Latin exitium, 'ruin'), the opposite of what is meant. The context requires 'essenziale', 'vitale' or 'indispensabile'.",
+    "explain_ru": "Ошибка-пароним: «esiziale» значит «гибельный, губительный» (лат. exitium — «гибель»), то есть противоположное задуманному. По смыслу нужно «essenziale», «vitale» или «indispensabile»."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str035"
+ },
+ {
+  "type": "error",
+  "title_it": "Errori: aule di giustizia",
+  "title_en": "Errors: in the courtroom",
+  "title_ru": "Ошибки: в зале суда",
+  "instr_it": "Ogni frase contiene un errore. Lo individui e scriva la forma corretta.",
+  "instr_en": "Each sentence contains one error. Find it and write the correct form.",
+  "instr_ru": "В каждом предложении есть одна ошибка. Найдите её и напишите правильную форму.",
+  "gloss": [
+   {
+    "w": "ricorrente",
+    "lemma": "ricorrente",
+    "en": "appellant, claimant",
+    "ru": "истец, заявитель жалобы"
+   },
+   {
+    "w": "sospesa con la condizionale",
+    "lemma": "sospensione condizionale della pena",
+    "en": "suspended sentence",
+    "ru": "условное осуждение"
+   },
+   {
+    "w": "ricorrerà in appello",
+    "lemma": "ricorrere in appello",
+    "en": "will appeal",
+    "ru": "подаст апелляцию"
+   },
+   {
+    "w": "istruttoria",
+    "lemma": "istruttoria",
+    "en": "pre-trial investigation, evidence-taking phase",
+    "ru": "предварительное следствие"
+   },
+   {
+    "w": "si riserva di decidere",
+    "lemma": "riservarsi di",
+    "en": "reserves the right to decide later",
+    "ru": "оставляет за собой право решить позже"
+   }
+  ],
+  "items": [
+   {
+    "sentence": "Il ricorrente ha deciso di adire alle vie legali dopo che la sua richiesta di risarcimento era stata respinta.",
+    "wrong": "adire alle vie legali",
+    "correct": [
+     "adire le vie legali",
+     "ricorrere alle vie legali"
+    ],
+    "explain_en": "'Adire' (to resort to a court) is a transitive verb: 'adire le vie legali', 'adire il giudice'. The preposition 'a' is used with the synonym 'ricorrere': 'ricorrere alle vie legali'. The error mixes the two constructions.",
+    "explain_ru": "«Adire» (обращаться в суд) — переходный глагол: «adire le vie legali», «adire il giudice». Предлог «a» нужен с синонимом «ricorrere»: «ricorrere alle vie legali». Ошибка — смешение двух конструкций."
+   },
+   {
+    "sentence": "Il giudice ha afflitto all'imputato una pena di tre anni di reclusione, sospesa con la condizionale.",
+    "wrong": "afflitto",
+    "correct": [
+     "inflitto"
+    ],
+    "explain_en": "Paronym error: a penalty is 'inflitta' (infliggere = to inflict). 'Affliggere' means 'to afflict, torment' and does not collocate with 'pena'. Similar collocations: 'infliggere una sanzione', 'comminare una pena'.",
+    "explain_ru": "Ошибка-пароним: наказание «inflitta» (infliggere — назначать, налагать). «Affliggere» значит «мучить, удручать» и с «pena» не сочетается. Ср. «infliggere una sanzione», «comminare una pena»."
+   },
+   {
+    "sentence": "La vittima del furto ha porto denuncia presso la stazione dei carabinieri il giorno stesso.",
+    "wrong": "porto denuncia",
+    "correct": [
+     "sporto denuncia",
+     "presentato denuncia"
+    ],
+    "explain_en": "The fixed legal collocation is 'sporgere denuncia' (participle 'sporto'), or 'presentare denuncia'. 'Porgere' (porto) is used for 'porgere le scuse / le condoglianze / il braccio'.",
+    "explain_ru": "Устойчивое юридическое сочетание — «sporgere denuncia» (причастие «sporto») или «presentare denuncia». «Porgere» (porto) употребляется в «porgere le scuse / le condoglianze / il braccio»."
+   },
+   {
+    "sentence": "La Corte ha stabilito che la norma, il quale era stata introdotta nel 2019, violava il principio di uguaglianza.",
+    "wrong": "il quale",
+    "correct": [
+     "la quale",
+     "che"
+    ],
+    "explain_en": "'Il quale' must agree in gender and number with its antecedent: 'la norma' is feminine singular, so 'la quale' (or simply 'che'). The participle 'introdotta' already shows the feminine agreement.",
+    "explain_ru": "«Il quale» согласуется в роде и числе со своим антецедентом: «la norma» — ж. р. ед. ч., значит «la quale» (или просто «che»). Причастие «introdotta» уже показывает женский род."
+   },
+   {
+    "sentence": "Qualunque è l'esito del processo, la difesa ha già annunciato che ricorrerà in appello.",
+    "wrong": "Qualunque è",
+    "correct": [
+     "Qualunque sia"
+    ],
+    "explain_en": "Concessive indefinite expressions such as 'qualunque', 'chiunque', 'dovunque', 'comunque' require the subjunctive: 'qualunque sia l'esito'.",
+    "explain_ru": "Уступительные неопределённые выражения «qualunque», «chiunque», «dovunque», «comunque» требуют сослагательного наклонения: «qualunque sia l'esito»."
+   },
+   {
+    "sentence": "L'avvocato dichiarò ai giornalisti che il suo assistito si sarebbe presentato in aula domani.",
+    "wrong": "domani",
+    "correct": [
+     "il giorno dopo",
+     "l'indomani",
+     "il giorno seguente",
+     "il giorno successivo"
+    ],
+    "explain_en": "In reported speech after a past verb, time deictics shift: 'domani' becomes 'il giorno dopo / l'indomani / il giorno seguente', consistent with the future-in-the-past 'si sarebbe presentato'.",
+    "explain_ru": "В косвенной речи после глагола в прошедшем времени дейктические слова меняются: «domani» становится «il giorno dopo / l'indomani / il giorno seguente», в согласии с «будущим в прошедшем» «si sarebbe presentato»."
+   },
+   {
+    "sentence": "Il testimone ha affermato di non aver mai visto l'imputato, benché diverse fotografie lo ritraevano accanto alla vittima.",
+    "wrong": "ritraevano",
+    "correct": [
+     "ritraessero"
+    ],
+    "explain_en": "'Benché' (although) always requires the subjunctive; with a past main clause the imperfect subjunctive is needed: 'benché diverse fotografie lo ritraessero'.",
+    "explain_ru": "«Benché» (хотя) всегда требует сослагательного наклонения; при главном в прошедшем — congiuntivo imperfetto: «benché diverse fotografie lo ritraessero»."
+   },
+   {
+    "sentence": "In merito della questione sollevata dalla difesa, la Corte si riserva di decidere nella prossima udienza.",
+    "wrong": "In merito della",
+    "correct": [
+     "In merito alla"
+    ],
+    "explain_en": "The prepositional phrase is 'in merito a' (regarding): 'in merito alla questione'. Compare 'a proposito di', 'riguardo a', 'circa'.",
+    "explain_ru": "Предложный оборот — «in merito a» (относительно): «in merito alla questione». Ср. «a proposito di», «riguardo a», «circa»."
+   },
+   {
+    "sentence": "Al termine dell'istruttoria, nessun testimone non aveva confermato la versione fornita dall'imputato, che appariva sempre meno credibile.",
+    "wrong": "non aveva confermato",
+    "correct": [
+     "aveva confermato"
+    ],
+    "explain_en": "When a negative word ('nessuno', 'niente', 'mai') precedes the verb, 'non' is not used: 'nessun testimone aveva confermato'. 'Non' is required only if the negative word follows the verb: 'non l'aveva confermata nessun testimone'.",
+    "explain_ru": "Если отрицательное слово («nessuno», «niente», «mai») стоит перед глаголом, «non» не ставится: «nessun testimone aveva confermato». «Non» нужно, только когда отрицательное слово следует за глаголом: «non l'aveva confermata nessun testimone»."
+   },
+   {
+    "sentence": "Data la gravità delle accuse, il consiglio ha deciso di differire il medico alla commissione disciplinare dell'Ordine.",
+    "wrong": "differire",
+    "correct": [
+     "deferire"
+    ],
+    "explain_en": "Paronym error: 'differire' means 'to postpone' (differire un'udienza). 'Deferire qualcuno a' means 'to refer someone to' a court or disciplinary body.",
+    "explain_ru": "Ошибка-пароним: «differire» значит «откладывать» (differire un'udienza). «Deferire qualcuno a» — «передать дело кого-либо» в суд или дисциплинарный орган."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str036"
  }
 ]
