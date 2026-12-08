@@ -2716,5 +2716,1177 @@
   ],
   "skill": "lettura",
   "id": "let018"
+ },
+ {
+  "type": "presence",
+  "title_it": "Il suolo che non torna",
+  "title_en": "The soil that never comes back",
+  "title_ru": "Почва, которая не возвращается",
+  "instr_it": "Legga il testo. Poi individui le informazioni presenti nel testo.",
+  "instr_en": "Read the text. Then identify the information that is present in the text.",
+  "instr_ru": "Прочитайте текст. Затем определите, какая информация присутствует в тексте.",
+  "text": "C'è una risorsa che non compare quasi mai nei programmi elettorali, eppure si consuma sotto i nostri occhi a una velocità che, se si trattasse di petrolio o di acqua, scatenerebbe allarmi quotidiani. È il suolo: quella pellicola di pochi decimetri, formatasi nel corso di secoli o millenni, da cui dipendono la produzione di cibo, l'assorbimento delle piogge, lo stoccaggio del carbonio, la vita di un numero sterminato di organismi. Ogni volta che un capannone, un parcheggio o una rotatoria lo ricoprono di cemento e asfalto, quella pellicola viene sigillata, e per tutti i fini pratici perduta.\n\nLa parola tecnica è impermeabilizzazione, e rende bene l'idea. Un suolo impermeabilizzato non assorbe più l'acqua, che scorre in superficie, si concentra, ingrossa i corsi d'acqua e li trasforma, nelle ore di pioggia intensa, in torrenti devastanti. Le alluvioni che periodicamente colpiscono le nostre pianure non sono soltanto il frutto di eventi meteorologici estremi, la cui frequenza il riscaldamento climatico sta peraltro accentuando: sono anche il conto, presentato con gli interessi, di decenni di edificazione disordinata.\n\nCiò che rende il fenomeno particolarmente insidioso è la sua natura incrementale. Nessuna singola lottizzazione appare, in sé, scandalosa. Si tratta sempre di qualche ettaro, giustificato da un'esigenza concreta: un polo logistico che porterà posti di lavoro, un centro commerciale che il comune vicino ha già, un'area artigianale che attende di essere riempita. Sommate, però, quelle decisioni minute disegnano una trasformazione di scala regionale, che nessuno ha mai deliberato come tale. È la tirannia delle piccole scelte: ciascuna ragionevole, il loro insieme irragionevole.\n\nVi concorre un meccanismo fiscale di cui si parla poco. Gli oneri di urbanizzazione, che i costruttori versano ai comuni, costituiscono per molte amministrazioni una voce di bilancio rilevante, talvolta indispensabile per far quadrare i conti. Si crea così un incentivo perverso: per finanziare i servizi ai cittadini esistenti, si autorizza nuova edificazione, che richiederà a sua volta nuovi servizi. Un sindaco che rinunciasse a nuove aree edificabili si troverebbe, paradossalmente, a dover tagliare la manutenzione delle scuole.\n\nLe soluzioni non sono misteriose, e alcune sono state sperimentate con successo altrove. Si tratta di privilegiare il recupero del patrimonio edilizio dismesso — le aree industriali abbandonate, i capannoni vuoti, le caserme in disuso, che punteggiano il territorio come cicatrici — rispetto all'occupazione di terreni agricoli; di introdurre meccanismi di compensazione, per cui chi impermeabilizza un ettaro debba restituirne uno all'uso naturale; di svincolare le finanze comunali dalla dipendenza dagli oneri di urbanizzazione. Da anni giace in Parlamento, in versioni sempre diverse, un disegno di legge che dovrebbe fissare un obiettivo di consumo netto pari a zero; da anni, puntualmente, il suo iter si arena.\n\nForse il problema è anche culturale. Siamo abituati a considerare un terreno non edificato come uno spazio vuoto, in attesa di una destinazione. Eppure un prato, un campo, un incolto non sono vuoti: svolgono, in silenzio e senza chiedere nulla, funzioni che pagheremmo carissime se dovessimo sostituirle con infrastrutture. Riconoscerlo sarebbe il primo passo per smettere di trattare il suolo come una merce inesauribile.",
+  "items": [
+   {
+    "s": "Lo strato di suolo fertile si forma in tempi lunghissimi.",
+    "present": true,
+    "explain_en": "Present: the soil is a film 'formatasi nel corso di secoli o millenni'.",
+    "explain_ru": "Присутствует: почва — это слой, «formatasi nel corso di secoli o millenni»."
+   },
+   {
+    "s": "L'impermeabilizzazione aggrava le alluvioni perché impedisce al terreno di assorbire la pioggia.",
+    "present": true,
+    "explain_en": "Present: sealed soil 'non assorbe più l'acqua', which swells rivers into 'torrenti devastanti'.",
+    "explain_ru": "Присутствует: запечатанная почва «non assorbe più l'acqua», и реки превращаются в «torrenti devastanti»."
+   },
+   {
+    "s": "L'Italia è il paese europeo con il più elevato consumo di suolo.",
+    "present": false,
+    "explain_en": "Absent: no country is named and no international comparison is made.",
+    "explain_ru": "Отсутствует: ни одна страна не названа, международного сравнения нет."
+   },
+   {
+    "s": "Le singole autorizzazioni a costruire riguardano spesso pochi ettari e sono motivate da esigenze concrete.",
+    "present": true,
+    "explain_en": "Present: 'Si tratta sempre di qualche ettaro, giustificato da un'esigenza concreta'.",
+    "explain_ru": "Присутствует: «Si tratta sempre di qualche ettaro, giustificato da un'esigenza concreta»."
+   },
+   {
+    "s": "Alcuni comuni hanno già adottato regolamenti che vietano di costruire su terreni agricoli.",
+    "present": false,
+    "explain_en": "Absent: the text says some solutions were tried 'altrove', but does not mention municipal bans on building on farmland.",
+    "explain_ru": "Отсутствует: сказано, что некоторые решения опробованы «altrove», но о муниципальных запретах строить на сельхозземлях речи нет."
+   },
+   {
+    "s": "Per molti comuni gli oneri di urbanizzazione sono una voce importante del bilancio.",
+    "present": true,
+    "explain_en": "Present: they are 'una voce di bilancio rilevante, talvolta indispensabile per far quadrare i conti'.",
+    "explain_ru": "Присутствует: это «una voce di bilancio rilevante, talvolta indispensabile per far quadrare i conti»."
+   },
+   {
+    "s": "I poli logistici creano in genere meno posti di lavoro di quanti ne promettano.",
+    "present": false,
+    "explain_en": "Absent: a logistics hub is mentioned only as an example of a justification ('porterà posti di lavoro'); its actual employment record is not discussed.",
+    "explain_ru": "Отсутствует: логистический центр упомянут лишь как пример обоснования («porterà posti di lavoro»); реальная занятость не обсуждается."
+   },
+   {
+    "s": "Tra le soluzioni proposte c'è il riuso di aree industriali, capannoni e caserme abbandonati.",
+    "present": true,
+    "explain_en": "Present: 'privilegiare il recupero del patrimonio edilizio dismesso — le aree industriali abbandonate, i capannoni vuoti, le caserme in disuso'.",
+    "explain_ru": "Присутствует: «privilegiare il recupero del patrimonio edilizio dismesso — le aree industriali abbandonate, i capannoni vuoti, le caserme in disuso»."
+   },
+   {
+    "s": "Il disegno di legge sul consumo di suolo zero è stato approvato da almeno una delle due Camere.",
+    "present": false,
+    "explain_en": "Absent: the text only says the bill has lain in Parliament for years and its progress 'si arena' every time; no approval by either chamber is mentioned.",
+    "explain_ru": "Отсутствует: сказано лишь, что законопроект годами лежит в парламенте и его рассмотрение каждый раз «si arena»; об одобрении какой-либо палатой не говорится."
+   },
+   {
+    "s": "Agli agricoltori che perdono terreni per l'edificazione spetta un indennizzo pubblico.",
+    "present": false,
+    "explain_en": "Absent: compensation is discussed only as restoring land to natural use ('restituirne uno all'uso naturale'), not as payments to farmers.",
+    "explain_ru": "Отсутствует: компенсация обсуждается лишь как возвращение земли в естественное состояние («restituirne uno all'uso naturale»), а не как выплаты фермерам."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "sterminato",
+    "lemma": "sterminato",
+    "en": "boundless, countless",
+    "ru": "бесчисленный, безграничный"
+   },
+   {
+    "w": "capannone",
+    "lemma": "capannone",
+    "en": "industrial shed, warehouse",
+    "ru": "ангар, производственный цех"
+   },
+   {
+    "w": "rotatoria",
+    "lemma": "rotatoria",
+    "en": "roundabout",
+    "ru": "круговая развязка"
+   },
+   {
+    "w": "impermeabilizzazione",
+    "lemma": "impermeabilizzazione",
+    "en": "soil sealing",
+    "ru": "запечатывание почвы"
+   },
+   {
+    "w": "ingrossa",
+    "lemma": "ingrossare",
+    "en": "swells",
+    "ru": "переполняет, вздувает"
+   },
+   {
+    "w": "lottizzazione",
+    "lemma": "lottizzazione",
+    "en": "division of land into building plots",
+    "ru": "разбивка земли на участки под застройку"
+   },
+   {
+    "w": "oneri di urbanizzazione",
+    "lemma": "oneri di urbanizzazione",
+    "en": "development charges paid to the municipality",
+    "ru": "сборы за застройку (в пользу муниципалитета)"
+   },
+   {
+    "w": "far quadrare i conti",
+    "lemma": "far quadrare i conti",
+    "en": "to balance the books",
+    "ru": "сводить концы с концами (в бюджете)"
+   },
+   {
+    "w": "dismesso",
+    "lemma": "dismesso",
+    "en": "disused, decommissioned",
+    "ru": "заброшенный, выведенный из эксплуатации"
+   },
+   {
+    "w": "punteggiano",
+    "lemma": "punteggiare",
+    "en": "dot, are scattered across",
+    "ru": "усеивают"
+   },
+   {
+    "w": "svincolare",
+    "lemma": "svincolare",
+    "en": "to free, release from a constraint",
+    "ru": "освободить от зависимости"
+   },
+   {
+    "w": "si arena",
+    "lemma": "arenarsi",
+    "en": "runs aground, stalls",
+    "ru": "застревает, буксует"
+   },
+   {
+    "w": "un incolto",
+    "lemma": "incolto",
+    "en": "uncultivated land",
+    "ru": "необработанная земля, пустошь"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let019"
+ },
+ {
+  "type": "presence",
+  "title_it": "Il paese che si riaccende",
+  "title_en": "The village that lights up again",
+  "title_ru": "Деревня, которая оживает",
+  "instr_it": "Legga il testo. Poi individui le informazioni presenti nel testo.",
+  "instr_en": "Read the text. Then identify the information that is present in the text.",
+  "instr_ru": "Прочитайте текст. Затем определите, какая информация присутствует в тексте.",
+  "text": "Fino a qualche anno fa, nel paese di quattrocento abitanti dove ho trascorso l'ultima settimana, l'evento più atteso dell'inverno era il passaggio del furgone del pescivendolo, il giovedì mattina. Oggi, nella vecchia scuola elementare chiusa nel 2009 per mancanza di alunni, una decina di persone siede davanti al computer in quello che il cartello all'ingresso definisce, con un anglicismo che i vecchi del paese pronunciano a modo loro, «coworking». C'è una programmatrice tornata da Milano, un grafico olandese, una traduttrice che lavora per un editore di Lione, due giovani che gestiscono da qui una piccola impresa di consulenza energetica.\n\nIl fenomeno, che la pandemia ha accelerato e che i giornali hanno battezzato con formule più o meno felici, viene spesso raccontato come la rivincita dei borghi sulle metropoli. La realtà, osservata da vicino, è più sfumata. I nuovi arrivati sono pochi, e la loro permanenza è spesso incerta: alcuni restano, altri ripartono dopo un inverno, scoraggiati dall'isolamento o dalla scoperta che la quiete, a lungo andare, può somigliare alla solitudine. Il sindaco, un ex insegnante che ha fatto della connessione in fibra ottica la battaglia del suo mandato, lo ammette senza giri di parole: «Non ci illudiamo che il telelavoro ripopoli l'Appennino. Ma dieci famiglie, qui, fanno la differenza tra un paese che muore e uno che resiste».\n\nLa differenza, in effetti, si misura in dettagli concreti. Con l'arrivo di tre bambini, la pluriclasse della frazione vicina ha evitato la chiusura. L'unico bar ha prolungato l'orario. Una coppia di trentenni ha rilevato il forno che il vecchio panettiere stava per abbandonare. Sono numeri minuscoli, che nelle statistiche nazionali scompaiono, ma che in un comune di queste dimensioni equivalgono a una piccola rivoluzione.\n\nNon mancano, tuttavia, le frizioni. Alcuni residenti guardano ai nuovi arrivati con una diffidenza che non è soltanto chiusura: temono che l'aumento della domanda faccia salire gli affitti, come è già accaduto in località più note, dove le case sono diventate inaccessibili ai giovani del posto. Altri lamentano che i «forestieri» vivano accanto alla comunità senza farne davvero parte: lavorano per clienti lontani, ordinano online, partecipano poco alle feste e alle assemblee. È un'obiezione che coglie un nodo reale. La tecnologia che permette di lavorare ovunque permette anche di non essere davvero da nessuna parte.\n\nGli studiosi delle aree interne insistono su un punto: la connettività è condizione necessaria ma non sufficiente. Senza servizi — un medico, una scuola, un trasporto pubblico che non costringa a dipendere dall'automobile — nessuna rete a banda larga basterà a trattenere chi ha figli o genitori anziani. E senza una visione che vada oltre l'emergenza, il rischio è che questi luoghi diventino dormitori di lusso per professionisti in fuga, anziché comunità vive.\n\nL'ultima sera, nella piazza deserta, la programmatrice tornata da Milano mi dice che la cosa più difficile non è stata adattarsi al silenzio, ma farsi accettare. «All'inizio ero quella che lavora al computer», racconta. «Adesso sono quella che ha portato le castagne alla sagra. È diverso». Forse, in quella differenza, c'è tutto quello che le statistiche non sanno misurare.",
+  "items": [
+   {
+    "s": "La scuola elementare del paese ha chiuso perché non c'erano più alunni.",
+    "present": true,
+    "explain_en": "Present: 'la vecchia scuola elementare chiusa nel 2009 per mancanza di alunni'.",
+    "explain_ru": "Присутствует: «la vecchia scuola elementare chiusa nel 2009 per mancanza di alunni»."
+   },
+   {
+    "s": "Il comune offre agevolazioni fiscali a chi decide di trasferirsi in paese.",
+    "present": false,
+    "explain_en": "Absent: the mayor's effort concerns fibre-optic connection; tax incentives are never mentioned.",
+    "explain_ru": "Отсутствует: усилия мэра связаны с оптоволокном; налоговые льготы не упоминаются."
+   },
+   {
+    "s": "Una parte dei nuovi arrivati riparte dopo aver trascorso un solo inverno in paese.",
+    "present": true,
+    "explain_en": "Present: 'altri ripartono dopo un inverno, scoraggiati dall'isolamento'.",
+    "explain_ru": "Присутствует: «altri ripartono dopo un inverno, scoraggiati dall'isolamento»."
+   },
+   {
+    "s": "Il sindaco ha fatto della fibra ottica la priorità del proprio mandato.",
+    "present": true,
+    "explain_en": "Present: he 'ha fatto della connessione in fibra ottica la battaglia del suo mandato'.",
+    "explain_ru": "Присутствует: он «ha fatto della connessione in fibra ottica la battaglia del suo mandato»."
+   },
+   {
+    "s": "La popolazione del paese è raddoppiata negli ultimi cinque anni.",
+    "present": false,
+    "explain_en": "Absent: the newcomers are 'pochi'; the text speaks of about ten families, not of the population doubling.",
+    "explain_ru": "Отсутствует: новоприбывших «pochi», речь идёт примерно о десяти семьях, а не об удвоении населения."
+   },
+   {
+    "s": "Grazie all'arrivo di alcuni bambini, una scuola con classi miste di una frazione vicina è rimasta aperta.",
+    "present": true,
+    "explain_en": "Present: 'Con l'arrivo di tre bambini, la pluriclasse della frazione vicina ha evitato la chiusura'.",
+    "explain_ru": "Присутствует: «Con l'arrivo di tre bambini, la pluriclasse della frazione vicina ha evitato la chiusura»."
+   },
+   {
+    "s": "Il bar del paese ha assunto nuovo personale.",
+    "present": false,
+    "explain_en": "Absent: the bar 'ha prolungato l'orario' (extended its opening hours); nothing is said about hiring.",
+    "explain_ru": "Отсутствует: бар «ha prolungato l'orario» (продлил часы работы); о найме персонала не сказано."
+   },
+   {
+    "s": "Il grafico olandese ha acquistato una casa nel centro del paese.",
+    "present": false,
+    "explain_en": "Absent: the Dutch designer is only listed among the coworkers; no house purchase is mentioned (the couple took over the bakery, not a house).",
+    "explain_ru": "Отсутствует: голландский дизайнер лишь упомянут среди работающих в коворкинге; о покупке дома не говорится (пара взяла в управление пекарню)."
+   },
+   {
+    "s": "Alcuni abitanti temono che l'arrivo di nuove persone faccia aumentare gli affitti.",
+    "present": true,
+    "explain_en": "Present: they fear 'che l'aumento della domanda faccia salire gli affitti'.",
+    "explain_ru": "Присутствует: они опасаются, «che l'aumento della domanda faccia salire gli affitti»."
+   },
+   {
+    "s": "Un medico di base visita il paese una volta alla settimana.",
+    "present": false,
+    "explain_en": "Absent: a doctor is mentioned only in general terms, as one of the services without which connectivity is not enough.",
+    "explain_ru": "Отсутствует: врач упомянут лишь в общем виде, как одна из услуг, без которых связи недостаточно."
+   },
+   {
+    "s": "Secondo gli studiosi, senza servizi essenziali la connessione veloce non basta a trattenere le famiglie.",
+    "present": true,
+    "explain_en": "Present: 'Senza servizi… nessuna rete a banda larga basterà a trattenere chi ha figli o genitori anziani'.",
+    "explain_ru": "Присутствует: «Senza servizi… nessuna rete a banda larga basterà a trattenere chi ha figli o genitori anziani»."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "pescivendolo",
+    "lemma": "pescivendolo",
+    "en": "fishmonger",
+    "ru": "торговец рыбой"
+   },
+   {
+    "w": "hanno battezzato",
+    "lemma": "battezzare",
+    "en": "have dubbed, named",
+    "ru": "окрестили, назвали"
+   },
+   {
+    "w": "rivincita",
+    "lemma": "rivincita",
+    "en": "revenge, comeback",
+    "ru": "реванш"
+   },
+   {
+    "w": "sfumata",
+    "lemma": "sfumato",
+    "en": "nuanced",
+    "ru": "неоднозначная, с оттенками"
+   },
+   {
+    "w": "senza giri di parole",
+    "lemma": "giro di parole",
+    "en": "without beating about the bush",
+    "ru": "без обиняков"
+   },
+   {
+    "w": "pluriclasse",
+    "lemma": "pluriclasse",
+    "en": "multi-grade class (pupils of different years together)",
+    "ru": "класс-комплект (ученики разных лет вместе)"
+   },
+   {
+    "w": "frazione",
+    "lemma": "frazione",
+    "en": "hamlet (administrative subdivision of a comune)",
+    "ru": "деревня-фракция (часть коммуны)"
+   },
+   {
+    "w": "ha rilevato",
+    "lemma": "rilevare",
+    "en": "has taken over (a business)",
+    "ru": "взял на себя, выкупил (дело)"
+   },
+   {
+    "w": "frizioni",
+    "lemma": "frizione",
+    "en": "frictions, tensions",
+    "ru": "трения"
+   },
+   {
+    "w": "forestieri",
+    "lemma": "forestiero",
+    "en": "outsiders, strangers",
+    "ru": "чужаки, приезжие"
+   },
+   {
+    "w": "coglie un nodo reale",
+    "lemma": "cogliere un nodo",
+    "en": "identifies a real crux",
+    "ru": "затрагивает реальную проблему"
+   },
+   {
+    "w": "aree interne",
+    "lemma": "aree interne",
+    "en": "inland areas (remote, depopulating zones)",
+    "ru": "внутренние районы (удалённые, теряющие население)"
+   },
+   {
+    "w": "sagra",
+    "lemma": "sagra",
+    "en": "village food festival",
+    "ru": "сельский праздник (гастрономический)"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let020"
+ },
+ {
+  "type": "presence",
+  "title_it": "Quando chiude il giornale di provincia",
+  "title_en": "When the local paper closes",
+  "title_ru": "Когда закрывается местная газета",
+  "instr_it": "Legga il testo. Poi individui le informazioni presenti nel testo.",
+  "instr_en": "Read the text. Then identify the information that is present in the text.",
+  "instr_ru": "Прочитайте текст. Затем определите, какая информация присутствует в тексте.",
+  "text": "Quando, lo scorso anno, il settimanale che per oltre settant'anni aveva raccontato la vita di una vallata alpina ha pubblicato il suo ultimo numero, la notizia ha meritato poche righe nelle pagine nazionali. Nessuno si è stupito: le copie vendute erano scese sotto le duemila, la pubblicità locale era migrata da tempo sulle piattaforme digitali, l'unico redattore assunto si avvicinava alla pensione. Una morte annunciata, si è detto, e in fondo indolore. Eppure, a distanza di qualche mese, chi vive in quella valle comincia ad accorgersi di che cosa ha perso.\n\nNon si tratta, o non soltanto, di nostalgia. Il settimanale era l'unico mezzo che seguisse con regolarità le sedute dei consigli comunali, che pubblicasse integralmente le delibere sugli appalti, che desse conto dei ricorsi al tribunale amministrativo contro la nuova cava. Da quando ha chiuso, quelle sedute si svolgono davanti a sale vuote. Le informazioni circolano ancora, certo, ma attraverso i gruppi di messaggistica e le pagine social, dove la voce di un consigliere vale quanto quella di un anonimo, e dove nessuno è tenuto a verificare nulla.\n\nI ricercatori che studiano il fenomeno hanno coniato un'espressione efficace: deserti informativi. Si tratta di territori nei quali non esiste più alcuna testata che si occupi in modo sistematico delle vicende locali. Gli studi condotti in vari paesi, pur con le cautele del caso, indicano correlazioni preoccupanti: dove scompare il giornalismo locale, la partecipazione alle elezioni amministrative tende a calare, i candidati sono meno numerosi, i costi degli appalti pubblici crescono. L'ipotesi è che la semplice presenza di un osservatore indipendente, anche modesto, eserciti una funzione di controllo diffuso, la cui efficacia si misura soprattutto quando viene a mancare.\n\nC'è poi una conseguenza meno visibile, ma non meno grave. Il giornale locale non si limitava a sorvegliare il potere: costruiva un racconto comune. Le pagine dei necrologi, le cronache delle feste patronali, i risultati della squadra di calcio della frazione componevano una specie di diario collettivo, in cui la comunità si riconosceva. I social network, che pure moltiplicano le occasioni di espressione, frammentano quel racconto in mille conversazioni separate, spesso rissose, nelle quali ciascuno parla al proprio gruppo.\n\nLe soluzioni sperimentate sono diverse e nessuna, per ora, si è rivelata risolutiva. In alcune zone sono nate cooperative di lettori che finanziano direttamente una piccola redazione; altrove fondazioni private o enti pubblici sostengono testate digitali senza scopo di lucro, con il rischio, però, di comprometterne l'indipendenza. Qualche università ha avviato progetti in cui gli studenti di giornalismo coprono la cronaca dei comuni privi di copertura. Sono esperimenti generosi, che tuttavia faticano a trovare un modello economico sostenibile.\n\nIl punto, forse, è che l'informazione locale è sempre stata un bene pubblico finanziato in modo privato: la pubblicità degli esercenti e le copie vendute in edicola pagavano, quasi per caso, un servizio di cui beneficiava l'intera collettività. Venuto meno quel sostegno, resta da decidere se e come la collettività intenda farsene carico. Non è una domanda tecnica, ma politica nel senso più alto. E chi oggi rimpiange il vecchio settimanale dovrebbe chiedersi, onestamente, quante volte lo abbia comprato.",
+  "items": [
+   {
+    "s": "Prima di chiudere, il settimanale vendeva meno di duemila copie.",
+    "present": true,
+    "explain_en": "Present: 'le copie vendute erano scese sotto le duemila'.",
+    "explain_ru": "Присутствует: «le copie vendute erano scese sotto le duemila»."
+   },
+   {
+    "s": "Dopo la chiusura, l'ex redattore ha aperto un blog di informazione locale.",
+    "present": false,
+    "explain_en": "Absent: we only learn that the sole staff journalist was close to retirement; nothing about what he did afterwards.",
+    "explain_ru": "Отсутствует: известно лишь, что единственный штатный редактор был близок к пенсии; о его дальнейших действиях ничего не сказано."
+   },
+   {
+    "s": "Il giornale pubblicava per intero le delibere comunali relative agli appalti.",
+    "present": true,
+    "explain_en": "Present: it was the only medium 'che pubblicasse integralmente le delibere sugli appalti'.",
+    "explain_ru": "Присутствует: это было единственное издание, «che pubblicasse integralmente le delibere sugli appalti»."
+   },
+   {
+    "s": "Il tribunale amministrativo ha infine autorizzato l'apertura della nuova cava.",
+    "present": false,
+    "explain_en": "Absent: the paper reported the appeals against the quarry, but their outcome is never given.",
+    "explain_ru": "Отсутствует: газета сообщала об исках против карьера, но их исход не указан."
+   },
+   {
+    "s": "Dove scompare il giornalismo locale, si osserva un calo dell'affluenza alle elezioni amministrative.",
+    "present": true,
+    "explain_en": "Present: 'la partecipazione alle elezioni amministrative tende a calare'.",
+    "explain_ru": "Присутствует: «la partecipazione alle elezioni amministrative tende a calare»."
+   },
+   {
+    "s": "Il governo ha istituito un fondo nazionale per sostenere l'informazione locale.",
+    "present": false,
+    "explain_en": "Absent: public bodies supporting non-profit outlets are mentioned generically, but no national government fund.",
+    "explain_ru": "Отсутствует: поддержка некоммерческих изданий государственными органами упоминается в общем виде, но не национальный фонд правительства."
+   },
+   {
+    "s": "Il finanziamento pubblico o privato di testate senza scopo di lucro può mettere a rischio la loro indipendenza.",
+    "present": true,
+    "explain_en": "Present: foundations or public bodies support them 'con il rischio, però, di comprometterne l'indipendenza'.",
+    "explain_ru": "Присутствует: фонды или государственные органы поддерживают их, «con il rischio, però, di comprometterne l'indipendenza»."
+   },
+   {
+    "s": "Il settimanale era stato fondato da un gruppo di sacerdoti della valle.",
+    "present": false,
+    "explain_en": "Absent: we know only that it existed for over seventy years; its founders are not mentioned.",
+    "explain_ru": "Отсутствует: известно лишь, что газета выходила более семидесяти лет; об основателях ничего не сказано."
+   },
+   {
+    "s": "In alcuni progetti universitari gli studenti di giornalismo raccontano la cronaca dei comuni senza copertura informativa.",
+    "present": true,
+    "explain_en": "Present: 'gli studenti di giornalismo coprono la cronaca dei comuni privi di copertura'.",
+    "explain_ru": "Присутствует: «gli studenti di giornalismo coprono la cronaca dei comuni privi di copertura»."
+   },
+   {
+    "s": "I gruppi di messaggistica della valle sono gestiti e moderati dall'amministrazione comunale.",
+    "present": false,
+    "explain_en": "Absent: the text says that in these groups nobody is obliged to check anything; it does not say who runs them.",
+    "explain_ru": "Отсутствует: в тексте сказано, что в этих группах никто ничего не обязан проверять, но не сказано, кто ими управляет."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "Una morte annunciata",
+    "lemma": "morte annunciata",
+    "en": "a death foretold",
+    "ru": "предсказуемая смерть"
+   },
+   {
+    "w": "delibere",
+    "lemma": "delibera",
+    "en": "resolutions, decisions (of a council)",
+    "ru": "постановления, решения (совета)"
+   },
+   {
+    "w": "appalti",
+    "lemma": "appalto",
+    "en": "public procurement contracts, tenders",
+    "ru": "госзаказы, подряды"
+   },
+   {
+    "w": "cava",
+    "lemma": "cava",
+    "en": "quarry",
+    "ru": "карьер"
+   },
+   {
+    "w": "hanno coniato",
+    "lemma": "coniare",
+    "en": "have coined",
+    "ru": "придумали (выражение)"
+   },
+   {
+    "w": "pur con le cautele del caso",
+    "lemma": "cautela",
+    "en": "albeit with due caution",
+    "ru": "хотя и с надлежащими оговорками"
+   },
+   {
+    "w": "viene a mancare",
+    "lemma": "venire a mancare",
+    "en": "disappears, is lost",
+    "ru": "исчезает, перестаёт существовать"
+   },
+   {
+    "w": "necrologi",
+    "lemma": "necrologio",
+    "en": "obituaries",
+    "ru": "некрологи"
+   },
+   {
+    "w": "feste patronali",
+    "lemma": "festa patronale",
+    "en": "patron saint festivals",
+    "ru": "праздники святого покровителя"
+   },
+   {
+    "w": "rissose",
+    "lemma": "rissoso",
+    "en": "quarrelsome, brawling",
+    "ru": "склочные, скандальные"
+   },
+   {
+    "w": "risolutiva",
+    "lemma": "risolutivo",
+    "en": "decisive, conclusive",
+    "ru": "решающая, окончательная"
+   },
+   {
+    "w": "esercenti",
+    "lemma": "esercente",
+    "en": "shopkeepers, local businesses",
+    "ru": "владельцы магазинов, местные торговцы"
+   },
+   {
+    "w": "farsene carico",
+    "lemma": "farsi carico",
+    "en": "to take charge of it, shoulder it",
+    "ru": "взять это на себя"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let021"
+ },
+ {
+  "type": "presence",
+  "title_it": "Il paziente medio non esiste",
+  "title_en": "The average patient does not exist",
+  "title_ru": "Среднего пациента не существует",
+  "instr_it": "Legga il testo. Poi individui le informazioni presenti nel testo.",
+  "instr_en": "Read the text. Then identify the information that is present in the text.",
+  "instr_ru": "Прочитайте текст. Затем определите, какая информация присутствует в тексте.",
+  "text": "Per gran parte della sua storia, la medicina ha studiato un corpo che non esiste: quello di un uomo di circa settanta chili, adulto, di corporatura media, assunto implicitamente come misura di tutti gli esseri umani. Le donne, quando non venivano escluse del tutto dagli studi clinici, erano considerate una variante di quel modello, con qualche complicazione ormonale che conveniva neutralizzare. Le ragioni di questa esclusione non erano soltanto ideologiche. Dopo le tragedie farmacologiche degli anni Sessanta, quando alcuni farmaci assunti in gravidanza avevano provocato gravi malformazioni nei neonati, le autorità sanitarie di molti paesi raccomandarono di escludere dalle sperimentazioni le donne in età fertile. Una precauzione comprensibile, che ebbe però l'effetto di estendere a metà della popolazione conclusioni tratte dall'altra metà.\n\nLe conseguenze sono emerse con lentezza, e talvolta in modo drammatico. L'esempio più citato è quello dell'infarto. Per decenni i manuali hanno descritto come sintomo tipico il dolore al petto che si irradia al braccio sinistro: un quadro frequente negli uomini, ma che nelle donne si presenta più spesso in forma atipica, con affanno, nausea, stanchezza, dolore alla schiena o alla mandibola. Il risultato è che molte pazienti arrivano in ospedale più tardi, vengono diagnosticate con maggiore ritardo e, in alcune casistiche, hanno esiti peggiori. Non perché la malattia sia più aggressiva, ma perché non la si riconosce.\n\nAnaloghe differenze riguardano la risposta ai farmaci. Il corpo femminile, mediamente più piccolo e con una diversa proporzione di massa grassa, metabolizza alcune sostanze in modo differente; i dosaggi stabiliti su campioni prevalentemente maschili possono quindi rivelarsi eccessivi, e gli effetti collaterali risultano, per diverse classi di farmaci, più frequenti nelle donne. Il problema, d'altronde, non è simmetrico ma reciproco: anche gli uomini pagano il prezzo di stereotipi diagnostici, per esempio nel caso dell'osteoporosi o della depressione, considerate a lungo malattie femminili e perciò sottodiagnosticate nella popolazione maschile.\n\nÈ da questa consapevolezza che è nata la cosiddetta medicina di genere, un'espressione che si presta a qualche equivoco. Non si tratta di una nuova specialità, né di una medicina «per le donne», ma di un approccio trasversale che chiede a ogni disciplina di considerare il sesso biologico e i fattori socioculturali legati al genere come variabili rilevanti. Il sesso influisce sulla genetica, sugli ormoni, sul metabolismo; il genere, inteso come insieme di ruoli e comportamenti sociali, incide sull'esposizione ai rischi, sull'accesso alle cure, sul modo stesso di descrivere i propri sintomi.\n\nI progressi degli ultimi anni sono innegabili. Molte agenzie regolatorie chiedono ora che i dati degli studi clinici siano analizzati separatamente per sesso, e in diversi paesi l'approccio di genere è entrato nei piani sanitari e nei programmi di formazione dei medici. Resta però un ritardo culturale difficile da colmare: generazioni di professionisti si sono formate su manuali che trattavano il maschile come neutro, e le abitudini cliniche, come tutte le abitudini, cambiano più lentamente delle conoscenze.\n\nL'obiettivo, a ben guardare, non è sostituire un paziente medio con due, uno maschile e uno femminile. È riconoscere che la variabilità è la regola, e che una medicina davvero precisa deve partire proprio da quella.",
+  "items": [
+   {
+    "s": "L'esclusione delle donne fertili dalle sperimentazioni fu raccomandata dopo i danni provocati da alcuni farmaci assunti in gravidanza.",
+    "present": true,
+    "explain_en": "Present: after the 1960s tragedies, health authorities 'raccomandarono di escludere dalle sperimentazioni le donne in età fertile'.",
+    "explain_ru": "Присутствует: после трагедий 1960-х органы здравоохранения «raccomandarono di escludere dalle sperimentazioni le donne in età fertile»."
+   },
+   {
+    "s": "Nelle donne l'infarto si manifesta spesso con sintomi diversi dal classico dolore al petto irradiato al braccio.",
+    "present": true,
+    "explain_en": "Present: in women it appears 'più spesso in forma atipica, con affanno, nausea, stanchezza…'.",
+    "explain_ru": "Присутствует: у женщин он проявляется «più spesso in forma atipica, con affanno, nausea, stanchezza…»."
+   },
+   {
+    "s": "Le donne si rivolgono al medico meno spesso degli uomini.",
+    "present": false,
+    "explain_en": "Absent: the text says women with a heart attack arrive at hospital later because symptoms are not recognised, but makes no general claim about how often women see a doctor.",
+    "explain_ru": "Отсутствует: сказано, что женщины с инфарктом попадают в больницу позже из-за нераспознанных симптомов, но нет общего утверждения о частоте обращения к врачу."
+   },
+   {
+    "s": "Le donne colpite da infarto ricevono talvolta la diagnosi con maggiore ritardo.",
+    "present": true,
+    "explain_en": "Present: many patients 'vengono diagnosticate con maggiore ritardo'.",
+    "explain_ru": "Присутствует: многим пациенткам «vengono diagnosticate con maggiore ritardo»."
+   },
+   {
+    "s": "Gli ormoni femminili riducono l'efficacia di alcuni antibiotici.",
+    "present": false,
+    "explain_en": "Absent: the text speaks of different metabolism and more side effects, but never of antibiotics or reduced efficacy.",
+    "explain_ru": "Отсутствует: говорится о другом метаболизме и более частых побочных эффектах, но не об антибиотиках и снижении эффективности."
+   },
+   {
+    "s": "Per diverse classi di farmaci gli effetti collaterali sono più frequenti nelle donne.",
+    "present": true,
+    "explain_en": "Present: 'gli effetti collaterali risultano, per diverse classi di farmaci, più frequenti nelle donne'.",
+    "explain_ru": "Присутствует: «gli effetti collaterali risultano, per diverse classi di farmaci, più frequenti nelle donne»."
+   },
+   {
+    "s": "La depressione negli uomini è stata a lungo sottodiagnosticata.",
+    "present": true,
+    "explain_en": "Present: osteoporosis and depression, seen as female diseases, were 'sottodiagnosticate nella popolazione maschile'.",
+    "explain_ru": "Присутствует: остеопороз и депрессия, считавшиеся женскими болезнями, были «sottodiagnosticate nella popolazione maschile»."
+   },
+   {
+    "s": "In Italia la medicina di genere è diventata una specializzazione universitaria autonoma.",
+    "present": false,
+    "explain_en": "Absent: Italy is not mentioned, and the text actually stresses that gender medicine is 'non… una nuova specialità' but a cross-cutting approach.",
+    "explain_ru": "Отсутствует: Италия не упоминается, а текст подчёркивает, что гендерная медицина — «non… una nuova specialità», а сквозной подход."
+   },
+   {
+    "s": "Oggi le donne rappresentano la maggioranza dei partecipanti agli studi clinici.",
+    "present": false,
+    "explain_en": "Absent: the text mentions progress (data analysed by sex) but gives no figures on current participation.",
+    "explain_ru": "Отсутствует: упоминается прогресс (анализ данных по полу), но нет данных о нынешнем участии женщин."
+   },
+   {
+    "s": "Molte agenzie regolatorie chiedono che i risultati degli studi clinici siano analizzati distinguendo per sesso.",
+    "present": true,
+    "explain_en": "Present: 'Molte agenzie regolatorie chiedono ora che i dati degli studi clinici siano analizzati separatamente per sesso'.",
+    "explain_ru": "Присутствует: «Molte agenzie regolatorie chiedono ora che i dati degli studi clinici siano analizzati separatamente per sesso»."
+   },
+   {
+    "s": "I medici più giovani applicano già in modo sistematico l'approccio di genere.",
+    "present": false,
+    "explain_en": "Absent: the text speaks of a cultural lag among generations trained on old textbooks, but says nothing about younger doctors' practice.",
+    "explain_ru": "Отсутствует: говорится о культурном отставании поколений, учившихся по старым учебникам, но ничего — о практике молодых врачей."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "corporatura",
+    "lemma": "corporatura",
+    "en": "build, physique",
+    "ru": "телосложение"
+   },
+   {
+    "w": "conveniva neutralizzare",
+    "lemma": "convenire",
+    "en": "it was expedient to neutralise",
+    "ru": "было удобно нейтрализовать"
+   },
+   {
+    "w": "si irradia",
+    "lemma": "irradiarsi",
+    "en": "radiates (pain)",
+    "ru": "иррадиирует, отдаёт (о боли)"
+   },
+   {
+    "w": "affanno",
+    "lemma": "affanno",
+    "en": "breathlessness",
+    "ru": "одышка"
+   },
+   {
+    "w": "mandibola",
+    "lemma": "mandibola",
+    "en": "jaw (lower jaw)",
+    "ru": "нижняя челюсть"
+   },
+   {
+    "w": "casistiche",
+    "lemma": "casistica",
+    "en": "case series, clinical records",
+    "ru": "серии клинических случаев"
+   },
+   {
+    "w": "sottodiagnosticate",
+    "lemma": "sottodiagnosticare",
+    "en": "underdiagnosed",
+    "ru": "недодиагностированные"
+   },
+   {
+    "w": "si presta a qualche equivoco",
+    "lemma": "prestarsi a",
+    "en": "lends itself to some misunderstanding",
+    "ru": "даёт повод для недоразумений"
+   },
+   {
+    "w": "trasversale",
+    "lemma": "trasversale",
+    "en": "cross-cutting",
+    "ru": "сквозной, междисциплинарный"
+   },
+   {
+    "w": "agenzie regolatorie",
+    "lemma": "agenzia regolatoria",
+    "en": "regulatory agencies",
+    "ru": "регулирующие органы"
+   },
+   {
+    "w": "colmare",
+    "lemma": "colmare",
+    "en": "to bridge, fill (a gap)",
+    "ru": "восполнить, преодолеть (отставание)"
+   },
+   {
+    "w": "a ben guardare",
+    "lemma": "a ben guardare",
+    "en": "on closer inspection",
+    "ru": "если присмотреться"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let022"
+ },
+ {
+  "type": "tfn",
+  "title_it": "Appennino, un palinsesto",
+  "title_en": "The Apennines as a palimpsest",
+  "title_ru": "Апеннины как палимпсест",
+  "instr_it": "Legga il testo. Poi indichi se le affermazioni sono vere (V), false (F) o non dette (ND) nel testo.",
+  "instr_en": "Read the text. Then state whether the statements are true (V), false (F) or not stated (ND) in the text.",
+  "instr_ru": "Прочитайте текст. Затем укажите, верны ли утверждения (V), неверны (F) или об этом в тексте не говорится (ND).",
+  "text": "Si parte da un paese che sulla carta conta duecento abitanti e che, in una mattina di novembre, sembra non averne nessuno. La piazza è pulita, il campanile intatto, le panchine allineate davanti al monumento ai caduti; manca soltanto la gente. Un gatto ci osserva dal davanzale di una casa con le imposte sbarrate, poi si ritira, come per pudore. Il sentiero comincia dietro la chiesa, e si capisce subito che un tempo era qualcosa di più di un sentiero: le pietre del fondo sono disposte con cura, ai lati corrono muretti a secco che nessuno ripara da decenni.\n\nCamminare nell'Appennino significa, prima o poi, imparare a leggere questo genere di segni. Il paesaggio che oggi appare selvaggio — boschi fitti, pascoli invasi dai rovi, ginestre che si arrampicano sui ruderi — è in realtà il risultato di un abbandono relativamente recente. Fino agli anni Cinquanta queste pendici erano coltivate quasi fino alla cima: terrazzamenti, castagneti da frutto, campi di farro e di lenticchie strappati alla montagna con una fatica che oggi riusciamo appena a immaginare. Quel che chiamiamo natura è, in buona parte, una storia umana interrotta.\n\nI geografi usano volentieri, a questo proposito, la metafora del palinsesto: il manoscritto antico raschiato e riscritto, in cui sotto il testo visibile affiorano le tracce di quello precedente. L'immagine è suggestiva, ma forse andrebbe rovesciata. Nell'Appennino non è il testo nuovo a coprire il vecchio; è il vecchio che, cancellato dall'uso, si lascia ricoprire da una scrittura che nessuno ha deciso — quella della vegetazione che avanza, del suolo che frana, dell'acqua che si riprende i suoi percorsi.\n\nSarebbe facile cedere, davanti a tutto questo, alla retorica della decadenza, o al suo rovescio altrettanto stucchevole: l'esaltazione della natura selvaggia ritrovata, del lupo che torna, della montagna finalmente restituita a sé stessa. Entrambe le letture hanno qualcosa di vero, ed entrambe tradiscono uno sguardo esterno, cittadino, che proietta sul paesaggio i propri desideri. Chi qui ci è nato, e magari se n'è andato, tende a vedere le cose in modo diverso: non un paesaggio da contemplare, ma un lavoro rimasto a metà, una casa di cui si possiede ancora la chiave.\n\nVerso mezzogiorno il sentiero sbuca su un crinale da cui si vedono, in lontananza, altri paesi aggrappati ai versanti, ciascuno con il suo campanile e i suoi silenzi. Un uomo sta tagliando legna davanti a una stalla. Ci saluta senza smettere di lavorare, e quando gli chiediamo quanta strada manchi al rifugio risponde con una misura che non è in chilometri ma in tempo: «Un'ora, se non vi fermate a guardare». Poi aggiunge, con un mezzo sorriso: «Ma voi vi fermerete».\n\nHa ragione. Ci fermiamo spesso, nel pomeriggio, e non sempre per guardare il panorama. A volte è un muretto, una fontana col nome inciso di chi la costruì, un forno a legna crollato in mezzo al bosco a trattenerci. Il paesaggio, qui, chiede di essere letto più che ammirato; e la lettura, come sempre, richiede tempo.",
+  "items": [
+   {
+    "s": "Secondo i dati ufficiali, il paese di partenza conta circa duecento abitanti.",
+    "answer": "V",
+    "explain_en": "«Un paese che sulla carta conta duecento abitanti»: «sulla carta» means officially, on paper, as opposed to the empty reality.",
+    "explain_ru": "«Un paese che sulla carta conta duecento abitanti»: «sulla carta» значит «официально, на бумаге», в отличие от пустой реальности."
+   },
+   {
+    "s": "Il sentiero che parte dietro la chiesa è regolarmente mantenuto dagli abitanti.",
+    "answer": "F",
+    "explain_en": "The dry-stone walls along it are ones «che nessuno ripara da decenni».",
+    "explain_ru": "Сухие каменные стенки вдоль тропы — те, «che nessuno ripara da decenni»: за ней давно никто не ухаживает."
+   },
+   {
+    "s": "Secondo l'autore, il paesaggio boscoso attuale deriva in larga parte dall'abbandono delle coltivazioni.",
+    "answer": "V",
+    "explain_en": "The wild-looking landscape «è in realtà il risultato di un abbandono relativamente recente»; «quel che chiamiamo natura è [...] una storia umana interrotta».",
+    "explain_ru": "Дикий на вид пейзаж «è in realtà il risultato di un abbandono relativamente recente»; «quel che chiamiamo natura è [...] una storia umana interrotta»."
+   },
+   {
+    "s": "L'autore giudica la metafora del palinsesto del tutto inadeguata e propone di abbandonarla.",
+    "answer": "F",
+    "explain_en": "He calls it «suggestiva» and only suggests that it «andrebbe rovesciata»: he reverses it, he does not discard it.",
+    "explain_ru": "Он называет метафору «suggestiva» и лишь предлагает её «перевернуть» («andrebbe rovesciata»), а не отказаться от неё."
+   },
+   {
+    "s": "L'autore condivide senza riserve l'entusiasmo per il ritorno della natura selvaggia.",
+    "answer": "F",
+    "explain_en": "He calls this view «altrettanto stucchevole» as the rhetoric of decline and says it betrays an outsider's, urban gaze.",
+    "explain_ru": "Он называет этот взгляд «altrettanto stucchevole», как и риторику упадка, и говорит, что он выдаёт внешний, городской взгляд."
+   },
+   {
+    "s": "Il ritorno del lupo ha provocato conflitti con gli allevatori della zona.",
+    "answer": "ND",
+    "explain_en": "The wolf is mentioned only as part of the «wilderness» rhetoric; nothing is said about conflicts with farmers.",
+    "explain_ru": "Волк упомянут лишь как элемент риторики «дикой природы»; о конфликтах со скотоводами ничего не сказано."
+   },
+   {
+    "s": "L'uomo incontrato sul crinale prevede che i camminatori impiegheranno più di un'ora per arrivare al rifugio.",
+    "answer": "V",
+    "explain_en": "«Un'ora, se non vi fermate a guardare [...] Ma voi vi fermerete»: he implies it will take them longer.",
+    "explain_ru": "«Un'ora, se non vi fermate a guardare [...] Ma voi vi fermerete» — он намекает, что дорога займёт у них больше часа."
+   },
+   {
+    "s": "Il rifugio è gestito da una cooperativa di giovani tornati in montagna.",
+    "answer": "ND",
+    "explain_en": "The refuge is only mentioned as a destination; its management is never described.",
+    "explain_ru": "Приют упомянут лишь как цель маршрута; о том, кто им управляет, не говорится."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "imposte sbarrate",
+    "lemma": "imposta / sbarrato",
+    "en": "shutters barred closed",
+    "ru": "наглухо закрытые ставни"
+   },
+   {
+    "w": "muretti a secco",
+    "lemma": "muretto a secco",
+    "en": "dry-stone walls",
+    "ru": "сухая каменная кладка, стенки без раствора"
+   },
+   {
+    "w": "rovi",
+    "lemma": "rovo",
+    "en": "brambles",
+    "ru": "ежевичник, колючий кустарник"
+   },
+   {
+    "w": "ruderi",
+    "lemma": "rudere",
+    "en": "ruins",
+    "ru": "руины, развалины"
+   },
+   {
+    "w": "pendici",
+    "lemma": "pendice",
+    "en": "slopes",
+    "ru": "склоны"
+   },
+   {
+    "w": "terrazzamenti",
+    "lemma": "terrazzamento",
+    "en": "terraces (agricultural)",
+    "ru": "террасы (сельскохозяйственные)"
+   },
+   {
+    "w": "raschiato",
+    "lemma": "raschiare",
+    "en": "scraped off",
+    "ru": "соскобленный"
+   },
+   {
+    "w": "stucchevole",
+    "lemma": "stucchevole",
+    "en": "cloying, tiresome",
+    "ru": "приторный, набивший оскомину"
+   },
+   {
+    "w": "crinale",
+    "lemma": "crinale",
+    "en": "ridge, crest",
+    "ru": "гребень хребта"
+   },
+   {
+    "w": "aggrappati ai versanti",
+    "lemma": "aggrapparsi / versante",
+    "en": "clinging to the mountainsides",
+    "ru": "прилепившиеся к склонам"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let023"
+ },
+ {
+  "type": "tfn",
+  "title_it": "Il caffè al banco",
+  "title_en": "Coffee at the counter",
+  "title_ru": "Кофе у стойки",
+  "instr_it": "Legga il testo. Poi indichi se le affermazioni sono vere (V), false (F) o non dette (ND) nel testo.",
+  "instr_en": "Read the text. Then state whether the statements are true (V), false (F) or not stated (ND) in the text.",
+  "instr_ru": "Прочитайте текст. Затем укажите, верны ли утверждения (V), неверны (F) или об этом в тексте не говорится (ND).",
+  "text": "Osservate un bar italiano alle otto del mattino e assisterete a una coreografia di precisione quasi militare. Si entra, si saluta — non sempre, ma più spesso di quanto si creda —, si ordina con una formula essenziale, si paga prima o dopo a seconda di consuetudini locali che nessun regolamento ha mai fissato, si beve in piedi in un tempo che raramente supera i due minuti, e si esce. Il tutto senza sedersi, senza togliersi il cappotto, spesso senza nemmeno appoggiare la borsa. Per lo straniero abituato alle lunghe soste nei caffè di altre capitali europee, la scena può risultare sconcertante: dove sarebbe, in tutto questo, il piacere?\n\nLa domanda è legittima, ma presuppone che il piacere del caffè al banco risieda nella bevanda. Non è così, o non soltanto. Il caffè al banco è anzitutto un rito di passaggio quotidiano, una soglia tra lo spazio domestico e quello del lavoro, e come tutti i riti vale per la sua forma più che per il suo contenuto. La brevità non è una mancanza, è la sua essenza: un caffè consumato in mezz'ora sarebbe un'altra cosa, forse più gradevole, ma diversa.\n\nVi è poi la dimensione sociale, che si coglie soltanto frequentando lo stesso bar per un certo tempo. Il cliente abituale non ha bisogno di ordinare: il barista, vedendolo entrare, ha già avviato la macchina. Questo riconoscimento silenzioso costituisce una forma di appartenenza che, nelle città dove i legami di vicinato si sono allentati, assume un valore difficilmente sopravvalutabile. Si conosce il barista per nome, si sa chi tra gli avventori ha appena avuto un nipote o perso il lavoro; si commentano la partita, il tempo, il governo, con quella leggerezza che consente di dire molto senza impegnarsi troppo.\n\nNon mancano, naturalmente, le ombre. Il prezzo della tazzina, tenuto basso per consuetudine e a lungo considerato una sorta di diritto acquisito, costringe molti gestori a margini irrisori, compensati con orari estenuanti e personale sottopagato. E la catena di produzione che conduce il chicco dalle piantagioni tropicali alla tazzina italiana resta, per lo più, fuori dal campo visivo del consumatore, che celebra la tradizione nazionale dimenticando che la materia prima di questa tradizione cresce a migliaia di chilometri di distanza.\n\nC'è infine chi annuncia la fine del rito, minacciato dalle catene internazionali, dalle capsule domestiche, dalle nuove abitudini dei più giovani, che il caffè lo prendono seduti, in bicchieri di cartone, magari con l'aggiunta di sciroppi impronunciabili. È possibile. Ma le tradizioni, quando si sentono minacciate, sanno essere sorprendentemente tenaci; e chi frequenta i bar delle periferie, dove nessun turista mette piede, ha l'impressione che la coreografia del mattino sia ancora lontana dal suo ultimo atto.",
+  "items": [
+   {
+    "s": "Il momento in cui si paga il caffè dipende da usanze locali non codificate.",
+    "answer": "V",
+    "explain_en": "One pays «prima o dopo a seconda di consuetudini locali che nessun regolamento ha mai fissato».",
+    "explain_ru": "Платят «prima o dopo a seconda di consuetudini locali che nessun regolamento ha mai fissato» — по неписаным местным обычаям."
+   },
+   {
+    "s": "Il caffè al banco dura normalmente più di cinque minuti.",
+    "answer": "F",
+    "explain_en": "It is drunk «in un tempo che raramente supera i due minuti».",
+    "explain_ru": "Его пьют «in un tempo che raramente supera i due minuti» — обычно не дольше двух минут."
+   },
+   {
+    "s": "Secondo l'autore, il valore del caffè al banco consiste soprattutto nella qualità della bevanda.",
+    "answer": "F",
+    "explain_en": "The question «presuppone che il piacere [...] risieda nella bevanda. Non è così, o non soltanto»: it is a ritual valued for its form.",
+    "explain_ru": "Вопрос «presuppone che il piacere [...] risieda nella bevanda. Non è così, o non soltanto»: это ритуал, ценный своей формой."
+   },
+   {
+    "s": "Per il cliente abituale, essere riconosciuto dal barista rappresenta una forma di appartenenza.",
+    "answer": "V",
+    "explain_en": "«Questo riconoscimento silenzioso costituisce una forma di appartenenza».",
+    "explain_ru": "«Questo riconoscimento silenzioso costituisce una forma di appartenenza» — молчаливое узнавание создаёт чувство принадлежности."
+   },
+   {
+    "s": "Il prezzo basso della tazzina ha ripercussioni negative sulle condizioni di lavoro nei bar.",
+    "answer": "V",
+    "explain_en": "It forces owners to «margini irrisori, compensati con orari estenuanti e personale sottopagato».",
+    "explain_ru": "Низкая цена вынуждает владельцев к «margini irrisori, compensati con orari estenuanti e personale sottopagato»."
+   },
+   {
+    "s": "L'Italia è il primo paese europeo per consumo di caffè pro capite.",
+    "answer": "ND",
+    "explain_en": "No consumption statistics are given in the text.",
+    "explain_ru": "Статистики потребления кофе в тексте нет."
+   },
+   {
+    "s": "L'autore considera ormai inevitabile la scomparsa del rito del caffè al banco.",
+    "answer": "F",
+    "explain_en": "He grants «È possibile», but argues traditions are «sorprendentemente tenaci» and the ritual seems «ancora lontana dal suo ultimo atto».",
+    "explain_ru": "Он допускает «È possibile», но считает традиции «sorprendentemente tenaci», а ритуал — «ancora lontana dal suo ultimo atto»."
+   },
+   {
+    "s": "Le catene internazionali di caffetterie hanno registrato una forte crescita nelle grandi città italiane.",
+    "answer": "ND",
+    "explain_en": "International chains are mentioned as a supposed threat, but no data on their growth is given.",
+    "explain_ru": "Международные сети упомянуты как предполагаемая угроза, но о их росте данных нет."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "consuetudini",
+    "lemma": "consuetudine",
+    "en": "customs, habits",
+    "ru": "обычаи"
+   },
+   {
+    "w": "sconcertante",
+    "lemma": "sconcertante",
+    "en": "disconcerting, baffling",
+    "ru": "обескураживающий"
+   },
+   {
+    "w": "soglia",
+    "lemma": "soglia",
+    "en": "threshold",
+    "ru": "порог"
+   },
+   {
+    "w": "allentati",
+    "lemma": "allentare",
+    "en": "loosened, weakened",
+    "ru": "ослабевшие"
+   },
+   {
+    "w": "difficilmente sopravvalutabile",
+    "lemma": "sopravvalutabile",
+    "en": "hard to overestimate",
+    "ru": "который трудно переоценить"
+   },
+   {
+    "w": "avventori",
+    "lemma": "avventore",
+    "en": "customers, patrons (of a bar)",
+    "ru": "посетители, завсегдатаи"
+   },
+   {
+    "w": "diritto acquisito",
+    "lemma": "diritto acquisito",
+    "en": "vested right, entitlement",
+    "ru": "приобретённое право"
+   },
+   {
+    "w": "margini irrisori",
+    "lemma": "irrisorio",
+    "en": "negligible profit margins",
+    "ru": "ничтожная прибыль"
+   },
+   {
+    "w": "estenuanti",
+    "lemma": "estenuante",
+    "en": "exhausting",
+    "ru": "изнурительные"
+   },
+   {
+    "w": "tenaci",
+    "lemma": "tenace",
+    "en": "tenacious, persistent",
+    "ru": "живучие, стойкие"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let024"
+ },
+ {
+  "type": "presence",
+  "title_it": "Gli angeli del fango",
+  "title_en": "The mud angels",
+  "title_ru": "Ангелы грязи",
+  "instr_it": "Legga il testo. Poi individui le informazioni presenti nel testo.",
+  "instr_en": "Read the text. Then identify the information that is present in the text.",
+  "instr_ru": "Прочитайте текст. Затем отметьте информацию, которая содержится в тексте.",
+  "text": "Avevo diciannove anni e una stanza in affitto in via dei Neri, a due passi da Santa Croce, quando l'Arno decise di riprendersi la città. Era il 4 novembre, giorno di festa, e la sera prima avevo fatto tardi con alcuni compagni di corso discutendo, ricordo, di Hegel e della fine della storia. Mi svegliò non il rumore dell'acqua, che fu silenziosissima, ma l'assenza di ogni altro rumore: niente motorini, niente voci, niente campane. Mi affacciai alla finestra e vidi che la strada era diventata un fiume color caffellatte, sul quale galleggiavano lentamente, con una sorta di dignità, una bicicletta, una sedia impagliata, un'insegna di tabaccheria.\n\nNei giorni che seguirono, la città si rivelò per ciò che era sotto la sua superficie di cartolina: un organismo fragile, costruito su un fiume di cui si era dimenticata la natura. La fanghiglia, mista alla nafta fuoriuscita dalle caldaie, si depositava ovunque, e aveva un odore che non ho più incontrato altrove e che, a distanza di sessant'anni, riconoscerei tra mille. Nelle cantine, nei magazzini, nei laboratori degli artigiani dell'Oltrarno, decenni di lavoro erano stati cancellati in una notte.\n\nFu allora che cominciarono ad arrivare. Ragazzi e ragazze da ogni parte d'Italia e d'Europa, molti dei quali non avevano mai visto Firenze, e che si presentavano agli angoli delle strade con gli stivali di gomma e la volontà ostinata di rendersi utili. Qualcuno, non so chi, li chiamò «angeli del fango», e il nome rimase. Io mi unii a un gruppo che lavorava nei sotterranei della Biblioteca Nazionale, dove migliaia di volumi giacevano inzuppati in una melma nerastra. Formavamo catene umane, passandoci i libri di mano in mano, dal buio delle cantine fino alla luce del piazzale, dove venivano caricati su camion diretti agli essiccatoi improvvisati in serre, stazioni, caserme.\n\nRicordo il peso di quei libri, che sembrava aumentare a ogni passaggio, e il silenzio quasi religioso con cui li maneggiavamo. Non sapevamo che cosa stessimo salvando: un incunabolo o un annuario commerciale, una gazzetta ottocentesca o una tesi di laurea dimenticata. Non importava. In quel gesto ripetuto mille volte, credo, molti di noi scoprirono per la prima volta un'idea di cultura che non aveva nulla a che fare con le discussioni della sera prima: non un possesso individuale, ma un'eredità fragile, di cui si diventa custodi senza averlo scelto.\n\nAnni dopo, tornando a Santa Croce, mi fermai a lungo davanti al Crocifisso di Cimabue, che l'acqua aveva sfigurato e che i restauratori avevano scelto di non ricostruire integralmente, lasciando riconoscibili le lacune. Mi parve la sola immagine onesta di quei giorni. La città aveva ritrovato i suoi colori, i turisti erano tornati, le botteghe avevano riaperto; ma da qualche parte, sotto l'intonaco rifatto, l'acqua continuava a parlare a chi voleva ascoltarla.\n\nDei compagni di quelle settimane ho perso le tracce quasi subito. Non ci scambiammo indirizzi, o se lo facemmo li dimenticammo. Mi capita, a volte, di chiedermi che cosa ne sia stato di loro, se anche loro conservino da qualche parte quell'odore, quel peso, quella luce sul piazzale. Mi piace pensare di sì.",
+  "items": [
+   {
+    "s": "All'epoca dell'alluvione il narratore frequentava l'università.",
+    "present": true,
+    "explain_en": "He had been out late «con alcuni compagni di corso» discussing Hegel, and he was nineteen: a university student.",
+    "explain_ru": "Он засиделся допоздна «con alcuni compagni di corso», обсуждая Гегеля, и ему было девятнадцать — он студент."
+   },
+   {
+    "s": "L'alluvione avvenne in un giorno festivo.",
+    "present": true,
+    "explain_en": "«Era il 4 novembre, giorno di festa».",
+    "explain_ru": "«Era il 4 novembre, giorno di festa» — это был праздничный день."
+   },
+   {
+    "s": "Il narratore fu svegliato dal fragore dell'acqua che invadeva la strada.",
+    "present": false,
+    "explain_en": "The opposite: «Mi svegliò non il rumore dell'acqua, che fu silenziosissima, ma l'assenza di ogni altro rumore».",
+    "explain_ru": "Наоборот: «Mi svegliò non il rumore dell'acqua, che fu silenziosissima, ma l'assenza di ogni altro rumore»."
+   },
+   {
+    "s": "Il fango era mescolato a combustibile proveniente dagli impianti di riscaldamento.",
+    "present": true,
+    "explain_en": "«La fanghiglia, mista alla nafta fuoriuscita dalle caldaie»: fuel oil from boilers.",
+    "explain_ru": "«La fanghiglia, mista alla nafta fuoriuscita dalle caldaie» — мазут из отопительных котлов."
+   },
+   {
+    "s": "Molti volontari giunsero anche da altri paesi europei.",
+    "present": true,
+    "explain_en": "«Ragazzi e ragazze da ogni parte d'Italia e d'Europa».",
+    "explain_ru": "«Ragazzi e ragazze da ogni parte d'Italia e d'Europa» — со всей Италии и Европы."
+   },
+   {
+    "s": "Fu il narratore stesso a coniare l'espressione «angeli del fango».",
+    "present": false,
+    "explain_en": "«Qualcuno, non so chi, li chiamò...»: he does not know who coined it.",
+    "explain_ru": "«Qualcuno, non so chi, li chiamò...» — рассказчик не знает, кто придумал это название."
+   },
+   {
+    "s": "I libri recuperati vennero asciugati in edifici adattati allo scopo.",
+    "present": true,
+    "explain_en": "They were taken to «essiccatoi improvvisati in serre, stazioni, caserme».",
+    "explain_ru": "Книги отвозили в «essiccatoi improvvisati in serre, stazioni, caserme» — импровизированные сушильни."
+   },
+   {
+    "s": "I volontari selezionavano con cura i volumi più preziosi da salvare per primi.",
+    "present": false,
+    "explain_en": "«Non sapevamo che cosa stessimo salvando [...] Non importava»: there was no selection by value.",
+    "explain_ru": "«Non sapevamo che cosa stessimo salvando [...] Non importava» — никакого отбора по ценности не было."
+   },
+   {
+    "s": "Il narratore perse nell'alluvione i libri che conservava nella sua stanza.",
+    "present": false,
+    "explain_en": "The text never mentions damage to his own room or belongings.",
+    "explain_ru": "О повреждении его комнаты или личных вещей в тексте ничего не говорится."
+   },
+   {
+    "s": "Il governo proclamò lo stato di emergenza nei giorni successivi.",
+    "present": false,
+    "explain_en": "No government measures are mentioned; the text focuses on volunteers.",
+    "explain_ru": "Никакие меры правительства не упоминаются; текст рассказывает о добровольцах."
+   },
+   {
+    "s": "Il restauro del Crocifisso di Cimabue ha lasciato visibili i danni subiti.",
+    "present": true,
+    "explain_en": "The restorers chose «di non ricostruire integralmente, lasciando riconoscibili le lacune».",
+    "explain_ru": "Реставраторы решили «di non ricostruire integralmente, lasciando riconoscibili le lacune»."
+   },
+   {
+    "s": "Il narratore è rimasto in contatto con alcuni dei volontari di quelle settimane.",
+    "present": false,
+    "explain_en": "«Dei compagni di quelle settimane ho perso le tracce quasi subito».",
+    "explain_ru": "«Dei compagni di quelle settimane ho perso le tracce quasi subito» — он почти сразу потерял их из виду."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "sedia impagliata",
+    "lemma": "impagliato",
+    "en": "straw-bottomed chair",
+    "ru": "стул с плетёным соломенным сиденьем"
+   },
+   {
+    "w": "fanghiglia",
+    "lemma": "fanghiglia",
+    "en": "sludge, slush of mud",
+    "ru": "жидкая грязь, слякоть"
+   },
+   {
+    "w": "nafta",
+    "lemma": "nafta",
+    "en": "fuel oil",
+    "ru": "мазут, нефтетопливо"
+   },
+   {
+    "w": "caldaie",
+    "lemma": "caldaia",
+    "en": "boilers",
+    "ru": "котлы"
+   },
+   {
+    "w": "inzuppati",
+    "lemma": "inzuppare",
+    "en": "soaked, drenched",
+    "ru": "промокшие насквозь"
+   },
+   {
+    "w": "melma",
+    "lemma": "melma",
+    "en": "slime, mire",
+    "ru": "ил, тина"
+   },
+   {
+    "w": "essiccatoi",
+    "lemma": "essiccatoio",
+    "en": "drying rooms/facilities",
+    "ru": "сушильни"
+   },
+   {
+    "w": "sfigurato",
+    "lemma": "sfigurare",
+    "en": "disfigured",
+    "ru": "изуродованный"
+   },
+   {
+    "w": "lacune",
+    "lemma": "lacuna",
+    "en": "losses, gaps (in a painting)",
+    "ru": "утраты (красочного слоя)"
+   },
+   {
+    "w": "intonaco",
+    "lemma": "intonaco",
+    "en": "plaster",
+    "ru": "штукатурка"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let025"
+ },
+ {
+  "type": "presence",
+  "title_it": "Sulle tracce di Piero",
+  "title_en": "In the footsteps of Piero",
+  "title_ru": "По следам Пьеро",
+  "instr_it": "Legga il testo. Poi individui le informazioni presenti nel testo.",
+  "instr_en": "Read the text. Then identify the information that is present in the text.",
+  "instr_ru": "Прочитайте текст. Затем отметьте информацию, которая содержится в тексте.",
+  "text": "C'è un modo di viaggiare in Italia che consiste nel seguire non una strada, ma un pittore. Il più adatto a questo genere di pellegrinaggio è forse Piero della Francesca, le cui opere principali, a differenza di quelle di tanti suoi contemporanei, sono rimaste in buona parte nei luoghi per cui furono concepite, sparse in un triangolo di colline tra la Toscana orientale e i confini dell'Umbria e delle Marche. Si può partire da Arezzo, proseguire per Monterchi e concludere a Sansepolcro, la cittadina natale del pittore: poche decine di chilometri, percorribili in una giornata, ma che chiedono di essere percorsi lentamente.\n\nAd Arezzo, nella basilica di San Francesco, il ciclo della Leggenda della Vera Croce occupa le pareti del coro con una solennità che lascia a lungo senza parole. Ciò che colpisce, prima ancora della perfezione geometrica delle composizioni, è la loro immobilità. Le figure di Piero non agiscono: stanno. Anche nelle scene di battaglia, dove cavalli e soldati si affollano in un tumulto di lance, ogni gesto sembra sospeso, come se il pittore avesse fermato il tempo nell'istante in cui l'azione diventa forma. Qualcuno ha parlato di freddezza; è più giusto, forse, parlare di una calma che non esclude l'emozione, ma la trattiene.\n\nMonterchi è poco più di un borgo, e la Madonna del Parto, che per secoli rimase in una piccola cappella di campagna, è oggi conservata in un museo allestito appositamente. Lo spostamento fu, a suo tempo, oggetto di polemiche accese: alcuni sostenevano che l'opera, sottratta al suo contesto, perdesse una parte essenziale del suo senso; altri ricordavano che le condizioni della cappella mettevano a rischio la sopravvivenza stessa dell'affresco. È un dilemma che attraversa l'intera storia della tutela, e a cui non esistono soluzioni indolori. L'immagine, comunque, resiste a qualsiasi allestimento: la Vergine, incinta, scosta con la mano la veste aperta sul ventre, mentre due angeli speculari sollevano i lembi di un padiglione come si apre un sipario.\n\nA Sansepolcro, infine, nel Museo Civico, attende la Resurrezione. Il Cristo emerge dal sepolcro con uno sguardo fisso, quasi spietato, mentre ai suoi piedi i soldati dormono in pose scomposte. Si racconta che durante la Seconda guerra mondiale un ufficiale britannico, incaricato di bombardare la cittadina, ritardasse l'attacco ricordandosi di aver letto che vi si trovava il più bel dipinto del mondo; nel frattempo i tedeschi si ritirarono, e la città fu risparmiata. L'aneddoto, come tutti gli aneddoti fortunati, è stato forse abbellito dal tempo; ma dice qualcosa di vero sul potere che una frase letta per caso può esercitare sulla storia.\n\nIl viaggio sulle tracce di Piero offre, oltre alle opere, un'esperienza più difficile da definire: quella di vedere il paesaggio con gli occhi del pittore. Le colline dolci e geometriche che fanno da sfondo ai suoi dipinti sono ancora lì, appena modificate, e chi le attraversa in una sera di settembre ha l'impressione, non del tutto illusoria, di camminare dentro un quadro. È un'impressione che nessun museo, per quanto ben allestito, potrà mai restituire.",
+  "items": [
+   {
+    "s": "Gran parte delle opere principali di Piero si trova ancora nei luoghi per cui fu realizzata.",
+    "present": true,
+    "explain_en": "His main works «sono rimaste in buona parte nei luoghi per cui furono concepite».",
+    "explain_ru": "Его главные работы «sono rimaste in buona parte nei luoghi per cui furono concepite»."
+   },
+   {
+    "s": "L'itinerario proposto si snoda su una distanza piuttosto limitata.",
+    "present": true,
+    "explain_en": "«Poche decine di chilometri, percorribili in una giornata».",
+    "explain_ru": "«Poche decine di chilometri, percorribili in una giornata» — несколько десятков километров."
+   },
+   {
+    "s": "Il ciclo di affreschi di Arezzo è stato restaurato di recente.",
+    "present": false,
+    "explain_en": "No restoration of the Arezzo cycle is mentioned.",
+    "explain_ru": "О реставрации цикла в Ареццо ничего не сказано."
+   },
+   {
+    "s": "L'autore propone di leggere l'immobilità delle figure come un'emozione trattenuta piuttosto che come freddezza.",
+    "present": true,
+    "explain_en": "«Qualcuno ha parlato di freddezza; è più giusto, forse, parlare di una calma che non esclude l'emozione, ma la trattiene».",
+    "explain_ru": "Автор пишет: «Qualcuno ha parlato di freddezza; è più giusto, forse, parlare di una calma che non esclude l'emozione, ma la trattiene» — то есть это сдержанное чувство, а не холодность."
+   },
+   {
+    "s": "La Madonna del Parto si trovava originariamente in una cappella rurale.",
+    "present": true,
+    "explain_en": "It «per secoli rimase in una piccola cappella di campagna».",
+    "explain_ru": "Фреска «per secoli rimase in una piccola cappella di campagna»."
+   },
+   {
+    "s": "Il trasferimento della Madonna del Parto nel museo fu deciso senza alcuna opposizione.",
+    "present": false,
+    "explain_en": "The move was «oggetto di polemiche accese».",
+    "explain_ru": "Перенос был «oggetto di polemiche accese» — вызвал острые споры."
+   },
+   {
+    "s": "Le donne in gravidanza possono visitare gratuitamente il museo di Monterchi.",
+    "present": false,
+    "explain_en": "Nothing is said about ticket prices or free entry.",
+    "explain_ru": "О ценах на билеты и бесплатном входе ничего не сказано."
+   },
+   {
+    "s": "Nella Resurrezione i soldati sono raffigurati addormentati ai piedi del Cristo.",
+    "present": true,
+    "explain_en": "«Ai suoi piedi i soldati dormono in pose scomposte».",
+    "explain_ru": "В тексте сказано: «Ai suoi piedi i soldati dormono in pose scomposte» — солдаты спят у ног Христа."
+   },
+   {
+    "s": "L'ufficiale britannico ricevette dai superiori l'ordine di risparmiare Sansepolcro.",
+    "present": false,
+    "explain_en": "He was ordered to bomb the town and delayed on his own initiative; no order to spare it is mentioned.",
+    "explain_ru": "Ему было поручено бомбить город, и он медлил по собственной инициативе; приказа пощадить город не было."
+   },
+   {
+    "s": "L'autore mette in dubbio la piena esattezza dell'aneddoto sull'ufficiale.",
+    "present": true,
+    "explain_en": "«Si racconta» and «è stato forse abbellito dal tempo» express doubt about its accuracy.",
+    "explain_ru": "«Si racconta» и «è stato forse abbellito dal tempo» выражают сомнение в точности рассказа."
+   },
+   {
+    "s": "Piero della Francesca scrisse anche trattati di matematica e di prospettiva.",
+    "present": false,
+    "explain_en": "True historically, but the text only mentions the «perfezione geometrica» of his compositions, not any treatises.",
+    "explain_ru": "Исторически это верно, но в тексте говорится лишь о «perfezione geometrica» композиций, а не о трактатах."
+   },
+   {
+    "s": "Il paesaggio che fa da sfondo ai dipinti di Piero è stato profondamente trasformato.",
+    "present": false,
+    "explain_en": "The opposite: the hills «sono ancora lì, appena modificate».",
+    "explain_ru": "Наоборот: холмы «sono ancora lì, appena modificate» — почти не изменились."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "pellegrinaggio",
+    "lemma": "pellegrinaggio",
+    "en": "pilgrimage",
+    "ru": "паломничество"
+   },
+   {
+    "w": "si affollano",
+    "lemma": "affollarsi",
+    "en": "crowd together, throng",
+    "ru": "толпятся"
+   },
+   {
+    "w": "trattiene",
+    "lemma": "trattenere",
+    "en": "holds back, restrains",
+    "ru": "сдерживает"
+   },
+   {
+    "w": "allestito appositamente",
+    "lemma": "allestire",
+    "en": "set up specially",
+    "ru": "специально оборудованный"
+   },
+   {
+    "w": "indolori",
+    "lemma": "indolore",
+    "en": "painless",
+    "ru": "безболезненные"
+   },
+   {
+    "w": "scosta",
+    "lemma": "scostare",
+    "en": "draws aside",
+    "ru": "отводит в сторону"
+   },
+   {
+    "w": "speculari",
+    "lemma": "speculare",
+    "en": "mirror-image, symmetrical",
+    "ru": "зеркально симметричные"
+   },
+   {
+    "w": "lembi",
+    "lemma": "lembo",
+    "en": "edges, flaps (of fabric)",
+    "ru": "края, полы (ткани)"
+   },
+   {
+    "w": "padiglione",
+    "lemma": "padiglione",
+    "en": "canopy, tent",
+    "ru": "шатёр, балдахин"
+   },
+   {
+    "w": "pose scomposte",
+    "lemma": "scomposto",
+    "en": "sprawling, disorderly poses",
+    "ru": "беспорядочные, неловкие позы"
+   },
+   {
+    "w": "abbellito",
+    "lemma": "abbellire",
+    "en": "embellished",
+    "ru": "приукрашенный"
+   }
+  ],
+  "skill": "lettura",
+  "id": "let026"
  }
 ]
