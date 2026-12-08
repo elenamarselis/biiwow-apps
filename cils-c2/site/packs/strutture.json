@@ -12521,5 +12521,2275 @@
   "instr_ru": "Дополните текст, выбрав для каждого пропуска правильный вариант из четырёх предложенных.",
   "skill": "strutture",
   "id": "str072"
+ },
+ {
+  "type": "error",
+  "title_it": "Errori: a tavola con la tradizione",
+  "title_en": "Errors: food and regional traditions",
+  "title_ru": "Ошибки: кухня и региональные традиции",
+  "instr_it": "Ogni frase contiene un errore. Lo individui e scriva la forma corretta.",
+  "instr_en": "Each sentence contains one error. Find it and write the correct form.",
+  "instr_ru": "В каждом предложении есть одна ошибка. Найдите её и напишите правильную форму.",
+  "gloss": [
+   {
+    "w": "a fuoco lentissimo",
+    "lemma": "a fuoco lento",
+    "en": "on a very low heat",
+    "ru": "на очень медленном огне"
+   },
+   {
+    "w": "stagionate",
+    "lemma": "stagionare",
+    "en": "aged, matured",
+    "ru": "выдержанные"
+   },
+   {
+    "w": "mantecate",
+    "lemma": "mantecare",
+    "en": "stir in butter/cheese to make creamy (risotto)",
+    "ru": "вмешайте масло и сыр до кремовой консистенции (о ризотто)"
+   },
+   {
+    "w": "pastiera",
+    "lemma": "pastiera",
+    "en": "Neapolitan Easter tart with ricotta and wheat",
+    "ru": "пастьера — неаполитанский пасхальный пирог с рикоттой и пшеницей"
+   },
+   {
+    "w": "semolino",
+    "lemma": "semolino",
+    "en": "semolina",
+    "ru": "манная крупа"
+   }
+  ],
+  "items": [
+   {
+    "sentence": "Quella domenica la nonna cuocette il ragù a fuoco lentissimo per sei ore, come voleva la tradizione napoletana.",
+    "wrong": "cuocette",
+    "correct": [
+     "cosse"
+    ],
+    "explain_en": "'Cuocere' has an irregular passato remoto: cossi, cocesti, cosse, cocemmo, coceste, cossero. 'Cuocette' does not exist.",
+    "explain_ru": "У «cuocere» неправильный passato remoto: cossi, cocesti, cosse, cocemmo, coceste, cossero. Формы «cuocette» нет."
+   },
+   {
+    "sentence": "Il ristorante stellato sul lago di Como offre un'esperienza di lussuria gastronomica a prezzi decisamente proibitivi.",
+    "wrong": "lussuria",
+    "correct": [
+     "lusso"
+    ],
+    "explain_en": "False friend: 'lussuria' means 'lust' (one of the seven deadly sins). English 'luxury' is 'lusso'.",
+    "explain_ru": "Ложный друг: «lussuria» значит «похоть, сладострастие» (один из семи смертных грехов). Английское «luxury» (роскошь) — «lusso»."
+   },
+   {
+    "sentence": "Per la sfoglia emiliana tradizionale servono un uovo ogni cento grammi di farina, nient'altro.",
+    "wrong": "servono un uovo",
+    "correct": [
+     "serve un uovo"
+    ],
+    "explain_en": "The subject of 'servire' is the postverbal 'un uovo' (singular), so the verb must be singular: 'serve un uovo'. With a plural subject: 'servono due uova'.",
+    "explain_ru": "Подлежащее при «servire» — стоящее после глагола «un uovo» (ед. ч.), поэтому глагол тоже в единственном числе: «serve un uovo». С подлежащим во мн. ч.: «servono due uova»."
+   },
+   {
+    "sentence": "I gnocchi alla romana, a differenza di quelli di patate, si preparano con il semolino e si gratinano in forno.",
+    "wrong": "I gnocchi",
+    "correct": [
+     "Gli gnocchi"
+    ],
+    "explain_en": "Masculine nouns beginning with 'gn', 'ps', 'pn', 'x', 'y', 'z' or 's + consonant' take 'lo / gli': 'lo gnocco, gli gnocchi'.",
+    "explain_ru": "Существительные мужского рода, начинающиеся с «gn», «ps», «pn», «x», «y», «z» или «s + согласная», требуют артиклей «lo / gli»: «lo gnocco, gli gnocchi»."
+   },
+   {
+    "sentence": "Nelle Langhe, dove si produce il Barolo e il Barbaresco, il paesaggio vitivinicolo è stato riconosciuto patrimonio dell'umanità.",
+    "wrong": "si produce",
+    "correct": [
+     "si producono"
+    ],
+    "explain_en": "With 'si passivante' the verb agrees with the noun that follows, which is the grammatical subject. Two coordinated nouns ('il Barolo e il Barbaresco') make a plural subject: 'si producono'.",
+    "explain_ru": "При «si passivante» глагол согласуется со следующим за ним существительным — грамматическим подлежащим. Два однородных существительных («il Barolo e il Barbaresco») дают множественное число: «si producono»."
+   },
+   {
+    "sentence": "Aggiungete un pò di zafferano sciolto nel brodo e mantecate con burro freddo e grana.",
+    "wrong": "un pò",
+    "correct": [
+     "un po'"
+    ],
+    "explain_en": "'Po'' is the apocope of 'poco': the dropped syllable is marked with an apostrophe, not an accent: 'un po''.",
+    "explain_ru": "«Po'» — апокопа слова «poco»: опущенный слог обозначается апострофом, а не ударением: «un po'»."
+   },
+   {
+    "sentence": "Le forme di Parmigiano vengono stagionate per almeno dodici mesi, prima che un esperto le batte con un martelletto per verificarne la qualità.",
+    "wrong": "le batte",
+    "correct": [
+     "le batta"
+    ],
+    "explain_en": "'Prima che' always takes the subjunctive: 'prima che un esperto le batta'.",
+    "explain_ru": "«Prima che» всегда требует сослагательного наклонения: «prima che un esperto le batta»."
+   },
+   {
+    "sentence": "La ricetta della pastiera varia a seconda dalla famiglia, e ogni nonna è convinta che la propria sia l'unica autentica.",
+    "wrong": "a seconda dalla",
+    "correct": [
+     "a seconda della"
+    ],
+    "explain_en": "The prepositional phrase is 'a seconda di' (depending on): 'a seconda della famiglia'.",
+    "explain_ru": "Предложный оборот — «a seconda di» (в зависимости от): «a seconda della famiglia»."
+   },
+   {
+    "sentence": "Dopo anni di esitazioni, mi sono finalmente deciso di iscrivermi a un corso per sommelier.",
+    "wrong": "deciso di",
+    "correct": [
+     "deciso a"
+    ],
+    "explain_en": "'Decidere di fare' (to decide to do) uses 'di', but the pronominal 'decidersi a fare' (to make up one's mind, to bring oneself to) uses 'a': 'mi sono deciso a iscrivermi'.",
+    "explain_ru": "«Decidere di fare» (решить сделать) — с «di», но возвратное «decidersi a fare» (решиться) — с «a»: «mi sono deciso a iscrivermi»."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str073"
+ },
+ {
+  "type": "error",
+  "title_it": "Errori: filosofia e lingua",
+  "title_en": "Errors: philosophy and language",
+  "title_ru": "Ошибки: философия и язык",
+  "instr_it": "Ogni frase contiene un errore. Lo individui e scriva la forma corretta.",
+  "instr_en": "Each sentence contains one error. Find it and write the correct form.",
+  "instr_ru": "В каждом предложении есть одна ошибка. Найдите её и напишите правильную форму.",
+  "gloss": [
+   {
+    "w": "libero arbitrio",
+    "lemma": "libero arbitrio",
+    "en": "free will",
+    "ru": "свобода воли"
+   },
+   {
+    "w": "lungi",
+    "lemma": "lungi da",
+    "en": "far from (literary)",
+    "ru": "далеко не, отнюдь не (книжн.)"
+   },
+   {
+    "w": "idee innate",
+    "lemma": "idea innata",
+    "en": "innate ideas",
+    "ru": "врождённые идеи"
+   },
+   {
+    "w": "presocratici",
+    "lemma": "presocratico",
+    "en": "Pre-Socratic (philosophers)",
+    "ru": "досократики"
+   },
+   {
+    "w": "archè",
+    "lemma": "archè",
+    "en": "first principle (Greek arché)",
+    "ru": "архе, первоначало"
+   }
+  ],
+  "items": [
+   {
+    "sentence": "I due filosofi hanno arguito per tutta la sera sul libero arbitrio, senza riuscire a convincersi a vicenda.",
+    "wrong": "hanno arguito",
+    "correct": [
+     "hanno discusso",
+     "hanno dibattuto",
+     "hanno disputato"
+    ],
+    "explain_en": "False friend: 'arguire' means 'to infer, deduce' (ne arguisco che...). English 'to argue' (debate, quarrel) is 'discutere', 'dibattere', 'disputare'.",
+    "explain_ru": "Ложный друг: «arguire» значит «заключать, делать вывод» (ne arguisco che…). Английское «to argue» (спорить) — «discutere», «dibattere», «disputare»."
+   },
+   {
+    "sentence": "Dopo ore di confronto serrato, nel dibattito si è giunto alla conclusione che la questione era mal posta.",
+    "wrong": "si è giunto",
+    "correct": [
+     "si è giunti"
+    ],
+    "explain_en": "With impersonal 'si' and a verb that takes 'essere' ('giungere'), the past participle is masculine plural: 'si è giunti', 'si è arrivati', 'si è partiti'.",
+    "explain_ru": "При безличном «si» с глаголом на «essere» («giungere») причастие ставится в мужском роде множественного числа: «si è giunti», «si è arrivati», «si è partiti»."
+   },
+   {
+    "sentence": "Il dialetto, lungi da essere scomparso, conosce oggi una nuova vitalità nella canzone e sui social network.",
+    "wrong": "lungi da essere",
+    "correct": [
+     "lungi dall'essere"
+    ],
+    "explain_en": "The literary phrase 'lungi da' (far from) is followed by an articulated preposition before an infinitive: 'lungi dall'essere scomparso'.",
+    "explain_ru": "Книжный оборот «lungi da» (далеко не) перед инфинитивом требует слитного предлога с артиклем: «lungi dall'essere scomparso»."
+   },
+   {
+    "sentence": "Poiché, secondo gli empiristi, ogni conoscenza derivi dall'esperienza sensibile, le idee innate non possono esistere.",
+    "wrong": "derivi",
+    "correct": [
+     "deriva"
+    ],
+    "explain_en": "Hypercorrection: causal conjunctions such as 'poiché', 'dato che', 'siccome' introduce a fact presented as real and take the indicative: 'poiché ogni conoscenza deriva'.",
+    "explain_ru": "Гиперкоррекция: причинные союзы «poiché», «dato che», «siccome» вводят факт, подаваемый как реальный, и требуют изъявительного наклонения: «poiché ogni conoscenza deriva»."
+   },
+   {
+    "sentence": "Secondo lo psicologo militare, dopo mesi di isolamento in trincea la morale dei soldati era ormai a terra.",
+    "wrong": "la morale dei soldati",
+    "correct": [
+     "il morale dei soldati"
+    ],
+    "explain_en": "'Il morale' (masculine) is the spirit, mood of a group; 'la morale' (feminine) is morality or the moral of a story. 'Avere il morale a terra' = to be in low spirits.",
+    "explain_ru": "«Il morale» (м. р.) — боевой дух, настроение; «la morale» (ж. р.) — мораль, нравственность или мораль басни. «Avere il morale a terra» — пасть духом."
+   },
+   {
+    "sentence": "L'etimologia di «ciao», di cui pochi parlanti ne sono consapevoli, rimanda al veneziano «s'ciavo», cioè «(sono vostro) schiavo».",
+    "wrong": "ne sono consapevoli",
+    "correct": [
+     "sono consapevoli"
+    ],
+    "explain_en": "Pleonasm: the relative 'di cui' already expresses the complement 'di qualcosa', so 'ne' (= di ciò) repeats it. Correct: 'di cui pochi parlanti sono consapevoli'.",
+    "explain_ru": "Плеоназм: относительное «di cui» уже выражает дополнение «di qualcosa», поэтому «ne» (= об этом) его повторяет. Верно: «di cui pochi parlanti sono consapevoli»."
+   },
+   {
+    "sentence": "I filosofi presocratici ricercarono l'archè, il principio di cui tutte le cose derivano e a cui fanno ritorno.",
+    "wrong": "di cui tutte",
+    "correct": [
+     "da cui tutte",
+     "dal quale tutte"
+    ],
+    "explain_en": "'Derivare' governs 'da' (derivare da qualcosa), so the relative must be 'da cui' or 'dal quale'.",
+    "explain_ru": "«Derivare» управляет предлогом «da» (derivare da qualcosa), поэтому относительное местоимение — «da cui» или «dal quale»."
+   },
+   {
+    "sentence": "Non è che il congiuntivo sta scomparendo: semplicemente, nel parlato informale, viene usato con minore frequenza.",
+    "wrong": "sta scomparendo",
+    "correct": [
+     "stia scomparendo"
+    ],
+    "explain_en": "'Non è che' (it's not that) introduces a denied hypothesis and requires the subjunctive: 'non è che stia scomparendo'.",
+    "explain_ru": "«Non è che» (не то чтобы) вводит отрицаемое предположение и требует сослагательного наклонения: «non è che stia scomparendo»."
+   },
+   {
+    "sentence": "Ognuno è libero di pensarla come vuole, purché rispetta le opinioni altrui e non pretende di imporre le proprie.",
+    "wrong": "purché rispetta",
+    "correct": [
+     "purché rispetti"
+    ],
+    "explain_en": "'Purché' (provided that) always requires the subjunctive: 'purché rispetti'. (Strictly, the coordinated verb should also become 'pretenda'.)",
+    "explain_ru": "«Purché» (при условии что) всегда требует сослагательного наклонения: «purché rispetti». (Строго говоря, и однородный глагол должен стать «pretenda».)"
+   }
+  ],
+  "skill": "strutture",
+  "id": "str074"
+ },
+ {
+  "type": "error",
+  "title_it": "Errori: lingua delle istituzioni",
+  "title_en": "Errors: the language of institutions",
+  "title_ru": "Ошибки: язык учреждений",
+  "instr_it": "Ogni frase contiene un errore. Lo individui e scriva la forma corretta.",
+  "instr_en": "Each sentence contains one error. Find it and write the correct form.",
+  "instr_ru": "В каждом предложении есть одна ошибка. Найдите её и напишите правильную форму.",
+  "gloss": [
+   {
+    "w": "incustoditi",
+    "lemma": "incustodito",
+    "en": "unattended",
+    "ru": "оставленные без присмотра"
+   },
+   {
+    "w": "in oggetto",
+    "lemma": "in oggetto",
+    "en": "referred to in the subject line, in question",
+    "ru": "указанный в теме, рассматриваемый"
+   },
+   {
+    "w": "bando",
+    "lemma": "bando",
+    "en": "public call, notice of competition",
+    "ru": "объявление о конкурсе, тендер"
+   },
+   {
+    "w": "congedo parentale",
+    "lemma": "congedo parentale",
+    "en": "parental leave",
+    "ru": "отпуск по уходу за ребёнком"
+   },
+   {
+    "w": "Il sottoscritto",
+    "lemma": "sottoscritto",
+    "en": "the undersigned",
+    "ru": "нижеподписавшийся"
+   }
+  ],
+  "items": [
+   {
+    "sentence": "La legge, approvata in via definitiva dal Senato, è stata promossa dal Presidente della Repubblica il 10 marzo.",
+    "wrong": "promossa",
+    "correct": [
+     "promulgata"
+    ],
+    "explain_en": "Lexical error: the head of state 'promulga' a law (promulgare = to sign it into force). 'Promuovere' means 'to promote' or 'to pass (a student)'.",
+    "explain_ru": "Лексическая ошибка: глава государства «promulga» закон (promulgare — промульгировать, подписать и ввести в силу). «Promuovere» значит «продвигать» или «перевести в следующий класс»."
+   },
+   {
+    "sentence": "Si prega i gentili viaggiatori di non lasciare bagagli incustoditi nelle aree di attesa.",
+    "wrong": "Si prega i",
+    "correct": [
+     "Si pregano i"
+    ],
+    "explain_en": "With a transitive verb followed by a plural noun, 'si' is passive and the verb agrees with that noun: 'si pregano i viaggiatori'. 'Si prega i...' is widespread in notices but grammatically incorrect.",
+    "explain_ru": "С переходным глаголом и следующим за ним существительным во мн. ч. «si» имеет пассивное значение, и глагол согласуется с этим существительным: «si pregano i viaggiatori». «Si prega i…» часто встречается в объявлениях, но грамматически неверно."
+   },
+   {
+    "sentence": "In ottemperanza del regolamento comunale, gli esercizi pubblici dovranno chiudere entro le ore 24.",
+    "wrong": "In ottemperanza del",
+    "correct": [
+     "In ottemperanza al"
+    ],
+    "explain_en": "'Ottemperanza', like the verb 'ottemperare', governs 'a': 'in ottemperanza al regolamento'.",
+    "explain_ru": "«Ottemperanza», как и глагол «ottemperare», управляет предлогом «a»: «in ottemperanza al regolamento»."
+   },
+   {
+    "sentence": "Si allega alla presente la documentazione inerente il procedimento in oggetto.",
+    "wrong": "inerente il",
+    "correct": [
+     "inerente al",
+     "relativa al"
+    ],
+    "explain_en": "'Inerente' (pertaining to) governs 'a': 'inerente al procedimento'. The construction with a direct object ('inerente il') is a common bureaucratic error.",
+    "explain_ru": "«Inerente» (относящийся к) управляет предлогом «a»: «inerente al procedimento». Конструкция без предлога («inerente il») — распространённая канцелярская ошибка."
+   },
+   {
+    "sentence": "La scadenza del bando è stata prorogata fino il 30 giugno a causa di un malfunzionamento della piattaforma.",
+    "wrong": "fino il",
+    "correct": [
+     "fino al",
+     "al"
+    ],
+    "explain_en": "'Fino' expressing a time limit is followed by 'a': 'fino al 30 giugno'.",
+    "explain_ru": "«Fino», обозначающее временной предел, требует предлога «a»: «fino al 30 giugno»."
+   },
+   {
+    "sentence": "Gentile Dottor Bianchi, ti scrivo per sollecitare una risposta in merito alla mia domanda di trasferimento.",
+    "wrong": "ti scrivo",
+    "correct": [
+     "Le scrivo",
+     "le scrivo"
+    ],
+    "explain_en": "Register error: a formal letter opening with 'Gentile Dottor...' requires the courtesy form 'Lei': 'Le scrivo'. The informal 'tu' clashes with the salutation.",
+    "explain_ru": "Ошибка регистра: официальное письмо, начинающееся с «Gentile Dottor…», требует вежливой формы «Lei»: «Le scrivo». Обращение на «ты» противоречит приветствию."
+   },
+   {
+    "sentence": "Dopo un lungo dibattito, il consiglio comunale ha avvallato il progetto di riqualificazione dell'ex caserma.",
+    "wrong": "avvallato",
+    "correct": [
+     "avallato",
+     "approvato"
+    ],
+    "explain_en": "Spelling and meaning: 'avallare' (one 'v') means 'to endorse, back' (from 'avallo', a guarantee). 'Avvallare' (double 'v') means 'to sink, subside' (cf. 'avvallamento').",
+    "explain_ru": "Орфография и значение: «avallare» (с одним «v») — «одобрить, поддержать» (от «avallo» — гарантия). «Avvallare» (с двумя «v») — «оседать, проседать» (ср. «avvallamento»)."
+   },
+   {
+    "sentence": "Si precisa che la mancata presentazione del documento di identità comporta all'esclusione dalla procedura.",
+    "wrong": "comporta all'esclusione",
+    "correct": [
+     "comporta l'esclusione"
+    ],
+    "explain_en": "'Comportare' (to entail) is transitive: 'comporta l'esclusione'. The error comes from confusion with 'portare a' (to lead to).",
+    "explain_ru": "«Comportare» (влечь за собой) — переходный глагол: «comporta l'esclusione». Ошибка возникает из-за смешения с «portare a» (приводить к)."
+   },
+   {
+    "sentence": "Il sottoscritto chiede di poter usufruire il congedo parentale a partire dal mese di settembre.",
+    "wrong": "usufruire il",
+    "correct": [
+     "usufruire del",
+     "fruire del"
+    ],
+    "explain_en": "'Usufruire' (to benefit from, make use of) governs 'di': 'usufruire del congedo'. 'Fruire di' is the more formal equivalent.",
+    "explain_ru": "«Usufruire» (пользоваться) управляет предлогом «di»: «usufruire del congedo». Более официальный синоним — «fruire di»."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str075"
+ },
+ {
+  "type": "transform",
+  "title_it": "Dal registro colloquiale al formale",
+  "title_en": "From colloquial to formal register",
+  "title_ru": "От разговорного регистра к официальному",
+  "instr_it": "Riformuli le frasi in un registro formale adatto a una comunicazione scritta ufficiale, a partire dall'inizio dato.",
+  "instr_en": "Rewrite the sentences in a formal register suitable for official written communication, starting from the given beginning.",
+  "instr_ru": "Перепишите предложения в официальном регистре, подходящем для деловой письменной коммуникации, начиная с данного начала.",
+  "gloss": [
+   {
+    "w": "Mi sa che",
+    "lemma": "mi sa che",
+    "en": "I reckon, I'm afraid",
+    "ru": "мне кажется, боюсь"
+   },
+   {
+    "w": "girano",
+    "lemma": "girare",
+    "en": "forward (colloquial)",
+    "ru": "перешлют (разг.)"
+   },
+   {
+    "w": "un casino di",
+    "lemma": "un casino di",
+    "en": "loads of (vulgar, colloquial)",
+    "ru": "куча (груб. разг.)"
+   },
+   {
+    "w": "punto e basta",
+    "lemma": "punto e basta",
+    "en": "and that's that",
+    "ru": "и точка"
+   },
+   {
+    "w": "beccato",
+    "lemma": "beccare",
+    "en": "spotted, caught (colloquial)",
+    "ru": "заметили, поймали (разг.)"
+   },
+   {
+    "w": "riscontro",
+    "lemma": "riscontro",
+    "en": "reply, feedback",
+    "ru": "ответ, отклик"
+   },
+   {
+    "w": "improrogabilmente",
+    "lemma": "improrogabilmente",
+    "en": "with no possible extension",
+    "ru": "строго, без продления срока"
+   },
+   {
+    "w": "attinenza",
+    "lemma": "attinenza",
+    "en": "relevance, connection",
+    "ru": "отношение, связь"
+   }
+  ],
+  "items": [
+   {
+    "source": "Mi sa che domani non ce la faccio a venire alla riunione.",
+    "task": "Riformula in registro formale.",
+    "start": "Temo che domani non",
+    "answers": [
+     "mi sarà possibile partecipare alla riunione",
+     "mi sarà possibile prendere parte alla riunione",
+     "potrò partecipare alla riunione",
+     "potrò prendere parte alla riunione",
+     "riuscirò a partecipare alla riunione",
+     "riuscirò a prendere parte alla riunione",
+     "sarò in grado di partecipare alla riunione",
+     "sarò in grado di prendere parte alla riunione",
+     "mi sia possibile partecipare alla riunione",
+     "mi sia possibile prendere parte alla riunione",
+     "possa partecipare alla riunione",
+     "possa prendere parte alla riunione",
+     "riesca a partecipare alla riunione",
+     "riesca a prendere parte alla riunione"
+    ],
+    "explain_en": "«Mi sa che» and «farcela» are colloquial; «temo che» + a neutral verb («potrò / mi sarà possibile partecipare») is appropriate. Both the future indicative and the congiuntivo presente are accepted after «temo che»; «partecipare» is more formal than «venire».",
+    "explain_ru": "«Mi sa che» и «farcela» — разговорные; уместно «temo che» + нейтральный глагол («potrò / mi sarà possibile partecipare»). После «temo che» допустимы и будущее время индикатива, и congiuntivo presente; «partecipare» официальнее, чем «venire»."
+   },
+   {
+    "source": "Ti mando il file appena me lo girano.",
+    "task": "Riformula in registro formale (dare del Lei).",
+    "start": "Le invierò il documento non appena",
+    "answers": [
+     "mi verrà inoltrato",
+     "mi sarà inoltrato",
+     "mi verrà trasmesso",
+     "mi sarà trasmesso",
+     "mi sarà stato inoltrato",
+     "mi sarà stato trasmesso",
+     "lo riceverò",
+     "lo avrò ricevuto",
+     "l'avrò ricevuto"
+    ],
+    "explain_en": "Formal «Lei», «inviare» instead of «mandare», and a passive replacing the colloquial impersonal «me lo girano» (= someone forwards it to me). The future or futuro anteriore after «non appena» refers to a future event.",
+    "explain_ru": "Официальное «Lei», «inviare» вместо «mandare» и пассив вместо разговорного неопределённо-личного «me lo girano» (= мне его перешлют). Будущее или futuro anteriore после «non appena» относится к будущему событию."
+   },
+   {
+    "source": "Siamo arrabbiati perché il fornitore non ci ha mandato la merce.",
+    "task": "Riformula in registro formale.",
+    "start": "Lamentiamo il fatto che il fornitore",
+    "answers": [
+     "non ci abbia consegnato la merce",
+     "non ci abbia inviato la merce",
+     "non ci abbia spedito la merce",
+     "non ci abbia fatto pervenire la merce",
+     "non abbia consegnato la merce",
+     "non abbia inviato la merce",
+     "non abbia spedito la merce",
+     "non abbia fatto pervenire la merce"
+    ],
+    "explain_en": "«Lamentare il fatto che» is the formal way of complaining; «il fatto che» is usually followed by the subjunctive: «non abbia consegnato».",
+    "explain_ru": "«Lamentare il fatto che» — официальный способ выразить недовольство; после «il fatto che» обычно ставится конъюнктив: «non abbia consegnato»."
+   },
+   {
+    "source": "Fammi sapere qualcosa al più presto, ok?",
+    "task": "Riformula in registro formale usando «riscontro».",
+    "start": "La prego di",
+    "answers": [
+     "darmi un riscontro al più presto",
+     "darmi un riscontro quanto prima",
+     "darmi un riscontro il prima possibile",
+     "darmi riscontro al più presto",
+     "darmi riscontro quanto prima",
+     "darmi riscontro il prima possibile",
+     "darmi un cortese riscontro al più presto",
+     "darmi un cortese riscontro quanto prima",
+     "darmi un cortese riscontro il prima possibile",
+     "darmi cortese riscontro al più presto",
+     "darmi cortese riscontro quanto prima",
+     "darmi cortese riscontro il prima possibile",
+     "fornirmi un riscontro al più presto",
+     "fornirmi un riscontro quanto prima",
+     "fornirmi un riscontro il prima possibile",
+     "fornirmi riscontro al più presto",
+     "fornirmi riscontro quanto prima",
+     "fornirmi riscontro il prima possibile",
+     "fornirmi un cortese riscontro al più presto",
+     "fornirmi un cortese riscontro quanto prima",
+     "fornirmi un cortese riscontro il prima possibile",
+     "fornirmi cortese riscontro al più presto",
+     "fornirmi cortese riscontro quanto prima",
+     "fornirmi cortese riscontro il prima possibile",
+     "farmi avere un riscontro al più presto",
+     "farmi avere un riscontro quanto prima",
+     "farmi avere un riscontro il prima possibile",
+     "farmi avere riscontro al più presto",
+     "farmi avere riscontro quanto prima",
+     "farmi avere riscontro il prima possibile",
+     "farmi avere un cortese riscontro al più presto",
+     "farmi avere un cortese riscontro quanto prima",
+     "farmi avere un cortese riscontro il prima possibile",
+     "farmi avere cortese riscontro al più presto",
+     "farmi avere cortese riscontro quanto prima",
+     "farmi avere cortese riscontro il prima possibile",
+     "volermi dare un riscontro al più presto",
+     "volermi dare un riscontro quanto prima",
+     "volermi dare un riscontro il prima possibile",
+     "volermi dare riscontro al più presto",
+     "volermi dare riscontro quanto prima",
+     "volermi dare riscontro il prima possibile",
+     "volermi dare un cortese riscontro al più presto",
+     "volermi dare un cortese riscontro quanto prima",
+     "volermi dare un cortese riscontro il prima possibile",
+     "volermi dare cortese riscontro al più presto",
+     "volermi dare cortese riscontro quanto prima",
+     "volermi dare cortese riscontro il prima possibile",
+     "volermi fornire un riscontro al più presto",
+     "volermi fornire un riscontro quanto prima",
+     "volermi fornire un riscontro il prima possibile",
+     "volermi fornire riscontro al più presto",
+     "volermi fornire riscontro quanto prima",
+     "volermi fornire riscontro il prima possibile",
+     "volermi fornire un cortese riscontro al più presto",
+     "volermi fornire un cortese riscontro quanto prima",
+     "volermi fornire un cortese riscontro il prima possibile",
+     "volermi fornire cortese riscontro al più presto",
+     "volermi fornire cortese riscontro quanto prima",
+     "volermi fornire cortese riscontro il prima possibile",
+     "volermi fare avere un riscontro al più presto",
+     "volermi fare avere un riscontro quanto prima",
+     "volermi fare avere un riscontro il prima possibile",
+     "volermi fare avere riscontro al più presto",
+     "volermi fare avere riscontro quanto prima",
+     "volermi fare avere riscontro il prima possibile",
+     "volermi fare avere un cortese riscontro al più presto",
+     "volermi fare avere un cortese riscontro quanto prima",
+     "volermi fare avere un cortese riscontro il prima possibile",
+     "volermi fare avere cortese riscontro al più presto",
+     "volermi fare avere cortese riscontro quanto prima",
+     "volermi fare avere cortese riscontro il prima possibile"
+    ],
+    "explain_en": "«La prego di» + infinitive replaces the imperative; «riscontro» (reply, feedback) is the standard term in business correspondence; «ok?» disappears.",
+    "explain_ru": "«La prego di» + инфинитив заменяет императив; «riscontro» (ответ, отклик) — стандартный термин деловой переписки; «ok?» исчезает."
+   },
+   {
+    "source": "Scusa il ritardo, ma ho avuto un casino di cose da fare.",
+    "task": "Riformula in registro formale.",
+    "start": "Mi scuso per il ritardo, dovuto a",
+    "answers": [
+     "numerosi impegni",
+     "numerosi impegni improrogabili",
+     "numerosi impegni imprevisti",
+     "numerosi impegni inderogabili",
+     "numerosi impegni di lavoro",
+     "molteplici impegni",
+     "molteplici impegni improrogabili",
+     "molteplici impegni imprevisti",
+     "molteplici impegni inderogabili",
+     "molteplici impegni di lavoro",
+     "una serie di impegni",
+     "una serie di impegni improrogabili",
+     "una serie di impegni imprevisti",
+     "una serie di impegni inderogabili",
+     "una serie di impegni di lavoro",
+     "impegni",
+     "impegni improrogabili",
+     "impegni imprevisti",
+     "impegni inderogabili",
+     "impegni di lavoro"
+    ],
+    "explain_en": "«Un casino di» is vulgar/colloquial; the formal register prefers «numerosi / molteplici impegni». «Mi scuso per» replaces «scusa».",
+    "explain_ru": "«Un casino di» — грубо-разговорное выражение; в официальном регистре предпочтительно «numerosi / molteplici impegni». «Mi scuso per» заменяет «scusa»."
+   },
+   {
+    "source": "Se avete bisogno di altro, chiedete pure.",
+    "task": "Riformula con una formula di chiusura formale.",
+    "start": "Per qualsiasi",
+    "answers": [
+     "ulteriore necessità, non esitate a contattarci",
+     "ulteriore necessità non esitate a contattarci",
+     "ulteriore necessità, non esitate a contattarmi",
+     "ulteriore necessità non esitate a contattarmi",
+     "ulteriore necessità, non esiti a contattarci",
+     "ulteriore necessità non esiti a contattarci",
+     "ulteriore necessità, non esiti a contattarmi",
+     "ulteriore necessità non esiti a contattarmi",
+     "ulteriore necessità, restiamo a disposizione",
+     "ulteriore necessità restiamo a disposizione",
+     "ulteriore necessità, rimaniamo a disposizione",
+     "ulteriore necessità rimaniamo a disposizione",
+     "ulteriore necessità, resto a disposizione",
+     "ulteriore necessità resto a disposizione",
+     "ulteriore necessità, rimango a disposizione",
+     "ulteriore necessità rimango a disposizione",
+     "ulteriore necessità, restiamo a vostra disposizione",
+     "ulteriore necessità restiamo a vostra disposizione",
+     "ulteriore necessità, rimaniamo a vostra disposizione",
+     "ulteriore necessità rimaniamo a vostra disposizione",
+     "ulteriore esigenza, non esitate a contattarci",
+     "ulteriore esigenza non esitate a contattarci",
+     "ulteriore esigenza, non esitate a contattarmi",
+     "ulteriore esigenza non esitate a contattarmi",
+     "ulteriore esigenza, non esiti a contattarci",
+     "ulteriore esigenza non esiti a contattarci",
+     "ulteriore esigenza, non esiti a contattarmi",
+     "ulteriore esigenza non esiti a contattarmi",
+     "ulteriore esigenza, restiamo a disposizione",
+     "ulteriore esigenza restiamo a disposizione",
+     "ulteriore esigenza, rimaniamo a disposizione",
+     "ulteriore esigenza rimaniamo a disposizione",
+     "ulteriore esigenza, resto a disposizione",
+     "ulteriore esigenza resto a disposizione",
+     "ulteriore esigenza, rimango a disposizione",
+     "ulteriore esigenza rimango a disposizione",
+     "ulteriore esigenza, restiamo a vostra disposizione",
+     "ulteriore esigenza restiamo a vostra disposizione",
+     "ulteriore esigenza, rimaniamo a vostra disposizione",
+     "ulteriore esigenza rimaniamo a vostra disposizione",
+     "ulteriore chiarimento, non esitate a contattarci",
+     "ulteriore chiarimento non esitate a contattarci",
+     "ulteriore chiarimento, non esitate a contattarmi",
+     "ulteriore chiarimento non esitate a contattarmi",
+     "ulteriore chiarimento, non esiti a contattarci",
+     "ulteriore chiarimento non esiti a contattarci",
+     "ulteriore chiarimento, non esiti a contattarmi",
+     "ulteriore chiarimento non esiti a contattarmi",
+     "ulteriore chiarimento, restiamo a disposizione",
+     "ulteriore chiarimento restiamo a disposizione",
+     "ulteriore chiarimento, rimaniamo a disposizione",
+     "ulteriore chiarimento rimaniamo a disposizione",
+     "ulteriore chiarimento, resto a disposizione",
+     "ulteriore chiarimento resto a disposizione",
+     "ulteriore chiarimento, rimango a disposizione",
+     "ulteriore chiarimento rimango a disposizione",
+     "ulteriore chiarimento, restiamo a vostra disposizione",
+     "ulteriore chiarimento restiamo a vostra disposizione",
+     "ulteriore chiarimento, rimaniamo a vostra disposizione",
+     "ulteriore chiarimento rimaniamo a vostra disposizione",
+     "ulteriore informazione, non esitate a contattarci",
+     "ulteriore informazione non esitate a contattarci",
+     "ulteriore informazione, non esitate a contattarmi",
+     "ulteriore informazione non esitate a contattarmi",
+     "ulteriore informazione, non esiti a contattarci",
+     "ulteriore informazione non esiti a contattarci",
+     "ulteriore informazione, non esiti a contattarmi",
+     "ulteriore informazione non esiti a contattarmi",
+     "ulteriore informazione, restiamo a disposizione",
+     "ulteriore informazione restiamo a disposizione",
+     "ulteriore informazione, rimaniamo a disposizione",
+     "ulteriore informazione rimaniamo a disposizione",
+     "ulteriore informazione, resto a disposizione",
+     "ulteriore informazione resto a disposizione",
+     "ulteriore informazione, rimango a disposizione",
+     "ulteriore informazione rimango a disposizione",
+     "ulteriore informazione, restiamo a vostra disposizione",
+     "ulteriore informazione restiamo a vostra disposizione",
+     "ulteriore informazione, rimaniamo a vostra disposizione",
+     "ulteriore informazione rimaniamo a vostra disposizione",
+     "ulteriore richiesta, non esitate a contattarci",
+     "ulteriore richiesta non esitate a contattarci",
+     "ulteriore richiesta, non esitate a contattarmi",
+     "ulteriore richiesta non esitate a contattarmi",
+     "ulteriore richiesta, non esiti a contattarci",
+     "ulteriore richiesta non esiti a contattarci",
+     "ulteriore richiesta, non esiti a contattarmi",
+     "ulteriore richiesta non esiti a contattarmi",
+     "ulteriore richiesta, restiamo a disposizione",
+     "ulteriore richiesta restiamo a disposizione",
+     "ulteriore richiesta, rimaniamo a disposizione",
+     "ulteriore richiesta rimaniamo a disposizione",
+     "ulteriore richiesta, resto a disposizione",
+     "ulteriore richiesta resto a disposizione",
+     "ulteriore richiesta, rimango a disposizione",
+     "ulteriore richiesta rimango a disposizione",
+     "ulteriore richiesta, restiamo a vostra disposizione",
+     "ulteriore richiesta restiamo a vostra disposizione",
+     "ulteriore richiesta, rimaniamo a vostra disposizione",
+     "ulteriore richiesta rimaniamo a vostra disposizione",
+     "necessità, non esitate a contattarci",
+     "necessità non esitate a contattarci",
+     "necessità, non esitate a contattarmi",
+     "necessità non esitate a contattarmi",
+     "necessità, non esiti a contattarci",
+     "necessità non esiti a contattarci",
+     "necessità, non esiti a contattarmi",
+     "necessità non esiti a contattarmi",
+     "necessità, restiamo a disposizione",
+     "necessità restiamo a disposizione",
+     "necessità, rimaniamo a disposizione",
+     "necessità rimaniamo a disposizione",
+     "necessità, resto a disposizione",
+     "necessità resto a disposizione",
+     "necessità, rimango a disposizione",
+     "necessità rimango a disposizione",
+     "necessità, restiamo a vostra disposizione",
+     "necessità restiamo a vostra disposizione",
+     "necessità, rimaniamo a vostra disposizione",
+     "necessità rimaniamo a vostra disposizione",
+     "esigenza, non esitate a contattarci",
+     "esigenza non esitate a contattarci",
+     "esigenza, non esitate a contattarmi",
+     "esigenza non esitate a contattarmi",
+     "esigenza, non esiti a contattarci",
+     "esigenza non esiti a contattarci",
+     "esigenza, non esiti a contattarmi",
+     "esigenza non esiti a contattarmi",
+     "esigenza, restiamo a disposizione",
+     "esigenza restiamo a disposizione",
+     "esigenza, rimaniamo a disposizione",
+     "esigenza rimaniamo a disposizione",
+     "esigenza, resto a disposizione",
+     "esigenza resto a disposizione",
+     "esigenza, rimango a disposizione",
+     "esigenza rimango a disposizione",
+     "esigenza, restiamo a vostra disposizione",
+     "esigenza restiamo a vostra disposizione",
+     "esigenza, rimaniamo a vostra disposizione",
+     "esigenza rimaniamo a vostra disposizione",
+     "chiarimento, non esitate a contattarci",
+     "chiarimento non esitate a contattarci",
+     "chiarimento, non esitate a contattarmi",
+     "chiarimento non esitate a contattarmi",
+     "chiarimento, non esiti a contattarci",
+     "chiarimento non esiti a contattarci",
+     "chiarimento, non esiti a contattarmi",
+     "chiarimento non esiti a contattarmi",
+     "chiarimento, restiamo a disposizione",
+     "chiarimento restiamo a disposizione",
+     "chiarimento, rimaniamo a disposizione",
+     "chiarimento rimaniamo a disposizione",
+     "chiarimento, resto a disposizione",
+     "chiarimento resto a disposizione",
+     "chiarimento, rimango a disposizione",
+     "chiarimento rimango a disposizione",
+     "chiarimento, restiamo a vostra disposizione",
+     "chiarimento restiamo a vostra disposizione",
+     "chiarimento, rimaniamo a vostra disposizione",
+     "chiarimento rimaniamo a vostra disposizione",
+     "informazione, non esitate a contattarci",
+     "informazione non esitate a contattarci",
+     "informazione, non esitate a contattarmi",
+     "informazione non esitate a contattarmi",
+     "informazione, non esiti a contattarci",
+     "informazione non esiti a contattarci",
+     "informazione, non esiti a contattarmi",
+     "informazione non esiti a contattarmi",
+     "informazione, restiamo a disposizione",
+     "informazione restiamo a disposizione",
+     "informazione, rimaniamo a disposizione",
+     "informazione rimaniamo a disposizione",
+     "informazione, resto a disposizione",
+     "informazione resto a disposizione",
+     "informazione, rimango a disposizione",
+     "informazione rimango a disposizione",
+     "informazione, restiamo a vostra disposizione",
+     "informazione restiamo a vostra disposizione",
+     "informazione, rimaniamo a vostra disposizione",
+     "informazione rimaniamo a vostra disposizione"
+    ],
+    "explain_en": "Formal closing formulas of business letters: «Per qualsiasi ulteriore necessità / chiarimento» + «non esitate a contattarci» or «restiamo a disposizione».",
+    "explain_ru": "Официальные заключительные формулы деловых писем: «Per qualsiasi ulteriore necessità / chiarimento» + «non esitate a contattarci» или «restiamo a disposizione»."
+   },
+   {
+    "source": "Il capo ha detto che sto progetto va finito entro venerdì, punto e basta.",
+    "task": "Usa il passivo con «dovere» e l'avverbio «improrogabilmente».",
+    "start": "Il direttore ha comunicato che il progetto",
+    "answers": [
+     "dovrà essere completato improrogabilmente entro venerdì",
+     "dovrà essere completato entro venerdì improrogabilmente",
+     "dovrà essere ultimato improrogabilmente entro venerdì",
+     "dovrà essere ultimato entro venerdì improrogabilmente",
+     "dovrà essere concluso improrogabilmente entro venerdì",
+     "dovrà essere concluso entro venerdì improrogabilmente",
+     "dovrà essere terminato improrogabilmente entro venerdì",
+     "dovrà essere terminato entro venerdì improrogabilmente",
+     "dovrà essere portato a termine improrogabilmente entro venerdì",
+     "dovrà essere portato a termine entro venerdì improrogabilmente",
+     "deve essere completato improrogabilmente entro venerdì",
+     "deve essere completato entro venerdì improrogabilmente",
+     "deve essere ultimato improrogabilmente entro venerdì",
+     "deve essere ultimato entro venerdì improrogabilmente",
+     "deve essere concluso improrogabilmente entro venerdì",
+     "deve essere concluso entro venerdì improrogabilmente",
+     "deve essere terminato improrogabilmente entro venerdì",
+     "deve essere terminato entro venerdì improrogabilmente",
+     "deve essere portato a termine improrogabilmente entro venerdì",
+     "deve essere portato a termine entro venerdì improrogabilmente",
+     "doveva essere completato improrogabilmente entro venerdì",
+     "doveva essere completato entro venerdì improrogabilmente",
+     "doveva essere ultimato improrogabilmente entro venerdì",
+     "doveva essere ultimato entro venerdì improrogabilmente",
+     "doveva essere concluso improrogabilmente entro venerdì",
+     "doveva essere concluso entro venerdì improrogabilmente",
+     "doveva essere terminato improrogabilmente entro venerdì",
+     "doveva essere terminato entro venerdì improrogabilmente",
+     "doveva essere portato a termine improrogabilmente entro venerdì",
+     "doveva essere portato a termine entro venerdì improrogabilmente"
+    ],
+    "explain_en": "«Sto» (= questo) and «punto e basta» are colloquial; «improrogabilmente» conveys the same peremptory tone in formal style. «Va finito» → «dovrà essere completato».",
+    "explain_ru": "«Sto» (= questo) и «punto e basta» — разговорные; «improrogabilmente» передаёт тот же категоричный тон в официальном стиле. «Va finito» → «dovrà essere completato»."
+   },
+   {
+    "source": "Non c'entra niente con quello che ci siamo detti.",
+    "task": "Riformula usando «attinenza» e «quanto».",
+    "start": "Ciò non",
+    "answers": [
+     "ha alcuna attinenza con quanto concordato",
+     "ha alcuna attinenza con quanto stabilito",
+     "ha alcuna attinenza con quanto convenuto",
+     "ha alcuna attinenza con quanto pattuito",
+     "ha alcuna attinenza con quanto ci siamo detti",
+     "ha alcuna attinenza con quanto discusso",
+     "ha alcuna attinenza con quanto deciso",
+     "ha alcuna attinenza con quanto concordato tra noi",
+     "ha alcuna attinenza con quanto stabilito tra noi",
+     "ha alcuna attinenza con quanto convenuto tra noi",
+     "ha alcuna attinenza con quanto precedentemente concordato",
+     "ha alcuna attinenza con quanto precedentemente stabilito",
+     "ha attinenza alcuna con quanto concordato",
+     "ha attinenza alcuna con quanto stabilito",
+     "ha attinenza alcuna con quanto convenuto",
+     "ha attinenza alcuna con quanto pattuito",
+     "ha attinenza alcuna con quanto ci siamo detti",
+     "ha attinenza alcuna con quanto discusso",
+     "ha attinenza alcuna con quanto deciso",
+     "ha attinenza alcuna con quanto concordato tra noi",
+     "ha attinenza alcuna con quanto stabilito tra noi",
+     "ha attinenza alcuna con quanto convenuto tra noi",
+     "ha attinenza alcuna con quanto precedentemente concordato",
+     "ha attinenza alcuna con quanto precedentemente stabilito"
+    ],
+    "explain_en": "«Non c'entra niente» → «non ha alcuna attinenza con»; «quello che» → «quanto» (formal relative pronoun); «ci siamo detti» → «concordato / stabilito».",
+    "explain_ru": "«Non c'entra niente» → «non ha alcuna attinenza con»; «quello che» → «quanto» (книжное относительное местоимение); «ci siamo detti» → «concordato / stabilito»."
+   },
+   {
+    "source": "Abbiamo beccato un errore nella fattura.",
+    "task": "Riformula in registro formale.",
+    "start": "Abbiamo",
+    "answers": [
+     "riscontrato un errore nella fattura",
+     "riscontrato un errore in fattura",
+     "riscontrato un'inesattezza nella fattura",
+     "riscontrato un'inesattezza in fattura",
+     "riscontrato un'anomalia nella fattura",
+     "riscontrato un'anomalia in fattura",
+     "rilevato un errore nella fattura",
+     "rilevato un errore in fattura",
+     "rilevato un'inesattezza nella fattura",
+     "rilevato un'inesattezza in fattura",
+     "rilevato un'anomalia nella fattura",
+     "rilevato un'anomalia in fattura",
+     "individuato un errore nella fattura",
+     "individuato un errore in fattura",
+     "individuato un'inesattezza nella fattura",
+     "individuato un'inesattezza in fattura",
+     "individuato un'anomalia nella fattura",
+     "individuato un'anomalia in fattura"
+    ],
+    "explain_en": "«Beccare» is colloquial; formal equivalents are «riscontrare», «rilevare», «individuare».",
+    "explain_ru": "«Beccare» — разговорный глагол; официальные эквиваленты: «riscontrare», «rilevare», «individuare»."
+   },
+   {
+    "source": "Non vogliamo fare polemica, però il servizio fa schifo.",
+    "task": "Usa «Pur non volendo», «riteniamo che» e «insoddisfacente».",
+    "start": "Pur non volendo",
+    "answers": [
+     "fare polemica, riteniamo che il servizio sia insoddisfacente",
+     "fare polemica riteniamo che il servizio sia insoddisfacente",
+     "fare polemica, riteniamo che il servizio sia del tutto insoddisfacente",
+     "fare polemica riteniamo che il servizio sia del tutto insoddisfacente",
+     "fare polemica, riteniamo che il servizio sia assolutamente insoddisfacente",
+     "fare polemica riteniamo che il servizio sia assolutamente insoddisfacente",
+     "fare polemica, riteniamo che il servizio sia decisamente insoddisfacente",
+     "fare polemica riteniamo che il servizio sia decisamente insoddisfacente",
+     "fare polemica, riteniamo che il servizio sia alquanto insoddisfacente",
+     "fare polemica riteniamo che il servizio sia alquanto insoddisfacente",
+     "fare polemica, riteniamo che il servizio sia gravemente insoddisfacente",
+     "fare polemica riteniamo che il servizio sia gravemente insoddisfacente",
+     "fare polemiche, riteniamo che il servizio sia insoddisfacente",
+     "fare polemiche riteniamo che il servizio sia insoddisfacente",
+     "fare polemiche, riteniamo che il servizio sia del tutto insoddisfacente",
+     "fare polemiche riteniamo che il servizio sia del tutto insoddisfacente",
+     "fare polemiche, riteniamo che il servizio sia assolutamente insoddisfacente",
+     "fare polemiche riteniamo che il servizio sia assolutamente insoddisfacente",
+     "fare polemiche, riteniamo che il servizio sia decisamente insoddisfacente",
+     "fare polemiche riteniamo che il servizio sia decisamente insoddisfacente",
+     "fare polemiche, riteniamo che il servizio sia alquanto insoddisfacente",
+     "fare polemiche riteniamo che il servizio sia alquanto insoddisfacente",
+     "fare polemiche, riteniamo che il servizio sia gravemente insoddisfacente",
+     "fare polemiche riteniamo che il servizio sia gravemente insoddisfacente",
+     "sollevare polemiche, riteniamo che il servizio sia insoddisfacente",
+     "sollevare polemiche riteniamo che il servizio sia insoddisfacente",
+     "sollevare polemiche, riteniamo che il servizio sia del tutto insoddisfacente",
+     "sollevare polemiche riteniamo che il servizio sia del tutto insoddisfacente",
+     "sollevare polemiche, riteniamo che il servizio sia assolutamente insoddisfacente",
+     "sollevare polemiche riteniamo che il servizio sia assolutamente insoddisfacente",
+     "sollevare polemiche, riteniamo che il servizio sia decisamente insoddisfacente",
+     "sollevare polemiche riteniamo che il servizio sia decisamente insoddisfacente",
+     "sollevare polemiche, riteniamo che il servizio sia alquanto insoddisfacente",
+     "sollevare polemiche riteniamo che il servizio sia alquanto insoddisfacente",
+     "sollevare polemiche, riteniamo che il servizio sia gravemente insoddisfacente",
+     "sollevare polemiche riteniamo che il servizio sia gravemente insoddisfacente",
+     "polemizzare, riteniamo che il servizio sia insoddisfacente",
+     "polemizzare riteniamo che il servizio sia insoddisfacente",
+     "polemizzare, riteniamo che il servizio sia del tutto insoddisfacente",
+     "polemizzare riteniamo che il servizio sia del tutto insoddisfacente",
+     "polemizzare, riteniamo che il servizio sia assolutamente insoddisfacente",
+     "polemizzare riteniamo che il servizio sia assolutamente insoddisfacente",
+     "polemizzare, riteniamo che il servizio sia decisamente insoddisfacente",
+     "polemizzare riteniamo che il servizio sia decisamente insoddisfacente",
+     "polemizzare, riteniamo che il servizio sia alquanto insoddisfacente",
+     "polemizzare riteniamo che il servizio sia alquanto insoddisfacente",
+     "polemizzare, riteniamo che il servizio sia gravemente insoddisfacente",
+     "polemizzare riteniamo che il servizio sia gravemente insoddisfacente"
+    ],
+    "explain_en": "«Fa schifo» is vulgar; the formal version uses «ritenere che» + subjunctive («sia insoddisfacente») and the concessive «pur» + gerund.",
+    "explain_ru": "«Fa schifo» — грубое выражение; в официальном варианте используется «ritenere che» + конъюнктив («sia insoddisfacente») и уступительное «pur» + герундий."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str076"
+ },
+ {
+  "type": "transform",
+  "title_it": "Frasi scisse e pseudoscisse",
+  "title_en": "Cleft and pseudo-cleft sentences",
+  "title_ru": "Расщеплённые предложения",
+  "instr_it": "Trasformi le frasi in frasi scisse (o pseudoscisse), mettendo in rilievo l'elemento indicato tra parentesi nella consegna.",
+  "instr_en": "Turn the sentences into cleft (or pseudo-cleft) sentences, highlighting the element given in brackets in the task.",
+  "instr_ru": "Преобразуйте предложения в расщеплённые (или псевдорасщеплённые), выделив элемент, указанный в скобках в задании.",
+  "gloss": [
+   {
+    "w": "esopianeta",
+    "lemma": "esopianeta",
+    "en": "exoplanet",
+    "ru": "экзопланета"
+   },
+   {
+    "w": "galleggia",
+    "lemma": "galleggiare",
+    "en": "floats",
+    "ru": "плавает на поверхности"
+   },
+   {
+    "w": "finanziamento",
+    "lemma": "finanziamento",
+    "en": "funding",
+    "ru": "финансирование"
+   },
+   {
+    "w": "dottorando",
+    "lemma": "dottorando",
+    "en": "PhD student",
+    "ru": "аспирант"
+   }
+  ],
+  "items": [
+   {
+    "source": "Una giovane biologa di Padova ha scoperto il batterio.",
+    "task": "Frase scissa (rilievo: una giovane biologa di Padova).",
+    "start": "È stata",
+    "answers": [
+     "una giovane biologa di Padova a scoprire il batterio",
+     "una giovane biologa di Padova che ha scoperto il batterio"
+    ],
+    "explain_en": "Cleft sentence: «essere» + focus + «a» + infinitive (implicit) or «che» + finite verb. For a past event «essere» goes into the past and agrees with the focus: «È stata una giovane biologa…».",
+    "explain_ru": "Расщеплённое предложение: «essere» + выделяемый элемент + «a» + инфинитив (неявная форма) или «che» + личная форма. Для прошлого события «essere» ставится в прошедшее время и согласуется с выделяемым элементом: «È stata una giovane biologa…»."
+   },
+   {
+    "source": "Il telescopio ha rivelato l'esistenza dell'esopianeta solo nel 2023.",
+    "task": "Frase scissa (rilievo: solo nel 2023).",
+    "start": "È stato solo nel 2023 che",
+    "answers": [
+     "il telescopio ha rivelato l'esistenza dell'esopianeta"
+    ],
+    "explain_en": "When the focus is an adverbial (time), only the explicit «che» form is possible: «È stato solo nel 2023 che…».",
+    "explain_ru": "Если выделяется обстоятельство (времени), возможна только развёрнутая форма с «che»: «È stato solo nel 2023 che…»."
+   },
+   {
+    "source": "I ricercatori cercano proprio questa proteina.",
+    "task": "Frase scissa (rilievo: questa proteina).",
+    "start": "È proprio questa proteina",
+    "answers": [
+     "che i ricercatori cercano",
+     "che cercano i ricercatori",
+     "quella che i ricercatori cercano",
+     "quella che cercano i ricercatori"
+    ],
+    "explain_en": "Focus on the object: «È proprio questa proteina che i ricercatori cercano». The implicit «a» + infinitive form is used only when the subject is focused.",
+    "explain_ru": "Выделение дополнения: «È proprio questa proteina che i ricercatori cercano». Неявная форма «a» + инфинитив возможна только при выделении подлежащего."
+   },
+   {
+    "source": "Ci preoccupano i costi, non i rischi.",
+    "task": "Frase scissa (rilievo: i costi).",
+    "start": "Sono",
+    "answers": [
+     "i costi a preoccuparci, non i rischi",
+     "i costi a preoccuparci non i rischi",
+     "i costi che ci preoccupano, non i rischi",
+     "i costi che ci preoccupano non i rischi"
+    ],
+    "explain_en": "«Essere» agrees with the plural focus: «Sono i costi a preoccuparci»; the rest of the sentence becomes the infinitive (or «che») clause.",
+    "explain_ru": "«Essere» согласуется с выделяемым элементом во множественном числе: «Sono i costi a preoccuparci»; остальная часть становится инфинитивной (или с «che») конструкцией."
+   },
+   {
+    "source": "Mi interessa capire perché il ghiaccio galleggia.",
+    "task": "Frase pseudoscissa con «quello che».",
+    "start": "Quello che",
+    "answers": [
+     "mi interessa è capire perché il ghiaccio galleggia",
+     "mi interessa è capire perché il ghiaccio galleggi"
+    ],
+    "explain_en": "A pseudo-cleft («Quello che… è…») moves the new information to the end. In the indirect question «perché il ghiaccio galleggia/galleggi» both moods are acceptable.",
+    "explain_ru": "Псевдорасщеплённая конструкция («Quello che… è…») переносит новую информацию в конец. В косвенном вопросе «perché il ghiaccio galleggia/galleggi» допустимы оба наклонения."
+   },
+   {
+    "source": "Abbiamo ottenuto questi risultati grazie a un finanziamento europeo.",
+    "task": "Frase scissa (rilievo: grazie a un finanziamento europeo).",
+    "start": "È",
+    "answers": [
+     "grazie a un finanziamento europeo che abbiamo ottenuto questi risultati",
+     "stato grazie a un finanziamento europeo che abbiamo ottenuto questi risultati"
+    ],
+    "explain_en": "Clefts on adverbials of cause or means: «È (stato) grazie a… che…». The present «è» is also acceptable as a timeless presentation.",
+    "explain_ru": "Выделение обстоятельства причины или средства: «È (stato) grazie a… che…». Настоящее время «è» тоже допустимо как вневременная подача."
+   },
+   {
+    "source": "Noi abbiamo pagato le conseguenze dell'errore.",
+    "task": "Frase scissa (rilievo: noi).",
+    "start": "Siamo stati",
+    "answers": [
+     "noi a pagare le conseguenze dell'errore",
+     "noi che abbiamo pagato le conseguenze dell'errore"
+    ],
+    "explain_en": "«Essere» agrees in person and number with the focused pronoun: «Siamo stati noi a pagare» (not *È stato noi).",
+    "explain_ru": "«Essere» согласуется в лице и числе с выделяемым местоимением: «Siamo stati noi a pagare» (не *È stato noi)."
+   },
+   {
+    "source": "Il vaccino non è stato sviluppato in America, ma in Europa.",
+    "task": "Frase scissa negativa (rilievo: in America).",
+    "start": "Non è",
+    "answers": [
+     "in America che è stato sviluppato il vaccino, ma in Europa",
+     "in America che è stato sviluppato il vaccino ma in Europa",
+     "in America che il vaccino è stato sviluppato, ma in Europa",
+     "in America che il vaccino è stato sviluppato ma in Europa",
+     "stato in America che è stato sviluppato il vaccino, ma in Europa",
+     "stato in America che è stato sviluppato il vaccino ma in Europa",
+     "stato in America che il vaccino è stato sviluppato, ma in Europa",
+     "stato in America che il vaccino è stato sviluppato ma in Europa"
+    ],
+    "explain_en": "Negative cleft with correction: «Non è (stato) in America che…, ma in Europa».",
+    "explain_ru": "Отрицательное расщеплённое предложение с исправлением: «Non è (stato) in America che…, ma in Europa»."
+   },
+   {
+    "source": "È per mancanza di fondi che il laboratorio ha chiuso.",
+    "task": "Trasforma in frase non marcata.",
+    "start": "Il laboratorio",
+    "answers": [
+     "ha chiuso per mancanza di fondi",
+     "ha chiuso per la mancanza di fondi"
+    ],
+    "explain_en": "Reverse transformation: the cleft is dissolved into an unmarked subject-verb sentence with the causal phrase at the end.",
+    "explain_ru": "Обратное преобразование: расщеплённое предложение превращается в нейтральное с порядком подлежащее–сказуемое и причиной в конце."
+   },
+   {
+    "source": "Il dottorando ha capito l'errore quando ha ripetuto l'esperimento.",
+    "task": "Frase scissa (rilievo: la circostanza temporale).",
+    "start": "È stato",
+    "answers": [
+     "ripetendo l'esperimento che il dottorando ha capito l'errore",
+     "quando ha ripetuto l'esperimento che il dottorando ha capito l'errore",
+     "nel ripetere l'esperimento che il dottorando ha capito l'errore"
+    ],
+    "explain_en": "A temporal clause in focus can be expressed by a gerund, «nel» + infinitive or «quando»: «È stato ripetendo l'esperimento che…».",
+    "explain_ru": "Выделяемое временное придаточное можно выразить герундием, «nel» + инфинитив или «quando»: «È stato ripetendo l'esperimento che…»."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str077"
+ },
+ {
+  "type": "transform",
+  "title_it": "Dislocazioni a sinistra e a destra",
+  "title_en": "Left and right dislocation",
+  "title_ru": "Вынос влево и вправо (дислокация)",
+  "instr_it": "Riscriva le frasi con una dislocazione a sinistra o a destra, inserendo il pronome clitico di ripresa corretto.",
+  "instr_en": "Rewrite the sentences with left or right dislocation, inserting the correct resumptive clitic pronoun.",
+  "instr_ru": "Перепишите предложения с выносом элемента влево или вправо, вставив правильное местоимение-повтор.",
+  "gloss": [
+   {
+    "w": "esordiente",
+    "lemma": "esordiente",
+    "en": "debut (author)",
+    "ru": "начинающий, дебютант"
+   },
+   {
+    "w": "distopiche",
+    "lemma": "distopico",
+    "en": "dystopian",
+    "ru": "антиутопические"
+   },
+   {
+    "w": "regionalismi",
+    "lemma": "regionalismo",
+    "en": "regional words and usages",
+    "ru": "регионализмы"
+   },
+   {
+    "w": "etimologico",
+    "lemma": "etimologico",
+    "en": "etymological",
+    "ru": "этимологический"
+   },
+   {
+    "w": "ufficiose",
+    "lemma": "ufficioso",
+    "en": "unofficial",
+    "ru": "неофициальные"
+   },
+   {
+    "w": "ermetica",
+    "lemma": "ermetico",
+    "en": "hermetic (poetry), obscure",
+    "ru": "герметическая (поэзия)"
+   }
+  ],
+  "items": [
+   {
+    "source": "Ho già letto il nuovo romanzo di quella scrittrice esordiente.",
+    "task": "Dislocazione a sinistra dell'oggetto.",
+    "start": "Il nuovo romanzo di quella scrittrice esordiente",
+    "answers": [
+     "l'ho già letto",
+     "lo ho già letto"
+    ],
+    "explain_en": "Left dislocation of the direct object requires a resumptive clitic: «l'ho già letto»; the participle agrees with «lo» (masc. sing.).",
+    "explain_ru": "Вынос прямого дополнения влево требует местоимения-повтора: «l'ho già letto»; причастие согласуется с «lo» (м. р. ед. ч.)."
+   },
+   {
+    "source": "Non ho mai visto le sue serie tv distopiche.",
+    "task": "Dislocazione a sinistra dell'oggetto.",
+    "start": "Le sue serie tv distopiche",
+    "answers": [
+     "non le ho mai viste"
+    ],
+    "explain_en": "With the clitics lo/la/li/le the past participle must agree: «le ho viste» (fem. plural).",
+    "explain_ru": "С местоимениями lo/la/li/le причастие обязательно согласуется: «le ho viste» (ж. р. мн. ч.)."
+   },
+   {
+    "source": "Parliamo spesso di dialetti e di regionalismi a cena.",
+    "task": "Dislocazione a sinistra del complemento.",
+    "start": "Di dialetti e di regionalismi",
+    "answers": [
+     "ne parliamo spesso a cena",
+     "a cena ne parliamo spesso"
+    ],
+    "explain_en": "A dislocated complement introduced by «di» is resumed by «ne».",
+    "explain_ru": "Вынесенное дополнение с предлогом «di» повторяется местоимением «ne»."
+   },
+   {
+    "source": "Non vado più a Napoli da anni.",
+    "task": "Dislocazione a sinistra del complemento di luogo.",
+    "start": "A Napoli",
+    "answers": [
+     "non ci vado più da anni",
+     "da anni non ci vado più"
+    ],
+    "explain_en": "A dislocated place complement is resumed by «ci».",
+    "explain_ru": "Вынесенное обстоятельство места повторяется местоимением «ci»."
+   },
+   {
+    "source": "Ho regalato quel vocabolario etimologico a mia nipote.",
+    "task": "Doppia dislocazione a sinistra.",
+    "start": "Quel vocabolario etimologico, a mia nipote,",
+    "answers": [
+     "gliel'ho regalato",
+     "glielo ho regalato"
+    ],
+    "explain_en": "Double dislocation (direct + indirect object) requires the combined clitic «glielo» (gli/le + lo); the participle agrees with «lo»: «gliel'ho regalato».",
+    "explain_ru": "Двойной вынос (прямое + косвенное дополнение) требует сочетания «glielo» (gli/le + lo); причастие согласуется с «lo»: «gliel'ho regalato»."
+   },
+   {
+    "source": "Non ho voglia di discutere di politica.",
+    "task": "Dislocazione a destra.",
+    "start": "Non ne ho voglia,",
+    "answers": [
+     "di discutere di politica"
+    ],
+    "explain_en": "In right dislocation the clitic («ne» = of it) anticipates the complement that follows after a comma.",
+    "explain_ru": "При выносе вправо местоимение («ne» = этого) предвосхищает дополнение, следующее после запятой."
+   },
+   {
+    "source": "Stamattina ho comprato tre quotidiani.",
+    "task": "Dislocazione a sinistra con «ne» partitivo.",
+    "start": "Quotidiani, stamattina",
+    "answers": [
+     "ne ho comprati tre"
+    ],
+    "explain_en": "Partitive «ne» with a numeral; the participle agrees with the noun «ne» stands for: «ne ho comprati tre».",
+    "explain_ru": "Партитивное «ne» с числительным; причастие согласуется с существительным, которое заменяет «ne»: «ne ho comprati tre»."
+   },
+   {
+    "source": "Bisogna dire la verità ai lettori.",
+    "task": "Doppia dislocazione a sinistra.",
+    "start": "Ai lettori la verità",
+    "answers": [
+     "bisogna dirgliela",
+     "gliela bisogna dire",
+     "occorre dirgliela",
+     "gliela si deve dire"
+    ],
+    "explain_en": "Both dislocated objects are resumed by the combined clitic «gliela» (gli + la), attached to the infinitive or placed before the finite verb.",
+    "explain_ru": "Оба вынесенных дополнения повторяются сочетанием «gliela» (gli + la), которое присоединяется к инфинитиву или ставится перед личной формой."
+   },
+   {
+    "source": "Credo solo in parte a queste statistiche ufficiose.",
+    "task": "Dislocazione a sinistra del complemento.",
+    "start": "A queste statistiche ufficiose",
+    "answers": [
+     "ci credo solo in parte",
+     "ci credo soltanto in parte"
+    ],
+    "explain_en": "«Credere a qualcosa» is resumed by «ci»: «ci credo».",
+    "explain_ru": "«Credere a qualcosa» повторяется местоимением «ci»: «ci credo»."
+   },
+   {
+    "source": "È difficile tradurre la poesia ermetica.",
+    "task": "Dislocazione a sinistra dell'oggetto dell'infinito.",
+    "start": "La poesia ermetica",
+    "answers": [
+     "è difficile tradurla"
+    ],
+    "explain_en": "The dislocated object of an infinitive is resumed by an enclitic pronoun: «tradurla».",
+    "explain_ru": "Вынесенное дополнение инфинитива повторяется энклитическим местоимением: «tradurla»."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str078"
+ },
+ {
+  "type": "transform",
+  "title_it": "Espressioni idiomatiche",
+  "title_en": "Idiomatic expressions",
+  "title_ru": "Идиоматические выражения",
+  "instr_it": "Riformuli le frasi usando un'espressione idiomatica che contenga la parola indicata, senza alterarne il significato.",
+  "instr_en": "Rewrite the sentences using an idiomatic expression containing the word indicated, without changing the meaning.",
+  "instr_ru": "Перефразируйте предложения, используя идиоматическое выражение с указанным словом, не меняя смысла.",
+  "gloss": [
+   {
+    "w": "palla al balzo",
+    "lemma": "prendere la palla al balzo",
+    "en": "seize the opportunity",
+    "ru": "воспользоваться случаем"
+   },
+   {
+    "w": "far quadrare i conti",
+    "lemma": "far quadrare i conti",
+    "en": "make ends meet",
+    "ru": "сводить концы с концами"
+   },
+   {
+    "w": "di stucco",
+    "lemma": "rimanere di stucco",
+    "en": "dumbfounded",
+    "ru": "остолбенеть, опешить"
+   },
+   {
+    "w": "sparato a zero",
+    "lemma": "sparare a zero",
+    "en": "lashed out at",
+    "ru": "разнёс в пух и прах"
+   },
+   {
+    "w": "in quattro e quattr'otto",
+    "lemma": "in quattro e quattr'otto",
+    "en": "in no time at all",
+    "ru": "в два счёта"
+   },
+   {
+    "w": "senza peli sulla lingua",
+    "lemma": "senza peli sulla lingua",
+    "en": "bluntly, frankly",
+    "ru": "без обиняков"
+   },
+   {
+    "w": "ascia di guerra",
+    "lemma": "ascia di guerra",
+    "en": "the hatchet",
+    "ru": "топор войны"
+   },
+   {
+    "w": "fiato",
+    "lemma": "fiato",
+    "en": "breath",
+    "ru": "дыхание"
+   }
+  ],
+  "items": [
+   {
+    "source": "Quando gli hanno offerto la cattedra, ha colto subito l'occasione.",
+    "task": "Usa un'espressione con BALZO.",
+    "start": "Quando gli hanno offerto la cattedra,",
+    "answers": [
+     "ha preso la palla al balzo",
+     "ha colto la palla al balzo",
+     "ha subito preso la palla al balzo",
+     "ha subito colto la palla al balzo",
+     "ha preso subito la palla al balzo",
+     "ha colto subito la palla al balzo"
+    ],
+    "explain_en": "«Prendere / cogliere la palla al balzo» = to seize an opportunity immediately.",
+    "explain_ru": "«Prendere / cogliere la palla al balzo» = сразу воспользоваться удобным случаем."
+   },
+   {
+    "source": "Dopo anni di sacrifici, finalmente riescono a pagare tutte le spese con lo stipendio.",
+    "task": "Usa un'espressione con QUADRARE.",
+    "start": "Dopo anni di sacrifici, finalmente riescono a",
+    "answers": [
+     "far quadrare i conti",
+     "far quadrare il bilancio",
+     "far quadrare il bilancio familiare",
+     "far quadrare i conti di casa",
+     "fare quadrare i conti",
+     "fare quadrare il bilancio",
+     "fare quadrare il bilancio familiare",
+     "fare quadrare i conti di casa"
+    ],
+    "explain_en": "«Far quadrare i conti» = to make ends meet, to balance the budget.",
+    "explain_ru": "«Far quadrare i conti» = сводить концы с концами, сбалансировать бюджет."
+   },
+   {
+    "source": "Il progetto è fallito ancor prima di cominciare.",
+    "task": "Usa un'espressione con NASCERE.",
+    "start": "Il progetto",
+    "answers": [
+     "è morto sul nascere",
+     "è naufragato sul nascere",
+     "è fallito sul nascere",
+     "è stato stroncato sul nascere",
+     "è abortito sul nascere",
+     "è nato morto"
+    ],
+    "explain_en": "«Sul nascere» = at the very outset (morire / naufragare / essere stroncato sul nascere); «nato morto» = stillborn, doomed from the start.",
+    "explain_ru": "«Sul nascere» = в самом начале (morire / naufragare / essere stroncato sul nascere); «nato morto» = мертворождённый, обречённый с самого начала."
+   },
+   {
+    "source": "Non sopporto proprio il mio nuovo coinquilino.",
+    "task": "Usa un'espressione con STOMACO.",
+    "start": "Il mio nuovo coinquilino",
+    "answers": [
+     "mi sta sullo stomaco",
+     "mi sta proprio sullo stomaco"
+    ],
+    "explain_en": "«Stare sullo stomaco a qualcuno» = to be unbearable to someone; the flatmate becomes the subject and «mi» the experiencer.",
+    "explain_ru": "«Stare sullo stomaco a qualcuno» = быть невыносимым для кого-либо; сосед становится подлежащим, а «mi» обозначает испытывающего чувство."
+   },
+   {
+    "source": "Quando ha visto il conto, è rimasto senza parole per lo stupore.",
+    "task": "Usa un'espressione con STUCCO.",
+    "start": "Quando ha visto il conto,",
+    "answers": [
+     "è rimasto di stucco",
+     "è restato di stucco"
+    ],
+    "explain_en": "«Rimanere di stucco» = to be dumbfounded (stucco = plaster: motionless like a statue).",
+    "explain_ru": "«Rimanere di stucco» = остолбенеть от изумления (stucco = штукатурка: застыть как статуя)."
+   },
+   {
+    "source": "Lo scrittore ha criticato la riforma con estrema violenza, senza risparmiare nulla.",
+    "task": "Usa un'espressione con ZERO.",
+    "start": "Lo scrittore",
+    "answers": [
+     "ha sparato a zero sulla riforma",
+     "ha sparato a zero contro la riforma"
+    ],
+    "explain_en": "«Sparare a zero su / contro qualcosa» = to attack it ruthlessly (originally: to fire at point-blank range).",
+    "explain_ru": "«Sparare a zero su / contro qualcosa» = беспощадно критиковать (первоначально: стрелять в упор)."
+   },
+   {
+    "source": "Ha preparato una cena per dodici persone in pochissimo tempo.",
+    "task": "Usa un'espressione con QUATTRO.",
+    "start": "Ha preparato una cena per dodici persone",
+    "answers": [
+     "in quattro e quattr'otto",
+     "in quattro e quattro otto"
+    ],
+    "explain_en": "«In quattro e quattr'otto» = in no time at all.",
+    "explain_ru": "«In quattro e quattr'otto» = в два счёта, мигом."
+   },
+   {
+    "source": "Il nuovo rettore dice sempre quello che pensa, senza alcuna diplomazia.",
+    "task": "Usa un'espressione con PELI.",
+    "start": "Il nuovo rettore dice sempre quello che pensa",
+    "answers": [
+     "senza peli sulla lingua",
+     ", senza peli sulla lingua"
+    ],
+    "explain_en": "«Senza peli sulla lingua» = frankly and bluntly (also «non avere peli sulla lingua»).",
+    "explain_ru": "«Senza peli sulla lingua» = прямо, без обиняков (также «non avere peli sulla lingua»)."
+   },
+   {
+    "source": "Alla fine dell'incontro, i due ex ministri hanno smesso di farsi la guerra.",
+    "task": "Usa un'espressione con ASCIA.",
+    "start": "Alla fine dell'incontro, i due ex ministri",
+    "answers": [
+     "hanno sotterrato l'ascia di guerra",
+     "hanno seppellito l'ascia di guerra",
+     "hanno deposto l'ascia di guerra"
+    ],
+    "explain_en": "«Sotterrare / seppellire l'ascia di guerra» = to bury the hatchet, to make peace.",
+    "explain_ru": "«Sotterrare / seppellire l'ascia di guerra» = зарыть топор войны, помириться."
+   },
+   {
+    "source": "Non ha capito niente di quello che gli ho spiegato: ho parlato inutilmente.",
+    "task": "Usa un'espressione con FIATO.",
+    "start": "Non ha capito niente di quello che gli ho spiegato:",
+    "answers": [
+     "ho sprecato il fiato",
+     "ho sprecato fiato",
+     "è stato fiato sprecato",
+     "ho solo sprecato il fiato",
+     "ho sprecato il mio fiato"
+    ],
+    "explain_en": "«Sprecare il fiato» / «fiato sprecato» = to waste one's breath.",
+    "explain_ru": "«Sprecare il fiato» / «fiato sprecato» = говорить впустую, тратить слова зря."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str079"
+ },
+ {
+  "type": "transform",
+  "title_it": "Burocratese e italiano chiaro",
+  "title_en": "Bureaucratese and plain Italian",
+  "title_ru": "Канцелярский язык и ясный итальянский",
+  "instr_it": "Riformuli le frasi passando dal burocratese a un italiano chiaro e neutro o, se indicato, dall'italiano comune allo stile amministrativo.",
+  "instr_en": "Rewrite the sentences, turning bureaucratese into clear, neutral Italian or, where indicated, everyday Italian into administrative style.",
+  "instr_ru": "Перепишите предложения, переводя канцелярский язык в ясный нейтральный итальянский или, где указано, обычную речь в административный стиль.",
+  "gloss": [
+   {
+    "w": "in data odierna",
+    "lemma": "in data odierna",
+    "en": "today (bureaucratic)",
+    "ru": "сегодня (канц.)"
+   },
+   {
+    "w": "in ottemperanza a",
+    "lemma": "in ottemperanza a",
+    "en": "in compliance with",
+    "ru": "во исполнение"
+   },
+   {
+    "w": "espletamento",
+    "lemma": "espletamento",
+    "en": "carrying out, completion",
+    "ru": "выполнение, исполнение"
+   },
+   {
+    "w": "p.v.",
+    "lemma": "prossimo venturo",
+    "en": "next (month/year)",
+    "ru": "следующего (месяца/года)"
+   },
+   {
+    "w": "rimozione forzata",
+    "lemma": "rimozione forzata",
+    "en": "towing away",
+    "ru": "принудительная эвакуация"
+   },
+   {
+    "w": "erogazione",
+    "lemma": "erogazione",
+    "en": "supply, provision",
+    "ru": "предоставление, подача"
+   },
+   {
+    "w": "di cui sopra",
+    "lemma": "di cui sopra",
+    "en": "above-mentioned",
+    "ru": "вышеуказанный"
+   },
+   {
+    "w": "debitamente",
+    "lemma": "debitamente",
+    "en": "duly",
+    "ru": "должным образом"
+   }
+  ],
+  "items": [
+   {
+    "source": "Si fa presente che l'ufficio rimarrà chiuso in data odierna.",
+    "task": "Riscrivi in italiano chiaro.",
+    "start": "Vi informiamo che l'ufficio",
+    "answers": [
+     "oggi resterà chiuso",
+     "resterà chiuso oggi",
+     "oggi rimarrà chiuso",
+     "rimarrà chiuso oggi",
+     "oggi è chiuso",
+     "è chiuso oggi",
+     "oggi sarà chiuso",
+     "sarà chiuso oggi",
+     "oggi rimane chiuso",
+     "rimane chiuso oggi",
+     "oggi resta chiuso",
+     "resta chiuso oggi"
+    ],
+    "explain_en": "«Si fa presente che» and «in data odierna» are typical bureaucratic formulas; plain Italian says «Vi informiamo che… oggi».",
+    "explain_ru": "«Si fa presente che» и «in data odierna» — типичные канцелярские формулы; в ясном языке говорят «Vi informiamo che… oggi»."
+   },
+   {
+    "source": "Il sottoscritto, in ottemperanza a quanto disposto dalla normativa vigente, provvederà all'espletamento della pratica.",
+    "task": "Riscrivi in italiano chiaro, in prima persona.",
+    "start": "Come prevede la legge,",
+    "answers": [
+     "sbrigherò la pratica",
+     "mi occuperò della pratica",
+     "completerò la pratica",
+     "porterò a termine la pratica",
+     "concluderò la pratica",
+     "io sbrigherò la pratica",
+     "mi occuperò io della pratica",
+     "sbrigherò io la pratica"
+    ],
+    "explain_en": "«In ottemperanza a quanto disposto dalla normativa vigente» = «come prevede la legge»; «provvedere all'espletamento» = «sbrigare / completare»; «il sottoscritto» → first person.",
+    "explain_ru": "«In ottemperanza a quanto disposto dalla normativa vigente» = «come prevede la legge»; «provvedere all'espletamento» = «sbrigare / completare»; «il sottoscritto» → первое лицо."
+   },
+   {
+    "source": "Il pagamento dovrà essere effettuato entro e non oltre il 30 giugno p.v.",
+    "task": "Riscrivi in italiano chiaro.",
+    "start": "Bisogna",
+    "answers": [
+     "pagare entro il 30 giugno",
+     "pagare entro il 30 giugno prossimo",
+     "pagare entro il prossimo 30 giugno",
+     "pagare al più tardi il 30 giugno",
+     "pagare al più tardi entro il 30 giugno",
+     "pagare entro il 30 giugno di quest'anno"
+    ],
+    "explain_en": "«Entro e non oltre» is a redundant formula (= entro); «p.v.» (prossimo venturo) can be dropped or replaced by «prossimo»; the nominal «il pagamento dovrà essere effettuato» → «bisogna pagare».",
+    "explain_ru": "«Entro e non oltre» — избыточная формула (= entro); «p.v.» (prossimo venturo) можно опустить или заменить на «prossimo»; именное «il pagamento dovrà essere effettuato» → «bisogna pagare»."
+   },
+   {
+    "source": "Il veicolo in sosta in zona interdetta è stato sottoposto a rimozione forzata.",
+    "task": "Riscrivi in italiano colloquiale-neutro.",
+    "start": "La macchina",
+    "answers": [
+     "parcheggiata in divieto di sosta è stata portata via dal carro attrezzi",
+     "parcheggiata in divieto di sosta è stata rimossa dal carro attrezzi",
+     "parcheggiata in divieto di sosta è stata portata via",
+     "parcheggiata in divieto di sosta è stata rimossa",
+     "parcheggiata dove era vietato è stata portata via dal carro attrezzi",
+     "parcheggiata dove era vietato è stata rimossa dal carro attrezzi",
+     "parcheggiata dove era vietato è stata portata via",
+     "parcheggiata dove era vietato è stata rimossa",
+     "parcheggiata in zona vietata è stata portata via dal carro attrezzi",
+     "parcheggiata in zona vietata è stata rimossa dal carro attrezzi",
+     "parcheggiata in zona vietata è stata portata via",
+     "parcheggiata in zona vietata è stata rimossa",
+     "lasciata in divieto di sosta è stata portata via dal carro attrezzi",
+     "lasciata in divieto di sosta è stata rimossa dal carro attrezzi",
+     "lasciata in divieto di sosta è stata portata via",
+     "lasciata in divieto di sosta è stata rimossa",
+     "parcheggiata dove non si poteva è stata portata via dal carro attrezzi",
+     "parcheggiata dove non si poteva è stata rimossa dal carro attrezzi",
+     "parcheggiata dove non si poteva è stata portata via",
+     "parcheggiata dove non si poteva è stata rimossa"
+    ],
+    "explain_en": "«Veicolo» → «macchina», «in sosta in zona interdetta» → «parcheggiata in divieto di sosta», «sottoposto a rimozione forzata» → «portata via (dal carro attrezzi)».",
+    "explain_ru": "Канцелярские элементы заменяются обиходными: «veicolo» → «macchina», «in sosta in zona interdetta» → «parcheggiata in divieto di sosta», «sottoposto a rimozione forzata» → «portata via (dal carro attrezzi)»."
+   },
+   {
+    "source": "Qualora l'utente non abbia ottemperato agli obblighi di cui sopra, si procederà alla sospensione dell'erogazione del servizio.",
+    "task": "Riscrivi in italiano chiaro.",
+    "start": "Se l'utente",
+    "answers": [
+     "non rispetta questi obblighi, il servizio verrà sospeso",
+     "non rispetta questi obblighi il servizio verrà sospeso",
+     "non rispetta questi obblighi, il servizio sarà sospeso",
+     "non rispetta questi obblighi il servizio sarà sospeso",
+     "non rispetta questi obblighi, il servizio viene sospeso",
+     "non rispetta questi obblighi il servizio viene sospeso",
+     "non rispetta questi obblighi, sospenderemo il servizio",
+     "non rispetta questi obblighi sospenderemo il servizio",
+     "non rispetta questi obblighi, gli sospenderemo il servizio",
+     "non rispetta questi obblighi gli sospenderemo il servizio",
+     "non rispetta gli obblighi indicati sopra, il servizio verrà sospeso",
+     "non rispetta gli obblighi indicati sopra il servizio verrà sospeso",
+     "non rispetta gli obblighi indicati sopra, il servizio sarà sospeso",
+     "non rispetta gli obblighi indicati sopra il servizio sarà sospeso",
+     "non rispetta gli obblighi indicati sopra, il servizio viene sospeso",
+     "non rispetta gli obblighi indicati sopra il servizio viene sospeso",
+     "non rispetta gli obblighi indicati sopra, sospenderemo il servizio",
+     "non rispetta gli obblighi indicati sopra sospenderemo il servizio",
+     "non rispetta gli obblighi indicati sopra, gli sospenderemo il servizio",
+     "non rispetta gli obblighi indicati sopra gli sospenderemo il servizio",
+     "non rispetta gli obblighi sopra indicati, il servizio verrà sospeso",
+     "non rispetta gli obblighi sopra indicati il servizio verrà sospeso",
+     "non rispetta gli obblighi sopra indicati, il servizio sarà sospeso",
+     "non rispetta gli obblighi sopra indicati il servizio sarà sospeso",
+     "non rispetta gli obblighi sopra indicati, il servizio viene sospeso",
+     "non rispetta gli obblighi sopra indicati il servizio viene sospeso",
+     "non rispetta gli obblighi sopra indicati, sospenderemo il servizio",
+     "non rispetta gli obblighi sopra indicati sospenderemo il servizio",
+     "non rispetta gli obblighi sopra indicati, gli sospenderemo il servizio",
+     "non rispetta gli obblighi sopra indicati gli sospenderemo il servizio",
+     "non rispetta gli obblighi elencati sopra, il servizio verrà sospeso",
+     "non rispetta gli obblighi elencati sopra il servizio verrà sospeso",
+     "non rispetta gli obblighi elencati sopra, il servizio sarà sospeso",
+     "non rispetta gli obblighi elencati sopra il servizio sarà sospeso",
+     "non rispetta gli obblighi elencati sopra, il servizio viene sospeso",
+     "non rispetta gli obblighi elencati sopra il servizio viene sospeso",
+     "non rispetta gli obblighi elencati sopra, sospenderemo il servizio",
+     "non rispetta gli obblighi elencati sopra sospenderemo il servizio",
+     "non rispetta gli obblighi elencati sopra, gli sospenderemo il servizio",
+     "non rispetta gli obblighi elencati sopra gli sospenderemo il servizio",
+     "non ha rispettato questi obblighi, il servizio verrà sospeso",
+     "non ha rispettato questi obblighi il servizio verrà sospeso",
+     "non ha rispettato questi obblighi, il servizio sarà sospeso",
+     "non ha rispettato questi obblighi il servizio sarà sospeso",
+     "non ha rispettato questi obblighi, il servizio viene sospeso",
+     "non ha rispettato questi obblighi il servizio viene sospeso",
+     "non ha rispettato questi obblighi, sospenderemo il servizio",
+     "non ha rispettato questi obblighi sospenderemo il servizio",
+     "non ha rispettato questi obblighi, gli sospenderemo il servizio",
+     "non ha rispettato questi obblighi gli sospenderemo il servizio",
+     "non ha rispettato gli obblighi indicati sopra, il servizio verrà sospeso",
+     "non ha rispettato gli obblighi indicati sopra il servizio verrà sospeso",
+     "non ha rispettato gli obblighi indicati sopra, il servizio sarà sospeso",
+     "non ha rispettato gli obblighi indicati sopra il servizio sarà sospeso",
+     "non ha rispettato gli obblighi indicati sopra, il servizio viene sospeso",
+     "non ha rispettato gli obblighi indicati sopra il servizio viene sospeso",
+     "non ha rispettato gli obblighi indicati sopra, sospenderemo il servizio",
+     "non ha rispettato gli obblighi indicati sopra sospenderemo il servizio",
+     "non ha rispettato gli obblighi indicati sopra, gli sospenderemo il servizio",
+     "non ha rispettato gli obblighi indicati sopra gli sospenderemo il servizio",
+     "non ha rispettato gli obblighi sopra indicati, il servizio verrà sospeso",
+     "non ha rispettato gli obblighi sopra indicati il servizio verrà sospeso",
+     "non ha rispettato gli obblighi sopra indicati, il servizio sarà sospeso",
+     "non ha rispettato gli obblighi sopra indicati il servizio sarà sospeso",
+     "non ha rispettato gli obblighi sopra indicati, il servizio viene sospeso",
+     "non ha rispettato gli obblighi sopra indicati il servizio viene sospeso",
+     "non ha rispettato gli obblighi sopra indicati, sospenderemo il servizio",
+     "non ha rispettato gli obblighi sopra indicati sospenderemo il servizio",
+     "non ha rispettato gli obblighi sopra indicati, gli sospenderemo il servizio",
+     "non ha rispettato gli obblighi sopra indicati gli sospenderemo il servizio",
+     "non ha rispettato gli obblighi elencati sopra, il servizio verrà sospeso",
+     "non ha rispettato gli obblighi elencati sopra il servizio verrà sospeso",
+     "non ha rispettato gli obblighi elencati sopra, il servizio sarà sospeso",
+     "non ha rispettato gli obblighi elencati sopra il servizio sarà sospeso",
+     "non ha rispettato gli obblighi elencati sopra, il servizio viene sospeso",
+     "non ha rispettato gli obblighi elencati sopra il servizio viene sospeso",
+     "non ha rispettato gli obblighi elencati sopra, sospenderemo il servizio",
+     "non ha rispettato gli obblighi elencati sopra sospenderemo il servizio",
+     "non ha rispettato gli obblighi elencati sopra, gli sospenderemo il servizio",
+     "non ha rispettato gli obblighi elencati sopra gli sospenderemo il servizio"
+    ],
+    "explain_en": "«Qualora… non abbia ottemperato agli obblighi di cui sopra» → «se non rispetta questi obblighi»; the nominal chain «si procederà alla sospensione dell'erogazione del servizio» → «il servizio verrà sospeso».",
+    "explain_ru": "«Qualora… non abbia ottemperato agli obblighi di cui sopra» → «se non rispetta questi obblighi»; цепочка существительных «si procederà alla sospensione dell'erogazione del servizio» → «il servizio verrà sospeso»."
+   },
+   {
+    "source": "Per avere il rimborso, bisogna portare lo scontrino.",
+    "task": "Riscrivi in stile amministrativo.",
+    "start": "Ai fini del",
+    "answers": [
+     "rimborso, è necessario esibire lo scontrino",
+     "rimborso è necessario esibire lo scontrino",
+     "rimborso, occorre esibire lo scontrino",
+     "rimborso occorre esibire lo scontrino",
+     "rimborso, è necessario presentare lo scontrino",
+     "rimborso è necessario presentare lo scontrino",
+     "rimborso, occorre presentare lo scontrino",
+     "rimborso occorre presentare lo scontrino",
+     "rimborso, è richiesta l'esibizione dello scontrino",
+     "rimborso è richiesta l'esibizione dello scontrino",
+     "rimborso, è richiesta la presentazione dello scontrino",
+     "rimborso è richiesta la presentazione dello scontrino",
+     "rimborso, è necessaria l'esibizione dello scontrino",
+     "rimborso è necessaria l'esibizione dello scontrino",
+     "rimborso, è necessaria la presentazione dello scontrino",
+     "rimborso è necessaria la presentazione dello scontrino",
+     "rimborso, si richiede l'esibizione dello scontrino",
+     "rimborso si richiede l'esibizione dello scontrino",
+     "rimborso, si richiede la presentazione dello scontrino",
+     "rimborso si richiede la presentazione dello scontrino"
+    ],
+    "explain_en": "«Per avere» → «ai fini del» + noun; «portare» → «esibire / presentare», or the nominal «l'esibizione dello scontrino».",
+    "explain_ru": "«Per avere» → «ai fini del» + существительное; «portare» → «esibire / presentare» или именное «l'esibizione dello scontrino»."
+   },
+   {
+    "source": "Vi diciamo che abbiamo ricevuto la vostra domanda.",
+    "task": "Riscrivi in stile amministrativo con la formula «l'avvenuta…».",
+    "start": "Si comunica",
+    "answers": [
+     "l'avvenuta ricezione della vostra domanda",
+     "l'avvenuta ricezione della domanda",
+     "l'avvenuta ricezione della vostra istanza",
+     "l'avvenuta ricezione dell'istanza"
+    ],
+    "explain_en": "Impersonal «si comunica» + «l'avvenuta» + noun (= the fact that X has taken place) is a classic bureaucratic nominalisation.",
+    "explain_ru": "Безличное «si comunica» + «l'avvenuta» + существительное (= то, что X произошло) — классическая канцелярская номинализация."
+   },
+   {
+    "source": "Chi non ha pagato la tassa non può fare l'esame.",
+    "task": "Riscrivi in stile amministrativo.",
+    "start": "I candidati",
+    "answers": [
+     "che non abbiano versato la tassa non sono ammessi all'esame",
+     "che non abbiano versato la tassa non saranno ammessi all'esame",
+     "che non abbiano versato la tassa non sono ammessi a sostenere l'esame",
+     "che non abbiano versato la tassa non saranno ammessi a sostenere l'esame",
+     "che non hanno versato la tassa non sono ammessi all'esame",
+     "che non hanno versato la tassa non saranno ammessi all'esame",
+     "che non hanno versato la tassa non sono ammessi a sostenere l'esame",
+     "che non hanno versato la tassa non saranno ammessi a sostenere l'esame",
+     "che non abbiano corrisposto la tassa non sono ammessi all'esame",
+     "che non abbiano corrisposto la tassa non saranno ammessi all'esame",
+     "che non abbiano corrisposto la tassa non sono ammessi a sostenere l'esame",
+     "che non abbiano corrisposto la tassa non saranno ammessi a sostenere l'esame",
+     "che non abbiano pagato la tassa non sono ammessi all'esame",
+     "che non abbiano pagato la tassa non saranno ammessi all'esame",
+     "che non abbiano pagato la tassa non sono ammessi a sostenere l'esame",
+     "che non abbiano pagato la tassa non saranno ammessi a sostenere l'esame",
+     "che non abbiano effettuato il versamento della tassa non sono ammessi all'esame",
+     "che non abbiano effettuato il versamento della tassa non saranno ammessi all'esame",
+     "che non abbiano effettuato il versamento della tassa non sono ammessi a sostenere l'esame",
+     "che non abbiano effettuato il versamento della tassa non saranno ammessi a sostenere l'esame",
+     "che non abbiano provveduto al versamento della tassa non sono ammessi all'esame",
+     "che non abbiano provveduto al versamento della tassa non saranno ammessi all'esame",
+     "che non abbiano provveduto al versamento della tassa non sono ammessi a sostenere l'esame",
+     "che non abbiano provveduto al versamento della tassa non saranno ammessi a sostenere l'esame",
+     "non in regola con il versamento della tassa non sono ammessi all'esame",
+     "non in regola con il versamento della tassa non saranno ammessi all'esame",
+     "non in regola con il versamento della tassa non sono ammessi a sostenere l'esame",
+     "non in regola con il versamento della tassa non saranno ammessi a sostenere l'esame",
+     "non in regola con il pagamento della tassa non sono ammessi all'esame",
+     "non in regola con il pagamento della tassa non saranno ammessi all'esame",
+     "non in regola con il pagamento della tassa non sono ammessi a sostenere l'esame",
+     "non in regola con il pagamento della tassa non saranno ammessi a sostenere l'esame"
+    ],
+    "explain_en": "In administrative style the restrictive relative clause often takes the subjunctive with hypothetical value («che non abbiano versato»); «pagare» → «versare / corrispondere»; «non può fare l'esame» → «non sono ammessi all'esame».",
+    "explain_ru": "В административном стиле ограничительное относительное придаточное часто стоит в конъюнктиве с гипотетическим значением («che non abbiano versato»); «pagare» → «versare / corrispondere»; «non può fare l'esame» → «non sono ammessi all'esame»."
+   },
+   {
+    "source": "Dovete mandare il modulo, compilato e firmato, a questo indirizzo.",
+    "task": "Riscrivi in stile amministrativo.",
+    "start": "Il modulo, debitamente compilato e sottoscritto,",
+    "answers": [
+     "dovrà essere inviato al seguente indirizzo",
+     "dovrà essere trasmesso al seguente indirizzo",
+     "dovrà essere spedito al seguente indirizzo",
+     "deve essere inviato al seguente indirizzo",
+     "deve essere trasmesso al seguente indirizzo",
+     "deve essere spedito al seguente indirizzo",
+     "va inviato al seguente indirizzo",
+     "va trasmesso al seguente indirizzo",
+     "va spedito al seguente indirizzo",
+     "andrà inviato al seguente indirizzo",
+     "andrà trasmesso al seguente indirizzo",
+     "andrà spedito al seguente indirizzo",
+     "dovrà pervenire al seguente indirizzo"
+    ],
+    "explain_en": "«Debitamente compilato e sottoscritto» is a fixed bureaucratic formula; the order becomes an impersonal passive: «dovrà essere inviato / va inviato al seguente indirizzo».",
+    "explain_ru": "«Debitamente compilato e sottoscritto» — устойчивая канцелярская формула; распоряжение превращается в безличный пассив: «dovrà essere inviato / va inviato al seguente indirizzo»."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str080"
+ },
+ {
+  "type": "wordform",
+  "title_it": "Nomi in -mento e -zione: territorio e ambiente",
+  "title_en": "Nouns in -mento and -zione: land and environment",
+  "title_ru": "Существительные на -mento и -zione: территория и экология",
+  "instr_it": "Completi le frasi con una parola derivata da quella indicata.",
+  "instr_en": "Complete the sentences with a word derived from the one given.",
+  "instr_ru": "Дополните предложения словом, образованным от данного.",
+  "gloss": [
+   {
+    "w": "falde acquifere",
+    "lemma": "falda acquifera",
+    "en": "aquifers, groundwater layers",
+    "ru": "водоносные горизонты"
+   },
+   {
+    "w": "casse di espansione",
+    "lemma": "cassa di espansione",
+    "en": "flood-control basins",
+    "ru": "паводковые водохранилища, польдеры"
+   },
+   {
+    "w": "zone umide",
+    "lemma": "zona umida",
+    "en": "wetlands",
+    "ru": "водно-болотные угодья"
+   },
+   {
+    "w": "discariche abusive",
+    "lemma": "discarica abusiva",
+    "en": "illegal landfills",
+    "ru": "незаконные свалки"
+   },
+   {
+    "w": "barriere coralline",
+    "lemma": "barriera corallina",
+    "en": "coral reefs",
+    "ru": "коралловые рифы"
+   }
+  ],
+  "items": [
+   {
+    "sentence": "Il progressivo ___ dei ghiacciai alpini è ormai visibile a occhio nudo anche ai turisti meno attenti.",
+    "base": "assottigliare",
+    "answers": [
+     "assottigliamento"
+    ],
+    "explain_en": "The suffix '-mento' forms action nouns from '-are' verbs ('-amento'): assottigliare (to thin) → l'assottigliamento (thinning).",
+    "explain_ru": "Суффикс «-mento» образует существительные действия от глаголов на «-are» («-amento»): assottigliare (истончать) → l'assottigliamento (истончение)."
+   },
+   {
+    "sentence": "L'___ del suolo, dovuta all'espansione urbana incontrollata, aumenta il rischio di allagamenti.",
+    "base": "impermeabile",
+    "answers": [
+     "impermeabilizzazione"
+    ],
+    "explain_en": "Two derivational steps: adjective 'impermeabile' → verb 'impermeabilizzare' (-izzare) → noun 'impermeabilizzazione' (-zione). The feminine 'dovuta' confirms a noun in '-zione'.",
+    "explain_ru": "Два шага словообразования: прилагательное «impermeabile» → глагол «impermeabilizzare» (-izzare) → существительное «impermeabilizzazione» (-zione). Женский род «dovuta» подтверждает существительное на «-zione»."
+   },
+   {
+    "sentence": "Per prevenire lo ___ dei fiumi in autunno, la regione ha finanziato nuove casse di espansione.",
+    "base": "straripare",
+    "answers": [
+     "straripamento"
+    ],
+    "explain_en": "'Straripare' (to overflow its banks) → 'lo straripamento'. The article 'lo' is required before 's + consonant'.",
+    "explain_ru": "«Straripare» (выходить из берегов) → «lo straripamento» (разлив). Артикль «lo» нужен перед «s + согласная»."
+   },
+   {
+    "sentence": "La ___ delle zone umide ha favorito il ritorno di numerose specie di uccelli migratori.",
+    "base": "naturale",
+    "answers": [
+     "rinaturalizzazione"
+    ],
+    "explain_en": "Prefix + suffix derivation: 'naturale' → 'naturalizzare' → with the prefix 'ri-' (restoring a former state) 'rinaturalizzare' → 'rinaturalizzazione' (rewilding, restoring natural conditions).",
+    "explain_ru": "Приставочно-суффиксальное образование: «naturale» → «naturalizzare» → с приставкой «ri-» (возврат к прежнему состоянию) «rinaturalizzare» → «rinaturalizzazione» (ренатурализация, восстановление природы)."
+   },
+   {
+    "sentence": "Lo ___ dei borghi appenninici è un fenomeno che si protrae dal secondo dopoguerra.",
+    "base": "popolare",
+    "answers": [
+     "spopolamento"
+    ],
+    "explain_en": "The privative prefix 's-' reverses the meaning: 'popolare' (to populate) → 'spopolare' (to depopulate) → 'lo spopolamento' (depopulation).",
+    "explain_ru": "Лишительная приставка «s-» меняет значение на противоположное: «popolare» (заселять) → «spopolare» (обезлюдеть) → «lo spopolamento» (обезлюдение)."
+   },
+   {
+    "sentence": "Gli esperti chiedono una drastica ___ delle emissioni di metano entro il 2030.",
+    "base": "ridurre",
+    "answers": [
+     "riduzione"
+    ],
+    "explain_en": "Verbs in '-durre' form nouns in '-duzione': ridurre → riduzione, produrre → produzione, tradurre → traduzione.",
+    "explain_ru": "Глаголы на «-durre» образуют существительные на «-duzione»: ridurre → riduzione, produrre → produzione, tradurre → traduzione."
+   },
+   {
+    "sentence": "L'___ delle temperature medie sta spostando la coltivazione della vite verso quote sempre più alte.",
+    "base": "alto",
+    "answers": [
+     "innalzamento"
+    ],
+    "explain_en": "Parasynthetic verb from 'alto': in- + alz- + -are = 'innalzare' (to raise) → 'l'innalzamento' (rise).",
+    "explain_ru": "Парасинтетический глагол от «alto»: in- + alz- + -are = «innalzare» (поднимать) → «l'innalzamento» (повышение)."
+   },
+   {
+    "sentence": "La ___ termica degli edifici pubblici ha permesso di ridurre del 40% i consumi per il riscaldamento.",
+    "base": "coibentare",
+    "answers": [
+     "coibentazione"
+    ],
+    "explain_en": "'Coibentare' (to insulate thermally) → 'la coibentazione' (insulation). Technical '-are' verbs typically form nouns in '-azione'.",
+    "explain_ru": "«Coibentare» (утеплять, теплоизолировать) → «la coibentazione» (теплоизоляция). Технические глаголы на «-are» обычно образуют существительные на «-azione»."
+   },
+   {
+    "sentence": "Lo ___ illecito di rifiuti tossici nelle discariche abusive ha contaminato le falde acquifere di intere province.",
+    "base": "smaltire",
+    "answers": [
+     "smaltimento"
+    ],
+    "explain_en": "'-ire' verbs form '-mento' nouns in '-imento': smaltire (to dispose of) → lo smaltimento (disposal).",
+    "explain_ru": "Глаголы на «-ire» образуют существительные на «-imento»: smaltire (утилизировать) → lo smaltimento (утилизация)."
+   },
+   {
+    "sentence": "La ___ di terreni agricoli in aree edificabili ha alimentato per decenni la speculazione edilizia.",
+    "base": "convertire",
+    "answers": [
+     "conversione"
+    ],
+    "explain_en": "Verbs in '-vertire' form nouns in '-versione' (from the Latin participle): convertire → conversione, divertire → diversione.",
+    "explain_ru": "Глаголы на «-vertire» образуют существительные на «-versione» (от латинского причастия): convertire → conversione, divertire → diversione."
+   },
+   {
+    "sentence": "L'___ degli oceani, causata dall'assorbimento di anidride carbonica, minaccia le barriere coralline.",
+    "base": "acido",
+    "answers": [
+     "acidificazione"
+    ],
+    "explain_en": "'Acido' → verb 'acidificare' (-ificare, 'to make acid') → 'l'acidificazione'. Cf. 'semplice → semplificare → semplificazione'.",
+    "explain_ru": "«Acido» → глагол «acidificare» (-ificare, «делать кислым») → «l'acidificazione» (закисление). Ср. «semplice → semplificare → semplificazione»."
+   },
+   {
+    "sentence": "La ___ selvaggia delle coste ha cancellato in pochi decenni interi ecosistemi dunali.",
+    "base": "cemento",
+    "answers": [
+     "cementificazione"
+    ],
+    "explain_en": "Noun → verb → noun: 'cemento' → 'cementificare' (to cover with concrete) → 'la cementificazione' (overbuilding, concrete sprawl).",
+    "explain_ru": "Существительное → глагол → существительное: «cemento» → «cementificare» (застраивать бетоном) → «la cementificazione» (бетонирование, хаотичная застройка)."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str081"
+ },
+ {
+  "type": "wordform",
+  "title_it": "Nomi in -ità e -ezza: virtù e vizi",
+  "title_en": "Nouns in -ità and -ezza: virtues and vices",
+  "title_ru": "Существительные на -ità и -ezza: добродетели и пороки",
+  "instr_it": "Completi le frasi con una parola derivata da quella indicata.",
+  "instr_en": "Complete the sentences with a word derived from the one given.",
+  "instr_ru": "Дополните предложения словом, образованным от данного.",
+  "gloss": [
+   {
+    "w": "commisurata",
+    "lemma": "commisurare",
+    "en": "proportionate, measured against",
+    "ru": "соразмерная"
+   },
+   {
+    "w": "liquidato",
+    "lemma": "liquidare",
+    "en": "dismissed (curtly)",
+    "ru": "отмахнулся, отделался"
+   },
+   {
+    "w": "delitto",
+    "lemma": "delitto",
+    "en": "crime, murder",
+    "ru": "преступление, убийство"
+   },
+   {
+    "w": "ha procurato",
+    "lemma": "procurare",
+    "en": "has earned him, brought him",
+    "ru": "принесла ему, нажила"
+   },
+   {
+    "w": "capziosità",
+    "lemma": "capzioso",
+    "en": "captiousness, sophistry",
+    "ru": "казуистика, ухищрённость"
+   }
+  ],
+  "items": [
+   {
+    "sentence": "Il principio di ___ impone che la pena sia commisurata alla gravità del reato.",
+    "base": "proporzionale",
+    "answers": [
+     "proporzionalità"
+    ],
+    "explain_en": "Adjectives in '-ale' form abstract nouns in '-alità': proporzionale → proporzionalità, legale → legalità.",
+    "explain_ru": "Прилагательные на «-ale» образуют абстрактные существительные на «-alità»: proporzionale → proporzionalità, legale → legalità."
+   },
+   {
+    "sentence": "Colpisce la ___ con cui il ministro ha liquidato le obiezioni dell'opposizione, senza nemmeno ascoltarle.",
+    "base": "leggero",
+    "answers": [
+     "leggerezza"
+    ],
+    "explain_en": "'-ezza' forms quality nouns from many '-o' adjectives: leggero → leggerezza (here: thoughtlessness, offhandedness).",
+    "explain_ru": "Суффикс «-ezza» образует существительные качества от многих прилагательных на «-o»: leggero → leggerezza (здесь: легкомыслие, небрежность)."
+   },
+   {
+    "sentence": "La ___ delle sue argomentazioni non è sfuggita ai giudici, che hanno smontato punto per punto la tesi difensiva.",
+    "base": "capzioso",
+    "answers": [
+     "capziosità"
+    ],
+    "explain_en": "Adjectives in '-oso' form nouns in '-osità': capzioso (specious, captious) → capziosità; cf. generoso → generosità.",
+    "explain_ru": "Прилагательные на «-oso» образуют существительные на «-osità»: capzioso (ухищрённый, казуистический) → capziosità; ср. generoso → generosità."
+   },
+   {
+    "sentence": "Ho sempre apprezzato la ___ con cui mi diceva in faccia ciò che pensava, anche quando era sgradevole.",
+    "base": "schietto",
+    "answers": [
+     "schiettezza"
+    ],
+    "explain_en": "'Schietto' (frank, outspoken) → 'la schiettezza' (frankness), with the suffix '-ezza'.",
+    "explain_ru": "«Schietto» (откровенный, прямой) → «la schiettezza» (прямота) с суффиксом «-ezza»."
+   },
+   {
+    "sentence": "La crescente ___ di risorse idriche nel Mezzogiorno impone scelte politiche coraggiose.",
+    "base": "scarso",
+    "answers": [
+     "scarsità",
+     "scarsezza"
+    ],
+    "explain_en": "Both forms exist: 'scarsità' (more common in economic language) and 'scarsezza'. Some adjectives accept both '-ità' and '-ezza'.",
+    "explain_ru": "Существуют обе формы: «scarsità» (чаще в экономическом языке) и «scarsezza». Некоторые прилагательные допускают и «-ità», и «-ezza»."
+   },
+   {
+    "sentence": "In un'epoca di ___ diffusa, in cui i contratti durano pochi mesi, progettare il futuro diventa un lusso.",
+    "base": "precario",
+    "answers": [
+     "precarietà"
+    ],
+    "explain_en": "Adjectives in '-io' form nouns in '-ietà': precario → precarietà, vario → varietà, sobrio → sobrietà.",
+    "explain_ru": "Прилагательные на «-io» образуют существительные на «-ietà»: precario → precarietà, vario → varietà, sobrio → sobrietà."
+   },
+   {
+    "sentence": "La ___ dell'esistenza umana, destinata a svanire come le foglie d'autunno, è il tema centrale della sua poesia.",
+    "base": "caduco",
+    "answers": [
+     "caducità"
+    ],
+    "explain_en": "'Caduco' (transient, ephemeral) → 'la caducità' (transience), a literary abstract noun in '-ità'.",
+    "explain_ru": "«Caduco» (бренный, преходящий) → «la caducità» (бренность) — книжное абстрактное существительное на «-ità»."
+   },
+   {
+    "sentence": "Rispose alle accuse con una ___ disarmante, ammettendo tutti i propri errori.",
+    "base": "franco",
+    "answers": [
+     "franchezza"
+    ],
+    "explain_en": "'Franco' → 'franchezza': the '-h-' preserves the hard /k/ sound before '-e-'.",
+    "explain_ru": "«Franco» → «franchezza»: буква «h» сохраняет твёрдый звук /k/ перед «e»."
+   },
+   {
+    "sentence": "L'___ del delitto, commesso con una crudeltà inaudita, ha scosso l'intera opinione pubblica.",
+    "base": "efferato",
+    "answers": [
+     "efferatezza"
+    ],
+    "explain_en": "'Efferato' (savage, atrocious) → 'l'efferatezza' (savagery), with '-ezza'.",
+    "explain_ru": "«Efferato» (зверский, жестокий) → «l'efferatezza» (зверство, жестокость) с суффиксом «-ezza»."
+   },
+   {
+    "sentence": "L'___ dei suoi giudizi gli ha procurato molti nemici nel mondo accademico.",
+    "base": "aspro",
+    "answers": [
+     "asprezza"
+    ],
+    "explain_en": "'Aspro' (harsh) → 'l'asprezza' (harshness).",
+    "explain_ru": "«Aspro» (резкий, суровый) → «l'asprezza» (резкость)."
+   },
+   {
+    "sentence": "Non bisogna confondere la ___ con la debolezza: la vera forza spesso si esprime con dolcezza.",
+    "base": "mite",
+    "answers": [
+     "mitezza"
+    ],
+    "explain_en": "'Mite' (meek, gentle) → 'la mitezza' (meekness); note the parallel with 'debolezza' and 'dolcezza' in the same sentence.",
+    "explain_ru": "«Mite» (кроткий, мягкий) → «la mitezza» (кротость); ср. параллельные «debolezza» и «dolcezza» в той же фразе."
+   },
+   {
+    "sentence": "La ___ dei suoi interessi, dalla fisica teorica alla liuteria, lo rendeva un interlocutore affascinante.",
+    "base": "versatile",
+    "answers": [
+     "versatilità"
+    ],
+    "explain_en": "Adjectives in '-ile' form nouns in '-ilità': versatile → versatilità, fragile → fragilità.",
+    "explain_ru": "Прилагательные на «-ile» образуют существительные на «-ilità»: versatile → versatilità, fragile → fragilità."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str082"
+ },
+ {
+  "type": "wordform",
+  "title_it": "Nomi in -aggio e -tura: tecnica e cronaca",
+  "title_en": "Nouns in -aggio and -tura: technology and news",
+  "title_ru": "Существительные на -aggio и -tura: техника и хроника",
+  "instr_it": "Completi le frasi con una parola derivata da quella indicata.",
+  "instr_en": "Complete the sentences with a word derived from the one given.",
+  "instr_ru": "Дополните предложения словом, образованным от данного.",
+  "gloss": [
+   {
+    "w": "società di comodo",
+    "lemma": "società di comodo",
+    "en": "shell company",
+    "ru": "подставная компания"
+   },
+   {
+    "w": "acque piovane",
+    "lemma": "acqua piovana",
+    "en": "rainwater",
+    "ru": "дождевые воды"
+   },
+   {
+    "w": "rosa",
+    "lemma": "rosa",
+    "en": "shortlist (of candidates)",
+    "ru": "список кандидатов"
+   },
+   {
+    "w": "mediatico",
+    "lemma": "mediatico",
+    "en": "media (adj.)",
+    "ru": "медийный"
+   },
+   {
+    "w": "in pelle",
+    "lemma": "in pelle",
+    "en": "leather-bound",
+    "ru": "в кожаном переплёте"
+   }
+  ],
+  "items": [
+   {
+    "sentence": "Il ___ del documentario ha richiesto più di un anno: il regista aveva girato oltre trecento ore di materiale.",
+    "base": "montare",
+    "answers": [
+     "montaggio"
+    ],
+    "explain_en": "The suffix '-aggio' (from French '-age') forms technical action nouns from '-are' verbs: montare → montaggio (film editing).",
+    "explain_ru": "Суффикс «-aggio» (из франц. «-age») образует технические существительные действия от глаголов на «-are»: montare → montaggio (монтаж)."
+   },
+   {
+    "sentence": "Il ___ di denaro sporco attraverso società di comodo è al centro dell'inchiesta della procura di Milano.",
+    "base": "riciclare",
+    "answers": [
+     "riciclaggio"
+    ],
+    "explain_en": "'Riciclare' → 'riciclaggio': in legal language it means money laundering. (For waste, 'riciclo' is also common.)",
+    "explain_ru": "«Riciclare» → «riciclaggio»: в юридическом языке — отмывание денег. (Для отходов чаще говорят «riciclo».)"
+   },
+   {
+    "sentence": "Il nuovo governo è ancora in fase di ___: è presto per giudicarne l'operato.",
+    "base": "rodare",
+    "answers": [
+     "rodaggio"
+    ],
+    "explain_en": "'Rodare' (to run in an engine) → 'rodaggio'; 'essere in fase di rodaggio' is used figuratively for anything new that is still settling in.",
+    "explain_ru": "«Rodare» (обкатывать двигатель) → «rodaggio» (обкатка); «essere in fase di rodaggio» переносно — о чём-то новом, ещё «притирающемся»."
+   },
+   {
+    "sentence": "Il sistema di ___ delle acque piovane si è rivelato del tutto insufficiente durante l'alluvione.",
+    "base": "drenare",
+    "answers": [
+     "drenaggio"
+    ],
+    "explain_en": "'Drenare' (to drain) → 'drenaggio' (drainage).",
+    "explain_ru": "«Drenare» (осушать, дренировать) → «drenaggio» (дренаж)."
+   },
+   {
+    "sentence": "Lo ___ industriale costa ogni anno alle imprese europee miliardi di euro in brevetti sottratti.",
+    "base": "spiare",
+    "answers": [
+     "spionaggio"
+    ],
+    "explain_en": "Irregular derivation: 'spiare' / 'spia' → 'spionaggio' (espionage), via the French 'espionnage'.",
+    "explain_ru": "Нерегулярное образование: «spiare» / «spia» → «spionaggio» (шпионаж), через франц. «espionnage»."
+   },
+   {
+    "sentence": "Gli investigatori non escludono l'ipotesi di un ___ della linea ferroviaria.",
+    "base": "sabotare",
+    "answers": [
+     "sabotaggio"
+    ],
+    "explain_en": "'Sabotare' → 'sabotaggio' (sabotage).",
+    "explain_ru": "«Sabotare» → «sabotaggio» (диверсия, саботаж)."
+   },
+   {
+    "sentence": "Dopo il terremoto, la polizia ha arrestato tre persone per ___ nelle case evacuate.",
+    "base": "sciacallo",
+    "answers": [
+     "sciacallaggio"
+    ],
+    "explain_en": "'-aggio' can also attach to nouns: 'sciacallo' (jackal) → 'sciacallaggio', looting of disaster areas, or exploiting a tragedy for one's own gain.",
+    "explain_ru": "«-aggio» присоединяется и к существительным: «sciacallo» (шакал) → «sciacallaggio» — мародёрство в зонах бедствия или наживa на чужой трагедии."
+   },
+   {
+    "sentence": "L'attrice ha denunciato il ___ mediatico subito dopo la diffusione delle false accuse.",
+    "base": "linciare",
+    "answers": [
+     "linciaggio"
+    ],
+    "explain_en": "'Linciare' (to lynch) → 'linciaggio'; 'linciaggio mediatico' is a common journalistic collocation (trial by media).",
+    "explain_ru": "«Linciare» (линчевать) → «linciaggio» (самосуд); «linciaggio mediatico» — устойчивое журналистское выражение (травля в СМИ)."
+   },
+   {
+    "sentence": "Il ___ del farmaco va adattato al peso e all'età del paziente.",
+    "base": "dosare",
+    "answers": [
+     "dosaggio"
+    ],
+    "explain_en": "'Dosare' (to measure out) → 'dosaggio' (dosage).",
+    "explain_ru": "«Dosare» (дозировать) → «dosaggio» (дозировка)."
+   },
+   {
+    "sentence": "La ___ del contratto ha richiesto settimane di trattative tra gli avvocati delle due società.",
+    "base": "stendere",
+    "answers": [
+     "stesura"
+    ],
+    "explain_en": "'-ura' forms nouns from the past participle stem: stendere → steso → 'stesura' (drafting).",
+    "explain_ru": "Суффикс «-ura» присоединяется к основе причастия: stendere → steso → «stesura» (составление, редакция текста)."
+   },
+   {
+    "sentence": "Nelle campagne pugliesi la ___ del grano comincia già a fine maggio.",
+    "base": "mietere",
+    "answers": [
+     "mietitura"
+    ],
+    "explain_en": "'-tura' forms nouns of agricultural and craft activities: mietere (to reap) → mietitura (harvest); cf. potatura, aratura.",
+    "explain_ru": "«-tura» образует названия сельскохозяйственных и ремесленных работ: mietere (жать) → mietitura (жатва); ср. potatura, aratura."
+   },
+   {
+    "sentence": "La ___ in pelle del volume, eseguita a mano nel Settecento, è in perfetto stato di conservazione.",
+    "base": "rilegare",
+    "answers": [
+     "rilegatura"
+    ],
+    "explain_en": "'Rilegare' (to bind a book) → 'rilegatura' (binding), with '-atura'.",
+    "explain_ru": "«Rilegare» (переплетать) → «rilegatura» (переплёт) с суффиксом «-atura»."
+   }
+  ],
+  "skill": "strutture",
+  "id": "str083"
  }
 ]
