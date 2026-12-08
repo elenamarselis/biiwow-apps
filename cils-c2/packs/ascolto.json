@@ -3910,5 +3910,485 @@
   ],
   "skill": "ascolto",
   "id": "asc027"
+ },
+ {
+  "type": "mc",
+  "instr_it": "Ascolti il testo. Poi scelga l'alternativa corretta tra quelle proposte.",
+  "instr_en": "Listen to the text. Then choose the correct option among those given.",
+  "instr_ru": "Прослушайте текст. Затем выберите правильный вариант среди предложенных.",
+  "title_it": "Settimana corta: utopia o futuro?",
+  "title_en": "The four-day week: utopia or future?",
+  "title_ru": "Четырёхдневка: утопия или будущее?",
+  "text": "Conduttore: Settimana corta: utopia o futuro prossimo? Ne discutono Valeria Conti, economista del lavoro, e Roberto Galli, imprenditore nel settore della meccanica di precisione, che nella sua azienda la sperimenta da un anno. Galli, partiamo dalla sua esperienza.\nGalli: Premetto che non l'ho fatto per filantropia. Avevo un problema molto concreto: non riuscivo a trovare personale qualificato, e quello che trovavo, dopo due anni, se ne andava. Così abbiamo provato: quattro giorni, stesso stipendio; a parità di ore, no, ma a parità di risultati, sì. Il primo trimestre è stato faticoso, lo ammetto. Abbiamo dovuto ripensare l'organizzazione da cima a fondo: riunioni dimezzate, meno interruzioni, turni sfalsati per garantire la copertura. Oggi le dimissioni si sono praticamente azzerate e la produttività, misurata sui pezzi consegnati, non è calata.\nConduttore: Professoressa Conti, un caso isolato o un modello replicabile?\nConti: Un caso interessante, ma eviterei di trarne conclusioni affrettate. Le sperimentazioni condotte finora, in diversi Paesi, mostrano risultati spesso positivi, ma riguardano per lo più aziende che hanno scelto volontariamente di partecipare. C'è quello che noi chiamiamo un effetto di autoselezione: chi si candida è già predisposto a farla funzionare. Inoltre, il dottor Galli ha un vantaggio che non tutti hanno: una produzione in cui l'output è misurabile. Pensi a un ospedale, a una scuola, a un call center: lì il servizio deve essere garantito cinque, sei, sette giorni su sette.\nGalli: Certo, non pretendo di esportare la mia ricetta in corsia. Ma mi lasci dire che il problema italiano non è il tempo, è come lo usiamo. Siamo tra i Paesi europei in cui si lavora più ore e si produce meno per ora lavorata. Qualcosa vorrà pur dire.\nConti: Vorrà dire molte cose, tra cui la dimensione ridotta delle imprese, la scarsa digitalizzazione, i bassi investimenti in formazione. Non vorrei che la settimana corta diventasse una scorciatoia retorica per eludere questi nodi. Senza contare il rischio che, comprimendo lo stesso carico in quattro giorni, si finisca per aumentare lo stress anziché ridurlo.\nGalli: Rischio reale, lo riconosco. Da noi c'è chi ha chiesto di tornare ai cinque giorni.\nConduttore: E lei gliel'ha concesso?\nGalli: Naturalmente. Imporre la libertà per decreto sarebbe una contraddizione in termini.",
+  "items": [
+   {
+    "q": "Perché Galli ha introdotto la settimana corta nella sua azienda?",
+    "options": [
+     "Per una convinzione etica maturata nel tempo.",
+     "Per attrarre e trattenere personale qualificato.",
+     "Per ridurre i costi energetici dello stabilimento.",
+     "Su richiesta dei sindacati di categoria."
+    ],
+    "answer": 1,
+    "explain_en": "'Non l'ho fatto per filantropia': he could not find skilled staff, and those he found left after two years. Energy and unions are never mentioned.",
+    "explain_ru": "«Я сделал это не из филантропии»: он не мог найти квалифицированных работников, а найденные уходили через два года. Об энергии и профсоюзах речи нет."
+   },
+   {
+    "q": "Quale delle seguenti descrive correttamente il modello adottato da Galli?",
+    "options": [
+     "Quattro giorni con una riduzione proporzionale dello stipendio.",
+     "Quattro giorni a stipendio invariato, con gli stessi obiettivi di produzione.",
+     "Quattro giorni con lo stesso numero complessivo di ore settimanali.",
+     "Quattro giorni riservati ai dipendenti con maggiore anzianità."
+    ],
+    "answer": 1,
+    "explain_en": "'Quattro giorni, stesso stipendio; a parità di ore, no, ma a parità di risultati, sì.' C is explicitly excluded ('a parità di ore, no').",
+    "explain_ru": "«Четыре дня, та же зарплата; при том же количестве часов — нет, но при тех же результатах — да». Вариант C прямо исключён."
+   },
+   {
+    "q": "Che cosa intende Conti con «effetto di autoselezione»?",
+    "options": [
+     "I lavoratori scelgono liberamente il proprio orario.",
+     "Le aziende che partecipano alle sperimentazioni sono già predisposte a farle riuscire.",
+     "I dipendenti meno produttivi tendono a lasciare l'azienda.",
+     "Le imprese selezionano soltanto i lavoratori più motivati."
+    ],
+    "answer": 1,
+    "explain_en": "The trials involve firms that chose to take part: 'chi si candida è già predisposto a farla funzionare', which biases the positive results.",
+    "explain_ru": "В экспериментах участвуют компании, выбравшие это сами: «кто вызывается, уже настроен на успех», что искажает положительные результаты."
+   },
+   {
+    "q": "Perché, secondo Conti, il caso di Galli è difficilmente generalizzabile?",
+    "options": [
+     "Perché si tratta di un'azienda troppo grande.",
+     "Perché la sua produzione è facilmente misurabile, a differenza di molti servizi.",
+     "Perché i dati forniti da Galli non sono verificabili.",
+     "Perché l'azienda ha beneficiato di incentivi pubblici."
+    ],
+    "answer": 1,
+    "explain_en": "Galli has 'una produzione in cui l'output è misurabile', unlike hospitals, schools or call centres, which must run 'sette giorni su sette'.",
+    "explain_ru": "У Галли «производство, где результат измерим», в отличие от больниц, школ или колл-центров, которые должны работать «семь дней в неделю»."
+   },
+   {
+    "q": "Che cosa teme Conti a proposito della settimana corta?",
+    "options": [
+     "Che diventi un pretesto per non affrontare i problemi strutturali della produttività.",
+     "Che faccia aumentare la disoccupazione giovanile.",
+     "Che venga imposta per legge a tutte le imprese.",
+     "Che comporti una riduzione generalizzata dei salari."
+    ],
+    "answer": 0,
+    "explain_en": "'Non vorrei che la settimana corta diventasse una scorciatoia retorica per eludere questi nodi' (small firms, low digitalisation, little training). She also mentions stress, but none of B-D.",
+    "explain_ru": "«Не хотелось бы, чтобы короткая неделя стала риторической лазейкой для обхода этих проблем» (малые предприятия, слабая цифровизация, мало обучения). Она упоминает и стресс, но не B–D."
+   },
+   {
+    "q": "Con la battuta finale, Galli intende dire che:",
+    "options": [
+     "la settimana corta dovrebbe diventare obbligatoria per legge.",
+     "una misura pensata per ampliare la libertà non può essere imposta.",
+     "chi torna ai cinque giorni rinuncia alla propria libertà.",
+     "lo Stato non dovrebbe occuparsi degli orari di lavoro."
+    ],
+    "answer": 1,
+    "explain_en": "'Imporre la libertà per decreto sarebbe una contraddizione in termini': the four-day week is about freedom, so forcing it on employees would defeat its purpose.",
+    "explain_ru": "«Навязывать свободу указом — противоречие в терминах»: короткая неделя призвана дать свободу, и её навязывание лишило бы её смысла."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "filantropia",
+    "lemma": "filantropia",
+    "en": "philanthropy",
+    "ru": "филантропия"
+   },
+   {
+    "w": "da cima a fondo",
+    "lemma": "da cima a fondo",
+    "en": "from top to bottom, thoroughly",
+    "ru": "сверху донизу, полностью"
+   },
+   {
+    "w": "turni sfalsati",
+    "lemma": "turno sfalsato",
+    "en": "staggered shifts",
+    "ru": "смещённые (скользящие) смены"
+   },
+   {
+    "w": "azzerate",
+    "lemma": "azzerare",
+    "en": "to bring down to zero",
+    "ru": "свести к нулю"
+   },
+   {
+    "w": "affrettate",
+    "lemma": "affrettato",
+    "en": "hasty",
+    "ru": "поспешный"
+   },
+   {
+    "w": "autoselezione",
+    "lemma": "autoselezione",
+    "en": "self-selection",
+    "ru": "самоотбор"
+   },
+   {
+    "w": "predisposto",
+    "lemma": "predisposto",
+    "en": "inclined, predisposed",
+    "ru": "предрасположенный, настроенный"
+   },
+   {
+    "w": "Qualcosa vorrà pur dire",
+    "lemma": "volere dire",
+    "en": "that must mean something",
+    "ru": "это ведь что-то да значит"
+   },
+   {
+    "w": "scorciatoia",
+    "lemma": "scorciatoia",
+    "en": "shortcut",
+    "ru": "короткий путь, лазейка"
+   },
+   {
+    "w": "eludere",
+    "lemma": "eludere",
+    "en": "to evade, to sidestep",
+    "ru": "уклоняться, обходить"
+   },
+   {
+    "w": "carico",
+    "lemma": "carico (di lavoro)",
+    "en": "workload",
+    "ru": "нагрузка"
+   },
+   {
+    "w": "contraddizione in termini",
+    "lemma": "contraddizione in termini",
+    "en": "contradiction in terms",
+    "ru": "противоречие в терминах"
+   }
+  ],
+  "skill": "ascolto",
+  "id": "asc028"
+ },
+ {
+  "type": "mc",
+  "instr_it": "Ascolti il testo. Poi scelga l'alternativa corretta tra quelle proposte.",
+  "instr_en": "Listen to the text. Then choose the correct option among those given.",
+  "instr_ru": "Прослушайте текст. Затем выберите правильный вариант среди предложенных.",
+  "title_it": "Il capo è un algoritmo",
+  "title_en": "The boss is an algorithm",
+  "title_ru": "Начальник — алгоритм",
+  "text": "Le otto di sera, in una piazza della periferia milanese. Una ventina di ragazzi, per lo più giovanissimi e quasi tutti stranieri, attendono appoggiati alle biciclette, gli occhi incollati allo schermo dello smartphone. Aspettano una notifica: un ordine da ritirare, una consegna da effettuare. Nessuno di loro ha mai visto in faccia il proprio datore di lavoro. Il loro capo, per così dire, è un algoritmo.\nÈ su questa figura evanescente che si è concentrata, negli ultimi anni, l'attenzione della magistratura. Una serie di inchieste ha portato alla luce un sistema in cui l'assegnazione delle consegne dipendeva da un punteggio di affidabilità: chi rifiutava un ordine, chi non si collegava nelle fasce orarie più richieste, magari per malattia o per partecipare a uno sciopero, vedeva il proprio punteggio calare e, con esso, le opportunità di guadagno. Un tribunale ha giudicato questo meccanismo discriminatorio proprio perché incapace di distinguere tra un'assenza ingiustificata e l'esercizio di un diritto. Il caso ha fatto giurisprudenza.\nPiù inquietante ancora il fenomeno, emerso in alcune indagini, dei profili ceduti in subaffitto: titolari di un account regolare che lo «affittano» a persone prive di permesso di soggiorno, trattenendo una percentuale su ogni consegna. Qualcuno lo ha chiamato caporalato digitale, un'espressione che rievoca deliberatamente lo sfruttamento dei braccianti nei campi del Mezzogiorno.\nLe piattaforme, dal canto loro, respingono le accuse più gravi. Sostengono di aver modificato i propri sistemi, di aver introdotto controlli biometrici per impedire la cessione degli account e di offrire ai collaboratori una flessibilità che molti di loro apprezzano. Ed è vero che non pochi rider, interpellati, rivendicano la libertà di scegliere quando lavorare. Ma la flessibilità, osservano i giuslavoristi, è un valore solo quando è reciproca: se il lavoratore è libero di non collegarsi, ma viene di fatto penalizzato quando si avvale di questa facoltà, la libertà resta sulla carta.\nIl nodo di fondo, intanto, rimane irrisolto: questi lavoratori sono autonomi o subordinati? Una direttiva europea ha introdotto una presunzione di subordinazione, lasciando alle piattaforme l'onere di dimostrare il contrario. Il suo recepimento nell'ordinamento italiano, tuttavia, è ancora oggetto di un acceso confronto. Nel frattempo, nella piazza, un telefono vibra. Un ragazzo inforca la bicicletta e scompare nel traffico.",
+  "items": [
+   {
+    "q": "Che cosa mette in risalto la scena iniziale del servizio?",
+    "options": [
+     "La pericolosità del traffico serale milanese.",
+     "L'assenza di un rapporto diretto tra i rider e chi organizza il loro lavoro.",
+     "La solidarietà che lega i rider stranieri.",
+     "I guadagni elevati delle consegne nelle ore serali."
+    ],
+    "answer": 1,
+    "explain_en": "'Nessuno di loro ha mai visto in faccia il proprio datore di lavoro. Il loro capo ... è un algoritmo.' Traffic, solidarity and earnings are not the point.",
+    "explain_ru": "«Никто из них никогда не видел своего работодателя в лицо. Их начальник ... — алгоритм». Трафик, солидарность и заработки здесь не главное."
+   },
+   {
+    "q": "Perché il tribunale ha giudicato discriminatorio il sistema di punteggio?",
+    "options": [
+     "Perché favoriva i rider di nazionalità italiana.",
+     "Perché trattava allo stesso modo un'assenza ingiustificata e l'esercizio di un diritto come lo sciopero.",
+     "Perché il suo funzionamento era coperto da segreto industriale.",
+     "Perché assegnava sistematicamente meno ordini alle donne."
+    ],
+    "answer": 1,
+    "explain_en": "It was 'incapace di distinguere tra un'assenza ingiustificata e l'esercizio di un diritto' (illness, strike). Nationality, secrecy and gender are not mentioned.",
+    "explain_ru": "Система «не могла отличить неуважительное отсутствие от осуществления права» (болезнь, забастовка). Национальность, секретность и пол не упоминаются."
+   },
+   {
+    "q": "In che cosa consiste il cosiddetto «caporalato digitale»?",
+    "options": [
+     "Nel reclutamento di rider tramite intermediari del settore agricolo.",
+     "Nella cessione a pagamento di account a persone senza permesso di soggiorno.",
+     "Nell'uso di algoritmi per controllare il lavoro dei braccianti.",
+     "Nell'assunzione in nero di rider da parte delle piattaforme stesse."
+    ],
+    "answer": 1,
+    "explain_en": "Regular account holders 'lo «affittano» a persone prive di permesso di soggiorno, trattenendo una percentuale'. The farm labourers are only the reference of the metaphor (A, C).",
+    "explain_ru": "Владельцы легальных аккаунтов «сдают их в аренду людям без вида на жительство, удерживая процент». Сельхозрабочие — лишь отсылка метафоры (A, C)."
+   },
+   {
+    "q": "Perché è stata scelta l'espressione «caporalato digitale»?",
+    "options": [
+     "Perché il fenomeno è nato nelle campagne del Sud.",
+     "Per richiamare intenzionalmente lo sfruttamento dei lavoratori agricoli.",
+     "Perché è il termine tecnico usato dalle piattaforme.",
+     "Per sottolineare il carattere innovativo del fenomeno."
+    ],
+    "answer": 1,
+    "explain_en": "It 'rievoca deliberatamente lo sfruttamento dei braccianti nei campi del Mezzogiorno': a deliberate analogy, not a geographical origin (A).",
+    "explain_ru": "Оно «намеренно напоминает об эксплуатации батраков на полях Юга»: это сознательная аналогия, а не указание на происхождение явления (A)."
+   },
+   {
+    "q": "Secondo i giuslavoristi, la flessibilità offerta dalle piattaforme:",
+    "options": [
+     "è apprezzata indistintamente da tutti i rider.",
+     "resta solo teorica se chi decide di non collegarsi viene penalizzato.",
+     "dovrebbe essere abolita per legge.",
+     "è già pienamente garantita dalla normativa vigente."
+    ],
+    "answer": 1,
+    "explain_en": "Flexibility 'è un valore solo quando è reciproca'; if workers are penalised for using it, 'la libertà resta sulla carta'. Only 'non pochi' riders value it, not all (A).",
+    "explain_ru": "Гибкость «ценна, только когда она взаимна»; если за её использование наказывают, «свобода остаётся на бумаге». Её ценят «немало» курьеров, но не все (A)."
+   },
+   {
+    "q": "Che cosa prevede la direttiva europea citata nel servizio?",
+    "options": [
+     "Che i rider siano considerati, salvo prova contraria, lavoratori autonomi.",
+     "Che spetti alle piattaforme dimostrare che il rapporto non è di lavoro subordinato.",
+     "Che l'uso di algoritmi nella gestione del personale sia vietato.",
+     "Che ai rider sia garantito un salario minimo europeo."
+    ],
+    "answer": 1,
+    "explain_en": "It introduces 'una presunzione di subordinazione, lasciando alle piattaforme l'onere di dimostrare il contrario'. A states the opposite presumption.",
+    "explain_ru": "Директива вводит «презумпцию подчинённого (трудового) характера отношений, возлагая на платформы бремя доказывания обратного». A утверждает противоположное."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "incollati",
+    "lemma": "incollato",
+    "en": "glued (fig.)",
+    "ru": "прикованный (о взгляде)"
+   },
+   {
+    "w": "evanescente",
+    "lemma": "evanescente",
+    "en": "elusive, vanishing",
+    "ru": "неуловимый, призрачный"
+   },
+   {
+    "w": "ha fatto giurisprudenza",
+    "lemma": "fare giurisprudenza",
+    "en": "to set a legal precedent",
+    "ru": "создать судебный прецедент"
+   },
+   {
+    "w": "subaffitto",
+    "lemma": "subaffitto",
+    "en": "subletting",
+    "ru": "субаренда"
+   },
+   {
+    "w": "caporalato",
+    "lemma": "caporalato",
+    "en": "illegal gangmaster labour system",
+    "ru": "незаконное посредничество при найме, «капоральство»"
+   },
+   {
+    "w": "rievoca",
+    "lemma": "rievocare",
+    "en": "to evoke, to recall",
+    "ru": "напоминать, вызывать в памяти"
+   },
+   {
+    "w": "braccianti",
+    "lemma": "bracciante",
+    "en": "farm labourers",
+    "ru": "батраки, сельхозрабочие"
+   },
+   {
+    "w": "giuslavoristi",
+    "lemma": "giuslavorista",
+    "en": "labour law experts",
+    "ru": "специалисты по трудовому праву"
+   },
+   {
+    "w": "si avvale",
+    "lemma": "avvalersi",
+    "en": "to make use of",
+    "ru": "воспользоваться"
+   },
+   {
+    "w": "onere",
+    "lemma": "onere",
+    "en": "burden",
+    "ru": "бремя"
+   },
+   {
+    "w": "recepimento",
+    "lemma": "recepimento",
+    "en": "transposition (of an EU directive)",
+    "ru": "имплементация (директивы)"
+   },
+   {
+    "w": "inforca",
+    "lemma": "inforcare",
+    "en": "to get on (a bicycle)",
+    "ru": "садиться (на велосипед)"
+   }
+  ],
+  "skill": "ascolto",
+  "id": "asc029"
+ },
+ {
+  "type": "presence",
+  "instr_it": "Ascolti il testo. Poi individui le informazioni presenti nel testo.",
+  "instr_en": "Listen to the text. Then identify the pieces of information that are present in the text.",
+  "instr_ru": "Прослушайте текст. Затем отметьте информацию, которая содержится в тексте.",
+  "title_it": "Distretti e passaggio generazionale",
+  "title_en": "Industrial districts and succession",
+  "title_ru": "Промышленные округа и смена поколений",
+  "text": "Quando si parla del cosiddetto «modello italiano», all'estero, si pensa quasi sempre ai distretti industriali: Prato e il tessile, Sassuolo e la ceramica, il Bellunese e l'occhialeria, la Brianza e il mobile. Sistemi di piccole e medie imprese concentrate in un territorio circoscritto, specializzate in fasi diverse della stessa filiera, legate da rapporti che sono al tempo stesso di concorrenza e di collaborazione. Un economista che li studiò a lungo parlava di un'«atmosfera industriale»: un sapere diffuso, che si respira nell'aria, si trasmette per osmosi da una bottega all'altra, da una generazione all'altra.\nEcco, è proprio su quest'ultimo punto — la trasmissione da una generazione all'altra — che vorrei richiamare la vostra attenzione. La stragrande maggioranza delle imprese distrettuali è a conduzione familiare, e molte di esse furono fondate tra gli anni Cinquanta e Settanta da imprenditori che oggi hanno superato, o si avviano a superare, gli ottant'anni. Il passaggio generazionale, che altrove è una formalità societaria, qui rappresenta un momento critico, spesso traumatico.\nLe ragioni sono molteplici. C'è la riluttanza del fondatore a farsi da parte, a riconoscere che l'azienda — la sua creatura — possa sopravvivergli in forme diverse da quelle che ha immaginato. C'è la tendenza a confondere la proprietà con la gestione: il figlio eredita le quote e, quasi per automatismo, anche la poltrona di amministratore, che abbia o meno le competenze per occuparla. E ci sono, inutile nasconderlo, i conflitti tra fratelli e cugini, che in assenza di regole chiare si trascinano per anni e paralizzano le decisioni.\nLe statistiche, pur con tutte le cautele del caso, sono eloquenti: solo una minoranza delle imprese familiari sopravvive al passaggio alla seconda generazione, e una percentuale ancora più esigua alla terza. Negli ultimi anni, peraltro, si è affacciato un attore nuovo: i fondi di investimento, che rilevano aziende rimaste senza eredi disponibili o capaci. Alcuni vi vedono una salvezza, un'iniezione di capitali e di managerialità; altri temono che, con la proprietà, se ne vada anche il legame con il territorio, e che il distretto si riduca a un insieme di stabilimenti governati da decisioni prese altrove. Nella prossima lezione analizzeremo due casi di segno opposto.",
+  "items": [
+   {
+    "s": "Tra gli esempi citati figura il distretto della ceramica di Sassuolo.",
+    "present": true,
+    "explain_en": "'Sassuolo e la ceramica' is in the opening list.",
+    "explain_ru": "«Сассуоло и керамика» входит в начальный перечень."
+   },
+   {
+    "s": "Le imprese di un distretto sono allo stesso tempo concorrenti e collaboratrici.",
+    "present": true,
+    "explain_en": "They are linked by relationships 'al tempo stesso di concorrenza e di collaborazione'.",
+    "explain_ru": "Их связывают отношения, «одновременно конкурентные и партнёрские»."
+   },
+   {
+    "s": "I distretti industriali sono nati in gran parte grazie a finanziamenti statali.",
+    "present": false,
+    "explain_en": "The origin of the districts and any public funding are not discussed.",
+    "explain_ru": "О происхождении округов и государственном финансировании не говорится."
+   },
+   {
+    "s": "Molti fondatori delle imprese distrettuali hanno oggi un'età molto avanzata.",
+    "present": true,
+    "explain_en": "Founders 'hanno superato, o si avviano a superare, gli ottant'anni'.",
+    "explain_ru": "Основатели «перешагнули или вот-вот перешагнут восьмидесятилетний рубеж»."
+   },
+   {
+    "s": "Alcuni fondatori faticano ad accettare di cedere la guida dell'azienda.",
+    "present": true,
+    "explain_en": "'La riluttanza del fondatore a farsi da parte.'",
+    "explain_ru": "«Нежелание основателя отойти в сторону»."
+   },
+   {
+    "s": "Spesso gli eredi assumono la gestione a prescindere dalle loro competenze.",
+    "present": true,
+    "explain_en": "The heir gets the director's seat 'che abbia o meno le competenze per occuparla'.",
+    "explain_ru": "Наследник получает кресло управляющего, «есть ли у него для этого компетенции или нет»."
+   },
+   {
+    "s": "Il docente propone di affidare per legge la gestione delle imprese familiari a manager esterni.",
+    "present": false,
+    "explain_en": "He diagnoses the confusion between ownership and management but proposes no law.",
+    "explain_ru": "Он описывает смешение собственности и управления, но никакого закона не предлагает."
+   },
+   {
+    "s": "Solo una minoranza delle imprese familiari supera il passaggio alla seconda generazione.",
+    "present": true,
+    "explain_en": "'Solo una minoranza delle imprese familiari sopravvive al passaggio alla seconda generazione.'",
+    "explain_ru": "«Лишь меньшинство семейных предприятий переживает переход ко второму поколению»."
+   },
+   {
+    "s": "I fondi di investimento acquisiscono aziende rimaste senza successori adeguati.",
+    "present": true,
+    "explain_en": "Funds 'rilevano aziende rimaste senza eredi disponibili o capaci'.",
+    "explain_ru": "Фонды «выкупают предприятия, оставшиеся без готовых или способных наследников»."
+   },
+   {
+    "s": "La maggior parte dei fondi attivi nei distretti è di origine straniera.",
+    "present": false,
+    "explain_en": "The text mentions decisions 'prese altrove' but does not say the funds are foreign.",
+    "explain_ru": "В тексте упоминаются решения, «принятые в другом месте», но не говорится, что фонды иностранные."
+   },
+   {
+    "s": "Le imprese distrettuali esportano oltre la metà della loro produzione.",
+    "present": false,
+    "explain_en": "Exports are never mentioned; 'all'estero' refers only to how the model is perceived abroad.",
+    "explain_ru": "Об экспорте не говорится; «за рубежом» относится лишь к тому, как модель воспринимают за границей."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "filiera",
+    "lemma": "filiera",
+    "en": "supply chain",
+    "ru": "производственная цепочка"
+   },
+   {
+    "w": "osmosi",
+    "lemma": "osmosi",
+    "en": "osmosis (fig.: gradual absorption)",
+    "ru": "осмос (перен.: постепенное усвоение)"
+   },
+   {
+    "w": "stragrande",
+    "lemma": "stragrande",
+    "en": "overwhelming (majority)",
+    "ru": "подавляющий (о большинстве)"
+   },
+   {
+    "w": "a conduzione familiare",
+    "lemma": "a conduzione familiare",
+    "en": "family-run",
+    "ru": "семейный (о бизнесе)"
+   },
+   {
+    "w": "si avviano",
+    "lemma": "avviarsi a",
+    "en": "to be about to, to approach",
+    "ru": "приближаться к, вот-вот"
+   },
+   {
+    "w": "riluttanza",
+    "lemma": "riluttanza",
+    "en": "reluctance",
+    "ru": "нежелание"
+   },
+   {
+    "w": "farsi da parte",
+    "lemma": "farsi da parte",
+    "en": "to step aside",
+    "ru": "отойти в сторону"
+   },
+   {
+    "w": "poltrona",
+    "lemma": "poltrona",
+    "en": "seat (fig.: post, position)",
+    "ru": "кресло (перен.: должность)"
+   },
+   {
+    "w": "si trascinano",
+    "lemma": "trascinarsi",
+    "en": "to drag on",
+    "ru": "тянуться, затягиваться"
+   },
+   {
+    "w": "eloquenti",
+    "lemma": "eloquente",
+    "en": "telling, eloquent",
+    "ru": "красноречивый"
+   },
+   {
+    "w": "esigua",
+    "lemma": "esiguo",
+    "en": "meagre, small",
+    "ru": "скудный, незначительный"
+   },
+   {
+    "w": "si è affacciato",
+    "lemma": "affacciarsi",
+    "en": "to appear on the scene",
+    "ru": "появиться на сцене"
+   },
+   {
+    "w": "rilevano",
+    "lemma": "rilevare",
+    "en": "to take over (a company)",
+    "ru": "выкупать, перенимать (компанию)"
+   }
+  ],
+  "skill": "ascolto",
+  "id": "asc030"
  }
 ]

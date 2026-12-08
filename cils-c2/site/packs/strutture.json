@@ -3338,5 +3338,534 @@
   ],
   "skill": "strutture",
   "id": "str019"
+ },
+ {
+  "type": "cloze",
+  "title_it": "Il caffè sospeso",
+  "title_en": "The 'suspended' coffee",
+  "title_ru": "«Подвешенный» кофе",
+  "instr_it": "Legga il testo e lo completi inserendo negli spazi numerati la parola o la forma verbale mancante. Per i verbi indicati tra parentesi, scriva la forma corretta.",
+  "instr_en": "Read the text and complete it by writing the missing word or verb form in each numbered gap. For the verbs given in brackets, write the correct form.",
+  "instr_ru": "Прочитайте текст и заполните пропуски недостающим словом или глагольной формой. Для глаголов в скобках напишите правильную форму.",
+  "text": "Tra le usanze napoletane che hanno conosciuto una fortuna internazionale, poche sono così eloquenti come il caffè sospeso. Il gesto è semplice: chi entra in un bar ne paga due ma ne consuma uno, lasciando l'altro a disposizione di uno sconosciuto {1} non possa permetterselo. Le origini della consuetudine sono incerte: c'è chi {2} fa risalire al primo dopoguerra, quando la miseria era diffusa, e chi la collega a una più antica tradizione di carità di quartiere.\nChe {3} (nascere) in un'epoca o nell'altra, poco importa: quel che conta è il significato {4} essa ha assunto. In una città spesso raccontata attraverso stereotipi negativi, il sospeso esprime un'idea di solidarietà discreta, {5} il benefattore e il beneficiato non si incontrano mai. È proprio questa reciproca invisibilità a renderlo diverso dall'elemosina: {6} riceve non deve ringraziare nessuno, e chi dona non pretende alcun riconoscimento.\nNegli ultimi anni la formula {7} (esportare – forma passiva) altrove con esiti alterni. In alcune città europee sono nati il «pane sospeso», il «libro sospeso», persino la «visita medica sospesa»; altrove l'iniziativa si è rivelata poco più di un'operazione di marketing, {8} cui i baristi si servivano per attirare una clientela sensibile ai temi sociali.\nUn anziano proprietario dei Quartieri Spagnoli, interpellato sull'argomento, ha osservato con una punta d'ironia che a Napoli nessuno avrebbe mai pensato di chiamarla «iniziativa»: «Se mio nonno {9} (sentire) parlare di progetto solidale, si sarebbe messo a ridere. Per lui era una cosa che {10} faceva e basta, senza dirlo in giro». Parole che, al di là del folclore, colgono il nocciolo della questione: la generosità perde qualcosa {11} momento in cui diventa spettacolo.",
+  "items": [
+   {
+    "n": 1,
+    "answers": [
+     "che",
+     "il quale"
+    ],
+    "explain_en": "Subject relative pronoun referring to 'uno sconosciuto'; the subjunctive 'possa' adds a nuance of indefiniteness (any stranger who cannot afford it).",
+    "explain_ru": "Относительное местоимение-подлежащее, относящееся к 'uno sconosciuto'; congiuntivo 'possa' придаёт оттенок неопределённости (любой незнакомец, который не может себе этого позволить)."
+   },
+   {
+    "n": 2,
+    "answers": [
+     "la"
+    ],
+    "explain_en": "Direct object clitic for 'la consuetudine': 'c'è chi la fa risalire' (some trace it back).",
+    "explain_ru": "Прямое местоимение-клитика, заменяющее 'la consuetudine': 'c'è chi la fa risalire' — некоторые возводят его к…"
+   },
+   {
+    "n": 3,
+    "answers": [
+     "sia nata"
+    ],
+    "explain_en": "A 'che' clause placed at the head of the sentence ('Che sia nata… poco importa') requires the subjunctive; congiuntivo passato, agreeing with the feminine subject.",
+    "explain_ru": "Придаточное с 'che', вынесенное в начало предложения ('Che sia nata… poco importa'), требует congiuntivo; congiuntivo passato, согласование с подлежащим ж. р."
+   },
+   {
+    "n": 4,
+    "answers": [
+     "che"
+    ],
+    "explain_en": "Object relative pronoun: 'il significato che essa ha assunto'.",
+    "explain_ru": "Относительное местоимение-дополнение: 'il significato che essa ha assunto' — значение, которое он приобрёл."
+   },
+   {
+    "n": 5,
+    "answers": [
+     "in cui",
+     "nella quale",
+     "dove"
+    ],
+    "explain_en": "Relative introducing a clause that specifies the kind of solidarity: 'una solidarietà in cui / nella quale…'.",
+    "explain_ru": "Относительное слово, вводящее уточнение вида солидарности: 'una solidarietà in cui / nella quale…' — при которой…"
+   },
+   {
+    "n": 6,
+    "answers": [
+     "chi"
+    ],
+    "explain_en": "'Chi' = the person who (receives), paralleled by 'chi dona'.",
+    "explain_ru": "'Chi' — тот, кто (получает), параллельно с 'chi dona'."
+   },
+   {
+    "n": 7,
+    "answers": [
+     "è stata esportata"
+    ],
+    "explain_en": "'Negli ultimi anni' calls for the passato prossimo; passive agreeing with 'la formula' (feminine): 'è stata esportata'.",
+    "explain_ru": "'Negli ultimi anni' требует passato prossimo; пассив в согласии с 'la formula' (ж. р.): 'è stata esportata'."
+   },
+   {
+    "n": 8,
+    "answers": [
+     "di"
+    ],
+    "explain_en": "'Servirsi di qualcosa' (to make use of) → 'di cui i baristi si servivano'.",
+    "explain_ru": "'Servirsi di qualcosa' (пользоваться) → 'di cui i baristi si servivano' — которой пользовались бариста."
+   },
+   {
+    "n": 9,
+    "answers": [
+     "avesse sentito"
+    ],
+    "explain_en": "Counterfactual in the past: 'se' + congiuntivo trapassato + condizionale passato ('si sarebbe messo').",
+    "explain_ru": "Нереальное условие в прошлом: 'se' + congiuntivo trapassato + condizionale passato ('si sarebbe messo')."
+   },
+   {
+    "n": 10,
+    "answers": [
+     "si"
+    ],
+    "explain_en": "Impersonal 'si': 'una cosa che si faceva e basta' (something one just did).",
+    "explain_ru": "Безличное 'si': 'una cosa che si faceva e basta' — это просто делали, и всё."
+   },
+   {
+    "n": 11,
+    "answers": [
+     "nel"
+    ],
+    "explain_en": "Fixed expression 'nel momento in cui' = at the moment when.",
+    "explain_ru": "Устойчивое выражение 'nel momento in cui' — в тот момент, когда."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "eloquenti",
+    "lemma": "eloquente",
+    "en": "telling, eloquent",
+    "ru": "красноречивые, показательные"
+   },
+   {
+    "w": "consuetudine",
+    "lemma": "consuetudine",
+    "en": "custom, usage",
+    "ru": "обычай"
+   },
+   {
+    "w": "fa risalire",
+    "lemma": "far risalire",
+    "en": "traces back",
+    "ru": "возводит (к), датирует"
+   },
+   {
+    "w": "primo dopoguerra",
+    "lemma": "primo dopoguerra",
+    "en": "period after the First World War",
+    "ru": "период после Первой мировой войны"
+   },
+   {
+    "w": "beneficiato",
+    "lemma": "beneficiato",
+    "en": "recipient, beneficiary",
+    "ru": "получатель благодеяния"
+   },
+   {
+    "w": "elemosina",
+    "lemma": "elemosina",
+    "en": "alms, charity",
+    "ru": "милостыня"
+   },
+   {
+    "w": "esiti alterni",
+    "lemma": "esito alterno",
+    "en": "mixed results",
+    "ru": "переменный успех"
+   },
+   {
+    "w": "interpellato",
+    "lemma": "interpellare",
+    "en": "asked, consulted",
+    "ru": "спрошенный, опрошенный"
+   },
+   {
+    "w": "una punta d'ironia",
+    "lemma": "punta",
+    "en": "a touch of irony",
+    "ru": "с ноткой иронии"
+   },
+   {
+    "w": "e basta",
+    "lemma": "e basta",
+    "en": "and that's all (no fuss)",
+    "ru": "и всё тут"
+   },
+   {
+    "w": "colgono il nocciolo della questione",
+    "lemma": "cogliere il nocciolo della questione",
+    "en": "get to the heart of the matter",
+    "ru": "улавливают самую суть вопроса"
+   }
+  ],
+  "skill": "strutture",
+  "id": "str020"
+ },
+ {
+  "type": "cloze",
+  "title_it": "La lettera alla stazione",
+  "title_en": "The letter at the station",
+  "title_ru": "Письмо на вокзале",
+  "instr_it": "Legga il testo e lo completi inserendo negli spazi numerati la parola o la forma verbale mancante. Per i verbi indicati tra parentesi, scriva la forma corretta.",
+  "instr_en": "Read the text and complete it by writing the missing word or verb form in each numbered gap. For the verbs given in brackets, write the correct form.",
+  "instr_ru": "Прочитайте текст и заполните пропуски недостающим словом или глагольной формой. Для глаголов в скобках напишите правильную форму.",
+  "text": "Il treno da Bologna avrebbe dovuto arrivare alle sei, ma alle sette Teresa era ancora sulla banchina, il cappello calato sugli occhi e la valigia di cartone stretta fra le ginocchia. Non {1} (essere) la prima volta che Guido la faceva aspettare, e tuttavia quella sera l'attesa aveva un sapore diverso, quasi di presagio.\nQuando finalmente il convoglio entrò sbuffando sotto la tettoia, Teresa si alzò di scatto, poi, presa {2} un'improvvisa timidezza, tornò a sedersi. Guardò scendere i passeggeri a uno a uno: un sacerdote, due militari in licenza, una signora carica di pacchi, {3} un bambino tirava la manica. Di Guido nessuna traccia.\nAppena l'ultimo viaggiatore {4} (scendere – trapassato remoto), il capostazione fischiò e il treno ripartì verso Ancona. Teresa rimase immobile, con la sensazione che qualcosa {5} lei si fosse spezzato senza rumore. Fu allora che un ragazzo con il berretto delle poste le si avvicinò e, toccandosi la visiera, le porse una busta.\n— La signorina Teresa Galvani? Me l'hanno affidata stamattina, con l'ordine di consegnargliela soltanto {6} il treno fosse ripartito.\nLei {7} prese senza una parola. {8} (riconoscere) la calligrafia sottile e inclinata, e prima ancora di aprirla {9} (sapere) che cosa vi avrebbe letto. Eppure la lesse due volte, {10} sperasse di trovarvi, tra una riga e l'altra, una frase che la prima volta le era sfuggita.\nQuando alzò gli occhi, la stazione era deserta. Si chinò a raccogliere la valigia, che le parve all'improvviso leggerissima, e {11} avviò verso l'uscita con un passo che non le apparteneva più: il passo di chi, {12} perso tutto, non ha più nulla da temere.",
+  "items": [
+   {
+    "n": 1,
+    "answers": [
+     "era"
+    ],
+    "explain_en": "'Non era la prima volta che…' is the idiomatic imperfect for a background state, in line with 'faceva aspettare'.",
+    "explain_ru": "'Non era la prima volta che…' — идиоматичный imperfetto для фонового состояния, в согласии с 'faceva aspettare'."
+   },
+   {
+    "n": 2,
+    "answers": [
+     "da"
+    ],
+    "explain_en": "Agent with a participle: 'presa da un'improvvisa timidezza' = seized by sudden shyness.",
+    "explain_ru": "Агент при причастии: 'presa da un'improvvisa timidezza' — охваченная внезапной робостью."
+   },
+   {
+    "n": 3,
+    "answers": [
+     "alla quale",
+     "a cui"
+    ],
+    "explain_en": "'Tirare la manica a qualcuno' (to tug someone's sleeve) takes an indirect object → 'alla quale / a cui'.",
+    "explain_ru": "'Tirare la manica a qualcuno' (дёргать кого-то за рукав) требует косвенного дополнения → 'alla quale / a cui'."
+   },
+   {
+    "n": 4,
+    "answers": [
+     "fu sceso"
+    ],
+    "explain_en": "Trapassato remoto (passato remoto of 'essere' + participle) after 'appena' in a passato remoto narrative: 'appena… fu sceso, il capostazione fischiò'.",
+    "explain_ru": "Trapassato remoto (passato remoto от 'essere' + причастие) после 'appena' в повествовании в passato remoto: 'appena… fu sceso, il capostazione fischiò'."
+   },
+   {
+    "n": 5,
+    "answers": [
+     "in"
+    ],
+    "explain_en": "'Qualcosa in lei' = something inside her.",
+    "explain_ru": "'Qualcosa in lei' — что-то внутри неё."
+   },
+   {
+    "n": 6,
+    "answers": [
+     "dopo che",
+     "quando",
+     "una volta che"
+    ],
+    "explain_en": "Temporal conjunction: 'soltanto dopo che / quando il treno fosse ripartito' (subjunctive because it reports an order in the past).",
+    "explain_ru": "Временной союз: 'soltanto dopo che / quando il treno fosse ripartito' (congiuntivo, так как передаётся распоряжение в прошлом)."
+   },
+   {
+    "n": 7,
+    "answers": [
+     "la"
+    ],
+    "explain_en": "Direct object clitic for 'la busta': 'Lei la prese'.",
+    "explain_ru": "Прямое местоимение-клитика вместо 'la busta': 'Lei la prese' — она взяла его (конверт)."
+   },
+   {
+    "n": 8,
+    "answers": [
+     "Riconobbe",
+     "riconobbe"
+    ],
+    "explain_en": "Passato remoto of 'riconoscere' (riconobbi, riconobbe): irregular strong form.",
+    "explain_ru": "Passato remoto от 'riconoscere' (riconobbi, riconobbe): неправильная «сильная» форма."
+   },
+   {
+    "n": 9,
+    "answers": [
+     "seppe"
+    ],
+    "explain_en": "Passato remoto of 'sapere' (seppi, seppe) = she knew (at that moment, she realised).",
+    "explain_ru": "Passato remoto от 'sapere' (seppi, seppe) — она поняла (в тот момент)."
+   },
+   {
+    "n": 10,
+    "answers": [
+     "quasi",
+     "come se"
+    ],
+    "explain_en": "'Quasi / come se' + congiuntivo imperfetto ('sperasse') = as if she hoped.",
+    "explain_ru": "'Quasi / come se' + congiuntivo imperfetto ('sperasse') — словно надеясь."
+   },
+   {
+    "n": 11,
+    "answers": [
+     "si"
+    ],
+    "explain_en": "Pronominal verb 'avviarsi' (to set off): 'si avviò verso l'uscita'.",
+    "explain_ru": "Возвратный глагол 'avviarsi' (направиться): 'si avviò verso l'uscita'."
+   },
+   {
+    "n": 12,
+    "answers": [
+     "avendo"
+    ],
+    "explain_en": "Compound gerund 'avendo perso' with causal value: having lost everything.",
+    "explain_ru": "Сложный герундий 'avendo perso' с причинным значением — потеряв всё."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "banchina",
+    "lemma": "banchina",
+    "en": "(station) platform",
+    "ru": "перрон, платформа"
+   },
+   {
+    "w": "calato sugli occhi",
+    "lemma": "calare",
+    "en": "pulled down over her eyes",
+    "ru": "надвинутая на глаза"
+   },
+   {
+    "w": "presagio",
+    "lemma": "presagio",
+    "en": "omen, foreboding",
+    "ru": "предчувствие, предзнаменование"
+   },
+   {
+    "w": "convoglio",
+    "lemma": "convoglio",
+    "en": "train (literary)",
+    "ru": "состав, поезд"
+   },
+   {
+    "w": "sbuffando",
+    "lemma": "sbuffare",
+    "en": "puffing",
+    "ru": "пыхтя"
+   },
+   {
+    "w": "tettoia",
+    "lemma": "tettoia",
+    "en": "canopy, platform roof",
+    "ru": "навес"
+   },
+   {
+    "w": "di scatto",
+    "lemma": "di scatto",
+    "en": "with a start, abruptly",
+    "ru": "резко, рывком"
+   },
+   {
+    "w": "militari in licenza",
+    "lemma": "militare in licenza",
+    "en": "soldiers on leave",
+    "ru": "военные в отпуске"
+   },
+   {
+    "w": "visiera",
+    "lemma": "visiera",
+    "en": "cap peak, visor",
+    "ru": "козырёк"
+   },
+   {
+    "w": "calligrafia",
+    "lemma": "calligrafia",
+    "en": "handwriting",
+    "ru": "почерк"
+   },
+   {
+    "w": "le era sfuggita",
+    "lemma": "sfuggire",
+    "en": "had escaped her",
+    "ru": "ускользнула от неё"
+   }
+  ],
+  "skill": "strutture",
+  "id": "str021"
+ },
+ {
+  "type": "cloze",
+  "title_it": "L'esilio di Dante",
+  "title_en": "Dante's exile",
+  "title_ru": "Изгнание Данте",
+  "instr_it": "Legga il testo e lo completi inserendo negli spazi numerati la parola o la forma verbale mancante. Per i verbi indicati tra parentesi, scriva la forma corretta.",
+  "instr_en": "Read the text and complete it by writing the missing word or verb form in each numbered gap. For the verbs given in brackets, write the correct form.",
+  "instr_ru": "Прочитайте текст и заполните пропуски недостающим словом или глагольной формой. Для глаголов в скобках напишите правильную форму.",
+  "text": "Quando, nel gennaio del 1302, Dante {1} (condannare – forma passiva) in contumacia per baratteria, si trovava lontano da Firenze, in missione presso il papa. Non {2} sarebbe mai più rientrato. La sentenza, che in un secondo momento {3} (commutare – forma passiva) in condanna a morte sul rogo, segnò l'inizio di un esilio destinato a durare fino alla fine dei suoi giorni.\nSarebbe difficile sopravvalutare l'importanza di questa frattura. Se Dante fosse rimasto a Firenze, è probabile che {4} (dedicarsi) alla politica e che la Commedia, ammesso che l'avesse scritta, avrebbe avuto un respiro assai più municipale. L'esilio, invece, lo costrinse a peregrinare di corte in corte, {5} Malaspina in Lunigiana agli Scaligeri di Verona, fino ai Da Polenta di Ravenna, presso {6} trascorse gli ultimi anni.\nFu un'esperienza amara, {7} il poeta ha lasciato testimonianze struggenti: celebre è la profezia di Cacciaguida, nel Paradiso, secondo la {8} l'esule avrebbe provato «come sa di sale / lo pane altrui».\nNel 1315 Firenze gli offrì l'amnistia, a patto che {9} (riconoscere) pubblicamente la propria colpa. Dante rifiutò con sdegno: accettare avrebbe significato umiliarsi {10} quegli stessi che l'avevano ingiustamente condannato. Preferì la povertà alla vergogna, e {11} questa scelta, forse più che in ogni verso, sta la misura della sua grandezza morale.",
+  "items": [
+   {
+    "n": 1,
+    "answers": [
+     "fu condannato",
+     "venne condannato"
+    ],
+    "explain_en": "Passive passato remoto for a completed historical event: 'fu / venne condannato'.",
+    "explain_ru": "Пассивный passato remoto для завершённого исторического события: 'fu / venne condannato'."
+   },
+   {
+    "n": 2,
+    "answers": [
+     "vi",
+     "ci"
+    ],
+    "explain_en": "Locative clitic 'vi' (formal) or 'ci' = there (in Florence): 'Non vi sarebbe mai più rientrato'.",
+    "explain_ru": "Местоименное наречие места 'vi' (книжн.) или 'ci' — туда (во Флоренцию)."
+   },
+   {
+    "n": 3,
+    "answers": [
+     "fu commutata",
+     "venne commutata",
+     "sarebbe stata commutata"
+    ],
+    "explain_en": "Passive agreeing with 'la sentenza': 'fu / venne commutata'; 'sarebbe stata commutata' (future in the past) is also correct.",
+    "explain_ru": "Пассив в согласии с 'la sentenza': 'fu / venne commutata'; 'sarebbe stata commutata' (будущее в прошедшем) тоже верно."
+   },
+   {
+    "n": 4,
+    "answers": [
+     "si sarebbe dedicato",
+     "si fosse dedicato"
+    ],
+    "explain_en": "In a counterfactual frame, 'è probabile che' admits the condizionale passato ('si sarebbe dedicato'), parallel to 'avrebbe avuto'; the congiuntivo trapassato is also accepted.",
+    "explain_ru": "В рамках нереального условия 'è probabile che' допускает condizionale passato ('si sarebbe dedicato'), параллельно 'avrebbe avuto'; congiuntivo trapassato тоже принимается."
+   },
+   {
+    "n": 5,
+    "answers": [
+     "dai"
+    ],
+    "explain_en": "'Da… a…' range: 'dai Malaspina… agli Scaligeri' (da + i).",
+    "explain_ru": "Конструкция 'da… a…': 'dai Malaspina… agli Scaligeri' (da + i) — от Маласпина до Скалигеров."
+   },
+   {
+    "n": 6,
+    "answers": [
+     "i quali",
+     "cui"
+    ],
+    "explain_en": "'Presso i quali / presso cui' = at whose court, with whom.",
+    "explain_ru": "'Presso i quali / presso cui' — у которых (при чьём дворе)."
+   },
+   {
+    "n": 7,
+    "answers": [
+     "di cui",
+     "della quale"
+    ],
+    "explain_en": "'Lasciare testimonianza di qualcosa' → 'di cui / della quale'.",
+    "explain_ru": "'Lasciare testimonianza di qualcosa' → 'di cui / della quale' — о котором."
+   },
+   {
+    "n": 8,
+    "answers": [
+     "quale"
+    ],
+    "explain_en": "'Secondo la quale' = according to which (referring to 'la profezia').",
+    "explain_ru": "'Secondo la quale' — согласно которому (о 'la profezia')."
+   },
+   {
+    "n": 9,
+    "answers": [
+     "riconoscesse"
+    ],
+    "explain_en": "'A patto che' + subjunctive; past context → congiuntivo imperfetto.",
+    "explain_ru": "'A patto che' + congiuntivo; прошедший контекст → congiuntivo imperfetto."
+   },
+   {
+    "n": 10,
+    "answers": [
+     "davanti a",
+     "dinanzi a",
+     "di fronte a"
+    ],
+    "explain_en": "'Umiliarsi davanti a / dinanzi a qualcuno' = to humble oneself before someone.",
+    "explain_ru": "'Umiliarsi davanti a / dinanzi a qualcuno' — унижаться перед кем-либо."
+   },
+   {
+    "n": 11,
+    "answers": [
+     "in"
+    ],
+    "explain_en": "'Stare in qualcosa' = to lie in, to consist in: 'in questa scelta… sta la misura'.",
+    "explain_ru": "'Stare in qualcosa' — заключаться в чём-либо: 'in questa scelta… sta la misura' — именно в этом выборе мера его величия."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "in contumacia",
+    "lemma": "contumacia",
+    "en": "in absentia",
+    "ru": "заочно"
+   },
+   {
+    "w": "baratteria",
+    "lemma": "baratteria",
+    "en": "graft, corruption in public office",
+    "ru": "взяточничество, казнокрадство"
+   },
+   {
+    "w": "rogo",
+    "lemma": "rogo",
+    "en": "(burning at the) stake",
+    "ru": "костёр (казнь)"
+   },
+   {
+    "w": "sopravvalutare",
+    "lemma": "sopravvalutare",
+    "en": "to overestimate",
+    "ru": "переоценить"
+   },
+   {
+    "w": "respiro assai più municipale",
+    "lemma": "respiro municipale",
+    "en": "a far more parochial scope",
+    "ru": "гораздо более местный, узкий размах"
+   },
+   {
+    "w": "peregrinare",
+    "lemma": "peregrinare",
+    "en": "to wander",
+    "ru": "скитаться"
+   },
+   {
+    "w": "struggenti",
+    "lemma": "struggente",
+    "en": "poignant, heart-rending",
+    "ru": "щемящие, пронзительные"
+   },
+   {
+    "w": "l'esule",
+    "lemma": "esule",
+    "en": "the exile",
+    "ru": "изгнанник"
+   },
+   {
+    "w": "sa di sale",
+    "lemma": "sapere di",
+    "en": "tastes of salt",
+    "ru": "отдаёт солью"
+   },
+   {
+    "w": "con sdegno",
+    "lemma": "sdegno",
+    "en": "with disdain",
+    "ru": "с негодованием, с презрением"
+   }
+  ],
+  "skill": "strutture",
+  "id": "str022"
  }
 ]
