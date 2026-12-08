@@ -1,0 +1,2248 @@
+[
+ {
+  "type": "speaking",
+  "kind": "monologo",
+  "title_it": "Il ritorno ai borghi: utopia o strategia?",
+  "title_en": "Back to the villages: utopia or strategy?",
+  "title_ru": "Возвращение в малые городки: утопия или стратегия?",
+  "instr_it": "Legga il tema proposto ed esponga in modo articolato il Suo punto di vista. Ha a disposizione 2 minuti per prepararsi e circa 3 minuti per parlare. Al termine, l'esaminatore potrà porLe alcune domande.",
+  "instr_en": "Read the topic and present your point of view in a well-structured way. You have 2 minutes to prepare and about 3 minutes to speak. Afterwards the examiner may ask you some questions.",
+  "instr_ru": "Прочитайте тему и подробно изложите свою точку зрения. У вас 2 минуты на подготовку и около 3 минут на ответ. После этого экзаменатор может задать вам несколько вопросов.",
+  "task_it": "Negli ultimi anni, complice la diffusione del lavoro da remoto, si è molto parlato di un possibile ripopolamento dei borghi dell'Appennino e delle aree interne. C'è chi vi vede l'occasione storica per invertire lo spopolamento e chi invece una moda passeggera destinata a infrangersi contro la carenza di servizi. Esponga la Sua posizione, motivandola con argomenti ed esempi, e indichi quali condizioni ritiene indispensabili perché il fenomeno diventi strutturale.",
+  "task_en": "In recent years, helped by the spread of remote work, there has been much talk about repopulating the villages of the Apennines and Italy's inner areas. Some see it as a historic chance to reverse depopulation, others as a passing fad bound to founder on the lack of services. Present your position, backing it with arguments and examples, and say which conditions you consider essential for the phenomenon to become structural.",
+  "task_ru": "В последние годы на фоне распространения удалённой работы много говорят о возможном возрождении деревень Апеннин и внутренних районов Италии. Одни видят в этом исторический шанс остановить отток населения, другие — модное поветрие, которое разобьётся о нехватку инфраструктуры. Изложите свою позицию, подкрепив её аргументами и примерами, и укажите, какие условия вы считаете необходимыми, чтобы явление стало устойчивым.",
+  "prep_sec": 120,
+  "speak_sec": 180,
+  "prompts_it": [
+   "Secondo Lei, chi si trasferisce in un borgo rischia di trattarlo come un semplice sfondo, senza integrarsi nella comunità?",
+   "Quale ruolo dovrebbero avere lo Stato e le Regioni rispetto all'iniziativa privata?",
+   "Nel Suo Paese esistono fenomeni analoghi di spopolamento delle aree rurali? Come vengono affrontati?",
+   "Le misure come le case vendute a un euro Le sembrano efficaci o puramente simboliche?"
+  ],
+  "model_it": "Il tema del ritorno ai borghi mi sta particolarmente a cuore, perché tocca una delle fratture più profonde del Paese, quella tra i centri urbani e le cosiddette aree interne. Premetto che non condivido né l'entusiasmo un po' oleografico di certe campagne promozionali né lo scetticismo di chi liquida il fenomeno come una moda da pandemia. A mio avviso la verità sta nel mezzo, ma è una verità che dipende da scelte politiche precise.\n\nDa un lato, è innegabile che il lavoro da remoto abbia scardinato un presupposto che sembrava inamovibile, ossia che per avere un impiego qualificato bisognasse vivere in città. Una progettista o un traduttore possono oggi lavorare da un paese dell'Irpinia con la stessa efficacia che da Milano, pagando un affitto tre volte inferiore e godendo di una qualità della vita difficilmente paragonabile. Dall'altro lato, però, chi si trasferisce non vive di sola fibra ottica: ha bisogno di una scuola per i figli, di un presidio sanitario raggiungibile in tempi ragionevoli, di trasporti che non lo condannino all'isolamento. Ed è proprio qui che il discorso si fa spinoso, perché negli ultimi decenni questi servizi sono stati smantellati in nome della razionalizzazione della spesa.\n\nCiò premesso, ritengo che le condizioni indispensabili siano almeno tre. Innanzitutto, una connessione stabile e veloce, senza la quale qualsiasi retorica sul ritorno resta lettera morta. In secondo luogo, un ripensamento dei servizi in chiave di prossimità: penso a forme di medicina territoriale, a pluriclassi ben organizzate, a trasporti a chiamata. Infine, e forse soprattutto, l'integrazione con chi in quei luoghi non se n'è mai andato, perché un borgo ripopolato da soli nuovi arrivati, magari stagionali, rischierebbe di trasformarsi in un villaggio-vetrina, privo di un tessuto sociale autentico.\n\nIn conclusione, direi che il ripopolamento non è né un'utopia né un destino: è una possibilità che va accompagnata, altrimenti si esaurirà con la stessa rapidità con cui è nata.",
+  "phrases": [
+   {
+    "it": "Mi sta particolarmente a cuore",
+    "en": "It is a subject very close to my heart",
+    "ru": "Эта тема мне особенно близка"
+   },
+   {
+    "it": "Premetto che non condivido…",
+    "en": "Let me say at the outset that I do not share…",
+    "ru": "Сразу оговорюсь, что я не разделяю…"
+   },
+   {
+    "it": "A mio avviso la verità sta nel mezzo",
+    "en": "In my view the truth lies somewhere in between",
+    "ru": "На мой взгляд, истина где-то посередине"
+   },
+   {
+    "it": "È innegabile che…",
+    "en": "It is undeniable that…",
+    "ru": "Нельзя отрицать, что…"
+   },
+   {
+    "it": "È proprio qui che il discorso si fa spinoso",
+    "en": "This is exactly where things get thorny",
+    "ru": "Именно здесь вопрос становится щекотливым"
+   },
+   {
+    "it": "Ciò premesso, ritengo che…",
+    "en": "That said, I believe that…",
+    "ru": "С учётом сказанного, я считаю, что…"
+   },
+   {
+    "it": "resta lettera morta",
+    "en": "remains a dead letter",
+    "ru": "остаётся мёртвой буквой"
+   },
+   {
+    "it": "In chiave di prossimità",
+    "en": "From a local, community-based perspective",
+    "ru": "С точки зрения шаговой доступности"
+   },
+   {
+    "it": "Non è né un'utopia né un destino",
+    "en": "It is neither a utopia nor a fate",
+    "ru": "Это не утопия и не неизбежность"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "oleografico",
+    "lemma": "oleografico",
+    "en": "clichéd, picture-postcard (stereotypically idealised)",
+    "ru": "лубочный, приторно-идиллический"
+   },
+   {
+    "w": "liquida",
+    "lemma": "liquidare",
+    "en": "dismisses (summarily)",
+    "ru": "отмахивается, огульно отвергает"
+   },
+   {
+    "w": "scardinato",
+    "lemma": "scardinare",
+    "en": "unhinged, overturned",
+    "ru": "подорвал, разрушил"
+   },
+   {
+    "w": "presidio sanitario",
+    "lemma": "presidio sanitario",
+    "en": "local health facility",
+    "ru": "медицинский пункт"
+   },
+   {
+    "w": "lettera morta",
+    "lemma": "lettera morta",
+    "en": "dead letter, ineffective",
+    "ru": "мёртвая буква"
+   },
+   {
+    "w": "pluriclassi",
+    "lemma": "pluriclasse",
+    "en": "multi-grade classes (pupils of different years together)",
+    "ru": "смешанные классы (ученики разных лет обучения вместе)"
+   },
+   {
+    "w": "villaggio-vetrina",
+    "lemma": "villaggio-vetrina",
+    "en": "showcase village (a façade without real life)",
+    "ru": "деревня-витрина"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora001"
+ },
+ {
+  "type": "speaking",
+  "kind": "monologo",
+  "title_it": "«Se vogliamo che tutto rimanga com'è…»",
+  "title_en": "\"If we want everything to stay as it is…\"",
+  "title_ru": "«Если мы хотим, чтобы всё осталось как есть…»",
+  "instr_it": "Legga la citazione e la commenti, esprimendo il Suo punto di vista e collegandola a situazioni del presente. Ha a disposizione 2 minuti per prepararsi e circa 3 minuti per parlare.",
+  "instr_en": "Read the quotation and comment on it, expressing your point of view and linking it to present-day situations. You have 2 minutes to prepare and about 3 minutes to speak.",
+  "instr_ru": "Прочитайте цитату и прокомментируйте её, выразив свою точку зрения и связав её с современными ситуациями. У вас 2 минуты на подготовку и около 3 минут на ответ.",
+  "task_it": "«Se vogliamo che tutto rimanga come è, bisogna che tutto cambi.» (Giuseppe Tomasi di Lampedusa, Il Gattopardo). Commenti la celebre battuta di Tancredi: che cosa significa, a Suo parere, e in che misura descrive ancora oggi il rapporto tra le società e le riforme? Porti esempi tratti dalla politica, dall'economia o dalla vita delle istituzioni.",
+  "task_en": "\"If we want everything to stay as it is, everything must change.\" (Giuseppe Tomasi di Lampedusa, The Leopard). Comment on Tancredi's famous line: what does it mean in your opinion, and to what extent does it still describe the relationship between societies and reforms? Give examples from politics, economics or institutional life.",
+  "task_ru": "«Если мы хотим, чтобы всё осталось как есть, нужно, чтобы всё изменилось» (Джузеппе Томази ди Лампедуза, «Леопард»). Прокомментируйте знаменитую реплику Танкреди: что она, по-вашему, означает и насколько она и сегодня описывает отношения между обществом и реформами? Приведите примеры из политики, экономики или жизни институтов.",
+  "prep_sec": 120,
+  "speak_sec": 180,
+  "prompts_it": [
+   "Il termine «gattopardismo» ha secondo Lei un'accezione sempre negativa?",
+   "Come si distingue un cambiamento autentico da un cambiamento di facciata?",
+   "Ritiene che il fenomeno sia tipicamente italiano o universale?",
+   "Può citare una riforma che, a Suo giudizio, abbia davvero trasformato le cose?"
+  ],
+  "model_it": "La battuta di Tancredi è talmente celebre da essere diventata un luogo comune, al punto che dal romanzo è nato un termine, «gattopardismo», entrato a pieno titolo nel lessico politico. Credo però che valga la pena di restituirle la sua complessità. Nel romanzo, Tancredi la pronuncia davanti allo zio, il principe di Salina, per giustificare la propria adesione ai garibaldini: l'aristocrazia, se vuole sopravvivere, deve cavalcare il cambiamento anziché subirlo. Non è dunque soltanto cinismo, è anche una lucidissima intuizione su come il potere si adatta per conservarsi.\n\nA mio parere, la frase descrive un meccanismo che va ben oltre la Sicilia del Risorgimento. Pensiamo alle riforme annunciate con grande enfasi e poi svuotate in fase di attuazione, magari con decreti attuativi che non vedono mai la luce. Oppure alle aziende che, di fronte alla crisi climatica, cambiano logo, colori e linguaggio, si dichiarano sostenibili, ma continuano a produrre esattamente come prima: è quello che oggi chiamiamo greenwashing, e mi pare un gattopardismo in piena regola. In questi casi il cambiamento è un'operazione cosmetica che serve a disinnescare la spinta verso una trasformazione reale.\n\nDetto questo, non vorrei cadere nel fatalismo, che è l'altra faccia di questa citazione. Se ci convinciamo che ogni riforma sia per definizione una messinscena, finiamo per legittimare l'immobilismo e per scoraggiare qualsiasi forma di partecipazione. Esistono cambiamenti autentici: il suffragio universale, il divorzio, il servizio sanitario nazionale hanno modificato in profondità gli equilibri del Paese. Il criterio per distinguerli, secondo me, è chiedersi chi abbia perso qualcosa: se dopo una riforma tutti i detentori del potere conservano intatte le loro posizioni, è lecito sospettare che si tratti di gattopardismo.\n\nIn definitiva, la frase di Tancredi resta attualissima non perché descriva un destino, ma perché ci insegna a diffidare delle apparenze.",
+  "phrases": [
+   {
+    "it": "È diventata un luogo comune",
+    "en": "It has become a commonplace",
+    "ru": "Она стала общим местом"
+   },
+   {
+    "it": "Vale la pena di restituirle la sua complessità",
+    "en": "It is worth giving it back its complexity",
+    "ru": "Стоит вернуть ей её сложность"
+   },
+   {
+    "it": "Va ben oltre…",
+    "en": "It goes well beyond…",
+    "ru": "Это выходит далеко за рамки…"
+   },
+   {
+    "it": "in piena regola",
+    "en": "fully-fledged, through and through",
+    "ru": "самый настоящий, по всем правилам"
+   },
+   {
+    "it": "Detto questo, non vorrei cadere nel fatalismo",
+    "en": "Having said that, I would not want to fall into fatalism",
+    "ru": "При этом мне не хотелось бы впадать в фатализм"
+   },
+   {
+    "it": "È l'altra faccia della medaglia",
+    "en": "It is the other side of the coin",
+    "ru": "Это обратная сторона медали"
+   },
+   {
+    "it": "È lecito sospettare che…",
+    "en": "One may legitimately suspect that…",
+    "ru": "Вполне обоснованно подозревать, что…"
+   },
+   {
+    "it": "In definitiva",
+    "en": "Ultimately, all things considered",
+    "ru": "В конечном счёте"
+   },
+   {
+    "it": "Ci insegna a diffidare delle apparenze",
+    "en": "It teaches us to distrust appearances",
+    "ru": "Она учит нас не доверять видимости"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "a pieno titolo",
+    "lemma": "a pieno titolo",
+    "en": "fully, with every right",
+    "ru": "по праву, полноправно"
+   },
+   {
+    "w": "cavalcare",
+    "lemma": "cavalcare",
+    "en": "to ride (a trend), to exploit",
+    "ru": "оседлать (тенденцию), использовать"
+   },
+   {
+    "w": "decreti attuativi",
+    "lemma": "decreto attuativo",
+    "en": "implementing decrees",
+    "ru": "подзаконные акты о применении"
+   },
+   {
+    "w": "disinnescare",
+    "lemma": "disinnescare",
+    "en": "to defuse",
+    "ru": "обезвредить, разрядить"
+   },
+   {
+    "w": "messinscena",
+    "lemma": "messinscena",
+    "en": "sham, put-on show",
+    "ru": "инсценировка, спектакль"
+   },
+   {
+    "w": "immobilismo",
+    "lemma": "immobilismo",
+    "en": "inertia, resistance to change",
+    "ru": "застой, косность"
+   },
+   {
+    "w": "detentori",
+    "lemma": "detentore",
+    "en": "holders",
+    "ru": "обладатели, держатели"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora002"
+ },
+ {
+  "type": "speaking",
+  "kind": "monologo",
+  "title_it": "L'intelligenza artificiale tra i banchi",
+  "title_en": "Artificial intelligence in the classroom",
+  "title_ru": "Искусственный интеллект за школьной партой",
+  "instr_it": "Legga il tema proposto ed esponga vantaggi e svantaggi della questione, giungendo a una conclusione personale motivata. Ha a disposizione 2 minuti per prepararsi e circa 3 minuti per parlare.",
+  "instr_en": "Read the topic and present the advantages and disadvantages of the issue, reaching a reasoned personal conclusion. You have 2 minutes to prepare and about 3 minutes to speak.",
+  "instr_ru": "Прочитайте тему и изложите преимущества и недостатки вопроса, придя к обоснованному личному выводу. У вас 2 минуты на подготовку и около 3 минут на ответ.",
+  "task_it": "Molti studenti utilizzano ormai abitualmente sistemi di intelligenza artificiale generativa per svolgere compiti, riassunti e temi. Alcune scuole ne vietano l'uso, altre lo integrano nella didattica. Presenti i pro e i contro dell'impiego di questi strumenti nella scuola secondaria e dica quale approccio Le sembra più sensato.",
+  "task_en": "Many students now routinely use generative AI systems to do homework, summaries and essays. Some schools ban them, others integrate them into teaching. Present the pros and cons of using these tools in secondary school and say which approach seems most sensible to you.",
+  "task_ru": "Многие школьники теперь регулярно пользуются генеративным искусственным интеллектом для домашних заданий, конспектов и сочинений. Одни школы запрещают его, другие встраивают в обучение. Изложите плюсы и минусы использования таких инструментов в средней школе и скажите, какой подход кажется вам наиболее разумным.",
+  "prep_sec": 120,
+  "speak_sec": 180,
+  "prompts_it": [
+   "Come dovrebbe cambiare la valutazione, se un testo scritto a casa non garantisce più l'autenticità?",
+   "Esiste il rischio che l'IA accentui le disuguaglianze tra studenti?",
+   "Lei personalmente userebbe l'IA per imparare una lingua straniera? In che modo?",
+   "Che cosa dovrebbero imparare gli insegnanti per affrontare questa trasformazione?"
+  ],
+  "model_it": "Si tratta di una questione su cui, a mio avviso, le posizioni drastiche sono le meno utili, perché sia il divieto assoluto sia l'adozione acritica rischiano di mancare il bersaglio.\n\nCominciamo dai vantaggi, che non vanno sottovalutati. Un assistente virtuale può fungere da tutor sempre disponibile: spiega un passaggio di matematica con pazienza infinita, propone esercizi calibrati sul livello dello studente, offre un primo riscontro su un testo. Per un ragazzo che non può permettersi ripetizioni private, questo può rappresentare un fattore di equità non trascurabile. Inoltre, imparare a interrogare questi sistemi, a verificarne le risposte e a riconoscerne gli errori è di per sé una competenza che il mondo del lavoro richiederà sempre di più.\n\nVeniamo ora agli svantaggi, che mi preoccupano soprattutto sul piano cognitivo. Scrivere un tema non serve a produrre un testo, serve a imparare a pensare: a ordinare le idee, a trovare le parole, a reggere la fatica di una frase che non vuole venire. Se questa fatica viene delegata a una macchina, lo studente consegna un elaborato impeccabile ma non ha appreso nulla, e per giunta si abitua a una scorciatoia di cui sarà difficile fare a meno. C'è poi il problema dell'affidabilità: questi sistemi possono inventare fonti e dati con un tono perentorio che a un adolescente risulta assai convincente.\n\nTirando le somme, sarei favorevole a un'integrazione guidata, che preveda momenti di lavoro rigorosamente senza strumenti, soprattutto per la scrittura e il calcolo, e momenti in cui l'IA diventa oggetto di analisi critica. Ciò comporta inevitabilmente un ripensamento della valutazione: più verifiche orali, più lavoro in classe, più attenzione al processo che al prodotto finito. Vietare, in fin dei conti, sarebbe come pretendere di fermare il vento con le mani; educare all'uso consapevole mi sembra l'unica strada percorribile.",
+  "phrases": [
+   {
+    "it": "Le posizioni drastiche sono le meno utili",
+    "en": "Drastic positions are the least helpful",
+    "ru": "Радикальные позиции наименее полезны"
+   },
+   {
+    "it": "rischiano di mancare il bersaglio",
+    "en": "risk missing the target",
+    "ru": "рискуют промахнуться мимо цели"
+   },
+   {
+    "it": "Cominciamo dai vantaggi, che non vanno sottovalutati",
+    "en": "Let us start with the advantages, which should not be underestimated",
+    "ru": "Начнём с преимуществ, которые не стоит недооценивать"
+   },
+   {
+    "it": "non trascurabile",
+    "en": "not negligible, significant",
+    "ru": "немаловажный"
+   },
+   {
+    "it": "Veniamo ora agli svantaggi",
+    "en": "Now let us turn to the drawbacks",
+    "ru": "Перейдём теперь к недостаткам"
+   },
+   {
+    "it": "e per giunta",
+    "en": "and what is more, on top of that",
+    "ru": "и вдобавок"
+   },
+   {
+    "it": "Tirando le somme",
+    "en": "Summing up, weighing it all up",
+    "ru": "Подводя итоги"
+   },
+   {
+    "it": "Ciò comporta inevitabilmente…",
+    "en": "This inevitably entails…",
+    "ru": "Это неизбежно влечёт за собой…"
+   },
+   {
+    "it": "l'unica strada percorribile",
+    "en": "the only viable path",
+    "ru": "единственный реальный путь"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "fungere da",
+    "lemma": "fungere da",
+    "en": "to act as, serve as",
+    "ru": "выполнять роль, служить"
+   },
+   {
+    "w": "calibrati",
+    "lemma": "calibrato",
+    "en": "tailored, finely adjusted",
+    "ru": "подобранные, выверенные"
+   },
+   {
+    "w": "ripetizioni",
+    "lemma": "ripetizioni",
+    "en": "private tutoring lessons",
+    "ru": "частные уроки, репетиторство"
+   },
+   {
+    "w": "elaborato",
+    "lemma": "elaborato",
+    "en": "piece of written work, assignment",
+    "ru": "письменная работа"
+   },
+   {
+    "w": "perentorio",
+    "lemma": "perentorio",
+    "en": "peremptory, categorical",
+    "ru": "категоричный, безапелляционный"
+   },
+   {
+    "w": "fermare il vento con le mani",
+    "lemma": "fermare il vento con le mani",
+    "en": "to try to stop the wind with your hands (attempt the impossible)",
+    "ru": "останавливать ветер руками (пытаться сделать невозможное)"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora003"
+ },
+ {
+  "type": "speaking",
+  "kind": "monologo",
+  "title_it": "Un biglietto per entrare in città?",
+  "title_en": "A ticket to enter a city?",
+  "title_ru": "Билет на вход в город?",
+  "instr_it": "Legga il tema proposto ed esponga vantaggi e svantaggi della misura, esprimendo infine la Sua opinione. Ha a disposizione 2 minuti per prepararsi e circa 3 minuti per parlare.",
+  "instr_en": "Read the topic and present the advantages and disadvantages of the measure, finally giving your opinion. You have 2 minutes to prepare and about 3 minutes to speak.",
+  "instr_ru": "Прочитайте тему и изложите преимущества и недостатки этой меры, а в конце выразите своё мнение. У вас 2 минуты на подготовку и около 3 минут на ответ.",
+  "task_it": "Per contrastare il sovraffollamento turistico, alcune città d'arte hanno introdotto o stanno valutando un contributo d'accesso per i visitatori giornalieri, insieme a limiti per i gruppi organizzati e per gli affitti brevi. Illustri gli argomenti a favore e contro queste misure e dica se, secondo Lei, il turismo di massa vada regolato e come.",
+  "task_en": "To counter overtourism, some art cities have introduced, or are considering, an access fee for day-trippers, together with limits on organised groups and short-term rentals. Explain the arguments for and against these measures and say whether, in your opinion, mass tourism should be regulated and how.",
+  "task_ru": "Чтобы бороться с перенаселённостью туристами, некоторые города-музеи ввели или рассматривают входной сбор для однодневных посетителей, а также ограничения для организованных групп и краткосрочной аренды жилья. Изложите аргументы за и против этих мер и скажите, следует ли, по-вашему, регулировать массовый туризм и каким образом.",
+  "prep_sec": 120,
+  "speak_sec": 180,
+  "prompts_it": [
+   "Un ticket d'ingresso non rischia di trasformare la città in un museo a pagamento?",
+   "Chi dovrebbe beneficiare degli introiti di queste misure?",
+   "Che cosa pensa degli affitti brevi e del loro impatto sui residenti?",
+   "Lei come turista accetterebbe di prenotare in anticipo la visita a una città?"
+  ],
+  "model_it": "Il problema del sovraffollamento turistico è ormai sotto gli occhi di tutti: basta passeggiare per il centro di Venezia o di Firenze in un sabato di maggio per rendersene conto. La domanda, quindi, non è se intervenire, ma come.\n\nA favore del contributo d'accesso si possono addurre diversi argomenti. In primo luogo, esso permette di conoscere e programmare i flussi, il che è il presupposto di qualsiasi politica seria. In secondo luogo, fa pagare almeno in parte i costi che il turismo giornaliero scarica sulla collettività: pulizia, manutenzione, trasporti, sicurezza. Il visitatore che arriva al mattino e riparte la sera consuma la città senza contribuire quasi in nulla alla sua economia, se non a quella dei negozi di souvenir. Infine, la misura ha un valore simbolico: afferma che una città storica è un bene fragile, non una risorsa illimitata.\n\nTuttavia, le obiezioni sono altrettanto serie. Anzitutto, una cifra di pochi euro difficilmente scoraggia chi ha già affrontato un viaggio aereo: il rischio è che il ticket diventi un semplice balzello, senza effetti reali sui numeri. Ma c'è un'obiezione ancora più profonda, di natura quasi filosofica: far pagare l'ingresso in una città significa trattarla come un parco tematico, e sancire che lo spazio pubblico è accessibile solo previo pagamento. È un precedente che trovo inquietante.\n\nPersonalmente, credo che il ticket da solo sia un palliativo. Il vero nodo è la residenzialità: finché gli appartamenti del centro verranno sottratti agli abitanti per essere destinati agli affitti brevi, la città continuerà a svuotarsi di vita e a riempirsi di trolley. Servirebbero quindi limiti chiari alle locazioni turistiche, incentivi per chi affitta a lungo termine a studenti e famiglie, e una promozione dei luoghi meno noti, in modo da distribuire i flussi. Insomma, il turismo va governato, ma il fine deve essere proteggere chi la città la abita, non soltanto chi la visita.",
+  "phrases": [
+   {
+    "it": "È ormai sotto gli occhi di tutti",
+    "en": "It is now plain for all to see",
+    "ru": "Это уже у всех на виду"
+   },
+   {
+    "it": "La domanda non è se intervenire, ma come",
+    "en": "The question is not whether to act, but how",
+    "ru": "Вопрос не в том, вмешиваться ли, а в том, как"
+   },
+   {
+    "it": "Si possono addurre diversi argomenti",
+    "en": "Several arguments can be put forward",
+    "ru": "Можно привести несколько аргументов"
+   },
+   {
+    "it": "il che è il presupposto di…",
+    "en": "which is the prerequisite for…",
+    "ru": "что является предпосылкой для…"
+   },
+   {
+    "it": "Le obiezioni sono altrettanto serie",
+    "en": "The objections are just as serious",
+    "ru": "Возражения не менее серьёзны"
+   },
+   {
+    "it": "È un precedente che trovo inquietante",
+    "en": "It is a precedent I find disturbing",
+    "ru": "Это прецедент, который меня тревожит"
+   },
+   {
+    "it": "Il vero nodo è…",
+    "en": "The real crux of the matter is…",
+    "ru": "Главная проблема в том, что…"
+   },
+   {
+    "it": "è un palliativo",
+    "en": "it is a stopgap, a palliative",
+    "ru": "это полумера, паллиатив"
+   },
+   {
+    "it": "Insomma, … va governato",
+    "en": "In short, … needs to be managed",
+    "ru": "Словом, … нужно регулировать"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "addurre",
+    "lemma": "addurre",
+    "en": "to put forward, adduce",
+    "ru": "приводить (доводы)"
+   },
+   {
+    "w": "flussi",
+    "lemma": "flusso",
+    "en": "flows (of visitors)",
+    "ru": "потоки (посетителей)"
+   },
+   {
+    "w": "balzello",
+    "lemma": "balzello",
+    "en": "petty, vexatious tax",
+    "ru": "поборы, обременительный налог"
+   },
+   {
+    "w": "sancire",
+    "lemma": "sancire",
+    "en": "to establish, sanction formally",
+    "ru": "закрепить, узаконить"
+   },
+   {
+    "w": "previo pagamento",
+    "lemma": "previo pagamento",
+    "en": "subject to prior payment",
+    "ru": "при условии предварительной оплаты"
+   },
+   {
+    "w": "palliativo",
+    "lemma": "palliativo",
+    "en": "stopgap, palliative",
+    "ru": "паллиатив, полумера"
+   },
+   {
+    "w": "locazioni",
+    "lemma": "locazione",
+    "en": "rentals, leases",
+    "ru": "аренда, сдача внаём"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora004"
+ },
+ {
+  "type": "speaking",
+  "kind": "monologo",
+  "title_it": "Memoria e testimonianza dopo i testimoni",
+  "title_en": "Memory and testimony after the witnesses",
+  "title_ru": "Память и свидетельство после ухода свидетелей",
+  "instr_it": "Legga la citazione e la commenti, esprimendo il Suo punto di vista e collegandola a situazioni del presente. Ha a disposizione 2 minuti per prepararsi e circa 3 minuti per parlare.",
+  "instr_en": "Read the quotation and comment on it, expressing your point of view and linking it to present-day situations. You have 2 minutes to prepare and about 3 minutes to speak.",
+  "instr_ru": "Прочитайте цитату и прокомментируйте её, выразив свою точку зрения и связав её с современными ситуациями. У вас 2 минуты на подготовку и около 3 минут на ответ.",
+  "task_it": "«Comprendere è impossibile, ma conoscere è necessario, perché ciò che è accaduto può ritornare.» (Primo Levi). Commenti queste parole: che cosa distingue il comprendere dal conoscere? Come si può trasmettere la memoria delle tragedie del Novecento ora che gli ultimi testimoni diretti stanno scomparendo?",
+  "task_en": "\"Understanding is impossible, but knowing is necessary, because what happened can happen again.\" (Primo Levi). Comment on these words: what distinguishes understanding from knowing? How can the memory of the tragedies of the twentieth century be passed on now that the last direct witnesses are disappearing?",
+  "task_ru": "«Понять невозможно, но знать необходимо, потому что то, что случилось, может повториться» (Примо Леви). Прокомментируйте эти слова: чем «понимать» отличается от «знать»? Как передавать память о трагедиях XX века теперь, когда уходят последние непосредственные свидетели?",
+  "prep_sec": 120,
+  "speak_sec": 180,
+  "prompts_it": [
+   "Le giornate della memoria istituzionali rischiano di ridursi a un rito vuoto?",
+   "Che ruolo possono avere la letteratura e il cinema rispetto ai libri di storia?",
+   "Come si dovrebbe reagire al negazionismo che circola in rete?",
+   "Ci sono pagine della storia del Suo Paese di cui si parla troppo poco?"
+  ],
+  "model_it": "La frase di Primo Levi colpisce per la sua apparente contraddizione: come si può ritenere necessario conoscere ciò che si dichiara impossibile da comprendere? A me pare che la chiave stia proprio nella distinzione tra i due verbi. Comprendere, nel senso etimologico di «prendere con sé», significa in qualche modo far proprie le ragioni dell'altro, entrare nella sua logica; e Levi rifiuta di comprendere i carnefici, perché comprenderli equivarrebbe quasi a giustificarli. Conoscere, invece, significa ricostruire i fatti, i meccanismi, le complicità, la catena di decisioni burocratiche che resero possibile lo sterminio. Ed è questa conoscenza, non l'empatia generica, a costituire un antidoto.\n\nIl monito finale, «ciò che è accaduto può ritornare», è secondo me la parte più attuale e più scomoda della citazione. Levi non pensava a una ripetizione identica, ma al riaffiorare delle condizioni: la disumanizzazione di un gruppo, l'indifferenza della maggioranza, l'obbedienza che anestetizza la coscienza. Sono dinamiche che, in forme diverse, riconosciamo ancora oggi nei discorsi d'odio o nella facilità con cui certe vite vengono ridotte a numeri.\n\nResta la domanda più difficile: come trasmettere la memoria quando i testimoni non ci saranno più? Temo che il rischio maggiore sia la ritualizzazione, ossia una commemorazione annuale in cui si ripetono formule commosse che non lasciano traccia. Per evitarlo, credo occorra puntare su tre strumenti. Primo, le testimonianze registrate e gli archivi, che vanno studiati e non soltanto conservati. Secondo, i luoghi: visitare un campo o un binario di deportazione produce una conoscenza che nessun manuale può sostituire. Terzo, la letteratura, perché un libro come Se questo è un uomo continua a parlare in prima persona anche quando il suo autore tace.\n\nIn conclusione, direi che il dovere della memoria non consiste nel ricordare per ricordare, ma nel conoscere per riconoscere: riconoscere, nel presente, i primi segnali di ciò che non deve ripetersi.",
+  "phrases": [
+   {
+    "it": "colpisce per la sua apparente contraddizione",
+    "en": "is striking for its apparent contradiction",
+    "ru": "поражает своим кажущимся противоречием"
+   },
+   {
+    "it": "A me pare che la chiave stia in…",
+    "en": "It seems to me the key lies in…",
+    "ru": "Мне кажется, ключ кроется в…"
+   },
+   {
+    "it": "nel senso etimologico di…",
+    "en": "in the etymological sense of…",
+    "ru": "в этимологическом смысле…"
+   },
+   {
+    "it": "equivarrebbe quasi a…",
+    "en": "would almost amount to…",
+    "ru": "было бы почти равносильно…"
+   },
+   {
+    "it": "a costituire un antidoto",
+    "en": "to act as an antidote",
+    "ru": "служить противоядием"
+   },
+   {
+    "it": "la parte più attuale e più scomoda",
+    "en": "the most topical and most uncomfortable part",
+    "ru": "самая актуальная и самая неудобная часть"
+   },
+   {
+    "it": "Resta la domanda più difficile",
+    "en": "The hardest question remains",
+    "ru": "Остаётся самый трудный вопрос"
+   },
+   {
+    "it": "Temo che il rischio maggiore sia…",
+    "en": "I fear the greatest risk is…",
+    "ru": "Боюсь, что главный риск — это…"
+   },
+   {
+    "it": "non lasciano traccia",
+    "en": "leave no trace",
+    "ru": "не оставляют следа"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "carnefici",
+    "lemma": "carnefice",
+    "en": "executioners, perpetrators",
+    "ru": "палачи"
+   },
+   {
+    "w": "complicità",
+    "lemma": "complicità",
+    "en": "complicity",
+    "ru": "соучастие"
+   },
+   {
+    "w": "monito",
+    "lemma": "monito",
+    "en": "warning, admonition",
+    "ru": "предостережение"
+   },
+   {
+    "w": "riaffiorare",
+    "lemma": "riaffiorare",
+    "en": "to resurface",
+    "ru": "вновь проявляться, всплывать"
+   },
+   {
+    "w": "anestetizza",
+    "lemma": "anestetizzare",
+    "en": "numbs, anaesthetises",
+    "ru": "притупляет, усыпляет"
+   },
+   {
+    "w": "ritualizzazione",
+    "lemma": "ritualizzazione",
+    "en": "turning into an empty ritual",
+    "ru": "превращение в ритуал"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora005"
+ },
+ {
+  "type": "speaking",
+  "kind": "monologo",
+  "title_it": "Difendere l'italiano dagli anglicismi?",
+  "title_en": "Defending Italian from anglicisms?",
+  "title_ru": "Защищать итальянский язык от англицизмов?",
+  "instr_it": "Legga il tema proposto ed esponga in modo articolato il Suo punto di vista. Ha a disposizione 2 minuti per prepararsi e circa 3 minuti per parlare. Al termine, l'esaminatore potrà porLe alcune domande.",
+  "instr_en": "Read the topic and present your point of view in a well-structured way. You have 2 minutes to prepare and about 3 minutes to speak. Afterwards the examiner may ask you some questions.",
+  "instr_ru": "Прочитайте тему и подробно изложите свою точку зрения. У вас 2 минуты на подготовку и около 3 минут на ответ. После этого экзаменатор может задать вам несколько вопросов.",
+  "task_it": "Lockdown, smart working, caregiver, jobs act: nel linguaggio della politica, dell'amministrazione e dei media gli anglicismi si moltiplicano, spesso anche quando esiste un equivalente italiano. C'è chi propone norme per limitarne l'uso negli atti pubblici e chi considera ogni intervento dall'alto inutile o persino ridicolo. Esponga la Sua posizione sul rapporto tra una lingua nazionale e i prestiti stranieri.",
+  "task_en": "Lockdown, smart working, caregiver, jobs act: in the language of politics, public administration and the media, anglicisms are multiplying, often even when an Italian equivalent exists. Some propose rules to limit their use in public documents, while others consider any top-down intervention useless or even ridiculous. Present your position on the relationship between a national language and foreign loanwords.",
+  "task_ru": "Lockdown, smart working, caregiver, jobs act: в языке политики, администрации и СМИ англицизмов становится всё больше, часто даже при наличии итальянского эквивалента. Одни предлагают законодательно ограничить их употребление в официальных документах, другие считают любое вмешательство сверху бесполезным и даже смешным. Изложите свою позицию по поводу отношений между национальным языком и иностранными заимствованиями.",
+  "prep_sec": 120,
+  "speak_sec": 180,
+  "prompts_it": [
+   "Esistono secondo Lei anglicismi davvero insostituibili?",
+   "Che cosa pensa dei casi in cui l'italiano usa parole pseudo-inglesi che in inglese non esistono, come «smart working»?",
+   "Nella Sua lingua madre il fenomeno è simile? Come reagiscono le istituzioni?",
+   "Un'accademia della lingua dovrebbe avere poteri normativi?"
+  ],
+  "model_it": "Vorrei partire da una constatazione: tutte le lingue vive prendono in prestito parole dalle altre, e l'italiano non ha mai fatto eccezione. Nel Settecento la lingua colta era invasa dai francesismi, e i puristi di allora gridavano allo scandalo con toni non molto diversi da quelli di oggi. Eppure l'italiano non è morto; anzi, ha assorbito ciò che gli serviva e ha lasciato cadere il resto. Diffido quindi di ogni allarmismo, e ancor più delle soluzioni legislative, che in materia linguistica hanno quasi sempre prodotto effetti grotteschi.\n\nCiò detto, non credo che il problema sia inesistente. Bisogna distinguere tra prestiti di necessità e prestiti di lusso. Una parola come «computer» o «marketing» è entrata perché designava una realtà nuova, priva di un nome italiano; è un arricchimento. Ben diverso è il caso di «caregiver» al posto di «assistente familiare», o di «location» al posto di «luogo»: qui l'anglicismo non colma un vuoto, ma risponde a una sorta di snobismo, all'idea che una cosa detta in inglese suoni più moderna, più efficiente, più seria. E quando a farlo è lo Stato, il problema diventa democratico, non solo estetico.\n\nUn cittadino anziano, o chi non ha studiato l'inglese, ha il diritto di capire le leggi e i moduli che lo riguardano. Battezzare una riforma del lavoro con un nome inglese significa, in fondo, renderla opaca proprio a coloro che dovrebbero beneficiarne. Inoltre, molti di questi termini sono pseudoanglicismi che un anglofono non capirebbe affatto: il che rivela quanto l'operazione sia più di immagine che di sostanza.\n\nPer concludere, non sono favorevole a divieti né a multe, ma a un principio di chiarezza nella comunicazione pubblica: le istituzioni dovrebbero dare il buon esempio, usando l'italiano ogniqualvolta esista una parola adeguata. Per il resto, lasciamo che sia l'uso, cioè i parlanti, a decidere quali parole meritino di restare.",
+  "phrases": [
+   {
+    "it": "Vorrei partire da una constatazione",
+    "en": "I would like to start from an observation",
+    "ru": "Я хотел бы начать с одного наблюдения"
+   },
+   {
+    "it": "non ha mai fatto eccezione",
+    "en": "has never been an exception",
+    "ru": "никогда не был исключением"
+   },
+   {
+    "it": "gridavano allo scandalo",
+    "en": "cried scandal, protested loudly",
+    "ru": "кричали о скандале, возмущались"
+   },
+   {
+    "it": "Diffido di ogni allarmismo",
+    "en": "I am wary of any alarmism",
+    "ru": "Я с недоверием отношусь к любому паникёрству"
+   },
+   {
+    "it": "Bisogna distinguere tra… e…",
+    "en": "We need to distinguish between… and…",
+    "ru": "Нужно различать… и…"
+   },
+   {
+    "it": "Ben diverso è il caso di…",
+    "en": "Quite different is the case of…",
+    "ru": "Совсем иное дело —…"
+   },
+   {
+    "it": "il problema diventa democratico, non solo estetico",
+    "en": "the problem becomes a democratic one, not just an aesthetic one",
+    "ru": "проблема становится демократической, а не только эстетической"
+   },
+   {
+    "it": "più di immagine che di sostanza",
+    "en": "more about image than substance",
+    "ru": "скорее ради имиджа, чем по существу"
+   },
+   {
+    "it": "dare il buon esempio",
+    "en": "to set a good example",
+    "ru": "подавать хороший пример"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "francesismi",
+    "lemma": "francesismo",
+    "en": "French loanwords, gallicisms",
+    "ru": "галлицизмы, заимствования из французского"
+   },
+   {
+    "w": "puristi",
+    "lemma": "purista",
+    "en": "language purists",
+    "ru": "пуристы"
+   },
+   {
+    "w": "grotteschi",
+    "lemma": "grottesco",
+    "en": "grotesque, absurd",
+    "ru": "гротескные, нелепые"
+   },
+   {
+    "w": "prestiti di lusso",
+    "lemma": "prestito di lusso",
+    "en": "luxury loanwords (borrowed though a native word exists)",
+    "ru": "необязательные заимствования (при наличии своего слова)"
+   },
+   {
+    "w": "colma un vuoto",
+    "lemma": "colmare un vuoto",
+    "en": "fills a gap",
+    "ru": "заполняет пробел"
+   },
+   {
+    "w": "Battezzare",
+    "lemma": "battezzare",
+    "en": "to name, christen",
+    "ru": "называть, окрестить"
+   },
+   {
+    "w": "ogniqualvolta",
+    "lemma": "ogniqualvolta",
+    "en": "whenever, every time that",
+    "ru": "всякий раз, когда"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora006"
+ },
+ {
+  "type": "speaking",
+  "kind": "monologo",
+  "title_it": "Un Paese che invecchia: il patto tra generazioni",
+  "title_en": "An ageing country: the pact between generations",
+  "title_ru": "Стареющая страна: договор поколений",
+  "instr_it": "Legga il tema proposto ed esponga in modo articolato il Suo punto di vista. Ha a disposizione 2 minuti per prepararsi e circa 3 minuti per parlare. Al termine, l'esaminatore potrà porLe alcune domande.",
+  "instr_en": "Read the topic and present your point of view in a well-structured way. You have 2 minutes to prepare and about 3 minutes to speak. Afterwards the examiner may ask you some questions.",
+  "instr_ru": "Прочитайте тему и подробно изложите свою точку зрения. У вас 2 минуты на подготовку и около 3 минут на ответ. После этого экзаменатор может задать вам несколько вопросов.",
+  "task_it": "L'Italia è uno dei Paesi più longevi al mondo e insieme uno di quelli con la natalità più bassa. Questo squilibrio pone interrogativi sulla sostenibilità delle pensioni, sull'assistenza agli anziani non autosufficienti e sulle opportunità dei giovani. Esponga la Sua analisi della questione e indichi quali politiche Le sembrano prioritarie per rinnovare il patto tra le generazioni.",
+  "task_en": "Italy is one of the countries with the longest life expectancy in the world and at the same time one with the lowest birth rate. This imbalance raises questions about the sustainability of pensions, care for elderly people who are no longer self-sufficient, and opportunities for the young. Present your analysis of the issue and say which policies seem to you a priority for renewing the pact between generations.",
+  "task_ru": "Италия — одна из стран с самой высокой продолжительностью жизни и одновременно с самой низкой рождаемостью. Этот дисбаланс ставит вопросы об устойчивости пенсионной системы, об уходе за немощными пожилыми людьми и о возможностях для молодёжи. Изложите свой анализ проблемы и укажите, какие меры кажутся вам первоочередными для обновления договора между поколениями.",
+  "prep_sec": 120,
+  "speak_sec": 180,
+  "prompts_it": [
+   "Che cosa pensa del ruolo delle assistenti familiari straniere nella cura degli anziani?",
+   "Innalzare l'età pensionabile è secondo Lei una scelta inevitabile o ingiusta?",
+   "Gli incentivi economici bastano a far aumentare le nascite?",
+   "Come si può valorizzare l'esperienza degli anziani invece di considerarli solo un costo?"
+  ],
+  "model_it": "Quando si parla di invecchiamento della popolazione, si tende a usare un lessico quasi catastrofico, come se la longevità fosse una disgrazia. Vorrei invece cominciare ricordando che vivere più a lungo e, per lo più, in buona salute è una conquista straordinaria della medicina e del welfare. Il problema non è che gli anziani siano troppi, ma che il sistema sia stato costruito per una piramide demografica che non esiste più.\n\nIl patto tra generazioni, nella sua forma classica, prevedeva che chi lavora finanziasse le pensioni di chi ha smesso, confidando che a sua volta qualcuno avrebbe fatto lo stesso per lui. Ma se il numero dei lavoratori diminuisce mentre quello dei pensionati cresce, questo meccanismo si inceppa. A pagarne il prezzo sono soprattutto i giovani, che entrano tardi nel mercato del lavoro, spesso con contratti precari e retribuzioni modeste, e che sanno di dover contribuire a un sistema da cui riceveranno, con ogni probabilità, assai meno dei loro genitori. Non stupisce che molti di loro emigrino, alimentando un circolo vizioso.\n\nA mio giudizio, le politiche prioritarie sono di tre tipi. La prima riguarda il sostegno concreto alla genitorialità: non tanto bonus una tantum, che hanno un effetto effimero, quanto asili nido accessibili, congedi paritari e orari compatibili con la vita familiare. La seconda riguarda il lavoro femminile, che in Italia resta tra i più bassi d'Europa e rappresenta un enorme potenziale inespresso. La terza è un'immigrazione regolare e ben governata, che è già oggi, di fatto, la colonna portante dell'assistenza agli anziani, basti pensare alle centinaia di migliaia di assistenti familiari.\n\nInfine, credo che occorra un cambiamento culturale: smettere di considerare l'anziano solo come un costo e valorizzarne le competenze, magari attraverso forme di pensionamento graduale e di tutoraggio. Un patto tra generazioni regge soltanto se entrambe le parti hanno la sensazione di guadagnarci.",
+  "phrases": [
+   {
+    "it": "si tende a usare un lessico quasi catastrofico",
+    "en": "people tend to use almost apocalyptic language",
+    "ru": "принято использовать почти катастрофическую лексику"
+   },
+   {
+    "it": "Vorrei invece cominciare ricordando che…",
+    "en": "I would rather start by recalling that…",
+    "ru": "Я же хотел бы начать с напоминания о том, что…"
+   },
+   {
+    "it": "Il problema non è che…, ma che…",
+    "en": "The problem is not that…, but that…",
+    "ru": "Проблема не в том, что…, а в том, что…"
+   },
+   {
+    "it": "questo meccanismo si inceppa",
+    "en": "this mechanism jams, breaks down",
+    "ru": "этот механизм даёт сбой"
+   },
+   {
+    "it": "A pagarne il prezzo sono soprattutto…",
+    "en": "Those who pay the price are above all…",
+    "ru": "Расплачиваются за это прежде всего…"
+   },
+   {
+    "it": "Non stupisce che…",
+    "en": "It is no surprise that…",
+    "ru": "Неудивительно, что…"
+   },
+   {
+    "it": "non tanto…, quanto…",
+    "en": "not so much…, as…",
+    "ru": "не столько…, сколько…"
+   },
+   {
+    "it": "un enorme potenziale inespresso",
+    "en": "a huge untapped potential",
+    "ru": "огромный нереализованный потенциал"
+   },
+   {
+    "it": "regge soltanto se…",
+    "en": "holds up only if…",
+    "ru": "держится, только если…"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "longevità",
+    "lemma": "longevità",
+    "en": "longevity",
+    "ru": "долголетие"
+   },
+   {
+    "w": "si inceppa",
+    "lemma": "incepparsi",
+    "en": "jams, gets stuck",
+    "ru": "заедает, даёт сбой"
+   },
+   {
+    "w": "circolo vizioso",
+    "lemma": "circolo vizioso",
+    "en": "vicious circle",
+    "ru": "порочный круг"
+   },
+   {
+    "w": "una tantum",
+    "lemma": "una tantum",
+    "en": "one-off",
+    "ru": "единовременный"
+   },
+   {
+    "w": "effimero",
+    "lemma": "effimero",
+    "en": "short-lived, ephemeral",
+    "ru": "мимолётный, недолговечный"
+   },
+   {
+    "w": "congedi paritari",
+    "lemma": "congedo paritario",
+    "en": "equal parental leave for both parents",
+    "ru": "равный отпуск по уходу за ребёнком для обоих родителей"
+   },
+   {
+    "w": "colonna portante",
+    "lemma": "colonna portante",
+    "en": "backbone, mainstay",
+    "ru": "опора, несущая колонна"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora007"
+ },
+ {
+  "type": "speaking",
+  "kind": "monologo",
+  "title_it": "Il ritorno del nucleare: pro e contro",
+  "title_en": "The return of nuclear power: pros and cons",
+  "title_ru": "Возвращение атомной энергетики: за и против",
+  "instr_it": "Legga il tema proposto ed esponga vantaggi e svantaggi della questione, giungendo a una conclusione personale motivata. Ha a disposizione 2 minuti per prepararsi e circa 3 minuti per parlare.",
+  "instr_en": "Read the topic and present the advantages and disadvantages of the issue, reaching a reasoned personal conclusion. You have 2 minutes to prepare and about 3 minutes to speak.",
+  "instr_ru": "Прочитайте тему и изложите преимущества и недостатки вопроса, придя к обоснованному личному выводу. У вас 2 минуты на подготовку и около 3 минут на ответ.",
+  "task_it": "L'Italia ha rinunciato all'energia nucleare con due referendum, nel 1987 e nel 2011. Oggi, tra crisi climatica e dipendenza energetica dall'estero, il dibattito si è riaperto, anche in relazione ai piccoli reattori modulari. Presenti gli argomenti a favore e contro un ritorno al nucleare e prenda posizione.",
+  "task_en": "Italy gave up nuclear power through two referendums, in 1987 and 2011. Today, amid the climate crisis and dependence on foreign energy, the debate has reopened, partly in connection with small modular reactors. Present the arguments for and against a return to nuclear power and take a position.",
+  "task_ru": "Италия отказалась от атомной энергетики по итогам двух референдумов, в 1987 и 2011 годах. Сегодня, на фоне климатического кризиса и энергетической зависимости от других стран, дискуссия возобновилась, в том числе в связи с малыми модульными реакторами. Изложите аргументы за и против возвращения к атомной энергетике и выразите свою позицию.",
+  "prep_sec": 120,
+  "speak_sec": 180,
+  "prompts_it": [
+   "È legittimo ridiscutere una scelta compiuta dai cittadini con un referendum?",
+   "Dove andrebbero collocati gli impianti e chi dovrebbe decidere?",
+   "Le rinnovabili da sole possono garantire la sicurezza energetica?",
+   "Come si costruisce la fiducia dei cittadini su temi tecnici così complessi?"
+  ],
+  "model_it": "È un tema in cui la componente emotiva pesa quanto quella tecnica, e forse di più, perché in Italia il nucleare evoca immediatamente Chernobyl e Fukushima, cioè le due catastrofi che hanno preceduto i referendum. Cercherò quindi di tenere distinti i dati dalle paure, pur senza liquidare queste ultime come irrazionali.\n\nGli argomenti a favore sono noti. Il nucleare produce energia a basse emissioni di anidride carbonica e, a differenza del sole e del vento, la produce in modo continuo, indipendentemente dalle condizioni meteorologiche. In un Paese che importa gran parte del gas che consuma, ridurrebbe una dipendenza che negli ultimi anni si è rivelata non solo costosa ma anche geopoliticamente rischiosa. I sostenitori aggiungono che i reattori di nuova generazione, più piccoli e modulari, sarebbero più sicuri e più rapidi da costruire.\n\nGli argomenti contrari, però, non sono affatto trascurabili. Il primo riguarda i tempi: tra iter autorizzativo, costruzione e collaudo, una centrale richiede in media più di un decennio, mentre la transizione climatica richiede interventi immediati. Il secondo è economico: i cantieri europei più recenti hanno registrato ritardi enormi e costi lievitati a dismisura. Il terzo, forse il più spinoso, è quello delle scorie: l'Italia non ha ancora individuato un deposito nazionale nemmeno per i rifiuti radioattivi delle vecchie centrali dismesse, e ogni comune candidato ha reagito con una levata di scudi. Come pensare di gestirne di nuovi?\n\nTutto considerato, la mia posizione è di cauto scetticismo. Non escluderei per principio la ricerca sui reattori di nuova generazione, ma ritengo che, nel breve e medio periodo, le risorse vadano concentrate sulle rinnovabili, sui sistemi di accumulo e sull'efficienza energetica, che danno risultati più rapidi e meno controversi. Riaprire la questione nucleare senza aver prima risolto il problema delle scorie mi sembrerebbe, francamente, come costruire la casa partendo dal tetto.",
+  "phrases": [
+   {
+    "it": "la componente emotiva pesa quanto quella tecnica",
+    "en": "the emotional component weighs as much as the technical one",
+    "ru": "эмоциональная составляющая весит не меньше технической"
+   },
+   {
+    "it": "Cercherò di tenere distinti i dati dalle paure",
+    "en": "I will try to keep facts separate from fears",
+    "ru": "Я постараюсь отделить данные от страхов"
+   },
+   {
+    "it": "Gli argomenti a favore sono noti",
+    "en": "The arguments in favour are well known",
+    "ru": "Аргументы «за» хорошо известны"
+   },
+   {
+    "it": "si è rivelata non solo… ma anche…",
+    "en": "has proved not only… but also…",
+    "ru": "оказалась не только…, но и…"
+   },
+   {
+    "it": "non sono affatto trascurabili",
+    "en": "are by no means negligible",
+    "ru": "отнюдь не маловажны"
+   },
+   {
+    "it": "costi lievitati a dismisura",
+    "en": "costs that have spiralled out of all proportion",
+    "ru": "непомерно выросшие расходы"
+   },
+   {
+    "it": "Tutto considerato",
+    "en": "All things considered",
+    "ru": "Учитывая всё сказанное"
+   },
+   {
+    "it": "una posizione di cauto scetticismo",
+    "en": "a position of cautious scepticism",
+    "ru": "позиция осторожного скептицизма"
+   },
+   {
+    "it": "come costruire la casa partendo dal tetto",
+    "en": "like building a house starting from the roof",
+    "ru": "всё равно что строить дом, начиная с крыши"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "iter autorizzativo",
+    "lemma": "iter autorizzativo",
+    "en": "permit/approval procedure",
+    "ru": "процедура получения разрешений"
+   },
+   {
+    "w": "collaudo",
+    "lemma": "collaudo",
+    "en": "commissioning test, final inspection",
+    "ru": "приёмочные испытания"
+   },
+   {
+    "w": "lievitati",
+    "lemma": "lievitare",
+    "en": "risen, swollen (of costs)",
+    "ru": "выросшие, раздувшиеся (о расходах)"
+   },
+   {
+    "w": "scorie",
+    "lemma": "scorie",
+    "en": "(nuclear) waste",
+    "ru": "(радиоактивные) отходы"
+   },
+   {
+    "w": "dismesse",
+    "lemma": "dismesso",
+    "en": "decommissioned",
+    "ru": "выведенные из эксплуатации"
+   },
+   {
+    "w": "levata di scudi",
+    "lemma": "levata di scudi",
+    "en": "outcry, uprising in protest",
+    "ru": "волна протестов"
+   },
+   {
+    "w": "sistemi di accumulo",
+    "lemma": "sistema di accumulo",
+    "en": "energy storage systems",
+    "ru": "системы накопления энергии"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora008"
+ },
+ {
+  "type": "speaking",
+  "kind": "monologo",
+  "title_it": "«Odio gli indifferenti»: la partecipazione oggi",
+  "title_en": "\"I hate the indifferent\": civic participation today",
+  "title_ru": "«Ненавижу равнодушных»: гражданское участие сегодня",
+  "instr_it": "Legga la citazione e la commenti, esprimendo il Suo punto di vista e collegandola a situazioni del presente. Ha a disposizione 2 minuti per prepararsi e circa 3 minuti per parlare.",
+  "instr_en": "Read the quotation and comment on it, expressing your point of view and linking it to present-day situations. You have 2 minutes to prepare and about 3 minutes to speak.",
+  "instr_ru": "Прочитайте цитату и прокомментируйте её, выразив свою точку зрения и связав её с современными ситуациями. У вас 2 минуты на подготовку и около 3 минут на ответ.",
+  "task_it": "«Odio gli indifferenti. Credo che vivere voglia dire essere partigiani.» (Antonio Gramsci, 1917). Commenti queste parole alla luce del crescente astensionismo elettorale e delle nuove forme di partecipazione, dal volontariato all'attivismo online. L'indifferenza è sempre una colpa?",
+  "task_en": "\"I hate the indifferent. I believe that to live means to take sides.\" (Antonio Gramsci, 1917). Comment on these words in the light of growing electoral abstention and new forms of participation, from volunteering to online activism. Is indifference always a fault?",
+  "task_ru": "«Ненавижу равнодушных. Я верю, что жить — значит быть пристрастным» (Антонио Грамши, 1917). Прокомментируйте эти слова в свете растущего абсентеизма на выборах и новых форм участия — от волонтёрства до онлайн-активизма. Всегда ли равнодушие является виной?",
+  "prep_sec": 120,
+  "speak_sec": 180,
+  "prompts_it": [
+   "Non votare può essere considerato anch'esso un messaggio politico?",
+   "Firmare petizioni online o condividere un post è vera partecipazione?",
+   "Il voto dovrebbe essere obbligatorio, come in alcuni Paesi?",
+   "Quale forma di impegno civile Le sembra più efficace per i giovani?"
+  ],
+  "model_it": "Questa pagina di Gramsci ha una forza retorica quasi violenta: già il verbo «odiare», in bocca a un intellettuale, sorprende. Ma bisogna ricordare il contesto: la scrive un giovane giornalista nel pieno della Prima guerra mondiale, convinto che la catastrofe sia stata resa possibile non solo da chi l'ha voluta, ma anche dall'inerzia di chi ha lasciato fare. L'indifferenza, per lui, non è neutralità: è «il peso morto della storia», una forma di complicità passiva.\n\nA distanza di più di un secolo, credo che questa riflessione conservi un'attualità sorprendente, se pensiamo che in molte democrazie occidentali, Italia compresa, quasi un elettore su due ormai diserta le urne. Tuttavia, non me la sentirei di bollare tutti gli astensionisti come indifferenti. Molti non votano non per apatia, ma per sfiducia, o per la sensazione che nessuna proposta li rappresenti; altri sono di fatto esclusi, come gli studenti fuori sede che non possono permettersi il viaggio per votare. In questi casi parlerei piuttosto di una crisi della rappresentanza, di cui le responsabilità vanno cercate anche nei partiti.\n\nD'altra parte, sarebbe ingenuo pensare che la partecipazione si esaurisca nel voto. Moltissimi giovani che non si iscriverebbero mai a un partito si impegnano nel volontariato, nelle associazioni ambientaliste, nei comitati di quartiere. Più ambiguo, a mio parere, è il caso dell'attivismo digitale: un clic su una petizione costa poco e può dare l'illusione di aver fatto la propria parte, mentre l'impegno reale richiede tempo, costanza e, spesso, la disponibilità a mettersi in gioco in prima persona.\n\nIn conclusione, condivido lo spirito della frase di Gramsci, ma la tradurrei in termini meno assoluti: non tutti devono schierarsi su tutto, ma nessuno può chiamarsi completamente fuori dalle sorti della propria comunità. Perché, come diceva lui stesso, ciò che accade non accade per caso, ma anche per il silenzio di chi avrebbe potuto parlare.",
+  "phrases": [
+   {
+    "it": "ha una forza retorica quasi violenta",
+    "en": "has an almost violent rhetorical force",
+    "ru": "обладает почти неистовой риторической силой"
+   },
+   {
+    "it": "bisogna ricordare il contesto",
+    "en": "we must remember the context",
+    "ru": "нужно помнить о контексте"
+   },
+   {
+    "it": "nel pieno di…",
+    "en": "in the midst of…",
+    "ru": "в самый разгар…"
+   },
+   {
+    "it": "A distanza di più di un secolo",
+    "en": "More than a century later",
+    "ru": "Спустя более века"
+   },
+   {
+    "it": "non me la sentirei di bollare… come…",
+    "en": "I would not feel like branding… as…",
+    "ru": "я бы не решился заклеймить… как…"
+   },
+   {
+    "it": "le responsabilità vanno cercate anche in…",
+    "en": "responsibility should also be sought in…",
+    "ru": "ответственность следует искать и в…"
+   },
+   {
+    "it": "sarebbe ingenuo pensare che…",
+    "en": "it would be naïve to think that…",
+    "ru": "было бы наивно полагать, что…"
+   },
+   {
+    "it": "fare la propria parte",
+    "en": "to do one's bit",
+    "ru": "внести свою лепту"
+   },
+   {
+    "it": "chiamarsi fuori da…",
+    "en": "to opt out of, keep out of…",
+    "ru": "устраниться от…"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "inerzia",
+    "lemma": "inerzia",
+    "en": "inertia, passivity",
+    "ru": "инертность, бездействие"
+   },
+   {
+    "w": "diserta le urne",
+    "lemma": "disertare le urne",
+    "en": "stays away from the polls",
+    "ru": "не приходит на выборы"
+   },
+   {
+    "w": "bollare",
+    "lemma": "bollare",
+    "en": "to brand, stigmatise",
+    "ru": "клеймить"
+   },
+   {
+    "w": "fuori sede",
+    "lemma": "fuori sede",
+    "en": "living away from their home town (of students/workers)",
+    "ru": "иногородние, живущие вдали от места прописки"
+   },
+   {
+    "w": "mettersi in gioco",
+    "lemma": "mettersi in gioco",
+    "en": "to put oneself on the line",
+    "ru": "рисковать собой, брать на себя риск"
+   },
+   {
+    "w": "sorti",
+    "lemma": "sorte",
+    "en": "fate, destiny",
+    "ru": "судьба, участь"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora009"
+ },
+ {
+  "type": "speaking",
+  "kind": "monologo",
+  "title_it": "Restituire le opere d'arte?",
+  "title_en": "Should artworks be returned?",
+  "title_ru": "Возвращать ли произведения искусства?",
+  "instr_it": "Legga il tema proposto ed esponga vantaggi e svantaggi della questione, giungendo a una conclusione personale motivata. Ha a disposizione 2 minuti per prepararsi e circa 3 minuti per parlare.",
+  "instr_en": "Read the topic and present the advantages and disadvantages of the issue, reaching a reasoned personal conclusion. You have 2 minutes to prepare and about 3 minutes to speak.",
+  "instr_ru": "Прочитайте тему и изложите преимущества и недостатки вопроса, придя к обоснованному личному выводу. У вас 2 минуты на подготовку и около 3 минут на ответ.",
+  "task_it": "Sempre più Stati chiedono ai grandi musei europei la restituzione di opere e reperti acquisiti in epoca coloniale o trafugati in tempo di guerra. L'Italia, del resto, rivendica a sua volta numerosi beni archeologici esportati illegalmente. Esponga gli argomenti a favore e contro la restituzione e indichi quali criteri dovrebbero guidare queste decisioni.",
+  "task_en": "More and more states are asking major European museums to return works and artefacts acquired in the colonial era or looted in wartime. Italy, for its part, also claims back many archaeological treasures exported illegally. Present the arguments for and against restitution and say which criteria should guide these decisions.",
+  "task_ru": "Всё больше государств требуют от крупных европейских музеев вернуть произведения и артефакты, приобретённые в колониальную эпоху или похищенные во время войн. Италия, в свою очередь, тоже добивается возвращения многих незаконно вывезенных археологических ценностей. Изложите аргументы за и против реституции и укажите, какими критериями следует руководствоваться при принятии таких решений.",
+  "prep_sec": 120,
+  "speak_sec": 180,
+  "prompts_it": [
+   "Un museo «universale» non ha anche il merito di rendere l'arte accessibile a tutti?",
+   "Come andrebbero trattati i casi in cui l'acquisto fu legale secondo le leggi dell'epoca?",
+   "Le copie o le riproduzioni digitali possono essere una soluzione?",
+   "Che cosa significa, per una comunità, riavere un oggetto del proprio passato?"
+  ],
+  "model_it": "Si tratta di una questione in cui il diritto, la storia e l'etica si intrecciano in modo inestricabile, e in cui l'Italia si trova in una posizione curiosa: da un lato custodisce collezioni formatesi anche attraverso spoliazioni, dall'altro è uno dei Paesi più attivi nel rivendicare reperti scavati di frodo e finiti nei musei americani.\n\nCominciamo dagli argomenti dei musei che si oppongono alla restituzione. Sostengono di essere istituzioni «universali», in cui un visitatore può confrontare in poche sale l'arte egizia, greca, africana e asiatica, e che questa vicinanza produce conoscenza e dialogo tra culture. Aggiungono, non senza una certa dose di paternalismo, di garantire una conservazione migliore di quella che i Paesi d'origine potrebbero assicurare. E infine invocano il principio della legalità: molti oggetti furono acquisiti secondo le norme allora vigenti, e rimettere in discussione ogni acquisto aprirebbe un vaso di Pandora.\n\nGli argomenti a favore della restituzione mi sembrano tuttavia più solidi. Il fatto che un'acquisizione fosse legale all'epoca non la rende legittima: anche il colonialismo era «legale», secondo le leggi di chi lo esercitava. Molti di questi oggetti, poi, non sono semplici opere d'arte, ma beni sacri o simboli identitari, la cui assenza è vissuta come una ferita ancora aperta. Quanto alla conservazione, l'argomento sta perdendo forza, dato che diversi Paesi africani e asiatici si sono dotati di musei all'avanguardia.\n\nA mio parere, i criteri dovrebbero essere essenzialmente due: la provenienza, ricostruita con rigore scientifico, e il significato che l'oggetto riveste per la comunità che lo reclama. Laddove emerga un furto, un saccheggio o una coercizione, la restituzione dovrebbe essere la regola, non la concessione. Ciò non esclude forme di collaborazione, come prestiti di lunga durata o mostre congiunte. In fondo, restituire non significa impoverire un museo, ma riconoscere che la storia delle sue collezioni fa parte della storia che racconta.",
+  "phrases": [
+   {
+    "it": "si intrecciano in modo inestricabile",
+    "en": "are inextricably intertwined",
+    "ru": "неразрывно переплетаются"
+   },
+   {
+    "it": "si trova in una posizione curiosa",
+    "en": "finds itself in a curious position",
+    "ru": "оказывается в любопытном положении"
+   },
+   {
+    "it": "non senza una certa dose di paternalismo",
+    "en": "not without a certain amount of paternalism",
+    "ru": "не без доли патернализма"
+   },
+   {
+    "it": "secondo le norme allora vigenti",
+    "en": "according to the rules in force at the time",
+    "ru": "согласно действовавшим тогда нормам"
+   },
+   {
+    "it": "aprirebbe un vaso di Pandora",
+    "en": "would open a Pandora's box",
+    "ru": "открыло бы ящик Пандоры"
+   },
+   {
+    "it": "mi sembrano tuttavia più solidi",
+    "en": "nevertheless seem more solid to me",
+    "ru": "тем не менее кажутся мне более весомыми"
+   },
+   {
+    "it": "Quanto a…, l'argomento sta perdendo forza",
+    "en": "As for…, the argument is losing strength",
+    "ru": "Что касается…, этот довод теряет силу"
+   },
+   {
+    "it": "dovrebbe essere la regola, non la concessione",
+    "en": "should be the rule, not a concession",
+    "ru": "должно быть правилом, а не уступкой"
+   },
+   {
+    "it": "Ciò non esclude…",
+    "en": "This does not rule out…",
+    "ru": "Это не исключает…"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "inestricabile",
+    "lemma": "inestricabile",
+    "en": "inextricable",
+    "ru": "неразрывный, запутанный"
+   },
+   {
+    "w": "spoliazioni",
+    "lemma": "spoliazione",
+    "en": "plundering, despoiling",
+    "ru": "разграбление"
+   },
+   {
+    "w": "di frodo",
+    "lemma": "di frodo",
+    "en": "illegally, clandestinely (of excavation, hunting)",
+    "ru": "незаконно, браконьерски"
+   },
+   {
+    "w": "vigenti",
+    "lemma": "vigente",
+    "en": "in force",
+    "ru": "действующие"
+   },
+   {
+    "w": "all'avanguardia",
+    "lemma": "all'avanguardia",
+    "en": "state-of-the-art, cutting-edge",
+    "ru": "передовые, современнейшие"
+   },
+   {
+    "w": "riveste",
+    "lemma": "rivestire",
+    "en": "has, holds (importance, meaning)",
+    "ru": "имеет (значение)"
+   },
+   {
+    "w": "saccheggio",
+    "lemma": "saccheggio",
+    "en": "looting, sack",
+    "ru": "разграбление, грабёж"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora010"
+ },
+ {
+  "type": "speaking",
+  "kind": "interazione",
+  "title_it": "Movida e quiete pubblica: una trattativa in Comune",
+  "title_en": "Nightlife and public peace: negotiating at the town hall",
+  "title_ru": "Ночная жизнь и общественный покой: переговоры в мэрии",
+  "instr_it": "Legga la situazione. Avrà 1 minuto per prepararsi; poi sosterrà una conversazione di circa 5 minuti con l'esaminatore, che interpreterà il ruolo indicato.",
+  "instr_en": "Read the situation. You will have 1 minute to prepare; then you will hold a conversation of about 5 minutes with the examiner, who will play the role indicated.",
+  "instr_ru": "Прочитайте описание ситуации. У вас будет 1 минута на подготовку; затем вы проведёте беседу продолжительностью около 5 минут с экзаменатором, который сыграет указанную роль.",
+  "task_it": "Lei è portavoce di un comitato di residenti del centro storico della Sua città, esasperati dal rumore notturno, dai rifiuti e dalla sosta selvaggia legati alla movida. L'esaminatore è l'assessore comunale alle attività produttive, che vuole tutelare i locali e l'economia della zona. Negozi con lui misure concrete (orari, controlli, vendita di alcolici da asporto, servizi di pulizia) cercando un compromesso accettabile per entrambe le parti, senza rinunciare ai punti per Lei irrinunciabili.",
+  "task_en": "You are the spokesperson of a residents' committee in your city's historic centre, exasperated by night-time noise, litter and illegal parking linked to nightlife. The examiner is the city councillor for business, who wants to protect the bars and the local economy. Negotiate concrete measures with him (opening hours, checks, take-away alcohol sales, cleaning services), looking for a compromise acceptable to both sides without giving up the points you consider non-negotiable.",
+  "task_ru": "Вы — представитель комитета жителей исторического центра вашего города, доведённых до отчаяния ночным шумом, мусором и хаотичной парковкой из-за ночной жизни. Экзаменатор играет роль члена муниципалитета, отвечающего за предпринимательство, который хочет защитить заведения и экономику района. Договоритесь с ним о конкретных мерах (часы работы, контроль, продажа алкоголя навынос, уборка), стремясь к компромиссу, приемлемому для обеих сторон, но не отказываясь от принципиальных для вас пунктов.",
+  "prep_sec": 60,
+  "speak_sec": 300,
+  "prompts_it": [
+   "I locali danno lavoro a centinaia di giovani: non possiamo penalizzarli per colpa di pochi maleducati.",
+   "Una chiusura anticipata alle due farebbe semplicemente spostare la gente in altre zone.",
+   "Non abbiamo le risorse per mettere un vigile a ogni angolo di strada.",
+   "Se accettassimo la vostra proposta, che cosa sareste disposti a concedere in cambio?"
+  ],
+  "model_it": "Esaminatore: Buongiorno. Capisco il vostro disagio, ma devo dirLe subito che i locali del centro danno lavoro a centinaia di giovani e attirano visitatori da tutta la provincia.\nCandidato: Buongiorno, assessore, e grazie per averci ricevuto. Mi lasci dire che nessuno, nel nostro comitato, ha intenzione di fare la guerra ai locali: molti di noi li frequentano e sappiamo bene quanto contino per l'economia del quartiere. Il punto è un altro: da due anni a questa parte, nel fine settimana, chi abita in via dei Tintori non riesce a chiudere occhio prima delle quattro. Abbiamo bambini che il lunedì vanno a scuola stremati e anziani che hanno smesso di uscire la sera. Non le sembra che il diritto al riposo meriti la stessa tutela del diritto d'impresa?\nEsaminatore: Certo, ma una chiusura anticipata sposterebbe semplicemente il problema altrove.\nCandidato: È un'obiezione fondata, e infatti non chiediamo di chiudere i locali alle undici. Le proponiamo piuttosto di agire sulle cause principali del disturbo. La prima è la vendita di alcolici da asporto: finché si potrà comprare una bottiglia a due euro nel minimarket e berla in piazza, nessun gestore potrà controllare quello che succede fuori dal suo locale. Un divieto di vendita da asporto dopo la mezzanotte colpirebbe i minimarket, non i bar che lavorano bene.\nEsaminatore: E per il rumore all'interno?\nCandidato: Lì potremmo venirvi incontro. Siamo disposti a non chiedere la riduzione degli orari, a condizione che dopo l'una la musica venga abbassata sotto i limiti di legge e che i locali più grandi si dotino di personale che gestisca la folla all'esterno. Ci rendiamo conto che il Comune non può mettere un vigile a ogni angolo, ma qualche controllo a sorpresa, magari con multe effettive per chi sgarra, avrebbe un forte effetto deterrente.\nEsaminatore: E che cosa ci offrite in cambio?\nCandidato: In cambio, il comitato ritirerebbe l'esposto presentato in Procura e si impegnerebbe a partecipare a un tavolo permanente con i gestori, per verificare ogni tre mesi come vanno le cose. Mi sembra un compromesso equo: voi tutelate l'economia della zona, noi recuperiamo un minimo di vivibilità. Sull'asporto, però, devo essere franco: è un punto su cui non possiamo transigere.",
+  "phrases": [
+   {
+    "it": "Mi lasci dire che…",
+    "en": "Let me say that…",
+    "ru": "Позвольте сказать, что…"
+   },
+   {
+    "it": "Il punto è un altro",
+    "en": "That is not the point; the real point is something else",
+    "ru": "Дело в другом"
+   },
+   {
+    "it": "Non le sembra che… meriti…?",
+    "en": "Don't you think that… deserves…?",
+    "ru": "Не кажется ли вам, что… заслуживает…?"
+   },
+   {
+    "it": "È un'obiezione fondata, e infatti…",
+    "en": "That is a valid objection, and indeed…",
+    "ru": "Это обоснованное возражение, и как раз поэтому…"
+   },
+   {
+    "it": "Potremmo venirvi incontro",
+    "en": "We could meet you halfway",
+    "ru": "Мы могли бы пойти вам навстречу"
+   },
+   {
+    "it": "a condizione che + congiuntivo",
+    "en": "on condition that…",
+    "ru": "при условии, что…"
+   },
+   {
+    "it": "Ci rendiamo conto che…",
+    "en": "We realise that…",
+    "ru": "Мы понимаем, что…"
+   },
+   {
+    "it": "Mi sembra un compromesso equo",
+    "en": "It seems a fair compromise to me",
+    "ru": "Мне кажется, это справедливый компромисс"
+   },
+   {
+    "it": "È un punto su cui non possiamo transigere",
+    "en": "It is a point on which we cannot compromise",
+    "ru": "В этом вопросе мы не можем уступить"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "chiudere occhio",
+    "lemma": "chiudere occhio",
+    "en": "to get a wink of sleep",
+    "ru": "сомкнуть глаз"
+   },
+   {
+    "w": "stremati",
+    "lemma": "stremato",
+    "en": "exhausted, worn out",
+    "ru": "измученные, обессиленные"
+   },
+   {
+    "w": "da asporto",
+    "lemma": "da asporto",
+    "en": "take-away",
+    "ru": "навынос"
+   },
+   {
+    "w": "sgarra",
+    "lemma": "sgarrare",
+    "en": "breaks the rules, steps out of line",
+    "ru": "нарушает правила"
+   },
+   {
+    "w": "esposto",
+    "lemma": "esposto",
+    "en": "formal complaint (to authorities)",
+    "ru": "официальная жалоба, заявление"
+   },
+   {
+    "w": "transigere",
+    "lemma": "transigere",
+    "en": "to compromise, give way",
+    "ru": "идти на уступки"
+   },
+   {
+    "w": "vivibilità",
+    "lemma": "vivibilità",
+    "en": "liveability",
+    "ru": "комфортность проживания"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora011"
+ },
+ {
+  "type": "speaking",
+  "kind": "interazione",
+  "title_it": "Convincere la direttrice: la settimana corta",
+  "title_en": "Persuading the director: the four-day week",
+  "title_ru": "Убедить директора: четырёхдневная рабочая неделя",
+  "instr_it": "Legga la situazione. Avrà 1 minuto per prepararsi; poi sosterrà una conversazione di circa 5 minuti con l'esaminatore, che interpreterà il ruolo indicato.",
+  "instr_en": "Read the situation. You will have 1 minute to prepare; then you will hold a conversation of about 5 minutes with the examiner, who will play the role indicated.",
+  "instr_ru": "Прочитайте описание ситуации. У вас будет 1 минута на подготовку; затем вы проведёте беседу продолжительностью около 5 минут с экзаменатором, который сыграет указанную роль.",
+  "task_it": "Lei lavora come responsabile delle risorse umane in una media azienda manifatturiera del Nord-Est. Vorrebbe avviare una sperimentazione della settimana lavorativa di quattro giorni a parità di stipendio. L'esaminatore interpreta la direttrice generale, scettica e preoccupata per la produttività e per i clienti. Cerchi di persuaderla con argomenti solidi, rispondendo alle sue obiezioni e proponendo modalità concrete per la sperimentazione.",
+  "task_en": "You are the HR manager of a medium-sized manufacturing company in north-eastern Italy. You would like to launch a trial of the four-day working week with no cut in pay. The examiner plays the general manager, who is sceptical and worried about productivity and customers. Try to persuade her with solid arguments, answering her objections and proposing concrete arrangements for the trial.",
+  "task_ru": "Вы — руководитель отдела кадров среднего производственного предприятия на северо-востоке Италии. Вы хотели бы запустить эксперимент с четырёхдневной рабочей неделей без снижения зарплаты. Экзаменатор играет генерального директора, которая настроена скептически и беспокоится о производительности и клиентах. Постарайтесь убедить её весомыми аргументами, отвечая на возражения и предлагая конкретный порядок проведения эксперимента.",
+  "prep_sec": 60,
+  "speak_sec": 300,
+  "prompts_it": [
+   "Lavorare un giorno in meno significa produrre un quinto in meno: i conti non tornano.",
+   "I nostri clienti si aspettano che rispondiamo cinque giorni su cinque.",
+   "Non rischiamo di creare malumori tra chi è in produzione e chi lavora in ufficio?",
+   "E se la sperimentazione fallisse, come torneremmo indietro senza scontentare tutti?"
+  ],
+  "model_it": "Esaminatore: Mi dica pure, ma la avverto: l'idea di pagare cinque giorni per lavorarne quattro non mi convince affatto.\nCandidato: La ringrazio per la franchezza, direttrice, e capisco la Sua perplessità. Le chiedo soltanto di considerarla non come una concessione ai dipendenti, ma come un investimento. Negli ultimi due anni abbiamo perso undici tecnici specializzati, quasi tutti passati a concorrenti che offrono maggiore flessibilità. Ogni sostituzione ci è costata mesi di selezione e di formazione. Se la settimana corta ci permettesse di trattenere i profili migliori e di attirarne di nuovi, il risparmio sarebbe tutt'altro che trascurabile.\nEsaminatore: Ma un giorno in meno vuol dire produrre un quinto in meno. I conti non tornano.\nCandidato: Questo sarebbe vero se la produttività fosse proporzionale alle ore, ma le sperimentazioni condotte in diversi Paesi europei indicano il contrario: riducendo l'orario, diminuiscono le assenze, le pause improduttive e gli errori, e in molti casi il volume di lavoro resta invariato. Non Le chiedo di crederci sulla parola, però. Le propongo un periodo di prova di sei mesi, in un solo reparto, con indicatori misurabili concordati in anticipo: pezzi prodotti, scarti, tempi di consegna, assenteismo.\nEsaminatore: E i clienti? Si aspettano che rispondiamo cinque giorni su cinque.\nCandidato: Ha perfettamente ragione, ed è per questo che non immagino un venerdì chiuso per tutti. Il giorno libero verrebbe organizzato a rotazione, in modo che l'ufficio commerciale e l'assistenza siano sempre coperti. Per i clienti non cambierebbe nulla, anzi, potremmo presentarci come un'azienda innovativa, il che di questi tempi non guasta.\nEsaminatore: E se fallisse?\nCandidato: Proprio perché si tratta di una sperimentazione, lo metteremmo nero su bianco fin dall'inizio: se gli indicatori dovessero peggiorare oltre una certa soglia, si tornerebbe all'orario precedente, senza strascichi. Credo che i dipendenti apprezzerebbero comunque il fatto che l'azienda ci abbia provato. Che cosa avremmo da perdere, in fondo, se non sei mesi di dati preziosi?",
+  "phrases": [
+   {
+    "it": "La ringrazio per la franchezza",
+    "en": "Thank you for your frankness",
+    "ru": "Спасибо за откровенность"
+   },
+   {
+    "it": "capisco la Sua perplessità",
+    "en": "I understand your doubts",
+    "ru": "я понимаю ваши сомнения"
+   },
+   {
+    "it": "non come una concessione, ma come un investimento",
+    "en": "not as a concession but as an investment",
+    "ru": "не как уступку, а как инвестицию"
+   },
+   {
+    "it": "tutt'altro che trascurabile",
+    "en": "far from negligible",
+    "ru": "отнюдь не пренебрежимый"
+   },
+   {
+    "it": "Questo sarebbe vero se…",
+    "en": "That would be true if…",
+    "ru": "Это было бы верно, если бы…"
+   },
+   {
+    "it": "Non Le chiedo di crederci sulla parola",
+    "en": "I am not asking you to take my word for it",
+    "ru": "Я не прошу вас верить мне на слово"
+   },
+   {
+    "it": "Ha perfettamente ragione, ed è per questo che…",
+    "en": "You are absolutely right, and that is why…",
+    "ru": "Вы совершенно правы, и именно поэтому…"
+   },
+   {
+    "it": "lo metteremmo nero su bianco",
+    "en": "we would put it in writing",
+    "ru": "мы бы зафиксировали это письменно"
+   },
+   {
+    "it": "Che cosa avremmo da perdere, in fondo?",
+    "en": "What would we have to lose, after all?",
+    "ru": "Что нам, в сущности, терять?"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "trattenere",
+    "lemma": "trattenere",
+    "en": "to retain (staff)",
+    "ru": "удерживать (сотрудников)"
+   },
+   {
+    "w": "I conti non tornano",
+    "lemma": "i conti non tornano",
+    "en": "the numbers don't add up",
+    "ru": "концы с концами не сходятся"
+   },
+   {
+    "w": "scarti",
+    "lemma": "scarto",
+    "en": "rejects, defective output",
+    "ru": "брак, отходы производства"
+   },
+   {
+    "w": "a rotazione",
+    "lemma": "a rotazione",
+    "en": "on a rotating basis",
+    "ru": "поочерёдно"
+   },
+   {
+    "w": "non guasta",
+    "lemma": "non guastare",
+    "en": "does no harm, is a plus",
+    "ru": "не помешает"
+   },
+   {
+    "w": "strascichi",
+    "lemma": "strascico",
+    "en": "after-effects, lingering consequences",
+    "ru": "последствия, отголоски"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora012"
+ },
+ {
+  "type": "speaking",
+  "kind": "interazione",
+  "title_it": "Lite in condominio: il cappotto termico",
+  "title_en": "A dispute in the block of flats: thermal insulation",
+  "title_ru": "Спор в многоквартирном доме: утепление фасада",
+  "instr_it": "Legga la situazione. Avrà 1 minuto per prepararsi; poi sosterrà una conversazione di circa 5 minuti con l'esaminatore, che interpreterà il ruolo indicato.",
+  "instr_en": "Read the situation. You will have 1 minute to prepare; then you will hold a conversation of about 5 minutes with the examiner, who will play the role indicated.",
+  "instr_ru": "Прочитайте описание ситуации. У вас будет 1 минута на подготовку; затем вы проведёте беседу продолжительностью около 5 минут с экзаменатором, который сыграет указанную роль.",
+  "task_it": "Lei è l'amministratore di un condominio in cui l'assemblea si è spaccata sulla proposta di realizzare un cappotto termico e installare pannelli solari, lavori che ridurrebbero i consumi ma comportano spese iniziali rilevanti. L'esaminatore interpreta una condomina anziana, con una pensione modesta, che si oppone con forza e accusa i vicini più giovani di volerla «mandare in rovina». Faccia da mediatore: ascolti le sue ragioni, riformuli i punti di conflitto, smorzi i toni e cerchi soluzioni che tengano conto delle diverse esigenze.",
+  "task_en": "You are the manager of a block of flats whose residents' meeting has split over a proposal to add external thermal insulation and install solar panels: work that would cut consumption but involves significant upfront costs. The examiner plays an elderly resident with a small pension who strongly opposes it and accuses the younger neighbours of wanting to \"ruin\" her. Act as mediator: listen to her reasons, rephrase the points of conflict, calm the tone and look for solutions that take the different needs into account.",
+  "task_ru": "Вы — управляющий многоквартирным домом, общее собрание жильцов которого раскололось из-за предложения утеплить фасад и установить солнечные панели: работы снизили бы потребление энергии, но требуют значительных первоначальных расходов. Экзаменатор играет пожилую жительницу с небольшой пенсией, которая решительно возражает и обвиняет более молодых соседей в том, что они хотят её «разорить». Выступите посредником: выслушайте её доводы, переформулируйте суть разногласий, снизьте накал и ищите решения, учитывающие разные потребности.",
+  "prep_sec": 60,
+  "speak_sec": 300,
+  "prompts_it": [
+   "Io ho ottant'anni: perché dovrei pagare oggi per un risparmio che vedranno i miei eredi?",
+   "Quelli del terzo piano decidono tutto loro, la mia opinione non conta niente.",
+   "E se l'impresa fallisce a metà lavori, chi paga?",
+   "Non mi fido delle banche e non voglio fare debiti alla mia età."
+  ],
+  "model_it": "Esaminatore: Io ho ottant'anni e una pensione di novecento euro. Quelli del terzo piano vogliono mandarmi in rovina con i loro pannelli!\nCandidato: Signora Ferri, La ringrazio di essere venuta a parlarne con me direttamente, perché in assemblea, con tutti che alzavano la voce, era difficile capirsi. Vorrei innanzitutto essere sicuro di aver compreso bene la Sua preoccupazione: Lei non è contraria ai lavori in sé, ma teme di dover affrontare una spesa che con la Sua pensione non può sostenere, e per un beneficio di cui godrebbe solo in parte. È così?\nEsaminatore: Esatto. Perché dovrei pagare oggi un risparmio che vedranno i miei eredi?\nCandidato: È una domanda più che legittima, e non va liquidata con una battuta. Le dico però un paio di cose che forse in assemblea non sono emerse con chiarezza. La prima è che il risparmio non riguarda solo il futuro: già dal primo inverno la bolletta del riscaldamento dovrebbe ridursi in modo sensibile, e Lei, che passa molte ore in casa, sarebbe tra coloro che ne beneficerebbero di più. La seconda è che il valore del Suo appartamento aumenterebbe, il che non è indifferente per i Suoi figli.\nEsaminatore: Ma io non voglio fare debiti alla mia età, e non mi fido delle banche.\nCandidato: La capisco benissimo, e nessuno La obbligherà a chiedere un prestito a Suo nome. Ci sono però alcune strade che potremmo esplorare insieme. Si potrebbe, per esempio, ripartire la quota in rate mensili più lunghe, compatibili con la Sua pensione, oppure valutare la cessione del credito d'imposta, che ridurrebbe l'esborso iniziale. Inoltre, propongo all'assemblea di dividere i lavori in due fasi, cominciando dal cappotto, che dà il risparmio maggiore, e rinviando i pannelli all'anno prossimo.\nEsaminatore: Quelli del terzo piano, però, decidono sempre tutto loro.\nCandidato: Capisco che si sia sentita scavalcata, e mi assumo anch'io la mia parte di responsabilità: avrei dovuto organizzare un incontro informativo prima del voto. Le propongo di farlo adesso, con il tecnico presente, dove ciascuno possa porre domande senza fretta. Sono convinto che, se il clima si rasserena, una soluzione che non lasci indietro nessuno si possa trovare.",
+  "phrases": [
+   {
+    "it": "Vorrei innanzitutto essere sicuro di aver compreso bene…",
+    "en": "First of all I would like to make sure I have understood correctly…",
+    "ru": "Прежде всего я хотел бы убедиться, что правильно понял…"
+   },
+   {
+    "it": "Lei non è contraria a… in sé, ma teme che…",
+    "en": "You are not against… as such, but you fear that…",
+    "ru": "Вы не против… как такового, но опасаетесь, что…"
+   },
+   {
+    "it": "È una domanda più che legittima",
+    "en": "It is a perfectly legitimate question",
+    "ru": "Это более чем законный вопрос"
+   },
+   {
+    "it": "non va liquidata con una battuta",
+    "en": "should not be brushed aside with a quip",
+    "ru": "от него нельзя отмахнуться шуткой"
+   },
+   {
+    "it": "che forse non sono emerse con chiarezza",
+    "en": "which perhaps did not come across clearly",
+    "ru": "которые, возможно, не прозвучали достаточно ясно"
+   },
+   {
+    "it": "La capisco benissimo",
+    "en": "I understand you perfectly",
+    "ru": "Я вас прекрасно понимаю"
+   },
+   {
+    "it": "Ci sono alcune strade che potremmo esplorare insieme",
+    "en": "There are some options we could explore together",
+    "ru": "Есть несколько вариантов, которые мы могли бы рассмотреть вместе"
+   },
+   {
+    "it": "mi assumo anch'io la mia parte di responsabilità",
+    "en": "I also take my share of responsibility",
+    "ru": "я тоже беру на себя свою долю ответственности"
+   },
+   {
+    "it": "se il clima si rasserena",
+    "en": "if the atmosphere calms down",
+    "ru": "если обстановка разрядится"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "mandarmi in rovina",
+    "lemma": "mandare in rovina",
+    "en": "to ruin me (financially)",
+    "ru": "разорить меня"
+   },
+   {
+    "w": "in modo sensibile",
+    "lemma": "in modo sensibile",
+    "en": "appreciably, noticeably",
+    "ru": "ощутимо, заметно"
+   },
+   {
+    "w": "cessione del credito d'imposta",
+    "lemma": "cessione del credito",
+    "en": "transfer of the tax credit (to a bank or contractor)",
+    "ru": "уступка налогового вычета (банку или подрядчику)"
+   },
+   {
+    "w": "esborso",
+    "lemma": "esborso",
+    "en": "outlay, payment",
+    "ru": "расход, выплата"
+   },
+   {
+    "w": "scavalcata",
+    "lemma": "scavalcare",
+    "en": "bypassed, ignored (passed over)",
+    "ru": "обойдённая, проигнорированная"
+   },
+   {
+    "w": "si rasserena",
+    "lemma": "rasserenarsi",
+    "en": "calms down, clears up",
+    "ru": "успокаивается, проясняется"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora013"
+ },
+ {
+  "type": "speaking",
+  "kind": "interazione",
+  "title_it": "Intervista a una scrittrice premiata",
+  "title_en": "Interviewing a prize-winning novelist",
+  "title_ru": "Интервью с писательницей-лауреатом",
+  "instr_it": "Legga la situazione. Avrà 1 minuto per prepararsi; poi sosterrà una conversazione di circa 5 minuti con l'esaminatore, che interpreterà il ruolo indicato.",
+  "instr_en": "Read the situation. You will have 1 minute to prepare; then you will hold a conversation of about 5 minutes with the examiner, who will play the role indicated.",
+  "instr_ru": "Прочитайте описание ситуации. У вас будет 1 минута на подготовку; затем вы проведёте беседу продолжительностью около 5 минут с экзаменатором, который сыграет указанную роль.",
+  "task_it": "Lei è un giornalista culturale di una radio nazionale. L'esaminatore interpreta una scrittrice che ha appena vinto un importante premio letterario con un romanzo ambientato in un paese della Lucania negli anni Cinquanta, raccontato attraverso la voce di una levatrice. Conduca l'intervista: apra con una presentazione, faccia domande pertinenti e via via più approfondite (genesi del libro, lingua, rapporto tra memoria e invenzione, ruolo dei premi), rilanci a partire dalle risposte e chiuda in modo appropriato.",
+  "task_en": "You are a cultural journalist for a national radio station. The examiner plays a novelist who has just won a major literary prize with a novel set in a village in Basilicata in the 1950s, narrated through the voice of a midwife. Conduct the interview: open with an introduction, ask relevant and increasingly in-depth questions (genesis of the book, language, the relationship between memory and invention, the role of prizes), follow up on her answers and close appropriately.",
+  "task_ru": "Вы — культурный обозреватель национальной радиостанции. Экзаменатор играет писательницу, которая только что получила крупную литературную премию за роман, действие которого происходит в деревне в Базиликате в 1950-е годы и рассказано от лица повитухи. Проведите интервью: начните с представления, задавайте уместные и всё более глубокие вопросы (история создания книги, язык, соотношение памяти и вымысла, роль премий), развивайте её ответы и корректно завершите беседу.",
+  "prep_sec": 90,
+  "speak_sec": 300,
+  "prompts_it": [
+   "Il libro nasce dai racconti di mia nonna, ma molto è inventato.",
+   "Ho usato parole del dialetto senza tradurle: alcuni lettori se ne sono lamentati.",
+   "I premi? Servono a vendere, non a giudicare la qualità di un libro.",
+   "Il prossimo romanzo? Preferisco non parlarne, porta male."
+  ],
+  "model_it": "Candidato: Buonasera e benvenuti a «Pagine aperte». Ospite della puntata di stasera è l'autrice del romanzo che ieri sera si è aggiudicato uno dei premi letterari più ambiti del Paese, una storia ambientata in un paese lucano degli anni Cinquanta e narrata dalla voce di una levatrice. Benvenuta, e congratulazioni.\nEsaminatore: Grazie, sono ancora un po' frastornata.\nCandidato: Lo immagino. Partirei dalla genesi del libro: com'è nata l'idea di affidare il racconto proprio a una levatrice, una figura che oggi è quasi scomparsa?\nEsaminatore: Il libro nasce dai racconti di mia nonna, che faceva quel mestiere, ma molto è inventato.\nCandidato: Ecco, è proprio su questo confine che vorrei soffermarmi. Fino a che punto si è sentita vincolata alla memoria familiare, e quando invece ha avvertito il bisogno di tradirla, per così dire, a vantaggio della narrazione?\nEsaminatore: Direi che la memoria mi ha dato i luoghi e i gesti; i personaggi, invece, li ho dovuti inventare quasi tutti.\nCandidato: Un aspetto che ha colpito molti lettori è la lingua. Lei inserisce espressioni dialettali senza tradurle né spiegarle in nota. È stata una scelta deliberata? Non teme che possa scoraggiare chi non conosce quel mondo?\nEsaminatore: Qualcuno se n'è lamentato, ma tradurre avrebbe significato addomesticare quella realtà.\nCandidato: Mi sembra un'osservazione molto interessante: lei suggerisce, in un certo senso, che lo spaesamento del lettore faccia parte dell'esperienza del libro. A questo proposito, mi viene in mente la tradizione di Carlo Levi: si è sentita in dialogo con lui, o ha voluto prenderne le distanze?\nEsaminatore: Più che altro ho voluto raccontare quel mondo dall'interno, non con lo sguardo di chi arriva da fuori.\nCandidato: Le pongo un'ultima domanda, un po' provocatoria. Molti sostengono che i premi letterari servano più al mercato che alla letteratura. Ora che ne ha vinto uno, condivide questa critica?\nEsaminatore: I premi servono a vendere, non a giudicare. Ma se fanno leggere un libro in più, ben vengano.\nCandidato: Una risposta onesta, che sottoscrivo volentieri. Ringraziamo la nostra ospite e ricordiamo ai nostri ascoltatori che il romanzo è in libreria da marzo. Buona serata a tutti.",
+  "phrases": [
+   {
+    "it": "Ospite della puntata di stasera è…",
+    "en": "Our guest on tonight's programme is…",
+    "ru": "Гость сегодняшнего выпуска —…"
+   },
+   {
+    "it": "si è aggiudicato",
+    "en": "has won, carried off",
+    "ru": "завоевал, получил"
+   },
+   {
+    "it": "Partirei dalla genesi del libro",
+    "en": "I would start with how the book came about",
+    "ru": "Я бы начал с истории создания книги"
+   },
+   {
+    "it": "È proprio su questo confine che vorrei soffermarmi",
+    "en": "It is precisely on this boundary that I would like to dwell",
+    "ru": "Именно на этой грани я хотел бы остановиться"
+   },
+   {
+    "it": "Fino a che punto…?",
+    "en": "To what extent…?",
+    "ru": "В какой мере…?"
+   },
+   {
+    "it": "per così dire",
+    "en": "so to speak",
+    "ru": "так сказать"
+   },
+   {
+    "it": "È stata una scelta deliberata?",
+    "en": "Was it a deliberate choice?",
+    "ru": "Это был сознательный выбор?"
+   },
+   {
+    "it": "A questo proposito, mi viene in mente…",
+    "en": "In this regard, … comes to mind",
+    "ru": "В связи с этим мне вспоминается…"
+   },
+   {
+    "it": "Le pongo un'ultima domanda, un po' provocatoria",
+    "en": "Let me ask you one last, somewhat provocative question",
+    "ru": "Задам вам последний, немного провокационный вопрос"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "levatrice",
+    "lemma": "levatrice",
+    "en": "midwife",
+    "ru": "повитуха"
+   },
+   {
+    "w": "ambiti",
+    "lemma": "ambito",
+    "en": "coveted, sought-after",
+    "ru": "престижные, желанные"
+   },
+   {
+    "w": "frastornata",
+    "lemma": "frastornato",
+    "en": "dazed, bewildered",
+    "ru": "ошеломлённая"
+   },
+   {
+    "w": "addomesticare",
+    "lemma": "addomesticare",
+    "en": "to tame, domesticate",
+    "ru": "приручить, сгладить"
+   },
+   {
+    "w": "spaesamento",
+    "lemma": "spaesamento",
+    "en": "disorientation, sense of displacement",
+    "ru": "растерянность, ощущение чуждости"
+   },
+   {
+    "w": "ben vengano",
+    "lemma": "ben venga",
+    "en": "so much the better, they are welcome",
+    "ru": "тем лучше, пусть будут"
+   },
+   {
+    "w": "sottoscrivo",
+    "lemma": "sottoscrivere",
+    "en": "I endorse, agree with",
+    "ru": "полностью разделяю"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora014"
+ },
+ {
+  "type": "speaking",
+  "kind": "interazione",
+  "title_it": "Abolire i voti numerici a scuola?",
+  "title_en": "Abolishing numerical marks at school?",
+  "title_ru": "Отменить цифровые оценки в школе?",
+  "instr_it": "Legga la situazione. Avrà 1 minuto per prepararsi; poi sosterrà una discussione di circa 5 minuti con l'esaminatore, che sosterrà la posizione opposta alla Sua.",
+  "instr_en": "Read the situation. You will have 1 minute to prepare; then you will hold a discussion of about 5 minutes with the examiner, who will defend the opposite position to yours.",
+  "instr_ru": "Прочитайте описание ситуации. У вас будет 1 минута на подготовку; затем вы проведёте дискуссию продолжительностью около 5 минут с экзаменатором, который будет отстаивать противоположную позицию.",
+  "task_it": "Alcune scuole sperimentano l'abolizione dei voti numerici, sostituiti da giudizi descrittivi e da colloqui con gli studenti. Lei è favorevole a questa sperimentazione; l'esaminatore, un insegnante di lungo corso, è contrario e ritiene che il voto sia uno strumento chiaro e meritocratico. Discuta con lui: sostenga la Sua tesi, controbatta alle sue obiezioni e riconosca, se lo ritiene giusto, le ragioni fondate dell'altra parte.",
+  "task_en": "Some schools are experimenting with abolishing numerical marks, replacing them with descriptive assessments and conversations with students. You are in favour of this experiment; the examiner, a long-serving teacher, is against it and considers marks a clear and meritocratic tool. Discuss with him: defend your view, counter his objections and acknowledge, if you think it fair, the valid points of the other side.",
+  "task_ru": "Некоторые школы экспериментируют с отменой цифровых оценок, заменяя их описательными отзывами и беседами с учениками. Вы поддерживаете этот эксперимент; экзаменатор, опытный учитель, против и считает оценку ясным и меритократическим инструментом. Обсудите с ним этот вопрос: отстаивайте свою позицию, опровергайте его возражения и, если считаете справедливым, признавайте обоснованные доводы другой стороны.",
+  "prep_sec": 60,
+  "speak_sec": 300,
+  "prompts_it": [
+   "Il voto è chiaro: tutti capiscono che cosa significa un quattro o un otto.",
+   "Senza voti, i ragazzi smetteranno di impegnarsi.",
+   "Il mondo del lavoro è competitivo: la scuola non deve proteggerli troppo.",
+   "Come fa una famiglia a capire se il figlio va bene o male, leggendo un giudizio?"
+  ],
+  "model_it": "Esaminatore: Io insegno da trent'anni e Le assicuro che il voto è lo strumento più chiaro che esista: tutti capiscono che cosa vuol dire un quattro o un otto.\nCandidato: Rispetto molto la Sua esperienza, ma mi permetta di dissentire proprio sulla chiarezza. Un sei in un compito di latino può voler dire che lo studente ha capito tutto ma ha fatto errori di distrazione, oppure che ha copiato meccanicamente senza capire nulla. Il numero è chiaro solo in apparenza: dice quanto, ma non dice che cosa né perché. Un giudizio descrittivo, invece, indica dove intervenire.\nEsaminatore: Sì, ma senza voti i ragazzi smetteranno di impegnarsi.\nCandidato: È un timore comprensibile, però le sperimentazioni in corso non sembrano confermarlo. Anzi, il voto spesso produce l'effetto opposto: lo studente studia per il voto, non per imparare, e una volta ottenuta la sufficienza si ferma. Oppure, dopo una serie di insufficienze, si convince di essere «negato» e rinuncia del tutto. Non sto dicendo che la valutazione debba sparire, sia chiaro: sto dicendo che deve diventare uno strumento di apprendimento, non una sentenza.\nEsaminatore: Ma il mondo del lavoro è competitivo. La scuola non può proteggerli troppo.\nCandidato: Su questo Le do in parte ragione: la scuola non deve essere una campana di vetro. Ma proprio il mondo del lavoro, oggi, chiede soprattutto capacità di autovalutazione, di collaborazione, di miglioramento continuo. Nessun datore di lavoro dà un voto da uno a dieci ai suoi dipendenti; semmai fa colloqui, indica obiettivi, discute i risultati. In questo senso, il giudizio descrittivo prepara al lavoro meglio del voto.\nEsaminatore: E le famiglie? Come capiscono se il figlio va bene?\nCandidato: Questo è forse il punto più delicato, e ammetto che un giudizio scritto in modo vago o burocratico sarebbe peggio di un numero. Per questo credo che la riforma funzioni solo se gli insegnanti vengono formati a scrivere giudizi precisi e se si prevedono colloqui regolari con le famiglie. Riconosco che chiede più tempo e più lavoro ai docenti; ma mi pare un investimento che vale la pena di fare.",
+  "phrases": [
+   {
+    "it": "Rispetto molto la Sua esperienza, ma mi permetta di dissentire",
+    "en": "I greatly respect your experience, but allow me to disagree",
+    "ru": "Я очень уважаю ваш опыт, но позвольте не согласиться"
+   },
+   {
+    "it": "è chiaro solo in apparenza",
+    "en": "is clear only on the surface",
+    "ru": "ясен лишь на первый взгляд"
+   },
+   {
+    "it": "È un timore comprensibile, però…",
+    "en": "That is an understandable fear, but…",
+    "ru": "Это понятное опасение, однако…"
+   },
+   {
+    "it": "Anzi, … produce l'effetto opposto",
+    "en": "On the contrary, … has the opposite effect",
+    "ru": "Напротив, … даёт обратный эффект"
+   },
+   {
+    "it": "Non sto dicendo che…, sia chiaro",
+    "en": "Let me be clear, I am not saying that…",
+    "ru": "Поймите меня правильно, я не говорю, что…"
+   },
+   {
+    "it": "Su questo Le do in parte ragione",
+    "en": "On this point I partly agree with you",
+    "ru": "Здесь я отчасти с вами согласен"
+   },
+   {
+    "it": "semmai",
+    "en": "if anything, rather",
+    "ru": "скорее, если уж на то пошло"
+   },
+   {
+    "it": "Questo è forse il punto più delicato, e ammetto che…",
+    "en": "This is perhaps the most delicate point, and I admit that…",
+    "ru": "Это, пожалуй, самый деликатный момент, и я признаю, что…"
+   },
+   {
+    "it": "un investimento che vale la pena di fare",
+    "en": "an investment worth making",
+    "ru": "вложение, которое стоит сделать"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "dissentire",
+    "lemma": "dissentire",
+    "en": "to disagree",
+    "ru": "не соглашаться"
+   },
+   {
+    "w": "sufficienza",
+    "lemma": "sufficienza",
+    "en": "pass mark",
+    "ru": "удовлетворительная оценка"
+   },
+   {
+    "w": "negato",
+    "lemma": "negato",
+    "en": "hopeless (at something), with no aptitude",
+    "ru": "бездарный, неспособный (к чему-либо)"
+   },
+   {
+    "w": "sentenza",
+    "lemma": "sentenza",
+    "en": "verdict, sentence",
+    "ru": "приговор"
+   },
+   {
+    "w": "campana di vetro",
+    "lemma": "campana di vetro",
+    "en": "bell jar (overprotective environment)",
+    "ru": "стеклянный колпак (тепличные условия)"
+   },
+   {
+    "w": "docenti",
+    "lemma": "docente",
+    "en": "teachers",
+    "ru": "преподаватели"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora015"
+ },
+ {
+  "type": "speaking",
+  "kind": "interazione",
+  "title_it": "Traduttore ed editore: un contratto da rinegoziare",
+  "title_en": "Translator and publisher: a contract to renegotiate",
+  "title_ru": "Переводчик и издатель: пересмотр договора",
+  "instr_it": "Legga la situazione. Avrà 1 minuto per prepararsi; poi sosterrà una conversazione di circa 5 minuti con l'esaminatore, che interpreterà il ruolo indicato.",
+  "instr_en": "Read the situation. You will have 1 minute to prepare; then you will hold a conversation of about 5 minutes with the examiner, who will play the role indicated.",
+  "instr_ru": "Прочитайте описание ситуации. У вас будет 1 минута на подготовку; затем вы проведёте беседу продолжительностью около 5 минут с экзаменатором, который сыграет указанную роль.",
+  "task_it": "Lei è un traduttore letterario freelance che collabora da anni con una casa editrice. Per il prossimo libro, un saggio di quattrocento pagine, l'editore (l'esaminatore) Le propone di fare soltanto la «revisione» di una prima versione prodotta con la traduzione automatica, a un compenso dimezzato e senza il Suo nome in copertina. Negozi condizioni economiche, tempi, riconoscimento del Suo lavoro e qualità del risultato.",
+  "task_en": "You are a freelance literary translator who has worked with a publishing house for years. For the next book, a 400-page essay, the publisher (the examiner) proposes that you only \"revise\" a first draft produced by machine translation, for half the fee and without your name on the cover. Negotiate payment, deadlines, recognition of your work and the quality of the result.",
+  "task_ru": "Вы — литературный переводчик-фрилансер, много лет сотрудничающий с издательством. Для следующей книги, эссе объёмом четыреста страниц, издатель (экзаменатор) предлагает вам лишь «отредактировать» черновик, полученный с помощью машинного перевода, за вдвое меньший гонорар и без указания вашего имени на обложке. Договоритесь об оплате, сроках, признании вашей работы и качестве результата.",
+  "prep_sec": 60,
+  "speak_sec": 300,
+  "prompts_it": [
+   "Ormai le macchine fanno l'ottanta per cento del lavoro: si tratta solo di sistemare qualche frase.",
+   "Il mercato editoriale è in crisi, non possiamo permetterci le tariffe di una volta.",
+   "Il nome del traduttore in copertina non interessa ai lettori.",
+   "Se non accetta, troveremo qualcun altro disposto a farlo."
+  ],
+  "model_it": "Esaminatore: Guardi, ormai le macchine fanno l'ottanta per cento del lavoro. Si tratta solo di sistemare qualche frase, quindi il compenso va adeguato.\nCandidato: Capisco le esigenze della casa editrice, e apprezzo che dopo tanti anni abbiate pensato ancora a me. Proprio per questo, però, vorrei essere molto trasparente. Su un testo saggistico di questo livello, la cosiddetta revisione di una traduzione automatica non è affatto un lavoro di cosmesi. La macchina produce frasi grammaticalmente corrette, ma sbaglia la terminologia, appiattisce lo stile, perde le ironie e i riferimenti impliciti. Spesso faccio prima a ritradurre che a correggere, e il tempo che impiego è quasi lo stesso.\nEsaminatore: Il mercato è in crisi. Non possiamo permetterci le tariffe di una volta.\nCandidato: Ne sono consapevole, e non pretendo di ignorare la situazione. Le faccio allora una controproposta. Lavoriamo pure con la traduzione automatica come base, se questo vi tranquillizza, ma con un compenso pari almeno al settantacinque per cento della tariffa piena, visto che la responsabilità finale del testo resta mia. In cambio, potrei accorciare i tempi di consegna di un mese, il che vi permetterebbe di far uscire il libro per la fiera di primavera.\nEsaminatore: Quanto al nome in copertina, sinceramente ai lettori non interessa.\nCandidato: Su questo, mi perdoni, non posso essere d'accordo. Oltre a essere previsto dalla legge sul diritto d'autore, il nome del traduttore è una garanzia di qualità per il lettore e per la critica. Se il testo esce con il mio nome, ne rispondo io, frase per frase; ma proprio per questo non potrei firmare un lavoro su cui non ho avuto pieno controllo. È una questione di dignità professionale, prima ancora che economica.\nEsaminatore: Se non accetta, troveremo qualcun altro.\nCandidato: È senz'altro possibile, e rispetterei la vostra decisione. Mi permetto solo di ricordare che le recensioni dei miei ultimi due lavori hanno sottolineato proprio la qualità della traduzione. Credo che a entrambi convenga trovare un punto d'incontro: se siete d'accordo, vi mando entro domani una proposta scritta con tariffe, tempi e clausola sul nome, così possiamo ragionarci con calma.",
+  "phrases": [
+   {
+    "it": "Capisco le esigenze di…, e apprezzo che…",
+    "en": "I understand the needs of…, and I appreciate that…",
+    "ru": "Я понимаю потребности…, и ценю, что…"
+   },
+   {
+    "it": "vorrei essere molto trasparente",
+    "en": "I would like to be completely open",
+    "ru": "я хотел бы быть предельно откровенным"
+   },
+   {
+    "it": "non è affatto un lavoro di cosmesi",
+    "en": "is by no means a cosmetic job",
+    "ru": "это отнюдь не косметическая работа"
+   },
+   {
+    "it": "Ne sono consapevole, e non pretendo di…",
+    "en": "I am aware of that, and I do not claim to…",
+    "ru": "Я это осознаю и не собираюсь…"
+   },
+   {
+    "it": "Le faccio allora una controproposta",
+    "en": "Let me make you a counter-offer, then",
+    "ru": "Тогда я сделаю вам встречное предложение"
+   },
+   {
+    "it": "visto che la responsabilità finale resta mia",
+    "en": "given that the final responsibility remains mine",
+    "ru": "учитывая, что окончательная ответственность лежит на мне"
+   },
+   {
+    "it": "Su questo, mi perdoni, non posso essere d'accordo",
+    "en": "Forgive me, but on this I cannot agree",
+    "ru": "Простите, но с этим я не могу согласиться"
+   },
+   {
+    "it": "prima ancora che economica",
+    "en": "even before being an economic matter",
+    "ru": "даже прежде, чем экономический"
+   },
+   {
+    "it": "a entrambi conviene trovare un punto d'incontro",
+    "en": "it is in both our interests to find common ground",
+    "ru": "нам обоим выгодно найти точку соприкосновения"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "adeguato",
+    "lemma": "adeguare",
+    "en": "adjusted (accordingly)",
+    "ru": "скорректирован (соответственно)"
+   },
+   {
+    "w": "saggistico",
+    "lemma": "saggistico",
+    "en": "non-fiction, essayistic",
+    "ru": "научно-популярный, публицистический (нон-фикшн)"
+   },
+   {
+    "w": "appiattisce",
+    "lemma": "appiattire",
+    "en": "flattens",
+    "ru": "уплощает, обедняет"
+   },
+   {
+    "w": "faccio prima a",
+    "lemma": "fare prima a",
+    "en": "it is quicker for me to",
+    "ru": "мне быстрее"
+   },
+   {
+    "w": "ne rispondo io",
+    "lemma": "rispondere di",
+    "en": "I am answerable for it",
+    "ru": "я за это отвечаю"
+   },
+   {
+    "w": "ragionarci",
+    "lemma": "ragionare su",
+    "en": "to talk it over",
+    "ru": "обсудить это"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora016"
+ },
+ {
+  "type": "speaking",
+  "kind": "interazione",
+  "title_it": "Mediatori culturali in corsia",
+  "title_en": "Cultural mediators on the ward",
+  "title_ru": "Культурные медиаторы в больнице",
+  "instr_it": "Legga la situazione. Avrà 1 minuto per prepararsi; poi sosterrà una conversazione di circa 5 minuti con l'esaminatore, che interpreterà il ruolo indicato.",
+  "instr_en": "Read the situation. You will have 1 minute to prepare; then you will hold a conversation of about 5 minutes with the examiner, who will play the role indicated.",
+  "instr_ru": "Прочитайте описание ситуации. У вас будет 1 минута на подготовку; затем вы проведёте беседу продолжительностью около 5 минут с экзаменатором, который сыграет указанную роль.",
+  "task_it": "Lei è il primario del pronto soccorso di un ospedale in una città con una forte presenza di cittadini stranieri. Negli ultimi mesi si sono moltiplicati i casi di incomprensioni gravi con pazienti che non parlano italiano: diagnosi rallentate, consensi informati firmati senza capirli, tensioni con i familiari. L'esaminatore interpreta il direttore generale dell'azienda sanitaria, attento ai conti. Cerchi di convincerlo a finanziare un servizio stabile di mediazione linguistico-culturale.",
+  "task_en": "You are head of the emergency department in a hospital in a city with a large foreign population. In recent months serious misunderstandings with patients who do not speak Italian have multiplied: delayed diagnoses, informed-consent forms signed without being understood, tension with relatives. The examiner plays the general manager of the health authority, who watches the budget closely. Try to convince him to fund a permanent linguistic and cultural mediation service.",
+  "task_ru": "Вы — заведующий отделением неотложной помощи больницы в городе с большим числом иностранцев. В последние месяцы участились случаи серьёзного непонимания с пациентами, не говорящими по-итальянски: задержки с диагнозом, информированные согласия, подписанные без понимания, конфликты с родственниками. Экзаменатор играет генерального директора органа здравоохранения, внимательно следящего за бюджетом. Постарайтесь убедить его финансировать постоянную службу языкового и культурного посредничества.",
+  "prep_sec": 60,
+  "speak_sec": 300,
+  "prompts_it": [
+   "Abbiamo già le app di traduzione: perché pagare del personale?",
+   "Ci sono reparti che aspettano macchinari da anni: le priorità sono altre.",
+   "Spesso traducono i figli o i parenti dei pazienti, e mi pare che funzioni.",
+   "Se finanziamo questo servizio, poi tutti chiederanno qualcosa di analogo."
+  ],
+  "model_it": "Esaminatore: Dottore, Lei sa meglio di me che il bilancio è quello che è. Ci sono reparti che aspettano macchinari da anni.\nCandidato: Lo so benissimo, direttore, e non sono venuto a chiederLe un lusso. Sono venuto a segnalarLe un rischio, clinico e legale, che stiamo già correndo. Il mese scorso una paziente è stata dimessa con una terapia che non aveva capito, ed è tornata da noi in condizioni molto più gravi. Un ricovero in più, giorni di degenza, e soprattutto una sofferenza che si poteva evitare. Se facciamo i conti, una mediazione efficace probabilmente costa meno degli errori che previene.\nEsaminatore: Ma abbiamo le app di traduzione. Perché pagare del personale?\nCandidato: Le app sono utilissime per le informazioni di base, come chiedere dove fa male o se il paziente è allergico a un farmaco. Ma quando si tratta di comunicare una diagnosi grave o di ottenere un consenso informato, la traduzione letterale non basta. Il mediatore non traduce soltanto le parole: sa, per esempio, che in certe culture una donna non parlerà dei propri sintomi davanti al marito, o che una diagnosi infausta va comunicata alla famiglia con modalità particolari. Nessun software può cogliere queste sfumature.\nEsaminatore: Spesso traducono i figli dei pazienti, e mi sembra che funzioni.\nCandidato: Funziona in apparenza, ma è una prassi che, mi creda, andrebbe evitata. Pensi a una bambina di dieci anni costretta a tradurre alla madre che ha un tumore, o a un marito che filtra quello che la moglie dice al medico. Oltre a porre problemi etici evidenti, ci espone a contenziosi: un consenso mediato da un familiare minorenne difficilmente reggerebbe davanti a un giudice.\nEsaminatore: E se poi tutti chiederanno qualcosa di analogo?\nCandidato: Proprio per questo Le propongo di partire con un progetto pilota, limitato al pronto soccorso e all'ostetricia, che sono i reparti più esposti, magari con una convenzione con le associazioni del territorio e la possibilità di mediazione a distanza nelle ore notturne. Dopo un anno valuteremo i dati: tempi di diagnosi, ritorni in pronto soccorso, reclami. Se i risultati non dovessero esserci, sarò il primo a riconoscerlo.",
+  "phrases": [
+   {
+    "it": "Lei sa meglio di me che…",
+    "en": "You know better than I do that…",
+    "ru": "Вы лучше меня знаете, что…"
+   },
+   {
+    "it": "non sono venuto a chiederLe un lusso",
+    "en": "I have not come to ask you for a luxury",
+    "ru": "я пришёл просить не о роскоши"
+   },
+   {
+    "it": "Sono venuto a segnalarLe un rischio",
+    "en": "I have come to point out a risk to you",
+    "ru": "Я пришёл сообщить вам о риске"
+   },
+   {
+    "it": "Se facciamo i conti, …",
+    "en": "If we do the maths, …",
+    "ru": "Если посчитать, …"
+   },
+   {
+    "it": "quando si tratta di…, … non basta",
+    "en": "when it comes to…, … is not enough",
+    "ru": "когда речь идёт о…, … недостаточно"
+   },
+   {
+    "it": "Nessun software può cogliere queste sfumature",
+    "en": "No software can grasp these nuances",
+    "ru": "Никакая программа не может уловить эти нюансы"
+   },
+   {
+    "it": "Funziona in apparenza, ma…",
+    "en": "It works on the surface, but…",
+    "ru": "Это работает лишь на первый взгляд, но…"
+   },
+   {
+    "it": "Proprio per questo Le propongo di…",
+    "en": "That is exactly why I propose that we…",
+    "ru": "Именно поэтому я предлагаю вам…"
+   },
+   {
+    "it": "sarò il primo a riconoscerlo",
+    "en": "I will be the first to admit it",
+    "ru": "я первым это признаю"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "primario",
+    "lemma": "primario",
+    "en": "head physician of a hospital department",
+    "ru": "заведующий отделением"
+   },
+   {
+    "w": "dimessa",
+    "lemma": "dimettere",
+    "en": "discharged (from hospital)",
+    "ru": "выписана (из больницы)"
+   },
+   {
+    "w": "degenza",
+    "lemma": "degenza",
+    "en": "hospital stay",
+    "ru": "пребывание в стационаре"
+   },
+   {
+    "w": "infausta",
+    "lemma": "infausto",
+    "en": "unfavourable, poor (prognosis)",
+    "ru": "неблагоприятный (прогноз)"
+   },
+   {
+    "w": "contenziosi",
+    "lemma": "contenzioso",
+    "en": "litigation, legal disputes",
+    "ru": "судебные споры"
+   },
+   {
+    "w": "convenzione",
+    "lemma": "convenzione",
+    "en": "formal agreement, contract",
+    "ru": "соглашение, договор"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora017"
+ },
+ {
+  "type": "speaking",
+  "kind": "interazione",
+  "title_it": "Vendere la vigna di famiglia?",
+  "title_en": "Selling the family vineyard?",
+  "title_ru": "Продать семейный виноградник?",
+  "instr_it": "Legga la situazione. Avrà 1 minuto per prepararsi; poi sosterrà una conversazione di circa 5 minuti con l'esaminatore, che interpreterà il ruolo indicato.",
+  "instr_en": "Read the situation. You will have 1 minute to prepare; then you will hold a conversation of about 5 minutes with the examiner, who will play the role indicated.",
+  "instr_ru": "Прочитайте описание ситуации. У вас будет 1 минута на подготовку; затем вы проведёте беседу продолжительностью около 5 минут с экзаменатором, который сыграет указанную роль.",
+  "task_it": "Una famiglia delle Langhe possiede da quattro generazioni una piccola azienda vitivinicola. Dopo la morte del padre, due fratelli sono in conflitto: la sorella, che vive a Torino, vuole accettare l'offerta molto generosa di un gruppo internazionale; il fratello, che lavora in vigna, vuole continuare l'attività. Lei è un amico di famiglia, stimato da entrambi, a cui è stato chiesto di fare da mediatore. L'esaminatore interpreta la sorella. Ascolti le sue ragioni, la aiuti a esplicitare interessi e timori e cerchi insieme a lei soluzioni alternative alla rottura.",
+  "task_en": "A family in the Langhe has owned a small wine estate for four generations. After their father's death, two siblings are in conflict: the sister, who lives in Turin, wants to accept a very generous offer from an international group; the brother, who works in the vineyard, wants to carry on the business. You are a family friend, respected by both, who has been asked to mediate. The examiner plays the sister. Listen to her reasons, help her make her interests and fears explicit, and together look for alternatives to a break-up.",
+  "task_ru": "Семья из Ланге уже четыре поколения владеет небольшим винодельческим хозяйством. После смерти отца между братом и сестрой возник конфликт: сестра, живущая в Турине, хочет принять очень щедрое предложение международной группы; брат, работающий на винограднике, хочет продолжать дело. Вы — друг семьи, которого уважают оба, и вас попросили выступить посредником. Экзаменатор играет сестру. Выслушайте её доводы, помогите ей ясно сформулировать интересы и опасения и вместе поищите альтернативы разрыву.",
+  "prep_sec": 60,
+  "speak_sec": 300,
+  "prompts_it": [
+   "Mio fratello vive di nostalgia: con quei soldi potremmo sistemarci tutti e due.",
+   "Io non ho mai avuto voce in capitolo, papà decideva sempre con lui.",
+   "Un'offerta così non si ripresenterà più.",
+   "Non voglio passare il resto della vita a litigare con mio fratello per una vigna."
+  ],
+  "model_it": "Esaminatore: Sinceramente, mio fratello vive di nostalgia. Con i soldi di quell'offerta potremmo sistemarci tutti e due per il resto della vita.\nCandidato: Ti ringrazio di avermi chiesto di esserci, Giulia, e ti dico subito che non sono qui per dare ragione all'uno o all'altra: conosco tutti e due da quando eravate bambini e voglio bene a entrambi. Vorrei soltanto aiutarvi a parlarvi senza ferirvi. Se ho capito bene, per te la questione principale è economica: l'offerta è alta, e temo anche che tu non veda un futuro sicuro per l'azienda. È così, o c'è dell'altro?\nEsaminatore: C'è dell'altro. Io non ho mai avuto voce in capitolo. Papà decideva sempre con lui.\nCandidato: Questo mi sembra un punto molto importante, forse più dei soldi. Mi stai dicendo che ti sei sentita esclusa, e che vendere sarebbe anche un modo per chiudere un capitolo in cui non hai avuto spazio. Ti chiedo: se tuo fratello riconoscesse questa esclusione e ti offrisse un ruolo vero nelle decisioni, cambierebbe qualcosa per te?\nEsaminatore: Forse sì. Ma un'offerta così non si ripresenterà più.\nCandidato: Può darsi, e non voglio sminuire il valore di quella cifra. Però proviamo a ragionare su alcune ipotesi intermedie, che non vi costringano a scegliere tra tutto e niente. La prima: tuo fratello potrebbe rilevare la tua quota a rate, magari con un mutuo agevolato per i giovani agricoltori, in modo che tu ottenga una somma equa senza che l'azienda passi di mano. La seconda: potreste vendere soltanto una parte dei terreni, quelli meno pregiati, e tenere le vigne storiche. La terza: potresti restare socia, con un ruolo nella parte commerciale, che peraltro è proprio quella in cui tuo fratello è più debole e tu, con il tuo lavoro a Torino, sei più forte.\nEsaminatore: Non voglio passare la vita a litigare con lui per una vigna.\nCandidato: Ed è proprio questo, credo, il vostro interesse comune: non perdervi. Ti propongo di incontrarci tutti e tre la settimana prossima, con un commercialista neutrale, e di mettere sul tavolo queste ipotesi con i numeri alla mano. Qualunque cosa decidiate, l'importante è che sia una decisione presa insieme, non contro qualcuno.",
+  "phrases": [
+   {
+    "it": "non sono qui per dare ragione all'uno o all'altra",
+    "en": "I am not here to side with one or the other",
+    "ru": "я здесь не для того, чтобы принимать чью-то сторону"
+   },
+   {
+    "it": "Se ho capito bene, per te la questione principale è…",
+    "en": "If I have understood correctly, for you the main issue is…",
+    "ru": "Если я правильно понял, для тебя главный вопрос —…"
+   },
+   {
+    "it": "È così, o c'è dell'altro?",
+    "en": "Is that it, or is there something else?",
+    "ru": "Это так, или есть что-то ещё?"
+   },
+   {
+    "it": "Mi stai dicendo che…",
+    "en": "What you are telling me is that…",
+    "ru": "Ты говоришь мне, что…"
+   },
+   {
+    "it": "non voglio sminuire…",
+    "en": "I do not want to belittle…",
+    "ru": "я не хочу преуменьшать…"
+   },
+   {
+    "it": "proviamo a ragionare su alcune ipotesi intermedie",
+    "en": "let us try to think through some middle-ground options",
+    "ru": "давай попробуем обдумать несколько промежуточных вариантов"
+   },
+   {
+    "it": "scegliere tra tutto e niente",
+    "en": "to choose between all or nothing",
+    "ru": "выбирать между всем и ничем"
+   },
+   {
+    "it": "il vostro interesse comune",
+    "en": "your common interest",
+    "ru": "ваш общий интерес"
+   },
+   {
+    "it": "con i numeri alla mano",
+    "en": "with the figures in hand",
+    "ru": "с цифрами на руках"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "voce in capitolo",
+    "lemma": "avere voce in capitolo",
+    "en": "a say in the matter",
+    "ru": "право голоса"
+   },
+   {
+    "w": "sminuire",
+    "lemma": "sminuire",
+    "en": "to belittle, play down",
+    "ru": "преуменьшать, умалять"
+   },
+   {
+    "w": "rilevare la tua quota",
+    "lemma": "rilevare una quota",
+    "en": "to buy out your share",
+    "ru": "выкупить твою долю"
+   },
+   {
+    "w": "mutuo agevolato",
+    "lemma": "mutuo agevolato",
+    "en": "subsidised loan",
+    "ru": "льготный кредит"
+   },
+   {
+    "w": "passi di mano",
+    "lemma": "passare di mano",
+    "en": "changes hands",
+    "ru": "перейдёт в другие руки"
+   },
+   {
+    "w": "pregiati",
+    "lemma": "pregiato",
+    "en": "prized, high-quality",
+    "ru": "ценные, лучшие"
+   },
+   {
+    "w": "commercialista",
+    "lemma": "commercialista",
+    "en": "chartered accountant",
+    "ru": "бухгалтер-консультант"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora018"
+ },
+ {
+  "type": "speaking",
+  "kind": "interazione",
+  "title_it": "Il Po in secca: intervista a una climatologa",
+  "title_en": "The Po running dry: interviewing a climatologist",
+  "title_ru": "Пересыхающая По: интервью с климатологом",
+  "instr_it": "Legga la situazione. Avrà 1 minuto e mezzo per prepararsi; poi sosterrà una conversazione di circa 5 minuti con l'esaminatore, che interpreterà il ruolo indicato.",
+  "instr_en": "Read the situation. You will have a minute and a half to prepare; then you will hold a conversation of about 5 minutes with the examiner, who will play the role indicated.",
+  "instr_ru": "Прочитайте описание ситуации. У вас будет полторы минуты на подготовку; затем вы проведёте беседу продолжительностью около 5 минут с экзаменатором, который сыграет указанную роль.",
+  "task_it": "Lei conduce un programma radiofonico di approfondimento. Dopo un'estate di siccità eccezionale, in cui il Po ha raggiunto livelli minimi storici e l'acqua salata è risalita per chilometri dal delta, intervista una climatologa (l'esaminatore). Le chieda di spiegare le cause del fenomeno, le conseguenze per l'agricoltura e per le popolazioni, le possibili soluzioni. Faccia domande chiare per il pubblico, chieda chiarimenti sui termini tecnici e non esiti a incalzarla se le risposte Le sembrano evasive.",
+  "task_en": "You host an in-depth radio programme. After a summer of exceptional drought, in which the Po reached record low levels and salt water rose for kilometres up from the delta, you interview a climatologist (the examiner). Ask her to explain the causes, the consequences for agriculture and local people, and the possible solutions. Ask clear questions for the audience, ask for clarification of technical terms and do not hesitate to press her if her answers seem evasive.",
+  "task_ru": "Вы ведёте аналитическую радиопрограмму. После лета исключительной засухи, когда уровень По опустился до исторического минимума, а солёная вода поднялась на километры вверх от дельты, вы берёте интервью у климатолога (экзаменатор). Попросите её объяснить причины явления, последствия для сельского хозяйства и населения, возможные решения. Задавайте понятные слушателям вопросы, просите пояснить технические термины и не стесняйтесь настаивать, если ответы покажутся вам уклончивыми.",
+  "prep_sec": 90,
+  "speak_sec": 300,
+  "prompts_it": [
+   "Il fenomeno è dovuto a una combinazione di fattori: meno neve sulle Alpi, temperature più alte, prelievi eccessivi.",
+   "Si parla molto di cuneo salino, ed è un problema serio per il delta.",
+   "Le soluzioni ci sono, ma richiedono investimenti e scelte impopolari.",
+   "Non spetta a me dire chi debba rinunciare all'acqua: è una decisione politica."
+  ],
+  "model_it": "Candidato: Buongiorno a chi ci ascolta. Oggi parliamo di un'estate che molti, nella pianura padana, non dimenticheranno: il Po ridotto a un rigagnolo, campi abbandonati, l'acqua del mare che risale il fiume. Ne parliamo con una climatologa. Buongiorno, e grazie di essere con noi. Partiamo dalla domanda più semplice: che cosa è successo?\nEsaminatore: È una combinazione di fattori: meno neve sulle Alpi, temperature più alte e prelievi eccessivi.\nCandidato: Mi soffermerei un attimo su ciascuno, perché non tutti i nostri ascoltatori sono esperti. Quando dice «meno neve», intende che le Alpi funzionano come una sorta di serbatoio naturale che in estate viene a mancare?\nEsaminatore: Esatto: la neve che si scioglie lentamente alimenta i fiumi proprio nei mesi più caldi.\nCandidato: Chiarissimo. Lei ha citato anche i prelievi. Qui vorrei essere un po' più diretto: stiamo dicendo che una parte della responsabilità è nostra, e in particolare dell'agricoltura, che consuma la maggior parte dell'acqua?\nEsaminatore: In parte sì, anche se l'agricoltura ha bisogno di acqua per produrre cibo.\nCandidato: Certo. Prima di tornare su questo, spieghiamo un termine che abbiamo sentito spesso: il cuneo salino. Di che cosa si tratta, in parole povere?\nEsaminatore: Quando la portata del fiume è bassa, il mare entra nel letto del fiume e l'acqua salata contamina falde e campi.\nCandidato: Quindi un danno che rischia di essere permanente, per alcuni terreni. Veniamo alle soluzioni. Lei ha detto che richiedono scelte impopolari: quali, esattamente?\nEsaminatore: Non spetta a me dire chi debba rinunciare all'acqua: è una decisione politica.\nCandidato: Capisco la Sua prudenza, ma mi permetta di insistere: chi ci ascolta vorrebbe sapere che cosa, secondo la scienza, andrebbe fatto. Si parla di bacini di raccolta, di irrigazione a goccia, di riparare le reti idriche che perdono fino a un terzo dell'acqua. Su quali di questi interventi il consenso degli esperti è più ampio?\nEsaminatore: Ridurre le perdite e rendere più efficiente l'irrigazione è la priorità assoluta.\nCandidato: Un'indicazione precisa, di cui La ringraziamo. Ci salutiamo con una domanda personale: Lei è ottimista?\nEsaminatore: Cautamente. Abbiamo gli strumenti, dobbiamo avere il coraggio di usarli.\nCandidato: Un ottimismo cauto, dunque, e condizionato. Grazie per essere stata con noi, e grazie a voi per l'ascolto.",
+  "phrases": [
+   {
+    "it": "Ne parliamo con…",
+    "en": "We are discussing it with…",
+    "ru": "Мы обсуждаем это с…"
+   },
+   {
+    "it": "Partiamo dalla domanda più semplice",
+    "en": "Let us start with the simplest question",
+    "ru": "Начнём с самого простого вопроса"
+   },
+   {
+    "it": "Mi soffermerei un attimo su…",
+    "en": "I would like to dwell for a moment on…",
+    "ru": "Я бы ненадолго остановился на…"
+   },
+   {
+    "it": "Quando dice…, intende che…?",
+    "en": "When you say…, do you mean that…?",
+    "ru": "Когда вы говорите…, вы имеете в виду, что…?"
+   },
+   {
+    "it": "Qui vorrei essere un po' più diretto",
+    "en": "Here I would like to be a little more direct",
+    "ru": "Здесь я хотел бы быть немного прямолинейнее"
+   },
+   {
+    "it": "in parole povere",
+    "en": "in plain words, put simply",
+    "ru": "простыми словами"
+   },
+   {
+    "it": "Veniamo alle soluzioni",
+    "en": "Let us come to the solutions",
+    "ru": "Перейдём к решениям"
+   },
+   {
+    "it": "Capisco la Sua prudenza, ma mi permetta di insistere",
+    "en": "I understand your caution, but allow me to press the point",
+    "ru": "Я понимаю вашу осторожность, но позвольте настоять"
+   },
+   {
+    "it": "Ci salutiamo con una domanda personale",
+    "en": "Let us close with a personal question",
+    "ru": "Попрощаемся личным вопросом"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "rigagnolo",
+    "lemma": "rigagnolo",
+    "en": "trickle, rivulet",
+    "ru": "ручеёк, струйка"
+   },
+   {
+    "w": "prelievi",
+    "lemma": "prelievo",
+    "en": "withdrawals (of water)",
+    "ru": "водозабор"
+   },
+   {
+    "w": "cuneo salino",
+    "lemma": "cuneo salino",
+    "en": "saltwater wedge (seawater intrusion into a river)",
+    "ru": "солёный клин (проникновение морской воды в реку)"
+   },
+   {
+    "w": "portata",
+    "lemma": "portata",
+    "en": "flow rate (of a river)",
+    "ru": "расход воды (реки)"
+   },
+   {
+    "w": "falde",
+    "lemma": "falda",
+    "en": "groundwater aquifers",
+    "ru": "водоносные горизонты"
+   },
+   {
+    "w": "irrigazione a goccia",
+    "lemma": "irrigazione a goccia",
+    "en": "drip irrigation",
+    "ru": "капельное орошение"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora019"
+ },
+ {
+  "type": "speaking",
+  "kind": "interazione",
+  "title_it": "Diritto all'oblio o diritto di cronaca?",
+  "title_en": "Right to be forgotten or right to report?",
+  "title_ru": "Право на забвение или право на информацию?",
+  "instr_it": "Legga la situazione. Avrà 1 minuto per prepararsi; poi sosterrà una discussione di circa 5 minuti con l'esaminatore, che sosterrà la posizione opposta alla Sua.",
+  "instr_en": "Read the situation. You will have 1 minute to prepare; then you will hold a discussion of about 5 minutes with the examiner, who will defend the opposite position to yours.",
+  "instr_ru": "Прочитайте описание ситуации. У вас будет 1 минута на подготовку; затем вы проведёте дискуссию продолжительностью около 5 минут с экзаменатором, который будет отстаивать противоположную позицию.",
+  "task_it": "Un uomo, assolto quindici anni fa in un processo per corruzione molto seguito dai media, chiede che gli articoli che lo riguardano non compaiano più tra i risultati dei motori di ricerca, perché gli impediscono di trovare lavoro. Lei ritiene che la sua richiesta vada accolta in nome del diritto all'oblio. L'esaminatore, direttore di un quotidiano online, sostiene che l'archivio giornalistico vada preservato integralmente. Discutete, argomentando le vostre posizioni e cercando, se possibile, un punto di equilibrio.",
+  "task_en": "A man who was acquitted fifteen years ago in a corruption trial closely followed by the media asks that articles about him no longer appear in search-engine results, because they prevent him from finding work. You believe his request should be granted in the name of the right to be forgotten. The examiner, editor of an online newspaper, argues that the journalistic archive must be preserved in full. Discuss, arguing your positions and, if possible, looking for a balance.",
+  "task_ru": "Мужчина, оправданный пятнадцать лет назад по делу о коррупции, которое широко освещалось в СМИ, требует, чтобы статьи о нём больше не появлялись в результатах поисковых систем, так как они мешают ему найти работу. Вы считаете, что его просьбу следует удовлетворить во имя права на забвение. Экзаменатор, главный редактор интернет-газеты, утверждает, что журналистский архив нужно сохранять полностью. Обсудите вопрос, аргументируя свои позиции и, по возможности, ища точку равновесия.",
+  "prep_sec": 60,
+  "speak_sec": 300,
+  "prompts_it": [
+   "Cancellare gli articoli significa riscrivere la storia.",
+   "I lettori hanno il diritto di sapere che cosa è successo, anche anni dopo.",
+   "Oggi tocca a un assolto, domani a un politico che vuole far sparire il suo passato.",
+   "Chi decide che cosa è ancora di interesse pubblico e che cosa non lo è più?"
+  ],
+  "model_it": "Esaminatore: Cancellare quegli articoli significherebbe riscrivere la storia. Un giornale non può accettarlo.\nCandidato: Capisco la preoccupazione, ma vorrei sgombrare il campo da un equivoco: nessuno chiede di cancellare gli articoli dall'archivio del Suo giornale. Il diritto all'oblio, così come è stato interpretato dalla giurisprudenza europea, riguarda la deindicizzazione, cioè il fatto che digitando il nome di quella persona su un motore di ricerca non compaiano più, in prima pagina, notizie vecchie di quindici anni. Gli articoli resterebbero consultabili da chi fa una ricerca storica nell'archivio. È una differenza sostanziale.\nEsaminatore: Ma i lettori hanno il diritto di sapere che cosa è successo, anche anni dopo.\nCandidato: Certo, ed è proprio qui il punto: che cosa è successo? È successo che quest'uomo è stato assolto. Eppure chi cerca il suo nome trova i titoli dell'arresto, a caratteri cubitali, e quasi mai la notizia dell'assoluzione, che all'epoca finì in un trafiletto. L'informazione che circola, quindi, non è completa: è distorta. Un datore di lavoro che fa una ricerca veloce ne trae una conclusione sbagliata. Mi chiedo se questo sia davvero diritto di cronaca, o piuttosto una condanna senza fine per chi è stato riconosciuto innocente.\nEsaminatore: Oggi è un assolto; domani sarà un politico che vuole far sparire il suo passato.\nCandidato: Le do ragione sul rischio, ed è per questo che il diritto all'oblio non può essere assoluto. Credo che vadano bilanciati almeno tre criteri: il tempo trascorso, il ruolo pubblico della persona e l'esito della vicenda. Un politico in carica, o chi ricopre funzioni pubbliche, deve accettare che il suo passato resti accessibile; un privato cittadino, assolto, a distanza di quindici anni, si trova in una situazione completamente diversa.\nEsaminatore: E chi decide che cosa è ancora di interesse pubblico?\nCandidato: È la domanda più difficile, lo ammetto. Non dovrebbero deciderlo da soli i motori di ricerca, che sono aziende private, ma un'autorità indipendente, con possibilità di ricorso al giudice. Quanto ai giornali, potrebbero fare la loro parte aggiornando gli articoli con una nota sull'esito del processo. Mi sembrerebbe un buon compromesso: la memoria resta, ma non diventa una gogna perpetua.",
+  "phrases": [
+   {
+    "it": "vorrei sgombrare il campo da un equivoco",
+    "en": "I would like to clear up a misunderstanding",
+    "ru": "я хотел бы устранить одно недоразумение"
+   },
+   {
+    "it": "così come è stato interpretato da…",
+    "en": "as it has been interpreted by…",
+    "ru": "в том виде, в каком его толкует…"
+   },
+   {
+    "it": "È una differenza sostanziale",
+    "en": "It is a substantial difference",
+    "ru": "Это существенная разница"
+   },
+   {
+    "it": "ed è proprio qui il punto",
+    "en": "and that is exactly the point",
+    "ru": "и именно в этом суть"
+   },
+   {
+    "it": "Mi chiedo se questo sia davvero…, o piuttosto…",
+    "en": "I wonder whether this is really…, or rather…",
+    "ru": "Я задаюсь вопросом, действительно ли это…, или скорее…"
+   },
+   {
+    "it": "Le do ragione sul rischio",
+    "en": "I grant you the point about the risk",
+    "ru": "Я согласен с вами насчёт риска"
+   },
+   {
+    "it": "non può essere assoluto",
+    "en": "cannot be absolute",
+    "ru": "не может быть абсолютным"
+   },
+   {
+    "it": "si trova in una situazione completamente diversa",
+    "en": "is in a completely different situation",
+    "ru": "находится в совершенно иной ситуации"
+   },
+   {
+    "it": "È la domanda più difficile, lo ammetto",
+    "en": "It is the hardest question, I admit",
+    "ru": "Признаю, это самый трудный вопрос"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "sgombrare il campo",
+    "lemma": "sgombrare il campo",
+    "en": "to clear the ground (of)",
+    "ru": "расчистить почву, устранить"
+   },
+   {
+    "w": "giurisprudenza",
+    "lemma": "giurisprudenza",
+    "en": "case law",
+    "ru": "судебная практика"
+   },
+   {
+    "w": "deindicizzazione",
+    "lemma": "deindicizzazione",
+    "en": "de-indexing (removal from search results)",
+    "ru": "деиндексация (удаление из поисковой выдачи)"
+   },
+   {
+    "w": "a caratteri cubitali",
+    "lemma": "a caratteri cubitali",
+    "en": "in huge letters, in banner headlines",
+    "ru": "огромными буквами"
+   },
+   {
+    "w": "trafiletto",
+    "lemma": "trafiletto",
+    "en": "short news item, brief paragraph",
+    "ru": "короткая заметка"
+   },
+   {
+    "w": "in carica",
+    "lemma": "in carica",
+    "en": "in office",
+    "ru": "действующий, находящийся в должности"
+   },
+   {
+    "w": "gogna",
+    "lemma": "gogna",
+    "en": "pillory, public shaming",
+    "ru": "позорный столб"
+   }
+  ],
+  "skill": "orale",
+  "id": "ora020"
+ }
+]

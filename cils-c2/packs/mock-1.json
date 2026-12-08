@@ -1,0 +1,1487 @@
+{
+ "id": "mock1",
+ "sections": {
+  "ascolto": [
+   {
+    "type": "mc",
+    "title_it": "Dimenticare nell'era dei modelli linguistici",
+    "title_en": "Forgetting in the age of language models",
+    "title_ru": "Право на забвение в эпоху языковых моделей",
+    "instr_it": "Ascolti il testo. Poi scelga l'alternativa corretta tra quelle proposte.",
+    "instr_en": "Listen to the text. Then choose the correct alternative among those given.",
+    "instr_ru": "Прослушайте текст. Затем выберите правильный вариант из предложенных.",
+    "text": "Giornalista: Buonasera e ben ritrovati a «Frontiere digitali». Ospite di stasera è la professoressa Livia Benassi, che insegna diritto dell'informazione e si occupa da anni di quello che, con una formula ormai abusata, chiamiamo diritto all'oblio. Professoressa, partiamo da una provocazione: nell'epoca dei grandi modelli linguistici, dimenticare è ancora possibile?\nOspite: Guardi, se me l'avesse chiesto dieci anni fa le avrei risposto di sì, sia pure con qualche cautela. Allora la partita si giocava tutta sull'indicizzazione: bastava che un motore di ricerca deindicizzasse una pagina perché, di fatto, quella notizia scivolasse nell'ombra. Il contenuto restava lì, ma nessuno ci inciampava più. Oggi lo scenario è radicalmente mutato, perché i modelli non si limitano a rinviare a una fonte: ne assorbono il contenuto, lo rimescolano e possono restituirlo sotto forma di risposta plausibile, magari privo di qualsiasi contesto.\nGiornalista: Quindi il problema non è tanto che il dato sopravviva, quanto che riaffiori decontestualizzato?\nOspite: Esattamente. Le faccio un esempio. Un imprenditore assolto con formula piena dopo un processo durato anni può ritrovarsi associato, in una risposta generata automaticamente, all'accusa da cui è stato scagionato. Non c'è dolo, intendiamoci: il sistema ha semplicemente pescato dove le tracce erano più numerose, e le cronache di un arresto, si sa, fanno più rumore di quelle di un'assoluzione.\nGiornalista: E il diritto, in tutto questo, arranca?\nOspite: Arranca, sì, ma non direi che sia inerme. Il regolamento europeo sulla protezione dei dati offre strumenti che, se interpretati con un minimo di coraggio, potrebbero applicarsi anche a questi sistemi. Il nodo è tecnico prima ancora che giuridico: far «disimparare» un'informazione a un modello già addestrato è un'operazione costosissima e dagli esiti incerti. C'è chi propone di intervenire a valle, filtrando le risposte, ma è un po' come mettere un cerotto su una falla.\nGiornalista: Lei però, se non sbaglio, nei suoi scritti mette in guardia anche dall'eccesso opposto.\nOspite: Certo, e ci tengo. Un oblio esteso a dismisura rischierebbe di trasformarsi in una forma di revisionismo privato: chiunque ne avesse i mezzi potrebbe ripulire il proprio passato a scapito della memoria collettiva. Il punto di equilibrio va cercato caso per caso, soppesando l'interesse pubblico, il tempo trascorso, il ruolo della persona. Non esistono scorciatoie algoritmiche per un giudizio che resta, e deve restare, umano.\nGiornalista: Professoressa Benassi, grazie. Dopo la pausa ci occuperemo di tutt'altro.",
+    "items": [
+     {
+      "q": "Secondo l'ospite, dieci anni fa il diritto all'oblio:",
+      "options": [
+       "si poteva far valere soprattutto intervenendo sull'indicizzazione",
+       "era di fatto impossibile da esercitare",
+       "richiedeva la cancellazione materiale dei contenuti",
+       "dipendeva esclusivamente dalla buona volontà degli editori"
+      ],
+      "answer": 0,
+      "explain_en": "She says that back then «la partita si giocava tutta sull'indicizzazione»: de-indexing a page was enough for the news to «scivolare nell'ombra». It was not impossible (she would have said yes), the content was not deleted («Il contenuto restava lì»), and publishers are never mentioned.",
+      "explain_ru": "Она говорит, что тогда «la partita si giocava tutta sull'indicizzazione»: достаточно было деиндексировать страницу, чтобы новость «ушла в тень». Это не было невозможно (она ответила бы «да»), контент не удалялся («Il contenuto restava lì»), об издателях речи нет."
+     },
+     {
+      "q": "Che cosa distingue, secondo l'ospite, i modelli linguistici dai motori di ricerca?",
+      "options": [
+       "Conservano una quantità di dati incomparabilmente maggiore",
+       "Sono soggetti a norme più severe",
+       "Rielaborano i contenuti e possono riproporli privi del loro contesto",
+       "Indicano sempre con precisione le fonti utilizzate"
+      ],
+      "answer": 2,
+      "explain_en": "The models «non si limitano a rinviare a una fonte: ne assorbono il contenuto, lo rimescolano» and may return it «privo di qualsiasi contesto». The amount of data and stricter rules are not mentioned; the opposite of citing sources is implied.",
+      "explain_ru": "Модели «не просто отсылают к источнику: они поглощают его содержание, перемешивают» и могут вернуть его «без всякого контекста». Объём данных и более строгие нормы не упоминаются; про точное указание источников подразумевается обратное."
+     },
+     {
+      "q": "L'esempio dell'imprenditore assolto serve a dimostrare che:",
+      "options": [
+       "i sistemi automatici agiscono con intento diffamatorio",
+       "le notizie negative lasciano più tracce di quelle che le smentiscono",
+       "i processi penali durano troppo a lungo",
+       "gli imprenditori sono più esposti di altre categorie"
+      ],
+      "answer": 1,
+      "explain_en": "The key sentence is «le cronache di un arresto ... fanno più rumore di quelle di un'assoluzione»: the system picks up the most frequent traces. She explicitly excludes intent («Non c'è dolo»); the length of trials and the category of entrepreneurs are incidental details.",
+      "explain_ru": "Ключевая фраза: «сообщения об аресте ... наделают больше шума, чем об оправдании»; система берёт самые частотные следы. Умысел она прямо исключает («Non c'è dolo»); длительность процессов и категория предпринимателей — лишь детали примера."
+     },
+     {
+      "q": "Sul ruolo del diritto, l'ospite sostiene che:",
+      "options": [
+       "è del tutto impotente di fronte alla tecnologia",
+       "andrebbe riscritto interamente",
+       "ha già risolto la questione con il regolamento europeo",
+       "dispone di strumenti potenzialmente efficaci, se interpretati con audacia"
+      ],
+      "answer": 3,
+      "explain_en": "«Arranca, sì, ma non direi che sia inerme»: the GDPR offers tools that «se interpretati con un minimo di coraggio» could apply. So law is not powerless, no full rewrite is proposed, and the problem is far from solved.",
+      "explain_ru": "«Отстаёт — да, но я бы не сказала, что беззащитно»: регламент ЕС даёт инструменты, которые «при толковании с долей смелости» могут применяться. Значит, право не бессильно, полной переработки не предлагается, проблема не решена."
+     },
+     {
+      "q": "Con l'immagine del «cerotto su una falla» l'ospite esprime:",
+      "options": [
+       "fiducia nei filtri applicati alle risposte",
+       "scetticismo verso soluzioni che agiscono solo sulle risposte",
+       "la necessità di riaddestrare i modelli quotidianamente",
+       "l'urgenza di sanzioni pecuniarie"
+      ],
+      "answer": 1,
+      "explain_en": "Filtering answers «a valle» is compared to putting a plaster on a leak: a superficial remedy that does not fix the source. It is criticism, not trust; daily retraining and fines are not mentioned.",
+      "explain_ru": "Фильтрация ответов «на выходе» сравнивается с пластырем на пробоине — поверхностное средство, не устраняющее причину. Это критика, а не доверие; ежедневное переобучение и штрафы не упоминаются."
+     },
+     {
+      "q": "Che cosa intende l'ospite con «revisionismo privato»?",
+      "options": [
+       "La riscrittura dei manuali scolastici di storia",
+       "La possibilità, per chi ne ha i mezzi, di cancellare il proprio passato a danno della memoria comune",
+       "La censura esercitata dagli Stati sulla rete",
+       "La revisione dei processi già conclusi"
+      ],
+      "answer": 1,
+      "explain_en": "She explains it herself: «chiunque ne avesse i mezzi potrebbe ripulire il proprio passato a scapito della memoria collettiva». Textbooks, state censorship and retrials are not involved: the point is private individuals abusing an excessive right to be forgotten.",
+      "explain_ru": "Она сама поясняет: «любой, у кого есть средства, мог бы очистить своё прошлое в ущерб коллективной памяти». Учебники, государственная цензура и пересмотр дел ни при чём: речь о злоупотреблении чрезмерным правом на забвение частными лицами."
+     },
+     {
+      "q": "Quale posizione complessiva emerge dall'intervista?",
+      "options": [
+       "Un entusiasmo incondizionato per le soluzioni tecnologiche",
+       "Una rassegnata accettazione dello statu quo",
+       "Un'ostilità di principio verso il regolamento europeo",
+       "Un approccio equilibrato, che affida la valutazione dei singoli casi al giudizio umano"
+      ],
+      "answer": 3,
+      "explain_en": "She warns against both too little and too much oblivion and concludes that the balance «va cercato caso per caso» and that there are no «scorciatoie algoritmiche» for a judgement that must stay human. She is neither enthusiastic about technology nor resigned, and she praises the GDPR's potential.",
+      "explain_ru": "Она предостерегает и от недостатка, и от избытка забвения и заключает, что равновесие «надо искать в каждом случае отдельно», а «алгоритмических коротких путей» для человеческого суждения нет. Ни восторга перед технологиями, ни смирения; к регламенту ЕС она относится положительно."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "deindicizzasse",
+      "lemma": "deindicizzare",
+      "en": "to de-index (remove from search results)",
+      "ru": "деиндексировать, исключить из поисковой выдачи"
+     },
+     {
+      "w": "inciampava",
+      "lemma": "inciampare",
+      "en": "to stumble upon",
+      "ru": "натыкаться, спотыкаться"
+     },
+     {
+      "w": "scagionato",
+      "lemma": "scagionare",
+      "en": "to clear, exonerate",
+      "ru": "оправдать, снять обвинение"
+     },
+     {
+      "w": "dolo",
+      "lemma": "dolo",
+      "en": "malicious intent (legal)",
+      "ru": "умысел (юр.)"
+     },
+     {
+      "w": "arranca",
+      "lemma": "arrancare",
+      "en": "to struggle to keep up",
+      "ru": "с трудом поспевать, отставать"
+     },
+     {
+      "w": "inerme",
+      "lemma": "inerme",
+      "en": "defenceless, powerless",
+      "ru": "беззащитный, безоружный"
+     },
+     {
+      "w": "a valle",
+      "lemma": "a valle",
+      "en": "downstream, at a later stage",
+      "ru": "на выходе, на последующем этапе"
+     },
+     {
+      "w": "falla",
+      "lemma": "falla",
+      "en": "leak, breach",
+      "ru": "пробоина, брешь"
+     },
+     {
+      "w": "a dismisura",
+      "lemma": "a dismisura",
+      "en": "beyond measure, excessively",
+      "ru": "непомерно, сверх меры"
+     },
+     {
+      "w": "soppesando",
+      "lemma": "soppesare",
+      "en": "to weigh up carefully",
+      "ru": "взвешивать, тщательно оценивать"
+     },
+     {
+      "w": "a scapito della",
+      "lemma": "a scapito di",
+      "en": "to the detriment of",
+      "ru": "в ущерб"
+     }
+    ],
+    "skill": "ascolto",
+    "id": "m1asc1"
+   },
+   {
+    "type": "tfn",
+    "title_it": "La solitudine come questione pubblica",
+    "title_en": "Loneliness as a public issue",
+    "title_ru": "Одиночество как общественная проблема",
+    "instr_it": "Ascolti il testo. Poi indichi se le affermazioni sono vere (V), false (F) o non dette (ND).",
+    "instr_en": "Listen to the text. Then indicate whether the statements are true (V), false (F) or not stated (ND).",
+    "instr_ru": "Прослушайте текст. Затем укажите, верны ли утверждения (V), неверны (F) или об этом не сказано (ND).",
+    "text": "Giornalista: Per molto tempo la solitudine è stata considerata una faccenda privata, al massimo un tema da romanzo. Oggi, invece, entra nelle agende dei governi. Ne parliamo con il dottor Paolo Sereni, medico di base e studioso di sanità pubblica. Dottore, perché questo cambio di prospettiva?\nOspite: Perché ci siamo accorti che la solitudine non è soltanto uno stato d'animo, ma un fattore di rischio a tutti gli effetti. Le ricerche epidemiologiche degli ultimi vent'anni concordano: l'isolamento sociale prolungato incide sulla salute cardiovascolare, sul declino cognitivo, perfino sulla mortalità, con un peso paragonabile a quello di abitudini ben più stigmatizzate, come il fumo. Detto questo, vorrei evitare un equivoco: stare da soli non equivale a sentirsi soli. C'è chi vive in perfetta solitudine e sta benissimo, e chi si sente abbandonato in mezzo a una famiglia numerosa.\nGiornalista: Chi sono, allora, le persone più esposte?\nOspite: Si pensa subito agli anziani, e a ragione: vedovanza, acciacchi, figli lontani. Ma i dati più sorprendenti riguardano i giovani adulti, soprattutto nelle grandi città. Studenti fuori sede, lavoratori precari che cambiano casa ogni due anni: persone iperconnesse, che magari scambiano centinaia di messaggi al giorno e tuttavia non saprebbero a chi telefonare in caso di bisogno.\nGiornalista: E il medico di famiglia che cosa può fare? Prescrivere amicizie?\nOspite: In un certo senso sì. Nel Regno Unito si parla di «prescrizione sociale»: il medico, anziché limitarsi al farmaco, indirizza il paziente verso un coro, un orto condiviso, un gruppo di cammino. Da noi ci sono sperimentazioni promettenti, ma ancora a macchia di leopardo, affidate più alla buona volontà di singoli professionisti che a una strategia nazionale. E poi c'è un problema di tempo: con un ambulatorio che conta oltre millecinquecento assistiti, fermarsi a chiedere a qualcuno come sta davvero diventa quasi un lusso.\nGiornalista: Non c'è il rischio di medicalizzare un disagio che è anzitutto sociale?\nOspite: Il rischio esiste, e non va sottovalutato. Ma l'alternativa, cioè far finta che la cosa non ci riguardi, mi sembra peggiore. Il medico non deve sostituirsi alla comunità; può però fungere da ponte, intercettare chi altrimenti scivolerebbe nell'invisibilità.",
+    "items": [
+     {
+      "s": "Secondo l'ospite, l'isolamento sociale prolungato ha effetti documentati sulla salute fisica e mentale.",
+      "answer": "V",
+      "explain_en": "True: epidemiological research shows it affects «la salute cardiovascolare», «il declino cognitivo» and even «la mortalità».",
+      "explain_ru": "Верно: эпидемиологические исследования показывают влияние на «сердечно-сосудистое здоровье», «когнитивный упадок» и даже «смертность»."
+     },
+     {
+      "s": "Secondo l'ospite, la solitudine incide sulla mortalità più del fumo.",
+      "answer": "F",
+      "explain_en": "False: he says its weight is «paragonabile» (comparable) to smoking, not greater. Watch out for shifts from comparison of equality to superiority.",
+      "explain_ru": "Неверно: он говорит, что её вес «сопоставим» с курением, а не больше. Обратите внимание на подмену сравнения равенства сравнением превосходства."
+     },
+     {
+      "s": "Tra le persone più esposte l'ospite annovera anche giovani adulti delle grandi città.",
+      "answer": "V",
+      "explain_en": "True: «i dati più sorprendenti riguardano i giovani adulti, soprattutto nelle grandi città» (students living away from home, precarious workers).",
+      "explain_ru": "Верно: «самые удивительные данные касаются молодых взрослых, особенно в больших городах» (иногородние студенты, работники с нестабильной занятостью)."
+     },
+     {
+      "s": "L'ospite ha preso parte a una sperimentazione di prescrizione sociale nel Regno Unito.",
+      "answer": "ND",
+      "explain_en": "Not stated: he describes the British model, but says nothing about having taken part in it himself.",
+      "explain_ru": "Не сказано: он описывает британскую модель, но ничего не говорит о своём личном участии в ней."
+     },
+     {
+      "s": "In Italia la prescrizione sociale rientra già in una strategia nazionale.",
+      "answer": "F",
+      "explain_en": "False: Italian experiments are «a macchia di leopardo», relying «più alla buona volontà di singoli professionisti che a una strategia nazionale».",
+      "explain_ru": "Неверно: итальянские эксперименты идут «пятнами», опираясь «скорее на добрую волю отдельных специалистов, чем на национальную стратегию»."
+     },
+     {
+      "s": "L'elevato numero di assistiti per ambulatorio lascia ai medici poco tempo per occuparsi del benessere relazionale dei pazienti.",
+      "answer": "V",
+      "explain_en": "True: with over 1,500 patients, asking someone how they really are «diventa quasi un lusso».",
+      "explain_ru": "Верно: при более чем 1500 прикреплённых пациентов спросить кого-то, как он на самом деле, «становится почти роскошью»."
+     },
+     {
+      "s": "Le sperimentazioni italiane sono finanziate dalle aziende sanitarie locali.",
+      "answer": "ND",
+      "explain_en": "Not stated: nothing is said about how the Italian experiments are funded.",
+      "explain_ru": "Не сказано: о финансировании итальянских экспериментов ничего не говорится."
+     },
+     {
+      "s": "L'ospite ritiene che il medico debba farsi carico delle funzioni della comunità.",
+      "answer": "F",
+      "explain_en": "False: «Il medico non deve sostituirsi alla comunità»; he should act only as a bridge («fungere da ponte»).",
+      "explain_ru": "Неверно: «Врач не должен подменять собой сообщество»; он лишь может «служить мостом»."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "a tutti gli effetti",
+      "lemma": "a tutti gli effetti",
+      "en": "in every respect, fully",
+      "ru": "во всех отношениях, в полном смысле"
+     },
+     {
+      "w": "stigmatizzate",
+      "lemma": "stigmatizzare",
+      "en": "to stigmatise",
+      "ru": "клеймить, осуждать"
+     },
+     {
+      "w": "vedovanza",
+      "lemma": "vedovanza",
+      "en": "widowhood",
+      "ru": "вдовство"
+     },
+     {
+      "w": "acciacchi",
+      "lemma": "acciacco",
+      "en": "ailments (of age)",
+      "ru": "недуги, хвори"
+     },
+     {
+      "w": "fuori sede",
+      "lemma": "fuori sede",
+      "en": "living away from home (of students)",
+      "ru": "иногородний (о студентах)"
+     },
+     {
+      "w": "a macchia di leopardo",
+      "lemma": "a macchia di leopardo",
+      "en": "patchy, unevenly spread",
+      "ru": "неравномерно, «пятнами»"
+     },
+     {
+      "w": "assistiti",
+      "lemma": "assistito",
+      "en": "patient registered with a GP",
+      "ru": "прикреплённый пациент"
+     },
+     {
+      "w": "medicalizzare",
+      "lemma": "medicalizzare",
+      "en": "to medicalise",
+      "ru": "медикализировать"
+     },
+     {
+      "w": "fungere da",
+      "lemma": "fungere da",
+      "en": "to act as",
+      "ru": "служить, выступать в роли"
+     },
+     {
+      "w": "intercettare",
+      "lemma": "intercettare",
+      "en": "to reach, catch (people at risk)",
+      "ru": "выявлять, перехватывать"
+     }
+    ],
+    "skill": "ascolto",
+    "id": "m1asc2"
+   },
+   {
+    "type": "presence",
+    "title_it": "Ritradurre un classico",
+    "title_en": "Retranslating a classic",
+    "title_ru": "Заново перевести классику",
+    "instr_it": "Ascolti il testo. Poi individui le informazioni presenti nel testo.",
+    "instr_en": "Listen to the text. Then identify the information that is present in the text.",
+    "instr_ru": "Прослушайте текст. Затем отметьте информацию, которая есть в тексте.",
+    "text": "Giornalista: Nel nostro spazio dedicato ai mestieri invisibili ospitiamo oggi Marco Ferrante, traduttore dal portoghese e dallo spagnolo, che ha da poco consegnato all'editore la sua nuova versione di un classico brasiliano dell'Ottocento. Ferrante, perché ritradurre un libro che esiste già in italiano?\nOspite: Perché le traduzioni invecchiano, mentre gli originali, curiosamente, no. O meglio: invecchiano in modo diverso. La versione precedente risaliva agli anni Cinquanta ed era, intendiamoci, un lavoro dignitosissimo. Ma rispecchiava un'idea di lingua letteraria che oggi ci suona impettita, quasi in abito da cerimonia. L'autore, invece, scriveva con un'ironia tagliente, a tratti sfrontata, che in quell'italiano un po' ingessato andava smarrita.\nGiornalista: Si parla molto, ultimamente, di traduzione automatica. Lei la usa?\nOspite: Non le nascondo che la consulto, talvolta, come si consulterebbe un collega frettoloso: per avere una prima idea, per verificare di non aver preso un abbaglio grossolano. Ma il cuore del lavoro sta altrove. Una macchina rende benissimo il significato di una frase; quello che fatica a cogliere è il ritmo, il sottinteso, il gioco tra ciò che si dice e ciò che si lascia intendere. E in un romanzo ironico è proprio lì che si annida il senso.\nGiornalista: C'è una pagina che le ha dato particolarmente filo da torcere?\nOspite: Più d'una. Ricordo un capitolo in cui il narratore, ormai defunto, si rivolge al lettore con una familiarità quasi insolente. In italiano il passaggio dal «lei» al «tu» ha una carica che in portoghese è diversa, e ho passato giorni a ponderare ogni scelta. Alla fine ho optato per un tono colloquiale, ma senza scadere nella sciatteria.\nGiornalista: E il riconoscimento? Il nome del traduttore in copertina compare ancora di rado.\nOspite: Qualcosa sta cambiando, grazie anche alle battaglie delle associazioni di categoria. Ma resta un mestiere che si fa per passione più che per gloria: i compensi, mi creda, non sono tali da indurre nessuno in tentazione.\nGiornalista: Il libro uscirà in primavera. Ferrante, grazie per essere stato con noi.",
+    "items": [
+     {
+      "s": "La precedente traduzione italiana del romanzo risaliva alla metà del Novecento.",
+      "present": true,
+      "explain_en": "Present: «La versione precedente risaliva agli anni Cinquanta», i.e. the mid-twentieth century.",
+      "explain_ru": "Есть: «Предыдущий перевод относился к пятидесятым годам», то есть к середине XX века."
+     },
+     {
+      "s": "Il traduttore giudica la versione precedente piena di errori di comprensione.",
+      "present": false,
+      "explain_en": "Absent: on the contrary, he calls it «un lavoro dignitosissimo»; his criticism concerns style (a stiff literary language), not mistranslations.",
+      "explain_ru": "Нет: наоборот, он называет её «вполне достойной работой»; его критика касается стиля (напыщенного литературного языка), а не ошибок понимания."
+     },
+     {
+      "s": "Secondo l'ospite, la lingua della vecchia traduzione oggi risulta eccessivamente formale.",
+      "present": true,
+      "explain_en": "Present: it «ci suona impettita, quasi in abito da cerimonia» and is described as «un po' ingessato».",
+      "explain_ru": "Есть: она «звучит чопорно, словно в парадном костюме», язык назван «немного скованным»."
+     },
+     {
+      "s": "L'ospite ricorre alla traduzione automatica per escludere sviste vistose.",
+      "present": true,
+      "explain_en": "Present: he consults it «per verificare di non aver preso un abbaglio grossolano».",
+      "explain_ru": "Есть: он обращается к ней, «чтобы убедиться, что не допустил грубого промаха»."
+     },
+     {
+      "s": "Il traduttore prevede che le macchine sostituiranno presto i traduttori letterari.",
+      "present": false,
+      "explain_en": "Absent: he makes no prediction; he only says the machine struggles with rhythm and implication, where the meaning of an ironic novel lies.",
+      "explain_ru": "Нет: никаких прогнозов он не делает; лишь говорит, что машине трудно уловить ритм и подтекст, в которых и кроется смысл иронического романа."
+     },
+     {
+      "s": "Nel romanzo il narratore parla dopo la propria morte.",
+      "present": true,
+      "explain_en": "Present: in one chapter «il narratore, ormai defunto, si rivolge al lettore».",
+      "explain_ru": "Есть: в одной главе «рассказчик, уже умерший, обращается к читателю»."
+     },
+     {
+      "s": "Per alcuni passaggi difficili l'ospite si è confrontato con traduttori di altre lingue.",
+      "present": false,
+      "explain_en": "Absent: he says he spent days weighing every choice, but never mentions consulting other translators.",
+      "explain_ru": "Нет: он говорит, что днями взвешивал каждое решение, но не упоминает консультации с другими переводчиками."
+     },
+     {
+      "s": "Le associazioni di categoria hanno contribuito a dare più visibilità ai traduttori.",
+      "present": true,
+      "explain_en": "Present: «Qualcosa sta cambiando, grazie anche alle battaglie delle associazioni di categoria».",
+      "explain_ru": "Есть: «Кое-что меняется, в том числе благодаря борьбе профессиональных ассоциаций»."
+     },
+     {
+      "s": "Secondo l'ospite i compensi dei traduttori sono modesti.",
+      "present": true,
+      "explain_en": "Present, ironically: fees are «non ... tali da indurre nessuno in tentazione», i.e. low.",
+      "explain_ru": "Есть, с иронией: гонорары «не таковы, чтобы ввести кого-то в искушение», то есть скромные."
+     },
+     {
+      "s": "Il libro sarà presentato in anteprima a una fiera internazionale.",
+      "present": false,
+      "explain_en": "Absent: we only know it will come out in spring; no book fair is mentioned.",
+      "explain_ru": "Нет: известно лишь, что книга выйдет весной; о книжной ярмарке не сказано."
+     },
+     {
+      "s": "L'ospite traduce anche dal francese.",
+      "present": false,
+      "explain_en": "Absent: he is introduced as a translator from Portuguese and Spanish only.",
+      "explain_ru": "Нет: он представлен как переводчик только с португальского и испанского."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "impettita",
+      "lemma": "impettito",
+      "en": "stiff, pompous",
+      "ru": "чопорный, напыщенный"
+     },
+     {
+      "w": "sfrontata",
+      "lemma": "sfrontato",
+      "en": "brazen, cheeky",
+      "ru": "дерзкий, бесцеремонный"
+     },
+     {
+      "w": "ingessato",
+      "lemma": "ingessato",
+      "en": "stiff, starchy (style)",
+      "ru": "скованный, закостенелый (о стиле)"
+     },
+     {
+      "w": "preso un abbaglio",
+      "lemma": "prendere un abbaglio",
+      "en": "to make a blunder, be badly mistaken",
+      "ru": "грубо ошибиться, обознаться"
+     },
+     {
+      "w": "grossolano",
+      "lemma": "grossolano",
+      "en": "gross, glaring",
+      "ru": "грубый, явный"
+     },
+     {
+      "w": "si annida",
+      "lemma": "annidarsi",
+      "en": "to lurk, nestle",
+      "ru": "гнездиться, таиться"
+     },
+     {
+      "w": "filo da torcere",
+      "lemma": "dare filo da torcere",
+      "en": "to give a hard time",
+      "ru": "доставить немало хлопот"
+     },
+     {
+      "w": "insolente",
+      "lemma": "insolente",
+      "en": "insolent",
+      "ru": "дерзкий, наглый"
+     },
+     {
+      "w": "sciatteria",
+      "lemma": "sciatteria",
+      "en": "sloppiness",
+      "ru": "небрежность, неряшливость"
+     },
+     {
+      "w": "indurre nessuno in tentazione",
+      "lemma": "indurre in tentazione",
+      "en": "to tempt, lead into temptation",
+      "ru": "вводить в искушение"
+     }
+    ],
+    "skill": "ascolto",
+    "id": "m1asc3"
+   }
+  ],
+  "lettura": [
+   {
+    "type": "mc",
+    "title_it": "Lo sguardo in prestito",
+    "title_en": "The borrowed gaze",
+    "title_ru": "Взгляд взаймы",
+    "instr_it": "Legga il testo. Poi scelga l'alternativa corretta tra quelle proposte.",
+    "instr_en": "Read the text. Then choose the correct alternative among those given.",
+    "instr_ru": "Прочитайте текст. Затем выберите правильный вариант из предложенных.",
+    "text": "Chiunque abbia varcato, in un pomeriggio d'estate, la soglia di uno dei grandi musei italiani conosce la scena. Davanti alla tela più celebre della sala si accalca una piccola folla che non guarda il quadro: lo inquadra. I telefoni si alzano all'unisono, come in un rito di cui nessuno ricorda più l'origine, e dopo pochi secondi la folla si sposta, compatta, verso la tappa successiva del percorso. Sarebbe facile, e in fondo consolatorio, liquidare il fenomeno con una lamentela sul degrado dei tempi. Facile, ma sbagliato, o quantomeno parziale.\n\nAnzitutto perché il visitatore distratto non è un'invenzione del nostro secolo. Già i viaggiatori del Grand Tour, che pure ci piace immaginare assorti in contemplazione, percorrevano le gallerie fiorentine con il taccuino in mano, più preoccupati di annotare ciò che si doveva aver visto che di vederlo davvero. La fotografia digitale non ha creato l'ansia del possesso: l'ha resa istantanea e, per così dire, democratica.\n\nIn secondo luogo, c'è da chiedersi se l'immagine scattata sia davvero il contrario dell'esperienza, o non piuttosto un suo surrogato imperfetto. Alcuni studi di psicologia cognitiva suggeriscono che chi fotografa un'opera ne ricordi poi meno i dettagli, come se avesse delegato al dispositivo il compito di ricordare. Altri, però, osservano che l'atto stesso di scegliere un'inquadratura obbliga a un minimo di attenzione selettiva: si fotografa un particolare perché, sia pure per un istante, lo si è notato. Il quadro non ne esce né salvato né tradito; ne esce, semplicemente, frammentato.\n\nIl vero nodo, a ben vedere, è un altro, e riguarda le istituzioni più che i visitatori. Per decenni i musei hanno misurato il proprio successo in base al numero di biglietti staccati, inseguendo la mostra-evento e il capolavoro da copertina. Non stupisce che il pubblico abbia imparato a comportarsi di conseguenza, consumando opere come si consumano destinazioni turistiche: un'occhiata, una prova documentale, e via. Pretendere che il singolo visitatore ritrovi la lentezza perduta, mentre tutto il sistema lo spinge a correre, è un po' come chiedere al passeggero di un treno ad alta velocità di godersi il paesaggio.\n\nQualche segnale di controtendenza, tuttavia, non manca. In alcune pinacoteche si sperimentano visite in cui si sosta davanti a una sola opera per un'ora intera, con una guida che non spiega ma interroga; altrove si sono introdotte fasce orarie a ingresso contingentato, rinunciando a una parte degli incassi pur di restituire alle sale un'atmosfera meno concitata. Iniziative di nicchia, si dirà. Eppure è da esperimenti del genere che potrebbe nascere un'idea diversa di museo: non più vetrina da attraversare, ma luogo in cui lo sguardo, anziché essere preso in prestito da uno schermo, torni a esercitarsi da sé.\n\nNon si tratta, beninteso, di bandire i telefoni né di rimpiangere un'età dell'oro della contemplazione che probabilmente non è mai esistita. Si tratta, più modestamente, di ricordare che guardare è un'abilità, e che come ogni abilità si coltiva, si perde, si può reimparare.",
+    "items": [
+     {
+      "q": "Nel primo paragrafo il comportamento dei visitatori è descritto come:",
+      "options": [
+       "l'espressione di un interesse profondo per l'opera",
+       "una sequenza di gesti collettivi quasi rituali, in cui l'opera viene ripresa più che osservata",
+       "il rispetto scrupoloso di un percorso imposto dal museo",
+       "il rifiuto di soffermarsi sulle opere più famose"
+      ],
+      "answer": 1,
+      "explain_en": "The crowd «non guarda il quadro: lo inquadra», phones go up «all'unisono, come in un rito». There is no deep interest, the route is not said to be imposed, and they gather precisely in front of the most famous painting.",
+      "explain_ru": "Толпа «не смотрит на картину, а берёт её в кадр», телефоны поднимаются «в унисон, как в ритуале». Глубокого интереса нет, маршрут не назван навязанным, а собираются люди как раз у самой знаменитой картины."
+     },
+     {
+      "q": "Perché l'autore definisce «consolatorio» attribuire il fenomeno al degrado dei tempi?",
+      "options": [
+       "Perché questa spiegazione dispensa dalla fatica di un'analisi più articolata",
+       "Perché i dati dimostrano che i visitatori sono più colti di un tempo",
+       "Perché i direttori dei musei preferiscono questa interpretazione",
+       "Perché il fenomeno è destinato a scomparire spontaneamente"
+      ],
+      "answer": 0,
+      "explain_en": "Blaming the decline of the times is «facile» and comforting because it spares us a more complex analysis; the author then shows the explanation is «sbagliato, o quantomeno parziale». No data, directors or forecast are mentioned.",
+      "explain_ru": "Списать всё на «упадок времён» легко и утешительно, потому что это избавляет от более глубокого анализа; далее автор показывает, что объяснение «ошибочно или по меньшей мере неполно». Данных, директоров музеев и прогнозов в тексте нет."
+     },
+     {
+      "q": "Il riferimento ai viaggiatori del Grand Tour ha la funzione di:",
+      "options": [
+       "esaltare la sensibilità artistica del Settecento",
+       "dimostrare che la fotografia ha migliorato l'esperienza museale",
+       "mostrare che la fretta di «aver visto» ha radici lontane",
+       "spiegare le origini delle collezioni fiorentine"
+      ],
+      "answer": 2,
+      "explain_en": "The travellers were already «più preoccupati di annotare ciò che si doveva aver visto che di vederlo davvero»: the distracted visitor «non è un'invenzione del nostro secolo». The passage deflates, rather than praises, the 18th-century myth.",
+      "explain_ru": "Путешественники уже тогда больше заботились о том, чтобы «записать то, что полагалось увидеть», чем о самом видении: рассеянный посетитель «не изобретение нашего века». Отрывок скорее развенчивает миф XVIII века, чем восхваляет его."
+     },
+     {
+      "q": "Riguardo agli studi di psicologia cognitiva, l'autore:",
+      "options": [
+       "li considera una prova definitiva dei danni della fotografia",
+       "ne riporta esiti discordanti e conclude che l'opera ne esce frammentata",
+       "li liquida come privi di fondamento scientifico",
+       "ne deduce che fotografare migliora la memoria visiva"
+      ],
+      "answer": 1,
+      "explain_en": "Some studies say photographing reduces memory, «Altri, però» note it requires selective attention; hence the painting is «né salvato né tradito ... frammentato». He neither takes them as definitive nor dismisses them.",
+      "explain_ru": "Одни исследования говорят, что фотографирование ухудшает запоминание, «другие же» отмечают, что оно требует избирательного внимания; отсюда картина «ни спасена, ни предана ... раздроблена». Автор не считает их окончательными и не отвергает."
+     },
+     {
+      "q": "Secondo l'autore, la responsabilità principale del fenomeno ricade:",
+      "options": [
+       "sui visitatori, incapaci di concentrarsi",
+       "sui produttori di dispositivi digitali",
+       "sulle guide turistiche",
+       "sulle istituzioni, che hanno puntato soprattutto sul numero di ingressi"
+      ],
+      "answer": 3,
+      "explain_en": "«Il vero nodo ... riguarda le istituzioni più che i visitatori»: museums measured success by «biglietti staccati» and chased blockbuster shows, and the public learned to behave accordingly.",
+      "explain_ru": "«Главная проблема ... касается учреждений больше, чем посетителей»: музеи измеряли успех «проданными билетами» и гнались за выставками-событиями, а публика научилась вести себя соответственно."
+     },
+     {
+      "q": "Il paragone con il treno ad alta velocità mette in luce:",
+      "options": [
+       "l'incoerenza di chiedere lentezza al singolo dentro un sistema che impone la velocità",
+       "la comodità dei moderni mezzi di trasporto",
+       "l'opportunità di collocare i musei vicino alle stazioni",
+       "il fascino dei paesaggi italiani"
+      ],
+      "answer": 0,
+      "explain_en": "Asking the individual to rediscover slowness «mentre tutto il sistema lo spinge a correre» is like asking a high-speed passenger to enjoy the view: an inconsistent demand. The other options take the image literally.",
+      "explain_ru": "Требовать от отдельного посетителя медлительности, «когда вся система толкает его бежать», — всё равно что просить пассажира скоростного поезда любоваться пейзажем: требование непоследовательное. Остальные варианты понимают образ буквально."
+     },
+     {
+      "q": "Le iniziative descritte nel penultimo paragrafo:",
+      "options": [
+       "hanno fatto aumentare gli incassi dei musei",
+       "sono ormai diffuse nella maggior parte delle pinacoteche",
+       "comportano una rinuncia economica in cambio di una fruizione più distesa",
+       "prevedono il divieto di usare il telefono nelle sale"
+      ],
+      "answer": 2,
+      "explain_en": "Timed, limited entry means «rinunciando a una parte degli incassi pur di restituire alle sale un'atmosfera meno concitata». They are «di nicchia», not widespread, and no phone ban is mentioned (the conclusion explicitly rejects banning phones).",
+      "explain_ru": "Вход по временным слотам с ограничением означает «отказ от части выручки ради более спокойной атмосферы в залах». Эти инициативы «нишевые», не повсеместные, а запрет телефонов не упоминается (в заключении он прямо отвергается)."
+     },
+     {
+      "q": "Il tono della conclusione è:",
+      "options": [
+       "apocalittico, perché il pubblico ha perso per sempre la capacità di guardare",
+       "misurato e propositivo, senza nostalgia per un passato idealizzato",
+       "nostalgico verso un'età dell'oro della contemplazione",
+       "sarcastico nei confronti dei visitatori"
+      ],
+      "answer": 1,
+      "explain_en": "The author refuses to «rimpiangere un'età dell'oro ... che probabilmente non è mai esistita» and proposes, «più modestamente», that looking is a skill that can be relearned: a measured, constructive tone, neither apocalyptic nor sarcastic.",
+      "explain_ru": "Автор отказывается «тосковать по золотому веку созерцания, которого, вероятно, никогда не было» и «скромнее» предлагает помнить, что смотреть — навык, которому можно научиться заново: тон взвешенный и конструктивный, без апокалиптики и сарказма."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "varcato",
+      "lemma": "varcare",
+      "en": "to cross (a threshold)",
+      "ru": "переступить (порог)"
+     },
+     {
+      "w": "si accalca",
+      "lemma": "accalcarsi",
+      "en": "to crowd, throng",
+      "ru": "толпиться, тесниться"
+     },
+     {
+      "w": "all'unisono",
+      "lemma": "all'unisono",
+      "en": "in unison",
+      "ru": "в унисон, одновременно"
+     },
+     {
+      "w": "liquidare",
+      "lemma": "liquidare",
+      "en": "to dismiss, brush aside",
+      "ru": "отмахнуться, отделаться"
+     },
+     {
+      "w": "assorti",
+      "lemma": "assorto",
+      "en": "absorbed, lost in thought",
+      "ru": "погружённый, поглощённый"
+     },
+     {
+      "w": "surrogato",
+      "lemma": "surrogato",
+      "en": "substitute, ersatz",
+      "ru": "суррогат, заменитель"
+     },
+     {
+      "w": "a ben vedere",
+      "lemma": "a ben vedere",
+      "en": "on closer inspection",
+      "ru": "если присмотреться"
+     },
+     {
+      "w": "biglietti staccati",
+      "lemma": "staccare un biglietto",
+      "en": "tickets issued/sold",
+      "ru": "проданные билеты"
+     },
+     {
+      "w": "pinacoteche",
+      "lemma": "pinacoteca",
+      "en": "picture gallery",
+      "ru": "картинная галерея"
+     },
+     {
+      "w": "contingentato",
+      "lemma": "contingentato",
+      "en": "limited by quota",
+      "ru": "ограниченный, по квоте"
+     },
+     {
+      "w": "concitata",
+      "lemma": "concitato",
+      "en": "agitated, hectic",
+      "ru": "возбуждённый, суматошный"
+     },
+     {
+      "w": "beninteso",
+      "lemma": "beninteso",
+      "en": "of course, needless to say",
+      "ru": "разумеется"
+     }
+    ],
+    "skill": "lettura",
+    "id": "m1let1"
+   },
+   {
+    "type": "match",
+    "title_it": "Il peso invisibile del digitale",
+    "title_en": "The invisible weight of digital",
+    "title_ru": "Невидимый вес цифрового мира",
+    "instr_it": "Legga il testo. Poi abbini a ciascun paragrafo il titolo corrispondente. Attenzione: c'è un titolo in più.",
+    "instr_en": "Read the text. Then match each paragraph with the corresponding heading. Note: there is one extra heading.",
+    "instr_ru": "Прочитайте текст. Затем подберите к каждому абзацу соответствующий заголовок. Внимание: один заголовок лишний.",
+    "paragraphs": [
+     "Siamo abituati a pensare al digitale come a qualcosa di immateriale. La stessa metafora della «nuvola», con cui designiamo i servizi di archiviazione remota, evoca leggerezza, sospensione, assenza di peso. Eppure ogni messaggio inviato, ogni video riprodotto in streaming, ogni foto custodita per anni in un archivio che non riapriremo mai poggia su un'infrastruttura quanto mai concreta: capannoni sterminati, file interminabili di server, chilometri di cavi sottomarini.",
+     "Questi impianti, i cosiddetti data center, sono voraci di energia. Non solo per far funzionare i processori, ma soprattutto per raffreddarli: un server surriscaldato si guasta, e un guasto, in un sistema che promette disponibilità ininterrotta, è inammissibile. Le stime più accreditate attribuiscono al settore una quota dei consumi elettrici mondiali paragonabile a quella di un Paese industrializzato di medie dimensioni, e la diffusione dei sistemi di intelligenza artificiale, il cui addestramento richiede una potenza di calcolo senza precedenti, lascia presagire un'ulteriore crescita.",
+     "Meno noto, ma altrettanto rilevante, è il consumo d'acqua. Molti impianti utilizzano sistemi di raffreddamento evaporativo che, nelle giornate più calde, prelevano quantità ingenti di risorse idriche. Il problema si fa acuto quando i centri sorgono in regioni già soggette a siccità, dove la loro presenza entra in competizione diretta con l'agricoltura e con il fabbisogno delle popolazioni locali. In più di un caso, comitati di cittadini sono riusciti a bloccare o a ridimensionare progetti approvati frettolosamente.",
+     "Le grandi aziende del settore non sono rimaste a guardare. Hanno moltiplicato gli impegni di neutralità climatica, investito in parchi solari ed eolici, sperimentato soluzioni ingegnose come il recupero del calore di scarto per il teleriscaldamento di interi quartieri. Va riconosciuto che alcune di queste iniziative hanno prodotto risultati tangibili. Altre, però, si reggono su meccanismi di compensazione contabile che lasciano più di un dubbio: acquistare certificati di energia verde non equivale, di per sé, a consumare energia pulita.",
+     "C'è poi un aspetto che chiama in causa direttamente gli utenti. Secondo alcuni ricercatori, una parte cospicua dei dati archiviati nel mondo è costituita da quelli che vengono chiamati «dati oscuri»: file duplicati, allegati dimenticati, copie di sicurezza di altre copie, contenuti che nessuno consulterà più ma che vengono conservati, raffreddati e alimentati giorno e notte. Ripulire periodicamente i propri archivi non salverà il pianeta, ma è un gesto meno irrilevante di quanto si creda, soprattutto se moltiplicato per miliardi di utenti.",
+     "Più che a una rinuncia al digitale, insomma, gli esperti invitano a una forma di sobrietà: progettare software meno dispendiosi, prolungare la vita dei dispositivi, chiedersi se ogni servizio che usiamo sia davvero necessario. È un cambio di mentalità che riguarda tanto le imprese quanto i legislatori e i singoli cittadini, e che parte da una constatazione semplice: anche ciò che non si vede ha un peso."
+    ],
+    "headings": [
+     "Tra progressi reali e conti di comodo",
+     "Una metafora ingannevole",
+     "Verso un uso più sobrio",
+     "Il ritorno degli archivi cartacei",
+     "Una sete che divide i territori",
+     "L'ingombro di ciò che dimentichiamo",
+     "Il prezzo energetico del calcolo"
+    ],
+    "items": [
+     {
+      "p": 0,
+      "answer": 1,
+      "explain_en": "The «nuvola» metaphor suggests weightlessness, «Eppure» the cloud rests on very concrete infrastructure: a misleading metaphor. Not «Il ritorno degli archivi cartacei»: paper archives are never mentioned.",
+      "explain_ru": "Метафора «облака» внушает невесомость, «однако» облако опирается на вполне материальную инфраструктуру — обманчивая метафора. Не «Возвращение бумажных архивов»: о бумаге речи нет."
+     },
+     {
+      "p": 1,
+      "answer": 6,
+      "explain_en": "Data centres are «voraci di energia», mostly for cooling, and AI training «lascia presagire un'ulteriore crescita»: the energy price of computing.",
+      "explain_ru": "Дата-центры «прожорливы до энергии», в основном из-за охлаждения, а обучение ИИ «предвещает дальнейший рост»: энергетическая цена вычислений."
+     },
+     {
+      "p": 2,
+      "answer": 4,
+      "explain_en": "Water consumption («il consumo d'acqua») competes with agriculture and local needs and provokes citizens' committees: a thirst that divides territories.",
+      "explain_ru": "Потребление воды конкурирует с сельским хозяйством и нуждами населения и вызывает протесты комитетов граждан: «жажда», разделяющая территории."
+     },
+     {
+      "p": 3,
+      "answer": 0,
+      "explain_en": "Companies obtained some «risultati tangibili» (real progress), but others rely on «compensazione contabile» that leaves doubts (convenient accounting).",
+      "explain_ru": "Компании добились некоторых «ощутимых результатов» (реальный прогресс), но другие меры держатся на «бухгалтерской компенсации», вызывающей сомнения (удобные расчёты)."
+     },
+     {
+      "p": 4,
+      "answer": 5,
+      "explain_en": "«Dati oscuri»: forgotten attachments and duplicate files that are still stored and cooled — the clutter of what we forget.",
+      "explain_ru": "«Тёмные данные»: забытые вложения и дубликаты, которые продолжают храниться и охлаждаться, — балласт того, о чём мы забыли."
+     },
+     {
+      "p": 5,
+      "answer": 2,
+      "explain_en": "The conclusion calls not for giving up digital but for «una forma di sobrietà»: towards more sober use.",
+      "explain_ru": "Заключение призывает не к отказу от цифровых технологий, а к «форме умеренности»: к более сдержанному использованию."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "capannoni",
+      "lemma": "capannone",
+      "en": "large shed, warehouse",
+      "ru": "ангар, производственное здание"
+     },
+     {
+      "w": "sterminati",
+      "lemma": "sterminato",
+      "en": "boundless, immense",
+      "ru": "необъятный, бескрайний"
+     },
+     {
+      "w": "voraci",
+      "lemma": "vorace",
+      "en": "voracious, greedy",
+      "ru": "прожорливый, ненасытный"
+     },
+     {
+      "w": "lascia presagire",
+      "lemma": "lasciar presagire",
+      "en": "to foreshadow, suggest",
+      "ru": "предвещать, позволять предположить"
+     },
+     {
+      "w": "ingenti",
+      "lemma": "ingente",
+      "en": "huge, considerable",
+      "ru": "огромный, значительный"
+     },
+     {
+      "w": "fabbisogno",
+      "lemma": "fabbisogno",
+      "en": "needs, requirement",
+      "ru": "потребность"
+     },
+     {
+      "w": "ridimensionare",
+      "lemma": "ridimensionare",
+      "en": "to scale down",
+      "ru": "сократить масштабы"
+     },
+     {
+      "w": "teleriscaldamento",
+      "lemma": "teleriscaldamento",
+      "en": "district heating",
+      "ru": "централизованное теплоснабжение"
+     },
+     {
+      "w": "compensazione contabile",
+      "lemma": "compensazione contabile",
+      "en": "accounting offset",
+      "ru": "бухгалтерская компенсация, взаимозачёт"
+     },
+     {
+      "w": "cospicua",
+      "lemma": "cospicuo",
+      "en": "considerable, substantial",
+      "ru": "значительный, весомый"
+     },
+     {
+      "w": "sobrietà",
+      "lemma": "sobrietà",
+      "en": "moderation, restraint",
+      "ru": "умеренность, сдержанность"
+     },
+     {
+      "w": "dispendiosi",
+      "lemma": "dispendioso",
+      "en": "costly, wasteful",
+      "ru": "расточительный, затратный"
+     }
+    ],
+    "skill": "lettura",
+    "id": "m1let2"
+   },
+   {
+    "type": "order",
+    "title_it": "L'arte di aggiustare",
+    "title_en": "The art of mending",
+    "title_ru": "Искусство чинить",
+    "instr_it": "Ricostruisca il testo mettendo in ordine i paragrafi.",
+    "instr_en": "Reconstruct the text by putting the paragraphs in the correct order.",
+    "instr_ru": "Восстановите текст, расположив абзацы в правильном порядке.",
+    "segments": [
+     "Fino a un paio di generazioni fa, aggiustare le cose era un gesto talmente ovvio da non meritare alcun nome. Si risuolavano le scarpe, si rammendavano le calze, si portava la radio dal tecnico sotto casa, che la restituiva dopo qualche giorno con un biglietto scritto a mano e un conto modesto.",
+     "Poi, nel giro di pochi decenni, quel mondo si è dissolto. Gli oggetti sono diventati più economici, più complessi e, soprattutto, più difficili da aprire: viti dalle forme insolite, componenti incollati anziché avvitati, pezzi di ricambio introvabili o venduti a prezzi tali da rendere la riparazione antieconomica.",
+     "Contro questa deriva, da qualche anno, si moltiplicano anche in Italia i cosiddetti repair café, nati nei Paesi Bassi sul finire del primo decennio del secolo. La formula è disarmante nella sua semplicità: in un locale messo a disposizione da un'associazione o da un Comune, volontari esperti aiutano chiunque si presenti a riparare un oggetto guasto, dal tostapane alla bicicletta.",
+     "L'aspetto forse più interessante, però, non è il numero di elettrodomestici sottratti alla discarica, pur considerevole. È il fatto che il proprietario non lascia l'oggetto in custodia, come avveniva dal vecchio tecnico, ma partecipa in prima persona all'operazione, cacciavite alla mano.",
+     "In questo modo la riparazione smette di essere un servizio e diventa un apprendimento. Chi entra con un ferro da stiro che non scalda esce, nella migliore delle ipotesi, con l'oggetto funzionante; in ogni caso, con un'idea più precisa di come è fatto e del perché si è rotto.",
+     "Non mancano, va detto, gli scettici. C'è chi vi scorge una moda per ceti medi riflessivi, più attenta al valore simbolico del gesto che al suo impatto reale; e chi teme che i volontari finiscano per sottrarre lavoro ai pochi artigiani rimasti.",
+     "A entrambe le obiezioni i promotori replicano con argomenti non privi di fondamento. Alla prima, che le dimensioni ridotte di ciascun incontro non ne annullano il valore educativo; alla seconda, che le riparazioni più complesse vengono regolarmente indirizzate verso i laboratori professionali, con i quali molti repair café hanno stretto vere e proprie alleanze.",
+     "Sullo sfondo, intanto, qualcosa si muove anche sul piano normativo: le nuove regole europee sul cosiddetto diritto alla riparazione impongono ai produttori di rendere disponibili ricambi e manuali per un certo numero di anni. Segno che quello che sembrava un passatempo per nostalgici potrebbe diventare, a poco a poco, un tassello di politica industriale."
+    ],
+    "explain_en": "1) The text opens with the past («Fino a un paio di generazioni fa»), describing a world of repair. 2) «Poi ... quel mondo si è dissolto» refers back to that world. 3) «Contro questa deriva» picks up the decline just described and introduces repair cafés. 4) «L'aspetto forse più interessante, però» evaluates the formula, and «come avveniva dal vecchio tecnico» recalls paragraph 1. 5) «In questo modo» refers to the owner's active participation. 6) «Non mancano, va detto, gli scettici» introduces a concessive turn with two objections («C'è chi ... e chi ...»). 7) «A entrambe le obiezioni ... Alla prima ... alla seconda» answers them in order. 8) «Sullo sfondo, intanto» widens the view to legislation and closes with «Segno che ...».",
+    "explain_ru": "1) Текст открывается прошлым («Ещё пару поколений назад»), описывая мир починки. 2) «Затем ... тот мир растворился» отсылает к этому миру. 3) «Против этой тенденции» подхватывает описанный упадок и вводит repair café. 4) «Самое интересное, однако» оценивает формулу, а «как это было у старого мастера» перекликается с абзацем 1. 5) «Таким образом» относится к личному участию владельца. 6) «Не обходится, надо сказать, без скептиков» вводит уступительный поворот с двумя возражениями («Одни ... другие ...»). 7) «На оба возражения ... На первое ... на второе» отвечает на них по порядку. 8) «На заднем плане тем временем» расширяет взгляд до законодательства и завершает текст словами «Знак того, что ...».",
+    "gloss": [
+     {
+      "w": "risuolavano",
+      "lemma": "risuolare",
+      "en": "to resole (shoes)",
+      "ru": "ставить новые подмётки"
+     },
+     {
+      "w": "rammendavano",
+      "lemma": "rammendare",
+      "en": "to darn, mend",
+      "ru": "штопать"
+     },
+     {
+      "w": "antieconomica",
+      "lemma": "antieconomico",
+      "en": "uneconomical",
+      "ru": "экономически невыгодный"
+     },
+     {
+      "w": "deriva",
+      "lemma": "deriva",
+      "en": "drift, (negative) trend",
+      "ru": "дрейф, негативная тенденция"
+     },
+     {
+      "w": "disarmante",
+      "lemma": "disarmante",
+      "en": "disarming",
+      "ru": "обезоруживающий"
+     },
+     {
+      "w": "discarica",
+      "lemma": "discarica",
+      "en": "landfill, dump",
+      "ru": "свалка"
+     },
+     {
+      "w": "cacciavite alla mano",
+      "lemma": "cacciavite alla mano",
+      "en": "screwdriver in hand",
+      "ru": "с отвёрткой в руке"
+     },
+     {
+      "w": "ceti medi riflessivi",
+      "lemma": "ceto medio riflessivo",
+      "en": "educated, socially aware middle class",
+      "ru": "образованный (рефлексирующий) средний класс"
+     },
+     {
+      "w": "non privi di fondamento",
+      "lemma": "non privo di fondamento",
+      "en": "not without foundation",
+      "ru": "не лишённый оснований"
+     },
+     {
+      "w": "tassello",
+      "lemma": "tassello",
+      "en": "piece, building block",
+      "ru": "элемент, кирпичик"
+     }
+    ],
+    "skill": "lettura",
+    "id": "m1let3"
+   }
+  ],
+  "strutture": [
+   {
+    "type": "cloze",
+    "title_it": "Il diritto di staccare",
+    "title_en": "The right to switch off",
+    "title_ru": "Право отключиться",
+    "instr_it": "Completi il testo inserendo negli spazi la forma corretta. Quando è indicato un verbo tra parentesi, lo coniughi nel modo e nel tempo opportuni.",
+    "instr_en": "Complete the text by writing the correct form in the gaps. Where a verb is given in brackets, conjugate it in the appropriate mood and tense.",
+    "instr_ru": "Заполните пропуски правильной формой. Если в скобках дан глагол, поставьте его в нужное наклонение и время.",
+    "text": "Quando, nella primavera del 2020, milioni di lavoratori si {1} (trasferire) dall'ufficio al tavolo della cucina, in pochi immaginavano che quella soluzione d'emergenza {2} (diventare) col tempo la normalità. Il lavoro da remoto ha mantenuto molte delle promesse {3} cui era stato accolto: meno ore perse nel traffico, maggiore autonomia, una gestione più flessibile del tempo. Ma ha anche reso labile un confine che un tempo pareva invalicabile, quello {4} la vita professionale e quella privata.\n\nÈ in questo contesto che si è fatto strada il cosiddetto diritto alla disconnessione. Il principio è semplice: al di fuori dell'orario concordato, il dipendente non è tenuto {5} rispondere a email, messaggi o telefonate, né può subire ritorsioni per non averlo fatto. Benché la legge italiana lo {6} (prevedere) già da alcuni anni, la sua applicazione concreta resta affidata agli accordi aziendali, che variano notevolmente da un settore all'altro.\n\nAlcune imprese hanno scelto soluzioni drastiche: dopo una certa ora i server smettono di inoltrare la posta, che viene recapitata soltanto la mattina seguente. Altre si limitano a raccomandazioni generiche, {7} efficacia è tutta da dimostrare. Se le regole non {8} (essere) accompagnate da un cambiamento culturale, avvertono gli esperti, rischierebbero di restare lettera morta: finché un capo continuerà a mandare messaggi alle undici di sera, i collaboratori {9} risponderanno comunque, per timore di apparire poco motivati.\n\nDel resto, la reperibilità permanente non giova {10} alle aziende. Numerosi studi indicano che chi non riesce mai a staccare finisce {11} rendere meno e ammalarsi di più. Alcune grandi imprese l'hanno capito, tant'è {12} hanno cominciato a premiare chi rispetta le pause anziché chi risulta sempre connesso.",
+    "items": [
+     {
+      "n": 1,
+      "answers": [
+       "trasferirono"
+      ],
+      "explain_en": "Passato remoto: a completed action in a specific past period («nella primavera del 2020») in a narrative written register. «si sono trasferiti» would clash with «immaginavano» in this formal narrative and is not expected here.",
+      "explain_ru": "Passato remoto: завершённое действие в конкретный прошлый период («весной 2020 года») в повествовательном письменном регистре."
+     },
+     {
+      "n": 2,
+      "answers": [
+       "sarebbe diventata"
+      ],
+      "explain_en": "Future in the past: after a past main verb («immaginavano») a later event is expressed with the condizionale passato: «sarebbe diventata» (agreeing with «soluzione»).",
+      "explain_ru": "Будущее в прошедшем: после главного глагола в прошедшем времени («immaginavano») последующее действие выражается condizionale passato: «sarebbe diventata» (согласование с «soluzione»)."
+     },
+     {
+      "n": 3,
+      "answers": [
+       "con"
+      ],
+      "explain_en": "«accogliere qualcosa con promesse/entusiasmo» → the relative becomes «con cui». Other prepositions do not fit the verb's regime.",
+      "explain_ru": "«accogliere qualcosa con promesse» (встретить с обещаниями) → относительное местоимение «con cui». Другие предлоги не соответствуют управлению глагола."
+     },
+     {
+      "n": 4,
+      "answers": [
+       "tra",
+       "fra"
+      ],
+      "explain_en": "A boundary is «tra/fra» two things: «il confine tra la vita professionale e quella privata».",
+      "explain_ru": "Граница проходит «tra/fra» двумя вещами: «граница между профессиональной и частной жизнью»."
+     },
+     {
+      "n": 5,
+      "answers": [
+       "a"
+      ],
+      "explain_en": "«essere tenuto a + infinitive» = to be obliged to.",
+      "explain_ru": "«essere tenuto a + инфинитив» — быть обязанным что-либо делать."
+     },
+     {
+      "n": 6,
+      "answers": [
+       "preveda"
+      ],
+      "explain_en": "«Benché» requires the subjunctive; the state still holds («già da alcuni anni»), so present subjunctive «preveda».",
+      "explain_ru": "«Benché» требует сослагательного наклонения; положение действует до сих пор («уже несколько лет»), поэтому congiuntivo presente «preveda»."
+     },
+     {
+      "n": 7,
+      "answers": [
+       "la cui"
+      ],
+      "explain_en": "Possessive relative: «raccomandazioni ... la cui efficacia» (whose effectiveness). The article agrees with the noun that follows («efficacia»), not with the antecedent.",
+      "explain_ru": "Притяжательное относительное местоимение: «рекомендации, чья эффективность» — «la cui efficacia». Артикль согласуется со следующим существительным («efficacia»), а не с антецедентом."
+     },
+     {
+      "n": 8,
+      "answers": [
+       "fossero"
+      ],
+      "explain_en": "Hypothetical period with condizionale in the main clause («rischierebbero»): the if-clause takes the imperfect subjunctive «fossero».",
+      "explain_ru": "Условный период с condizionale в главном предложении («rischierebbero»): в придаточном с «se» нужен congiuntivo imperfetto «fossero»."
+     },
+     {
+      "n": 9,
+      "answers": [
+       "gli"
+      ],
+      "explain_en": "«rispondere a qualcuno» → indirect object pronoun: «gli risponderanno» (= risponderanno al capo).",
+      "explain_ru": "«rispondere a qualcuno» → косвенное дополнение: «gli risponderanno» (= ответят начальнику)."
+     },
+     {
+      "n": 10,
+      "answers": [
+       "neanche",
+       "nemmeno",
+       "neppure"
+      ],
+      "explain_en": "Negative additive: «non giova neanche/nemmeno/neppure alle aziende» (it does not benefit companies either).",
+      "explain_ru": "Отрицательное усиление: «non giova neanche/nemmeno/neppure alle aziende» — не идёт на пользу и компаниям тоже."
+     },
+     {
+      "n": 11,
+      "answers": [
+       "per"
+      ],
+      "explain_en": "«finire per + infinitive» = to end up doing something.",
+      "explain_ru": "«finire per + инфинитив» — в конце концов начать делать что-либо, кончить тем, что…"
+     },
+     {
+      "n": 12,
+      "answers": [
+       "che"
+      ],
+      "explain_en": "Fixed consecutive connective «tant'è che» (so much so that).",
+      "explain_ru": "Устойчивый следственный союз «tant'è che» — настолько, что; так что."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "labile",
+      "lemma": "labile",
+      "en": "blurred, fragile",
+      "ru": "зыбкий, нечёткий"
+     },
+     {
+      "w": "invalicabile",
+      "lemma": "invalicabile",
+      "en": "impassable",
+      "ru": "непреодолимый"
+     },
+     {
+      "w": "si è fatto strada",
+      "lemma": "farsi strada",
+      "en": "to gain ground",
+      "ru": "пробивать себе дорогу, утверждаться"
+     },
+     {
+      "w": "ritorsioni",
+      "lemma": "ritorsione",
+      "en": "retaliation",
+      "ru": "ответные меры, репрессалии"
+     },
+     {
+      "w": "inoltrare",
+      "lemma": "inoltrare",
+      "en": "to forward",
+      "ru": "пересылать"
+     },
+     {
+      "w": "recapitata",
+      "lemma": "recapitare",
+      "en": "to deliver",
+      "ru": "доставлять"
+     },
+     {
+      "w": "lettera morta",
+      "lemma": "lettera morta",
+      "en": "dead letter (unapplied rule)",
+      "ru": "мёртвая буква (неисполняемое правило)"
+     },
+     {
+      "w": "reperibilità",
+      "lemma": "reperibilità",
+      "en": "being on call, availability",
+      "ru": "доступность, нахождение на связи"
+     },
+     {
+      "w": "giova",
+      "lemma": "giovare",
+      "en": "to benefit",
+      "ru": "идти на пользу"
+     },
+     {
+      "w": "staccare",
+      "lemma": "staccare",
+      "en": "to switch off, take a break",
+      "ru": "отключиться, сделать перерыв"
+     }
+    ],
+    "skill": "strutture",
+    "id": "m1str1"
+   },
+   {
+    "type": "cloze_mc",
+    "title_it": "Il loggione",
+    "title_en": "The gallery (opera)",
+    "title_ru": "Галёрка",
+    "instr_it": "Legga il testo. Poi scelga, per ciascuno spazio, l'alternativa corretta tra quelle proposte.",
+    "instr_en": "Read the text. Then choose the correct alternative for each gap.",
+    "instr_ru": "Прочитайте текст. Затем выберите для каждого пропуска правильный вариант.",
+    "text": "Chi ha frequentato almeno una volta il loggione di un grande teatro d'opera sa che lassù, a ridosso del soffitto, vige un codice tutto suo. I loggionisti non sono spettatori qualunque: sono custodi {1} di una tradizione che considerano propria, e non esitano a far {2} il loro dissenso quando un tenore stecca o una regia osa troppo. Il fischio, il «buu» prolungato, perfino il lancio di ortaggi, quest'ultimo per la verità ormai {3} in disuso, fanno parte di un repertorio che ha {4} non poche carriere.\n\nAgli occhi di un pubblico straniero, simili intemperanze possono apparire {5} di maleducazione. {6}, chi le difende sostiene che rappresentino l'ultima traccia di un rapporto vivo tra il melodramma e la sua platea: nell'Ottocento l'opera era uno spettacolo popolare, e il pubblico non si limitava ad assistere, ma interveniva, commentava, pretendeva il bis. Era, {7}, coprotagonista della serata.\n\nNegli ultimi decenni, complice il rincaro dei biglietti, il loggione ha cambiato volto. Accanto ai veterani, che conoscono a memoria ogni nota del repertorio, siedono sempre più spesso studenti e turisti, meno {8} ai rituali del dissenso. C'è chi vede in questo ricambio un'apertura salutare e chi, al contrario, teme che il teatro {9} la propria anima più autentica. Forse, come spesso accade, la verità sta nel mezzo: una tradizione sopravvive solo se accetta di {10}, senza però snaturarsi.",
+    "items": [
+     {
+      "n": 1,
+      "options": [
+       "invidiosi",
+       "gelosi",
+       "avari",
+       "sospettosi"
+      ],
+      "answer": 1,
+      "explain_en": "Fixed collocation «custode geloso» = jealous/zealous guardian. «invidioso» (envious), «avaro» (stingy), «sospettoso» (suspicious) do not collocate with «custode di una tradizione».",
+      "explain_ru": "Устойчивое сочетание «custode geloso» — ревностный хранитель. «invidioso» (завистливый), «avaro» (скупой), «sospettoso» (подозрительный) с «хранителем традиции» не сочетаются."
+     },
+     {
+      "n": 2,
+      "options": [
+       "udire",
+       "ascoltare",
+       "sentire",
+       "intendere"
+      ],
+      "answer": 2,
+      "explain_en": "«far sentire il proprio dissenso/la propria voce» is the idiom (to make one's disagreement heard). «udire» is literary and not used in this idiom; «ascoltare» means to listen; «intendere» to mean/understand.",
+      "explain_ru": "Идиома «far sentire il proprio dissenso» — дать услышать своё несогласие. «udire» книжное и в идиоме не используется; «ascoltare» — слушать; «intendere» — понимать, подразумевать."
+     },
+     {
+      "n": 3,
+      "options": [
+       "caduto",
+       "crollato",
+       "decaduto",
+       "cascato"
+      ],
+      "answer": 0,
+      "explain_en": "«cadere in disuso» = to fall into disuse. «decaduto» means lapsed/declined (of rights, nobility) and does not take «in disuso»; «crollato» and «cascato» are physical.",
+      "explain_ru": "«cadere in disuso» — выйти из употребления. «decaduto» — утративший силу, пришедший в упадок, с «in disuso» не сочетается; «crollato», «cascato» — физическое падение."
+     },
+     {
+      "n": 4,
+      "options": [
+       "potato",
+       "mozzato",
+       "stroncato",
+       "tranciato"
+      ],
+      "answer": 2,
+      "explain_en": "«stroncare una carriera» = to cut short/destroy a career (also «stroncare» a book = to pan it). The others are literal cutting verbs (pruning, chopping off, shearing).",
+      "explain_ru": "«stroncare una carriera» — оборвать, загубить карьеру (также «разгромить» книгу в рецензии). Остальные — буквальные глаголы резки (обрезать ветви, отрубить, перерубить)."
+     },
+     {
+      "n": 5,
+      "options": [
+       "un raccolto",
+       "frutto",
+       "il seme",
+       "un germoglio"
+      ],
+      "answer": 1,
+      "explain_en": "«essere/apparire frutto di qualcosa» (without article) = to be the result of. The other agricultural words are not used in this construction.",
+      "explain_ru": "«essere/apparire frutto di qualcosa» (без артикля) — быть результатом чего-либо. Другие «сельскохозяйственные» слова в этой конструкции не употребляются."
+     },
+     {
+      "n": 6,
+      "options": [
+       "Pertanto",
+       "Infatti",
+       "Ossia",
+       "Di contro"
+      ],
+      "answer": 3,
+      "explain_en": "The sentence presents the opposite view to the foreigners' impression, so an adversative is needed: «Di contro». «Pertanto» (therefore), «Infatti» (indeed) and «Ossia» (that is) express consequence, confirmation and explanation.",
+      "explain_ru": "Предложение излагает противоположную точку зрения, поэтому нужен противительный коннектор «Di contro» (напротив). «Pertanto» (следовательно), «Infatti» (действительно), «Ossia» (то есть) выражают следствие, подтверждение и пояснение."
+     },
+     {
+      "n": 7,
+      "options": [
+       "per così dire",
+       "per lo più dire",
+       "a dir così",
+       "così da dire"
+      ],
+      "answer": 0,
+      "explain_en": "«per così dire» (so to speak) softens the slightly bold word «coprotagonista». The other forms are not idiomatic.",
+      "explain_ru": "«per così dire» (так сказать) смягчает смелое слово «coprotagonista». Остальные формы не являются устойчивыми выражениями."
+     },
+     {
+      "n": 8,
+      "options": [
+       "avvezzi",
+       "avvinti",
+       "avveduti",
+       "avvenenti"
+      ],
+      "answer": 0,
+      "explain_en": "«avvezzo a» = accustomed to: newcomers are less used to the rituals of dissent. «avvinto» (captivated), «avveduto» (shrewd), «avvenente» (attractive) are paronyms that do not fit.",
+      "explain_ru": "«avvezzo a» — привыкший к: новички менее привычны к ритуалам несогласия. «avvinto» (очарованный), «avveduto» (проницательный), «avvenente» (привлекательный) — паронимы, не подходящие по смыслу."
+     },
+     {
+      "n": 9,
+      "options": [
+       "sperperi",
+       "smarrisca",
+       "dissipi",
+       "sprechi"
+      ],
+      "answer": 1,
+      "explain_en": "«smarrire l'anima/la propria identità» = to lose one's soul. «sperperare», «dissipare», «sprecare» mean to waste/squander (money, resources).",
+      "explain_ru": "«smarrire la propria anima» — утратить душу. «sperperare», «dissipare», «sprecare» означают растрачивать (деньги, ресурсы)."
+     },
+     {
+      "n": 10,
+      "options": [
+       "rinfacciarsi",
+       "ricredersi",
+       "riscattarsi",
+       "rinnovarsi"
+      ],
+      "answer": 3,
+      "explain_en": "A tradition survives if it accepts «di rinnovarsi» (to renew itself) without «snaturarsi». «rinfacciarsi» (to reproach each other), «ricredersi» (to change one's mind), «riscattarsi» (to redeem oneself) do not fit the contrast.",
+      "explain_ru": "Традиция выживает, если готова «обновляться», не «теряя своей природы». «rinfacciarsi» (упрекать друг друга), «ricredersi» (изменить мнение), «riscattarsi» (искупить себя) не подходят к противопоставлению."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "loggione",
+      "lemma": "loggione",
+      "en": "upper gallery (in a theatre)",
+      "ru": "галёрка"
+     },
+     {
+      "w": "a ridosso del",
+      "lemma": "a ridosso di",
+      "en": "right up against, close to",
+      "ru": "вплотную к"
+     },
+     {
+      "w": "vige",
+      "lemma": "vigere",
+      "en": "to be in force",
+      "ru": "действовать, иметь силу"
+     },
+     {
+      "w": "stecca",
+      "lemma": "steccare",
+      "en": "to sing a wrong note",
+      "ru": "сфальшивить, «дать петуха»"
+     },
+     {
+      "w": "intemperanze",
+      "lemma": "intemperanza",
+      "en": "excesses, unruly behaviour",
+      "ru": "несдержанность, выходки"
+     },
+     {
+      "w": "platea",
+      "lemma": "platea",
+      "en": "audience (stalls)",
+      "ru": "публика, партер"
+     },
+     {
+      "w": "complice",
+      "lemma": "complice",
+      "en": "helped by, thanks (also) to",
+      "ru": "при содействии, отчасти из-за"
+     },
+     {
+      "w": "rincaro",
+      "lemma": "rincaro",
+      "en": "price increase",
+      "ru": "подорожание"
+     },
+     {
+      "w": "ricambio",
+      "lemma": "ricambio",
+      "en": "turnover, renewal",
+      "ru": "смена, обновление"
+     },
+     {
+      "w": "snaturarsi",
+      "lemma": "snaturarsi",
+      "en": "to lose one's true nature",
+      "ru": "утратить свою природу, исказиться"
+     }
+    ],
+    "skill": "strutture",
+    "id": "m1str2"
+   },
+   {
+    "type": "transform",
+    "title_it": "Riformulazioni",
+    "title_en": "Rephrasing",
+    "title_ru": "Перефразирование",
+    "instr_it": "Riformuli le frasi seguendo le indicazioni, senza cambiarne il significato.",
+    "instr_en": "Rephrase the sentences following the instructions, without changing their meaning.",
+    "instr_ru": "Перефразируйте предложения согласно указаниям, не меняя их смысла.",
+    "items": [
+     {
+      "source": "Pur avendo ricevuto numerose segnalazioni, l'azienda non ha modificato l'algoritmo.",
+      "task": "Trasformi la concessiva implicita in esplicita con «benché».",
+      "start": "Benché l'azienda",
+      "answers": [
+       "abbia ricevuto numerose segnalazioni, non ha modificato l'algoritmo"
+      ],
+      "explain_en": "«Pur + gerundio composto» becomes «benché + congiuntivo passato» (anteriority in the present sphere): «Benché l'azienda abbia ricevuto…, non ha modificato…». The main clause stays in the indicative.",
+      "explain_ru": "«Pur + сложный герундий» превращается в «benché + congiuntivo passato» (предшествование в плане настоящего): «Benché l'azienda abbia ricevuto…, non ha modificato…». Главное предложение остаётся в изъявительном наклонении."
+     },
+     {
+      "source": "Il consiglio comunale approvò il piano urbanistico nel 1998.",
+      "task": "Volga la frase al passivo usando l'ausiliare «venire».",
+      "answers": [
+       "Il piano urbanistico venne approvato dal consiglio comunale nel 1998.",
+       "Nel 1998 il piano urbanistico venne approvato dal consiglio comunale.",
+       "Il piano urbanistico venne approvato nel 1998 dal consiglio comunale."
+      ],
+      "explain_en": "Passive with «venire» in the same tense as the active verb (passato remoto): «venne approvato»; the agent is introduced by «da» («dal consiglio comunale»).",
+      "explain_ru": "Пассив с «venire» в том же времени, что и активный глагол (passato remoto): «venne approvato»; деятель вводится предлогом «da» («dal consiglio comunale»)."
+     },
+     {
+      "source": "Il ministro dichiarò: «Domani presenteremo un disegno di legge che cambierà le regole del settore».",
+      "task": "Trasformi il discorso diretto in indiretto.",
+      "start": "Il ministro dichiarò che",
+      "answers": [
+       "il giorno dopo avrebbero presentato un disegno di legge che avrebbe cambiato le regole del settore",
+       "l'indomani avrebbero presentato un disegno di legge che avrebbe cambiato le regole del settore",
+       "il giorno seguente avrebbero presentato un disegno di legge che avrebbe cambiato le regole del settore",
+       "il giorno successivo avrebbero presentato un disegno di legge che avrebbe cambiato le regole del settore"
+      ],
+      "explain_en": "With a past introducing verb, the future becomes condizionale passato («avrebbero presentato», «avrebbe cambiato») and «domani» becomes «il giorno dopo / l'indomani / il giorno seguente».",
+      "explain_ru": "После вводящего глагола в прошедшем будущее время переходит в condizionale passato («avrebbero presentato», «avrebbe cambiato»), а «domani» — в «il giorno dopo / l'indomani / il giorno seguente»."
+     },
+     {
+      "source": "Dopo che i lavori di restauro furono conclusi, il museo riaprì al pubblico.",
+      "task": "Sostituisca la subordinata temporale con un'espressione nominale.",
+      "start": "Dopo",
+      "answers": [
+       "la conclusione dei lavori di restauro, il museo riaprì al pubblico",
+       "la conclusione dei lavori di restauro il museo riaprì al pubblico"
+      ],
+      "explain_en": "Nominalisation: the verb «concludere» becomes the noun «la conclusione», and the subject becomes a «di» complement: «Dopo la conclusione dei lavori di restauro».",
+      "explain_ru": "Номинализация: глагол «concludere» превращается в существительное «la conclusione», а подлежащее — в дополнение с «di»: «Dopo la conclusione dei lavori di restauro»."
+     },
+     {
+      "source": "Una volta che ebbe firmato il contratto, la scrittrice partì per Lisbona.",
+      "task": "Usi un participio passato assoluto.",
+      "answers": [
+       "Firmato il contratto, la scrittrice partì per Lisbona.",
+       "Una volta firmato il contratto, la scrittrice partì per Lisbona."
+      ],
+      "explain_en": "The absolute past participle expresses anteriority: «Firmato il contratto, …». The participle agrees with its object («il contratto», masculine singular).",
+      "explain_ru": "Абсолютный причастный оборот выражает предшествование: «Firmato il contratto, …». Причастие согласуется со своим дополнением («il contratto», м. р. ед. ч.)."
+     },
+     {
+      "source": "Se il treno dovesse subire ritardi superiori a un'ora, i passeggeri saranno rimborsati.",
+      "task": "Riformuli la frase iniziando con «Qualora».",
+      "start": "Qualora",
+      "answers": [
+       "il treno subisse ritardi superiori a un'ora, i passeggeri saranno rimborsati",
+       "il treno dovesse subire ritardi superiori a un'ora, i passeggeri saranno rimborsati",
+       "il treno subisca ritardi superiori a un'ora, i passeggeri saranno rimborsati",
+       "il treno subisse ritardi superiori a un'ora, i passeggeri sarebbero rimborsati"
+      ],
+      "explain_en": "«Qualora» (formal 'in the event that') always takes the subjunctive: «Qualora il treno subisse / dovesse subire…». It never takes the indicative.",
+      "explain_ru": "«Qualora» (книжн. «в случае если») всегда требует сослагательного наклонения: «Qualora il treno subisse / dovesse subire…». Изъявительное наклонение недопустимо."
+     },
+     {
+      "source": "Ti scrivo per dirti che la riunione di giovedì salta.",
+      "task": "Riformuli la frase in registro formale, rivolgendosi a un dirigente.",
+      "start": "Le scrivo per",
+      "answers": [
+       "comunicarLe che la riunione di giovedì è stata annullata",
+       "comunicarle che la riunione di giovedì è stata annullata",
+       "informarLa che la riunione di giovedì è stata annullata",
+       "informarla che la riunione di giovedì è stata annullata",
+       "comunicarLe che la riunione di giovedì è annullata",
+       "comunicarle che la riunione di giovedì è annullata",
+       "informarLa che la riunione di giovedì è annullata",
+       "informarla che la riunione di giovedì è annullata"
+      ],
+      "explain_en": "Formal register: «Lei» form (Le/La, often capitalised), a formal verb («comunicare», «informare») instead of «dire», and «è stata annullata» instead of colloquial «salta».",
+      "explain_ru": "Официальный регистр: обращение на «Lei» (Le/La, часто с прописной буквы), книжный глагол («comunicare», «informare») вместо «dire» и «è stata annullata» вместо разговорного «salta»."
+     },
+     {
+      "source": "In questa valle producono un olio eccellente da secoli.",
+      "task": "Usi il «si» passivante.",
+      "answers": [
+       "In questa valle si produce un olio eccellente da secoli.",
+       "Da secoli in questa valle si produce un olio eccellente.",
+       "In questa valle da secoli si produce un olio eccellente."
+      ],
+      "explain_en": "Impersonal «producono» (they) becomes «si produce»: with the passive «si» the verb agrees with the subject «un olio» (singular).",
+      "explain_ru": "Неопределённо-личное «producono» становится «si produce»: при пассивном «si» глагол согласуется с подлежащим «un olio» (ед. ч.)."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "segnalazioni",
+      "lemma": "segnalazione",
+      "en": "report, complaint",
+      "ru": "сообщение, жалоба"
+     },
+     {
+      "w": "disegno di legge",
+      "lemma": "disegno di legge",
+      "en": "bill (draft law)",
+      "ru": "законопроект"
+     },
+     {
+      "w": "qualora",
+      "lemma": "qualora",
+      "en": "in the event that, if",
+      "ru": "в случае если"
+     },
+     {
+      "w": "l'indomani",
+      "lemma": "l'indomani",
+      "en": "the next day",
+      "ru": "на следующий день"
+     }
+    ],
+    "skill": "strutture",
+    "id": "m1str3"
+   },
+   {
+    "type": "error",
+    "title_it": "Trovi l'errore",
+    "title_en": "Find the error",
+    "title_ru": "Найдите ошибку",
+    "instr_it": "In ciascuna frase c'è un errore. Lo individui e lo corregga.",
+    "instr_en": "Each sentence contains one error. Find it and correct it.",
+    "instr_ru": "В каждом предложении есть одна ошибка. Найдите и исправьте её.",
+    "items": [
+     {
+      "sentence": "Sebbene il governo ha stanziato nuovi fondi, le università lamentano ancora gravi carenze di personale.",
+      "wrong": "ha stanziato",
+      "correct": [
+       "abbia stanziato"
+      ],
+      "explain_en": "«Sebbene» requires the subjunctive: «abbia stanziato» (congiuntivo passato, anteriority).",
+      "explain_ru": "«Sebbene» требует сослагательного наклонения: «abbia stanziato» (congiuntivo passato, предшествование)."
+     },
+     {
+      "sentence": "Credo che, se la commissione avrebbe esaminato i documenti con maggiore attenzione, l'errore sarebbe emerso subito.",
+      "wrong": "avrebbe esaminato",
+      "correct": [
+       "avesse esaminato"
+      ],
+      "explain_en": "Counterfactual past: the if-clause takes the pluperfect subjunctive «avesse esaminato», never the conditional.",
+      "explain_ru": "Нереальное условие в прошлом: в придаточном с «se» нужен congiuntivo trapassato «avesse esaminato», а не condizionale."
+     },
+     {
+      "sentence": "La relatrice ha insistito nella necessità di rivedere i criteri di valutazione.",
+      "wrong": "nella",
+      "correct": [
+       "sulla"
+      ],
+      "explain_en": "The verb «insistere» takes «su» (insistere su qualcosa): «ha insistito sulla necessità».",
+      "explain_ru": "Глагол «insistere» управляет предлогом «su» (insistere su qualcosa): «ha insistito sulla necessità»."
+     },
+     {
+      "sentence": "Il convegno ha attirato un'audienza di oltre cinquecento persone.",
+      "wrong": "audienza",
+      "correct": [
+       "pubblico",
+       "platea",
+       "uditorio"
+      ],
+      "explain_en": "False friend: Italian «udienza» / archaic «audienza» means a formal hearing or audience with an authority, not the people listening. Use «pubblico», «platea» or «uditorio».",
+      "explain_ru": "Ложный друг переводчика: «udienza/audienza» — это аудиенция или судебное заседание, а не слушатели. Нужно «pubblico», «platea» или «uditorio»."
+     },
+     {
+      "sentence": "Della riforma ci abbiamo discusso a lungo durante l'ultima assemblea.",
+      "wrong": "ci abbiamo discusso",
+      "correct": [
+       "ne abbiamo discusso"
+      ],
+      "explain_en": "«discutere di qualcosa» → the pronoun replacing «di + noun» is «ne», which also resumes the dislocated «Della riforma».",
+      "explain_ru": "«discutere di qualcosa» → местоимение, заменяющее «di + существительное», — «ne»; оно же подхватывает вынесенное «Della riforma»."
+     },
+     {
+      "sentence": "Quanto alle bozze, l'editore non le ha ancora restituito all'autrice.",
+      "wrong": "restituito",
+      "correct": [
+       "restituite"
+      ],
+      "explain_en": "With a preceding direct object pronoun «le», the past participle must agree: «le ha restituite».",
+      "explain_ru": "При предшествующем прямом местоимении «le» причастие должно согласоваться: «le ha restituite»."
+     },
+     {
+      "sentence": "Gentile Direttrice, Le scrivo per chiederti un breve appuntamento la prossima settimana.",
+      "wrong": "chiederti",
+      "correct": [
+       "chiederLe",
+       "chiederle"
+      ],
+      "explain_en": "Register inconsistency: the letter uses the formal «Lei» («Le scrivo»), so the pronoun must be «Le»: «chiederLe».",
+      "explain_ru": "Несоответствие регистра: письмо написано на «Lei» («Le scrivo»), поэтому нужно «chiederLe»."
+     },
+     {
+      "sentence": "Il portavoce aveva assicurato che il servizio sarà ripristinato entro la settimana successiva.",
+      "wrong": "sarà ripristinato",
+      "correct": [
+       "sarebbe stato ripristinato"
+      ],
+      "explain_en": "Concordanza dei tempi: future in the past after a past main verb requires the condizionale passato «sarebbe stato ripristinato».",
+      "explain_ru": "Согласование времён: будущее в прошедшем после главного глагола в прошедшем времени требует condizionale passato «sarebbe stato ripristinato»."
+     },
+     {
+      "sentence": "È una studiosa cui contributi sono stati decisivi per la storia della lingua italiana.",
+      "wrong": "cui contributi",
+      "correct": [
+       "i cui contributi"
+      ],
+      "explain_en": "Possessive «cui» must be preceded by the article of the noun it introduces: «i cui contributi» (whose contributions).",
+      "explain_ru": "Притяжательное «cui» требует артикля существительного, которое оно вводит: «i cui contributi» (чей вклад)."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "stanziato",
+      "lemma": "stanziare",
+      "en": "to allocate (funds)",
+      "ru": "выделять (средства)"
+     },
+     {
+      "w": "lamentano",
+      "lemma": "lamentare",
+      "en": "to complain of",
+      "ru": "жаловаться на"
+     },
+     {
+      "w": "bozze",
+      "lemma": "bozza",
+      "en": "proofs, draft",
+      "ru": "гранки, черновик"
+     },
+     {
+      "w": "portavoce",
+      "lemma": "portavoce",
+      "en": "spokesperson",
+      "ru": "пресс-секретарь, представитель"
+     },
+     {
+      "w": "ripristinato",
+      "lemma": "ripristinare",
+      "en": "to restore",
+      "ru": "восстанавливать"
+     }
+    ],
+    "skill": "strutture",
+    "id": "m1str4"
+   }
+  ]
+ }
+}

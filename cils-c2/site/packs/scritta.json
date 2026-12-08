@@ -1,0 +1,2104 @@
+[
+ {
+  "type": "writing",
+  "title_it": "L'intelligenza artificiale a scuola: vietarla o governarla?",
+  "title_en": "AI at school: ban it or govern it?",
+  "title_ru": "ИИ в школе: запретить или взять под контроль?",
+  "instr_it": "Legga attentamente la traccia. Poi scriva un testo argomentativo (da 250 a 300 parole).",
+  "instr_en": "Read the prompt carefully. Then write an argumentative text (250 to 300 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите аргументативный текст (от 250 до 300 слов).",
+  "genre": "testo argomentativo",
+  "min_words": 250,
+  "max_words": 300,
+  "task_it": "Un quotidiano nazionale ha aperto un dibattito sull'uso dell'intelligenza artificiale generativa nelle scuole superiori: alcuni dirigenti scolastici ne chiedono il divieto durante lo svolgimento dei compiti, altri sostengono che vada integrata nella didattica. Scriva un testo argomentativo per la rubrica «Il dibattito» in cui:\n- esprime e motiva con chiarezza la Sua posizione;\n- prende in considerazione almeno un'obiezione e la discute;\n- avanza una proposta concreta per le scuole.\nDia un titolo al Suo testo.",
+  "task_en": "A national daily newspaper has opened a debate on the use of generative artificial intelligence in secondary schools: some head teachers want it banned while homework and tests are done, others argue it should be integrated into teaching. Write an argumentative text for the «Il dibattito» column in which you:\n- clearly state and justify your position;\n- consider and discuss at least one objection;\n- put forward a concrete proposal for schools.\nGive your text a title.",
+  "task_ru": "Общенациональная газета открыла дискуссию об использовании генеративного искусственного интеллекта в старших классах школы: одни директора требуют запретить его при выполнении заданий, другие считают, что его нужно включить в учебный процесс. Напишите аргументативный текст для рубрики «Il dibattito», в котором вы:\n- чётко излагаете и обосновываете свою позицию;\n- рассматриваете и обсуждаете хотя бы одно возражение;\n- выдвигаете конкретное предложение для школ.\nОзаглавьте свой текст.",
+  "checklist_en": [
+   "Task fulfilment: a clear thesis (ban vs. integration), at least one objection explicitly discussed, a concrete proposal, a title.",
+   "Structure: introduction framing the debate, argument paragraphs, counter-argument, conclusion; clear paragraphing.",
+   "Cohesion: varied connectives (anzitutto, in secondo luogo, dunque, bensì) and clear reference across sentences.",
+   "Lexical range: precise vocabulary of education and technology, idiomatic collocations, no repetition of key words.",
+   "Accuracy: congiuntivo after concessive and impersonal expressions, cleft sentences, hypothetical periods, agreement.",
+   "Register: formal journalistic tone kept throughout; word count within 250-300."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: чёткий тезис (запрет или интеграция), хотя бы одно обсуждённое возражение, конкретное предложение, заголовок.",
+   "Структура: вступление, вводящее в дискуссию, абзацы с аргументами, контраргумент, заключение; чёткое деление на абзацы.",
+   "Связность: разнообразные связки (anzitutto, in secondo luogo, dunque, bensì) и ясные отсылки между предложениями.",
+   "Лексический диапазон: точная лексика сферы образования и технологий, идиоматичные сочетания, без повторов ключевых слов.",
+   "Грамматическая точность: congiuntivo после уступительных и безличных конструкций, выделительные конструкции, условные периоды, согласование.",
+   "Регистр: формальный публицистический стиль на протяжении всего текста; объём 250–300 слов."
+  ],
+  "model_it": "Vietare l'intelligenza artificiale a scuola: una scorciatoia che non porta lontano\n\nOgni volta che una tecnologia irrompe nelle aule, la prima reazione delle istituzioni è difensiva. Accadde con la calcolatrice, poi con Internet; accade oggi con i sistemi di intelligenza artificiale generativa, capaci di sfornare in pochi secondi un tema dignitoso su Leopardi. Che la tentazione del divieto sia comprensibile, nessuno lo nega; che sia efficace, è tutt'altro discorso.\n\nAnzitutto, un divieto difficilmente applicabile finisce per screditare chi lo impone. Gli studenti dispongono di questi strumenti sul proprio telefono e continueranno a servirsene a casa, con la differenza che lo faranno di nascosto e senza alcuna guida critica. In secondo luogo, la scuola ha il compito non di proteggere i ragazzi dal mondo, bensì di attrezzarli ad abitarlo: insegnare a interrogare una macchina, a verificarne le affermazioni e a smascherarne le «allucinazioni» è oggi una competenza civica, non un vezzo tecnologico.\n\nSi obietterà che, così facendo, si rinuncia a valutare la capacità autonoma di scrivere e ragionare. L'obiezione è seria, ma colpisce un bersaglio sbagliato: a essere inadeguata non è la tecnologia, bensì una valutazione fondata quasi esclusivamente sul prodotto finito anziché sul processo. Basterebbe ripensare le prove, privilegiando la scrittura in classe, le discussioni orali e la documentazione delle fasi di lavoro, perché il ricorso indebito alla macchina perdesse gran parte della sua convenienza.\n\nPropongo dunque una via intermedia: momenti di verifica rigorosamente «analogici», affiancati da attività in cui l'uso dell'IA sia dichiarato, guidato e discusso insieme al docente. Solo così la scuola smetterà di inseguire affannosamente l'innovazione e tornerà, per una volta, a governarla.",
+  "phrases": [
+   {
+    "it": "Che X sia comprensibile, nessuno lo nega; che sia efficace, è tutt'altro discorso.",
+    "en": "Nobody denies that X is understandable; whether it is effective is another matter entirely.",
+    "ru": "Никто не отрицает, что X понятно; эффективно ли оно — совсем другой вопрос."
+   },
+   {
+    "it": "finisce per screditare chi lo impone",
+    "en": "ends up discrediting those who impose it",
+    "ru": "в итоге дискредитирует тех, кто его вводит"
+   },
+   {
+    "it": "non di proteggere..., bensì di attrezzarli a...",
+    "en": "not to protect..., but rather to equip them to...",
+    "ru": "не защищать..., а подготовить их к..."
+   },
+   {
+    "it": "Si obietterà che...",
+    "en": "It will be objected that...",
+    "ru": "Мне возразят, что..."
+   },
+   {
+    "it": "L'obiezione è seria, ma colpisce un bersaglio sbagliato.",
+    "en": "The objection is serious, but it aims at the wrong target.",
+    "ru": "Возражение серьёзное, но оно бьёт мимо цели."
+   },
+   {
+    "it": "A essere inadeguata non è X, bensì Y.",
+    "en": "What is inadequate is not X, but Y.",
+    "ru": "Неадекватным является не X, а Y."
+   },
+   {
+    "it": "Basterebbe... perché...",
+    "en": "It would be enough to... for... to...",
+    "ru": "Достаточно было бы..., чтобы..."
+   },
+   {
+    "it": "Propongo dunque una via intermedia:",
+    "en": "I therefore propose a middle way:",
+    "ru": "Поэтому я предлагаю промежуточный путь:"
+   },
+   {
+    "it": "Solo così... tornerà a governarla.",
+    "en": "Only in this way will... regain control of it.",
+    "ru": "Только так... снова сможет ею управлять."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "irrompe",
+    "lemma": "irrompere",
+    "en": "bursts into",
+    "ru": "врывается"
+   },
+   {
+    "w": "sfornare",
+    "lemma": "sfornare",
+    "en": "to churn out",
+    "ru": "штамповать, выдавать в большом количестве"
+   },
+   {
+    "w": "screditare",
+    "lemma": "screditare",
+    "en": "to discredit",
+    "ru": "дискредитировать"
+   },
+   {
+    "w": "smascherarne",
+    "lemma": "smascherare",
+    "en": "to unmask (them)",
+    "ru": "разоблачать (их)"
+   },
+   {
+    "w": "vezzo",
+    "lemma": "vezzo",
+    "en": "affectation, fad",
+    "ru": "причуда, манерность"
+   },
+   {
+    "w": "affannosamente",
+    "lemma": "affannosamente",
+    "en": "breathlessly, frantically",
+    "ru": "запыхавшись, лихорадочно"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr001"
+ },
+ {
+  "type": "writing",
+  "title_it": "Il ticket d'ingresso nelle città d'arte",
+  "title_en": "Entry fees for historic cities",
+  "title_ru": "Плата за въезд в города-музеи",
+  "instr_it": "Legga attentamente la traccia. Poi scriva un saggio breve (da 250 a 300 parole).",
+  "instr_en": "Read the prompt carefully. Then write a short essay (250 to 300 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите небольшое эссе (от 250 до 300 слов).",
+  "genre": "saggio breve",
+  "min_words": 250,
+  "max_words": 300,
+  "task_it": "Alcune città d'arte italiane hanno introdotto, o stanno valutando, un contributo d'accesso a pagamento per i visitatori giornalieri, con l'obiettivo di arginare il sovraffollamento turistico. Scriva per un settimanale di cultura un saggio breve in cui:\n- valuta se il ticket d'ingresso sia uno strumento adeguato;\n- mette in relazione il turismo di massa con lo spopolamento dei centri storici;\n- indica quali misure, a Suo giudizio, dovrebbero accompagnare o sostituire il provvedimento.\nDia un titolo al Suo testo.",
+  "task_en": "Some Italian historic cities have introduced, or are considering, a paid access charge for day visitors, in order to curb tourist overcrowding. Write a short essay for a cultural weekly in which you:\n- assess whether the entry ticket is an adequate tool;\n- relate mass tourism to the depopulation of historic centres;\n- indicate which measures, in your view, should accompany or replace it.\nGive your text a title.",
+  "task_ru": "Некоторые итальянские города искусства ввели или рассматривают платный въездной сбор для однодневных посетителей, чтобы сдержать туристическую перегруженность. Напишите для культурного еженедельника небольшое эссе, в котором вы:\n- оцениваете, является ли входной билет адекватным инструментом;\n- связываете массовый туризм с обезлюдением исторических центров;\n- указываете, какие меры, по вашему мнению, должны сопровождать или заменить эту меру.\nОзаглавьте свой текст.",
+  "checklist_en": [
+   "Task fulfilment: an explicit evaluation of the entry fee, a link between overtourism and depopulation, alternative or complementary measures, a title.",
+   "Argumentation: balanced presentation of opposing views before stating one's own; claims supported by reasons and examples.",
+   "Cohesion: logical progression between paragraphs, varied connectives and anaphoric references.",
+   "Lexical range: vocabulary of urban policy and tourism (gettito, affitti brevi, residenzialità), figurative expressions used appropriately.",
+   "Accuracy: hypothetical sentences (se + congiuntivo imperfetto, condizionale), concordanza dei tempi, relative clauses.",
+   "Register: essayistic, formal and impersonal where appropriate; length 250-300 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: явная оценка въездного сбора, связь между гипертуризмом и обезлюдением, альтернативные или дополнительные меры, заголовок.",
+   "Аргументация: взвешенное изложение противоположных взглядов до собственной позиции; утверждения подкреплены доводами и примерами.",
+   "Связность: логичный переход между абзацами, разнообразные связки и анафорические отсылки.",
+   "Лексический диапазон: лексика городской политики и туризма (gettito, affitti brevi, residenzialità), уместные образные выражения.",
+   "Грамматическая точность: условные предложения (se + congiuntivo imperfetto, condizionale), согласование времён, относительные придаточные.",
+   "Регистр: эссеистический, формальный, где уместно — безличный; объём 250–300 слов."
+  ],
+  "model_it": "Il biglietto non salverà le città d'arte\n\nDa quando alcune città d'arte hanno introdotto un contributo d'accesso per i visitatori giornalieri, il dibattito si è polarizzato: per gli uni si tratterebbe di un argine finalmente efficace contro l'assalto delle comitive, per gli altri dell'atto di nascita della città-museo, visitabile a pagamento come un parco tematico. A mio avviso, entrambe le posizioni sopravvalutano la portata di un provvedimento che, preso isolatamente, rischia di rivelarsi più simbolico che risolutivo.\n\nIl ticket, infatti, colpisce il turismo «mordi e fuggi», ma lascia intatto il fenomeno che più di ogni altro sta svuotando i centri storici: la conversione di migliaia di abitazioni in affitti brevi. Non è il visitatore che si trattiene poche ore a far chiudere la latteria sotto casa o a costringere le famiglie a trasferirsi in periferia, bensì un mercato immobiliare che rende più redditizio ospitare turisti che residenti. Pretendere di contrastare lo spopolamento con un balzello d'ingresso equivale a curare la febbre rompendo il termometro.\n\nNon intendo con ciò negare ogni utilità allo strumento. Se il gettito fosse vincolato al sostegno della residenzialità — canoni calmierati, servizi di prossimità, incentivi alle botteghe artigiane — il contributo potrebbe diventare la tessera di un mosaico più ampio. Altrettanto utile sarebbe un sistema di prenotazione nei giorni di massimo afflusso, che distribuisca le presenze anziché limitarsi a monetizzarle.\n\nLa posta in gioco, in fondo, è stabilire se una città sia un luogo da abitare o un bene da consumare. Finché le politiche pubbliche tratteranno i centri storici come vetrine, nessun biglietto basterà a restituirli a chi vi abita.",
+  "phrases": [
+   {
+    "it": "per gli uni si tratterebbe di..., per gli altri di...",
+    "en": "for some it would be..., for others...",
+    "ru": "для одних это было бы..., для других — ..."
+   },
+   {
+    "it": "A mio avviso, entrambe le posizioni sopravvalutano...",
+    "en": "In my view, both positions overestimate...",
+    "ru": "На мой взгляд, обе позиции переоценивают..."
+   },
+   {
+    "it": "preso isolatamente, rischia di rivelarsi più simbolico che risolutivo",
+    "en": "taken in isolation, it risks proving more symbolic than decisive",
+    "ru": "взятая изолированно, она рискует оказаться скорее символической, чем действенной"
+   },
+   {
+    "it": "Non è X a..., bensì Y",
+    "en": "It is not X that..., but Y",
+    "ru": "Не X..., а Y"
+   },
+   {
+    "it": "equivale a curare la febbre rompendo il termometro",
+    "en": "is like curing a fever by breaking the thermometer",
+    "ru": "равносильно лечению температуры разбиванием градусника"
+   },
+   {
+    "it": "Non intendo con ciò negare...",
+    "en": "By this I do not mean to deny...",
+    "ru": "Этим я не хочу отрицать..."
+   },
+   {
+    "it": "Se il gettito fosse vincolato a..., potrebbe diventare...",
+    "en": "If the revenue were earmarked for..., it could become...",
+    "ru": "Если бы поступления были целевыми для..., это могло бы стать..."
+   },
+   {
+    "it": "la tessera di un mosaico più ampio",
+    "en": "one piece of a wider mosaic",
+    "ru": "элемент более широкой мозаики"
+   },
+   {
+    "it": "La posta in gioco, in fondo, è...",
+    "en": "What is at stake, ultimately, is...",
+    "ru": "В конечном счёте на кону стоит..."
+   },
+   {
+    "it": "Finché..., nessun... basterà a...",
+    "en": "As long as..., no... will be enough to...",
+    "ru": "Пока..., никакой... не будет достаточно, чтобы..."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "argine",
+    "lemma": "argine",
+    "en": "barrier, check (lit. embankment)",
+    "ru": "заслон, преграда (букв. дамба)"
+   },
+   {
+    "w": "mordi e fuggi",
+    "lemma": "mordi e fuggi",
+    "en": "hit-and-run (day-trip tourism)",
+    "ru": "«набег» (туризм одного дня)"
+   },
+   {
+    "w": "balzello",
+    "lemma": "balzello",
+    "en": "petty levy (pejorative)",
+    "ru": "поборы, мелкий налог (пренебр.)"
+   },
+   {
+    "w": "gettito",
+    "lemma": "gettito",
+    "en": "revenue, tax yield",
+    "ru": "поступления (налоговые)"
+   },
+   {
+    "w": "calmierati",
+    "lemma": "calmierato",
+    "en": "price-controlled",
+    "ru": "с регулируемой (ограниченной) ценой"
+   },
+   {
+    "w": "La posta in gioco",
+    "lemma": "posta in gioco",
+    "en": "what is at stake",
+    "ru": "то, что поставлено на карту"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr002"
+ },
+ {
+  "type": "writing",
+  "title_it": "La settimana lavorativa di quattro giorni",
+  "title_en": "The four-day working week",
+  "title_ru": "Четырёхдневная рабочая неделя",
+  "instr_it": "Legga attentamente la traccia. Poi scriva un testo argomentativo (da 250 a 300 parole).",
+  "instr_en": "Read the prompt carefully. Then write an argumentative text (250 to 300 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите аргументативный текст (от 250 до 300 слов).",
+  "genre": "testo argomentativo",
+  "min_words": 250,
+  "max_words": 300,
+  "task_it": "Alcune aziende italiane stanno sperimentando la settimana lavorativa di quattro giorni a parità di stipendio. Secondo i sostenitori migliora il benessere e la produttività; secondo i critici è un modello insostenibile per molti settori e per le piccole imprese. Scriva un testo argomentativo per la rivista online di un'associazione di categoria in cui:\n- prende posizione sul tema;\n- considera le differenze tra settori produttivi;\n- propone condizioni o strumenti che renderebbero la misura praticabile.",
+  "task_en": "Some Italian companies are trialling a four-day working week on the same salary. Supporters say it improves well-being and productivity; critics say it is an unsustainable model for many sectors and for small businesses. Write an argumentative text for the online magazine of a trade association in which you:\n- take a stand on the issue;\n- consider the differences between economic sectors;\n- propose conditions or tools that would make the measure workable.",
+  "task_ru": "Некоторые итальянские компании экспериментируют с четырёхдневной рабочей неделей при сохранении зарплаты. По мнению сторонников, это улучшает благополучие и производительность; по мнению критиков, такая модель неприемлема для многих отраслей и для малого бизнеса. Напишите аргументативный текст для онлайн-журнала профессиональной ассоциации, в котором вы:\n- занимаете позицию по этому вопросу;\n- учитываете различия между отраслями;\n- предлагаете условия или инструменты, которые сделали бы эту меру осуществимой.",
+  "checklist_en": [
+   "Task fulfilment: a clear stance, explicit discussion of sector differences, concrete conditions or tools (e.g. tax relief, gradual reduction).",
+   "Argumentation: evidence or examples supporting the thesis; the opposing view is acknowledged and answered.",
+   "Cohesion: paragraphs linked by connectives (del resto, d'altra parte, tuttavia, in definitiva).",
+   "Lexical range: vocabulary of work and economics (produttività, retribuzione, turnazioni, sgravi contributivi).",
+   "Accuracy: congiuntivo in indirect questions and after 'chiunque', comparatives, passive and si-constructions.",
+   "Register: formal, suited to a professional readership; length 250-300 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: чёткая позиция, явное обсуждение различий между отраслями, конкретные условия или инструменты (например, налоговые льготы, постепенное сокращение).",
+   "Аргументация: доказательства или примеры в поддержку тезиса; противоположная точка зрения признана и опровергнута.",
+   "Связность: абзацы связаны коннекторами (del resto, d'altra parte, tuttavia, in definitiva).",
+   "Лексический диапазон: лексика труда и экономики (produttività, retribuzione, turnazioni, sgravi contributivi).",
+   "Грамматическая точность: congiuntivo в косвенных вопросах и после «chiunque», сравнительные конструкции, пассив и конструкции с si.",
+   "Регистр: формальный, рассчитанный на профессиональную аудиторию; объём 250–300 слов."
+  ],
+  "model_it": "Quattro giorni per lavorare meglio, non di meno\n\nLa settimana lavorativa di quattro giorni, sperimentata da alcune aziende anche nel nostro Paese, viene spesso liquidata come un lusso da start-up o, all'opposto, celebrata come la panacea dei mali del lavoro contemporaneo. Credo che meriti invece di essere discussa senza pregiudizi, perché tocca una questione cruciale: il rapporto tra il tempo che dedichiamo al lavoro e il valore che effettivamente produciamo.\n\nLe sperimentazioni condotte all'estero indicano che, a parità di retribuzione, la riduzione dell'orario non ha comportato cali significativi di produttività; anzi, in molti casi sono diminuite le assenze e le dimissioni. Del resto, chiunque abbia lavorato in un ufficio sa quante ore vengano erose da riunioni superflue e da una cultura della presenza che premia chi resta più a lungo alla scrivania, non chi lavora meglio. Ridurre il tempo disponibile costringe a ripensare l'organizzazione e a responsabilizzare le persone.\n\nÈ vero, d'altra parte, che il modello non si presta a essere esteso tale e quale a ogni settore. In un ospedale, in una scuola o nel commercio al dettaglio, accorciare la settimana significa assumere personale aggiuntivo, con costi che una piccola impresa difficilmente potrebbe sostenere. Sarebbe tuttavia miope respingere l'idea in blocco: si potrebbero prevedere turnazioni flessibili o una riduzione graduale dell'orario annuo, sostenuta da sgravi contributivi per le imprese che la adottano.\n\nIl punto, in definitiva, non è lavorare di meno, ma smettere di confondere la quantità di ore con la qualità del lavoro. Un Paese che lavora più ore della media europea pur registrando una produttività tra le più basse farebbe bene a porsi la domanda.",
+  "phrases": [
+   {
+    "it": "viene spesso liquidata come...",
+    "en": "is often dismissed as...",
+    "ru": "часто отметается как..."
+   },
+   {
+    "it": "Credo che meriti di essere discussa senza pregiudizi.",
+    "en": "I believe it deserves to be discussed without prejudice.",
+    "ru": "Я считаю, что это заслуживает непредвзятого обсуждения."
+   },
+   {
+    "it": "a parità di retribuzione",
+    "en": "with pay unchanged, on equal pay",
+    "ru": "при сохранении той же зарплаты"
+   },
+   {
+    "it": "Del resto, chiunque abbia... sa...",
+    "en": "After all, anyone who has... knows...",
+    "ru": "Впрочем, любой, кто..., знает..."
+   },
+   {
+    "it": "È vero, d'altra parte, che...",
+    "en": "It is true, on the other hand, that...",
+    "ru": "С другой стороны, верно и то, что..."
+   },
+   {
+    "it": "non si presta a essere esteso tale e quale a...",
+    "en": "does not lend itself to being applied as it is to...",
+    "ru": "не годится для того, чтобы быть перенесённым в неизменном виде на..."
+   },
+   {
+    "it": "Sarebbe tuttavia miope respingere l'idea in blocco.",
+    "en": "It would, however, be short-sighted to reject the idea wholesale.",
+    "ru": "Однако было бы недальновидно отвергать идею целиком."
+   },
+   {
+    "it": "Il punto, in definitiva, non è..., ma...",
+    "en": "The point, ultimately, is not..., but...",
+    "ru": "В конечном счёте суть не в..., а в..."
+   },
+   {
+    "it": "farebbe bene a porsi la domanda",
+    "en": "would do well to ask itself the question",
+    "ru": "стоило бы задать себе этот вопрос"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "liquidata",
+    "lemma": "liquidare",
+    "en": "dismissed",
+    "ru": "отметённая, сброшенная со счетов"
+   },
+   {
+    "w": "panacea",
+    "lemma": "panacea",
+    "en": "cure-all",
+    "ru": "панацея"
+   },
+   {
+    "w": "erose",
+    "lemma": "erodere",
+    "en": "eaten away",
+    "ru": "съеденные, подточенные"
+   },
+   {
+    "w": "tale e quale",
+    "lemma": "tale e quale",
+    "en": "exactly as it is",
+    "ru": "в точности как есть"
+   },
+   {
+    "w": "miope",
+    "lemma": "miope",
+    "en": "short-sighted",
+    "ru": "недальновидный"
+   },
+   {
+    "w": "sgravi contributivi",
+    "lemma": "sgravio contributivo",
+    "en": "reductions in social-security contributions",
+    "ru": "снижение страховых взносов"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr003"
+ },
+ {
+  "type": "writing",
+  "title_it": "Social network vietati ai minori di quindici anni?",
+  "title_en": "Social media banned for under-15s?",
+  "title_ru": "Запретить соцсети детям до 15 лет?",
+  "instr_it": "Legga attentamente la traccia. Poi scriva un testo argomentativo (da 250 a 300 parole).",
+  "instr_en": "Read the prompt carefully. Then write an argumentative text (250 to 300 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите аргументативный текст (от 250 до 300 слов).",
+  "genre": "testo argomentativo",
+  "min_words": 250,
+  "max_words": 300,
+  "task_it": "In Parlamento è in discussione una proposta di legge che vieterebbe l'iscrizione ai social network ai minori di quindici anni. Le associazioni di genitori sono divise: c'è chi la considera una tutela indispensabile e chi una misura paternalistica e di fatto inapplicabile. Scriva un testo argomentativo per il blog di un'associazione di insegnanti in cui:\n- esprime la Sua posizione sulla proposta;\n- affronta il problema dell'effettiva applicazione del divieto;\n- indica il ruolo che dovrebbero avere la scuola e le piattaforme.\nDia un titolo al Suo testo.",
+  "task_en": "Parliament is debating a bill that would ban under-fifteens from signing up to social networks. Parents' associations are divided: some see it as indispensable protection, others as a paternalistic and practically unenforceable measure. Write an argumentative text for a teachers' association blog in which you:\n- state your position on the proposal;\n- address the problem of actually enforcing the ban;\n- indicate the role that schools and platforms should play.\nGive your text a title.",
+  "task_ru": "В парламенте обсуждается законопроект, запрещающий регистрацию в социальных сетях лицам младше пятнадцати лет. Родительские ассоциации разделились: одни считают его необходимой защитой, другие — патерналистской и фактически невыполнимой мерой. Напишите аргументативный текст для блога ассоциации учителей, в котором вы:\n- излагаете свою позицию по законопроекту;\n- рассматриваете проблему фактического применения запрета;\n- указываете, какую роль должны играть школа и платформы.\nОзаглавьте свой текст.",
+  "checklist_en": [
+   "Task fulfilment: a clear position on the bill, the enforcement problem addressed, the roles of school and platforms specified, a title.",
+   "Argumentation: reasons go beyond moralising (e.g. platform design, attention economy); analogies or examples are relevant.",
+   "Cohesion: clear progression (premise, thesis, limits, proposal, conclusion) with appropriate connectives (detto ciò, infine, insomma).",
+   "Lexical range: vocabulary of digital media and law (piattaforme, soglia d'età, onere della verifica, sanzioni).",
+   "Accuracy: purpose clauses with perché + congiuntivo, congiuntivo after 'credere che basti', conditional for hypotheses.",
+   "Register: formal but engaging, suited to an educated readership; length 250-300 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: чёткая позиция по законопроекту, рассмотрена проблема применения, определена роль школы и платформ, есть заголовок.",
+   "Аргументация: доводы выходят за рамки морализаторства (например, устройство платформ, экономика внимания); аналогии и примеры уместны.",
+   "Связность: ясная последовательность (предпосылка, тезис, ограничения, предложение, вывод) с подходящими связками (detto ciò, infine, insomma).",
+   "Лексический диапазон: лексика цифровых медиа и права (piattaforme, soglia d'età, onere della verifica, sanzioni).",
+   "Грамматическая точность: придаточные цели с perché + congiuntivo, congiuntivo после «credere che basti», condizionale для гипотез.",
+   "Регистр: формальный, но живой, рассчитанный на образованного читателя; объём 250–300 слов."
+  ],
+  "model_it": "Un'età minima per i social: necessaria, ma non sufficiente\n\nPer anni abbiamo trattato i social network come un territorio neutro, nel quale i più giovani si sarebbero mossi con la naturalezza dei «nativi digitali». Oggi sappiamo che quella definizione era un'illusione consolatoria: saper usare uno strumento non significa comprenderne i meccanismi, tanto meno sapersene difendere. È in questa luce che va letta la proposta di vietare l'iscrizione alle piattaforme prima dei quindici anni.\n\nSono favorevole a fissare per legge una soglia d'età, per una ragione che con il moralismo ha poco a che vedere. Le piattaforme sono progettate per catturare l'attenzione il più a lungo possibile, sfruttando meccanismi di gratificazione immediata ai quali un cervello in formazione è particolarmente esposto. Non lasceremmo un tredicenne entrare in una sala giochi a qualsiasi ora; non si vede perché dovremmo considerarlo pronto a gestire da solo un dispositivo che ne riproduce in tasca la logica.\n\nDetto ciò, sarebbe ingenuo credere che basti un divieto. Chiunque abbia un minimo di dimestichezza con la rete sa quanto sia facile dichiarare un'età falsa. Perché la norma non resti lettera morta, l'onere della verifica deve ricadere sulle piattaforme, con sanzioni proporzionate al loro fatturato, e non sulle famiglie, già lasciate sole a fronteggiare un fenomeno che le sovrasta.\n\nInfine, nessuna legge potrà sostituire l'educazione. Se vogliamo che i ragazzi, compiuti quindici anni, non si ritrovino catapultati senza strumenti in un ambiente ostile, la scuola dovrà insegnare fin dalle elementari come funzionano gli algoritmi, chi ne trae profitto e perché. Proteggere i minori, insomma, non vuol dire tenerli lontani dal mondo digitale, ma consentire loro di entrarvi a occhi aperti.",
+  "phrases": [
+   {
+    "it": "È in questa luce che va letta la proposta di...",
+    "en": "It is in this light that the proposal to... should be read.",
+    "ru": "Именно в этом свете следует рассматривать предложение..."
+   },
+   {
+    "it": "per una ragione che con il moralismo ha poco a che vedere",
+    "en": "for a reason that has little to do with moralising",
+    "ru": "по причине, мало связанной с морализаторством"
+   },
+   {
+    "it": "non si vede perché dovremmo...",
+    "en": "there is no reason why we should...",
+    "ru": "непонятно, почему мы должны были бы..."
+   },
+   {
+    "it": "Detto ciò, sarebbe ingenuo credere che basti...",
+    "en": "That said, it would be naive to believe that... is enough.",
+    "ru": "При этом было бы наивно полагать, что достаточно..."
+   },
+   {
+    "it": "Perché la norma non resti lettera morta,...",
+    "en": "So that the rule does not remain a dead letter,...",
+    "ru": "Чтобы норма не осталась мёртвой буквой,..."
+   },
+   {
+    "it": "l'onere della verifica deve ricadere su...",
+    "en": "the burden of verification must fall on...",
+    "ru": "бремя проверки должно лежать на..."
+   },
+   {
+    "it": "Se vogliamo che..., la scuola dovrà...",
+    "en": "If we want..., schools will have to...",
+    "ru": "Если мы хотим, чтобы..., школе придётся..."
+   },
+   {
+    "it": "insomma, non vuol dire..., ma...",
+    "en": "in short, it does not mean..., but...",
+    "ru": "словом, это означает не..., а..."
+   },
+   {
+    "it": "entrarvi a occhi aperti",
+    "en": "to enter it with open eyes",
+    "ru": "войти туда с открытыми глазами"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "illusione consolatoria",
+    "lemma": "illusione consolatoria",
+    "en": "comforting illusion",
+    "ru": "утешительная иллюзия"
+   },
+   {
+    "w": "dimestichezza",
+    "lemma": "dimestichezza",
+    "en": "familiarity, practical knowledge",
+    "ru": "привычность, знакомство (с чем-либо)"
+   },
+   {
+    "w": "lettera morta",
+    "lemma": "lettera morta",
+    "en": "dead letter (an unenforced rule)",
+    "ru": "мёртвая буква (неисполняемая норма)"
+   },
+   {
+    "w": "onere",
+    "lemma": "onere",
+    "en": "burden, onus",
+    "ru": "бремя, обязанность"
+   },
+   {
+    "w": "sovrasta",
+    "lemma": "sovrastare",
+    "en": "overwhelms, towers over",
+    "ru": "превосходит, подавляет"
+   },
+   {
+    "w": "catapultati",
+    "lemma": "catapultare",
+    "en": "thrown suddenly (into)",
+    "ru": "внезапно заброшенные (в)"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr004"
+ },
+ {
+  "type": "writing",
+  "title_it": "Cittadinanza e scuola: lo ius scholae",
+  "title_en": "Citizenship through schooling: ius scholae",
+  "title_ru": "Гражданство через школу: ius scholae",
+  "instr_it": "Legga attentamente la traccia. Poi scriva un testo argomentativo (da 250 a 300 parole).",
+  "instr_en": "Read the prompt carefully. Then write an argumentative text (250 to 300 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите аргументативный текст (от 250 до 300 слов).",
+  "genre": "testo argomentativo",
+  "min_words": 250,
+  "max_words": 300,
+  "task_it": "Si torna a discutere della possibilità di concedere la cittadinanza italiana ai minori di origine straniera che abbiano completato in Italia un ciclo di studi (il cosiddetto ius scholae). Scriva un intervento per la pagina dei commenti di un quotidiano in cui:\n- esprime la Sua opinione sulla proposta;\n- illustra le conseguenze concrete della normativa attuale per i giovani interessati;\n- confuta almeno un argomento contrario.\nDia un titolo al Suo testo.",
+  "task_en": "The debate has resumed on granting Italian citizenship to minors of foreign origin who have completed a cycle of schooling in Italy (so-called ius scholae). Write a piece for the comment page of a daily newspaper in which you:\n- express your opinion on the proposal;\n- illustrate the concrete consequences of the current law for the young people concerned;\n- refute at least one opposing argument.\nGive your text a title.",
+  "task_ru": "Вновь обсуждается возможность предоставлять итальянское гражданство несовершеннолетним иностранного происхождения, окончившим в Италии ступень обучения (так называемый ius scholae). Напишите колонку для страницы комментариев ежедневной газеты, в которой вы:\n- высказываете своё мнение о предложении;\n- показываете конкретные последствия действующего закона для этих молодых людей;\n- опровергаете хотя бы один довод противников.\nОзаглавьте свой текст.",
+  "checklist_en": [
+   "Task fulfilment: an explicit opinion, concrete effects of the current law, at least one counter-argument refuted, a title.",
+   "Argumentation: a vivid opening (example or scene) followed by reasoned analysis; the refutation is logically argued, not just asserted.",
+   "Cohesion: anaphora and connectives (ne deriva, proprio ciò che, insomma) give the text a clear thread.",
+   "Lexical range: legal and civic vocabulary (normativa vigente, requisito, acquisizione, dato anagrafico).",
+   "Accuracy: congiuntivo in relative clauses with a hypothetical antecedent ('chi abbia completato'), agreement with multiple subjects, comparatives (tanto... quanto).",
+   "Register: formal opinion-column style, measured even when critical; length 250-300 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: явно выраженное мнение, конкретные последствия действующего закона, опровергнут хотя бы один контраргумент, заголовок.",
+   "Аргументация: яркое начало (пример или сцена), затем обоснованный анализ; опровержение логически аргументировано, а не просто заявлено.",
+   "Связность: анафора и связки (ne deriva, proprio ciò che, insomma) создают ясную нить текста.",
+   "Лексический диапазон: юридическая и гражданская лексика (normativa vigente, requisito, acquisizione, dato anagrafico).",
+   "Грамматическая точность: congiuntivo в относительных придаточных с гипотетическим антецедентом («chi abbia completato»), согласование с несколькими подлежащими, сравнительные конструкции (tanto... quanto).",
+   "Регистр: формальный стиль колонки мнений, сдержанный даже при критике; объём 250–300 слов."
+  ],
+  "model_it": "Cittadini si diventa sui banchi di scuola\n\nIn molte classi italiane siede almeno un ragazzo che parla con l'accento del quartiere, tifa per la squadra della sua città, ha studiato Dante e la Costituzione come i compagni, eppure per lo Stato resta uno straniero. È a lui che pensa la proposta di riconoscere la cittadinanza a chi abbia completato un ciclo di studi in Italia, il cosiddetto ius scholae, e ritengo che si tratti di una riforma tanto ragionevole quanto tardiva.\n\nLa normativa vigente subordina l'acquisizione della cittadinanza, per chi nasce da genitori stranieri, al compimento dei diciotto anni e a una residenza ininterrotta, requisito che basta un trasferimento temporaneo a far venir meno. Ne deriva una condizione paradossale: giovani pienamente integrati si vedono preclusi i viaggi d'istruzione in alcuni Paesi senza visto, l'accesso a determinati concorsi pubblici e, soprattutto, il pieno riconoscimento di un'appartenenza che di fatto è già la loro.\n\nC'è chi teme che in questo modo la cittadinanza venga «regalata» e che se ne svilisca il valore. L'argomento non regge: il percorso scolastico non è un automatismo, ma un'esperienza lunga e impegnativa, durante la quale si acquisiscono la lingua, la storia e i valori civili del Paese, proprio ciò che dovrebbe fondare il legame con lo Stato, assai più di un dato anagrafico o della cittadinanza di un bisnonno emigrato un secolo fa.\n\nUna società che invecchia rapidamente non può permettersi di trattare come ospiti coloro che ne costituiscono il futuro. Riconoscere loro la cittadinanza non sarebbe una concessione benevola, bensì la presa d'atto di una realtà che la legge si ostina a ignorare.",
+  "phrases": [
+   {
+    "it": "È a lui che pensa la proposta di...",
+    "en": "It is him that the proposal to... has in mind.",
+    "ru": "Именно о нём думают авторы предложения..."
+   },
+   {
+    "it": "una riforma tanto ragionevole quanto tardiva",
+    "en": "a reform as reasonable as it is overdue",
+    "ru": "реформа столь же разумная, сколь и запоздалая"
+   },
+   {
+    "it": "subordina X a Y",
+    "en": "makes X conditional on Y",
+    "ru": "ставит X в зависимость от Y"
+   },
+   {
+    "it": "Ne deriva una condizione paradossale:",
+    "en": "The result is a paradoxical situation:",
+    "ru": "Отсюда вытекает парадоксальная ситуация:"
+   },
+   {
+    "it": "C'è chi teme che...",
+    "en": "Some fear that...",
+    "ru": "Есть те, кто опасается, что..."
+   },
+   {
+    "it": "L'argomento non regge:",
+    "en": "The argument does not hold up:",
+    "ru": "Этот довод не выдерживает критики:"
+   },
+   {
+    "it": "proprio ciò che dovrebbe fondare...",
+    "en": "precisely what should underpin...",
+    "ru": "именно то, на чём должна основываться..."
+   },
+   {
+    "it": "non può permettersi di...",
+    "en": "cannot afford to...",
+    "ru": "не может позволить себе..."
+   },
+   {
+    "it": "non sarebbe una concessione benevola, bensì la presa d'atto di...",
+    "en": "would not be a benevolent concession, but an acknowledgement of...",
+    "ru": "было бы не милостивой уступкой, а признанием..."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "tanto ragionevole quanto tardiva",
+    "lemma": "tanto... quanto",
+    "en": "as reasonable as it is overdue",
+    "ru": "столь же разумная, сколь и запоздалая"
+   },
+   {
+    "w": "far venir meno",
+    "lemma": "venir meno",
+    "en": "to cancel, to cause to lapse",
+    "ru": "сводить на нет, лишать силы"
+   },
+   {
+    "w": "preclusi",
+    "lemma": "precludere",
+    "en": "barred, denied",
+    "ru": "закрытые, недоступные"
+   },
+   {
+    "w": "svilisca",
+    "lemma": "svilire",
+    "en": "cheapens, devalues",
+    "ru": "обесценивает"
+   },
+   {
+    "w": "non regge",
+    "lemma": "reggere",
+    "en": "does not hold up",
+    "ru": "не выдерживает критики"
+   },
+   {
+    "w": "presa d'atto",
+    "lemma": "presa d'atto",
+    "en": "formal acknowledgement",
+    "ru": "официальное признание (факта)"
+   },
+   {
+    "w": "si ostina",
+    "lemma": "ostinarsi",
+    "en": "persists stubbornly",
+    "ru": "упорно продолжает"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr005"
+ },
+ {
+  "type": "writing",
+  "title_it": "Carne coltivata: divieto o regolamentazione?",
+  "title_en": "Cultivated meat: ban or regulation?",
+  "title_ru": "Культивированное мясо: запрет или регулирование?",
+  "instr_it": "Legga attentamente la traccia. Poi scriva un testo argomentativo (da 250 a 300 parole).",
+  "instr_en": "Read the prompt carefully. Then write an argumentative text (250 to 300 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите аргументативный текст (от 250 до 300 слов).",
+  "genre": "testo argomentativo",
+  "min_words": 250,
+  "max_words": 300,
+  "task_it": "L'Italia ha vietato la produzione e la commercializzazione della carne coltivata in laboratorio, motivando la scelta con il principio di precauzione e con la difesa delle filiere agroalimentari tradizionali. Scriva un testo argomentativo destinato a una rivista di divulgazione scientifica in cui:\n- valuta la decisione del legislatore;\n- discute gli argomenti della sicurezza alimentare e della tradizione;\n- considera le implicazioni ambientali ed economiche.\nDia un titolo al Suo testo.",
+  "task_en": "Italy has banned the production and sale of laboratory-grown meat, justifying the choice with the precautionary principle and the defence of traditional agri-food supply chains. Write an argumentative text for a popular-science magazine in which you:\n- assess the legislator's decision;\n- discuss the arguments of food safety and tradition;\n- consider the environmental and economic implications.\nGive your text a title.",
+  "task_ru": "Италия запретила производство и продажу мяса, выращенного в лаборатории, обосновав решение принципом предосторожности и защитой традиционных агропродовольственных цепочек. Напишите аргументативный текст для научно-популярного журнала, в котором вы:\n- оцениваете решение законодателя;\n- обсуждаете доводы о пищевой безопасности и традиции;\n- рассматриваете экологические и экономические последствия.\nОзаглавьте свой текст.",
+  "checklist_en": [
+   "Task fulfilment: a judgement on the ban, both the safety and the tradition arguments discussed, environmental and economic implications considered, a title.",
+   "Argumentation: opposing concerns acknowledged as legitimate before being answered; historical or factual examples support the reasoning.",
+   "Cohesion: clear macro-structure (framing, concession, refutation, broader implications) with connectives such as tuttavia, quanto a, infine.",
+   "Lexical range: scientific and agri-food vocabulary (filiera zootecnica, immettere sul mercato, etichettatura, parere scientifico).",
+   "Accuracy: passato remoto for historical facts, condizionale passato for missed alternatives ('sarebbe stato più lungimirante'), relative 'il che'.",
+   "Register: popular-science, rigorous yet accessible; length 250-300 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: оценка запрета, обсуждены доводы и о безопасности, и о традиции, рассмотрены экологические и экономические последствия, заголовок.",
+   "Аргументация: опасения оппонентов признаны обоснованными, прежде чем на них даётся ответ; исторические или фактические примеры подкрепляют рассуждение.",
+   "Связность: ясная макроструктура (постановка вопроса, уступка, опровержение, более широкие последствия) со связками tuttavia, quanto a, infine.",
+   "Лексический диапазон: научная и агропродовольственная лексика (filiera zootecnica, immettere sul mercato, etichettatura, parere scientifico).",
+   "Грамматическая точность: passato remoto для исторических фактов, condizionale passato для упущенных альтернатив («sarebbe stato più lungimirante»), относительное «il che».",
+   "Регистр: научно-популярный, строгий, но доступный; объём 250–300 слов."
+  ],
+  "model_it": "Vietare prima di sapere: il caso della carne coltivata\n\nQuando una tecnologia alimentare è ancora in fase sperimentale, il legislatore ha davanti a sé due strade: regolamentarla, subordinandone la commercializzazione a controlli rigorosi, oppure vietarla preventivamente. La scelta di proibire la produzione e la vendita di carne coltivata appartiene alla seconda categoria e, a mio parere, tradisce più un riflesso identitario che una valutazione ponderata.\n\nLe preoccupazioni dei sostenitori del divieto non sono infondate. Sappiamo ancora poco degli effetti a lungo termine di questi prodotti, e la tutela di una filiera zootecnica che dà lavoro a migliaia di famiglie è un interesse legittimo. Tuttavia, per la sicurezza alimentare esistono già procedure europee di autorizzazione tra le più severe al mondo: nessun alimento nuovo può essere immesso sul mercato senza un parere scientifico favorevole. Vietarlo a monte significa sostituire il giudizio degli esperti con quello della politica, il che difficilmente può definirsi prudenza.\n\nQuanto alla difesa della tradizione, l'argomento rischia di ritorcersi contro chi lo usa. La cucina italiana è frutto di secoli di contaminazioni: il pomodoro e il mais, oggi emblemi della nostra identità gastronomica, furono a lungo guardati con sospetto. Nessuno, del resto, obbligherebbe il consumatore a preferire una bistecca coltivata a quella di un allevamento locale; un'etichettatura trasparente basterebbe a garantirgli una scelta consapevole.\n\nInfine, chiudendo le porte alla ricerca, il Paese si priva della possibilità di partecipare allo sviluppo di un settore che potrebbe ridurre l'impatto ambientale degli allevamenti intensivi. Sarebbe stato più lungimirante finanziare la sperimentazione e vigilare con rigore, anziché erigere un muro che, prima o poi, i mercati internazionali finiranno per scavalcare.",
+  "phrases": [
+   {
+    "it": "il legislatore ha davanti a sé due strade:",
+    "en": "the legislator has two paths before it:",
+    "ru": "у законодателя есть два пути:"
+   },
+   {
+    "it": "tradisce più un riflesso identitario che una valutazione ponderata",
+    "en": "betrays an identity reflex rather than a considered assessment",
+    "ru": "выдаёт скорее рефлекс самоидентификации, чем взвешенную оценку"
+   },
+   {
+    "it": "Le preoccupazioni... non sono infondate. Tuttavia,...",
+    "en": "The concerns... are not unfounded. However,...",
+    "ru": "Опасения... не беспочвенны. Однако..."
+   },
+   {
+    "it": "il che difficilmente può definirsi prudenza",
+    "en": "which can hardly be called prudence",
+    "ru": "что вряд ли можно назвать осторожностью"
+   },
+   {
+    "it": "Quanto a..., l'argomento rischia di ritorcersi contro chi lo usa.",
+    "en": "As for..., the argument risks backfiring on those who use it.",
+    "ru": "Что касается..., этот довод может обернуться против тех, кто его использует."
+   },
+   {
+    "it": "Nessuno, del resto, obbligherebbe...",
+    "en": "Nobody, after all, would force...",
+    "ru": "Впрочем, никто не стал бы заставлять..."
+   },
+   {
+    "it": "basterebbe a garantirgli una scelta consapevole",
+    "en": "would be enough to guarantee him an informed choice",
+    "ru": "было бы достаточно, чтобы обеспечить ему осознанный выбор"
+   },
+   {
+    "it": "Sarebbe stato più lungimirante + infinito",
+    "en": "It would have been more far-sighted to...",
+    "ru": "Было бы дальновиднее..."
+   },
+   {
+    "it": "anziché erigere un muro",
+    "en": "instead of putting up a wall",
+    "ru": "вместо того чтобы возводить стену"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "ponderata",
+    "lemma": "ponderato",
+    "en": "carefully considered",
+    "ru": "взвешенная"
+   },
+   {
+    "w": "filiera zootecnica",
+    "lemma": "filiera zootecnica",
+    "en": "livestock supply chain",
+    "ru": "животноводческая производственная цепочка"
+   },
+   {
+    "w": "immesso sul mercato",
+    "lemma": "immettere sul mercato",
+    "en": "placed on the market",
+    "ru": "выпущен на рынок"
+   },
+   {
+    "w": "a monte",
+    "lemma": "a monte",
+    "en": "upstream, at the outset",
+    "ru": "заранее, на начальном этапе"
+   },
+   {
+    "w": "ritorcersi",
+    "lemma": "ritorcersi",
+    "en": "to backfire",
+    "ru": "обернуться против"
+   },
+   {
+    "w": "lungimirante",
+    "lemma": "lungimirante",
+    "en": "far-sighted",
+    "ru": "дальновидный"
+   },
+   {
+    "w": "scavalcare",
+    "lemma": "scavalcare",
+    "en": "to climb over, to bypass",
+    "ru": "перелезть, обойти"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr006"
+ },
+ {
+  "type": "writing",
+  "title_it": "Restituire le opere ai Paesi d'origine",
+  "title_en": "Returning artworks to their countries of origin",
+  "title_ru": "Возвращение произведений искусства странам происхождения",
+  "instr_it": "Legga attentamente la traccia. Poi scriva un testo argomentativo (da 250 a 300 parole).",
+  "instr_en": "Read the prompt carefully. Then write an argumentative text (250 to 300 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите аргументативный текст (от 250 до 300 слов).",
+  "genre": "testo argomentativo",
+  "min_words": 250,
+  "max_words": 300,
+  "task_it": "Diversi Paesi africani, asiatici e sudamericani chiedono ai grandi musei europei la restituzione di opere e reperti acquisiti in epoca coloniale. Alcuni direttori temono che si arrivi a «svuotare» i musei; altri ritengono le restituzioni un atto dovuto. Scriva un testo argomentativo per una rivista d'arte in cui:\n- esprime la Sua posizione sulle richieste di restituzione;\n- discute almeno un argomento di chi si oppone;\n- indica criteri o modalità per gestire la questione.\nDia un titolo al Suo testo.",
+  "task_en": "Several African, Asian and South American countries are asking the great European museums to return works and artefacts acquired in the colonial era. Some directors fear that museums will end up being «emptied»; others consider restitution an obligation. Write an argumentative text for an art magazine in which you:\n- state your position on the restitution claims;\n- discuss at least one argument of those who oppose them;\n- indicate criteria or procedures for handling the issue.\nGive your text a title.",
+  "task_ru": "Ряд стран Африки, Азии и Южной Америки требуют от крупных европейских музеев вернуть произведения и артефакты, приобретённые в колониальную эпоху. Некоторые директора опасаются, что музеи будут «опустошены»; другие считают возвращение должным актом. Напишите аргументативный текст для журнала об искусстве, в котором вы:\n- излагаете свою позицию по требованиям о возвращении;\n- обсуждаете хотя бы один довод противников;\n- указываете критерии или порядок решения этого вопроса.\nОзаглавьте свой текст.",
+  "checklist_en": [
+   "Task fulfilment: a clear stance on restitution, at least one opposing argument discussed, criteria or procedures proposed, a title.",
+   "Argumentation: the thesis is nuanced (case-by-case, provenance research) and supported by a relevant example (e.g. Italy's own claims for looted artefacts).",
+   "Cohesion: logical sequence of paragraphs; connectives and anaphora (esso, dunque, quanto a) used precisely.",
+   "Lexical range: vocabulary of heritage and museology (reperti, provenienza, prestiti, mostre itineranti, restauratori).",
+   "Accuracy: congiuntivo after 'ogniqualvolta', 'ove', 'presuppone che'; conditional in reported objections ('non disporrebbero').",
+   "Register: formal and essayistic, critical without polemic excess; length 250-300 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: чёткая позиция по возвращению, обсуждён хотя бы один довод противников, предложены критерии или процедуры, заголовок.",
+   "Аргументация: тезис нюансирован (рассмотрение каждого случая, исследование происхождения) и подкреплён уместным примером (например, собственные требования Италии вернуть похищенные предметы).",
+   "Связность: логичная последовательность абзацев; точное использование связок и анафоры (esso, dunque, quanto a).",
+   "Лексический диапазон: лексика культурного наследия и музейного дела (reperti, provenienza, prestiti, mostre itineranti, restauratori).",
+   "Грамматическая точность: congiuntivo после «ogniqualvolta», «ove», «presuppone che»; condizionale в пересказе возражений («non disporrebbero»).",
+   "Регистр: формальный, эссеистический, критичный без полемических перегибов; объём 250–300 слов."
+  ],
+  "model_it": "Restituire non significa svuotare i musei\n\nPer oltre due secoli i grandi musei europei si sono presentati come custodi universali del patrimonio dell'umanità. Che una parte di quelle collezioni sia stata acquisita in contesti di dominio coloniale, attraverso saccheggi o compravendite tutt'altro che libere, è un fatto ormai difficilmente contestabile. La domanda, dunque, non è se il problema esista, ma come affrontarlo.\n\nRitengo che le richieste di restituzione vadano accolte ogniqualvolta la ricerca sulla provenienza dimostri un'acquisizione illecita o estorta. Non si tratta di un gesto di contrizione, ma di coerenza: l'Italia stessa ha condotto per decenni battaglie diplomatiche e giudiziarie per riportare a casa reperti trafugati e venduti all'estero, e non potrebbe invocare per sé un principio che nega agli altri.\n\nSi obietta spesso che i Paesi richiedenti non disporrebbero delle strutture necessarie alla conservazione, e che le opere sarebbero più al sicuro, e più visibili, nelle sale di Londra o di Parigi. È un argomento che sa di paternalismo: presuppone che il diritto di un popolo sui propri beni dipenda dal giudizio altrui sulla sua capacità di custodirli. Ove esistano lacune effettive, la soluzione è la cooperazione, con la formazione di restauratori e progetti museali condivisi, non la detenzione a tempo indeterminato.\n\nQuanto al timore di vedere i musei svuotati, esso appare largamente infondato. Le richieste riguardano oggetti specifici e documentati, non intere collezioni; e la restituzione può aprire la strada a prestiti di lunga durata e a mostre itineranti, capaci di far circolare le opere anziché immobilizzarle. Un museo che rilegge criticamente la propria storia non perde autorevolezza: la guadagna.",
+  "phrases": [
+   {
+    "it": "è un fatto ormai difficilmente contestabile",
+    "en": "is by now a fact that can hardly be disputed",
+    "ru": "это уже практически неоспоримый факт"
+   },
+   {
+    "it": "La domanda, dunque, non è se..., ma come...",
+    "en": "The question, then, is not whether..., but how...",
+    "ru": "Таким образом, вопрос не в том, существует ли..., а в том, как..."
+   },
+   {
+    "it": "ogniqualvolta la ricerca dimostri...",
+    "en": "whenever research shows...",
+    "ru": "всякий раз, когда исследование доказывает..."
+   },
+   {
+    "it": "Non si tratta di un gesto di contrizione, ma di coerenza.",
+    "en": "It is not a gesture of contrition, but of consistency.",
+    "ru": "Речь идёт не о жесте раскаяния, а о последовательности."
+   },
+   {
+    "it": "non potrebbe invocare per sé un principio che nega agli altri",
+    "en": "could not invoke for itself a principle it denies to others",
+    "ru": "не могла бы ссылаться для себя на принцип, в котором отказывает другим"
+   },
+   {
+    "it": "Si obietta spesso che...",
+    "en": "It is often objected that...",
+    "ru": "Часто возражают, что..."
+   },
+   {
+    "it": "È un argomento che sa di paternalismo.",
+    "en": "It is an argument that smacks of paternalism.",
+    "ru": "Это довод, отдающий патернализмом."
+   },
+   {
+    "it": "Ove esistano lacune effettive,...",
+    "en": "Where real gaps exist,...",
+    "ru": "Там, где существуют реальные пробелы,..."
+   },
+   {
+    "it": "non perde autorevolezza: la guadagna",
+    "en": "does not lose authority: it gains it",
+    "ru": "не теряет авторитет, а приобретает его"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "saccheggi",
+    "lemma": "saccheggio",
+    "en": "looting",
+    "ru": "разграбления"
+   },
+   {
+    "w": "estorta",
+    "lemma": "estorcere",
+    "en": "extorted",
+    "ru": "вымогательски полученная"
+   },
+   {
+    "w": "contrizione",
+    "lemma": "contrizione",
+    "en": "contrition",
+    "ru": "раскаяние"
+   },
+   {
+    "w": "trafugati",
+    "lemma": "trafugare",
+    "en": "smuggled away, stolen",
+    "ru": "тайно похищенные"
+   },
+   {
+    "w": "sa di paternalismo",
+    "lemma": "sapere di",
+    "en": "smacks of paternalism",
+    "ru": "отдаёт патернализмом"
+   },
+   {
+    "w": "Ove",
+    "lemma": "ove",
+    "en": "where, if (formal)",
+    "ru": "где, если (книжн.)"
+   },
+   {
+    "w": "detenzione",
+    "lemma": "detenzione",
+    "en": "possession, holding",
+    "ru": "удержание, владение"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr007"
+ },
+ {
+  "type": "writing",
+  "title_it": "Ripopolare le aree interne",
+  "title_en": "Repopulating Italy's inland areas",
+  "title_ru": "Как вернуть жителей во внутренние районы",
+  "instr_it": "Legga attentamente la traccia. Poi scriva un testo argomentativo (da 250 a 300 parole).",
+  "instr_en": "Read the prompt carefully. Then write an argumentative text (250 to 300 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите аргументативный текст (от 250 до 300 слов).",
+  "genre": "testo argomentativo",
+  "min_words": 250,
+  "max_words": 300,
+  "task_it": "Per contrastare lo spopolamento delle aree interne, molti comuni offrono case a un euro, contributi a fondo perduto e agevolazioni fiscali a chi decide di trasferirsi. Scriva un testo argomentativo per un quotidiano regionale in cui:\n- valuta l'efficacia di questi incentivi;\n- individua le cause profonde dell'abbandono dei piccoli centri;\n- propone le misure che ritiene prioritarie.\nDia un titolo al Suo testo.",
+  "task_en": "To counter the depopulation of inland areas, many municipalities offer one-euro houses, non-repayable grants and tax breaks to people who decide to move there. Write an argumentative text for a regional daily in which you:\n- assess the effectiveness of these incentives;\n- identify the underlying causes of the abandonment of small towns;\n- propose the measures you consider priorities.\nGive your text a title.",
+  "task_ru": "Чтобы противостоять обезлюдению внутренних районов, многие коммуны предлагают дома за один евро, безвозвратные субсидии и налоговые льготы тем, кто решит туда переехать. Напишите аргументативный текст для региональной газеты, в котором вы:\n- оцениваете эффективность этих стимулов;\n- называете глубинные причины того, что люди покидают маленькие населённые пункты;\n- предлагаете меры, которые считаете приоритетными.\nОзаглавьте свой текст.",
+  "checklist_en": [
+   "Task fulfilment: incentives assessed, root causes identified (services, transport, health, schools), priority measures proposed, a title.",
+   "Argumentation: concrete details make the argument credible; an effective analogy or comparison supports the thesis.",
+   "Cohesion: the text moves from description to critique to proposal with clear connectives (ma, a condizione che, in definitiva).",
+   "Lexical range: vocabulary of territory and public policy (a fondo perduto, banda larga, presidio, dissesto idrogeologico).",
+   "Accuracy: congiuntivo after 'non sostengo che', 'a condizione che', indirect questions; passato remoto in historical comparison.",
+   "Register: formal journalistic, engaged but not rhetorical; length 250-300 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: оценены стимулы, названы глубинные причины (услуги, транспорт, здравоохранение, школы), предложены приоритетные меры, заголовок.",
+   "Аргументация: конкретные детали делают аргументацию убедительной; удачная аналогия или сравнение подкрепляет тезис.",
+   "Связность: текст переходит от описания к критике и предложению с ясными связками (ma, a condizione che, in definitiva).",
+   "Лексический диапазон: лексика территориальной и публичной политики (a fondo perduto, banda larga, presidio, dissesto idrogeologico).",
+   "Грамматическая точность: congiuntivo после «non sostengo che», «a condizione che», в косвенных вопросах; passato remoto в историческом сравнении.",
+   "Регистр: формальный публицистический, заинтересованный, но без риторики; объём 250–300 слов."
+  ],
+  "model_it": "Borghi a un euro, servizi a zero?\n\nNegli ultimi anni le iniziative per ripopolare i borghi delle aree interne si sono moltiplicate: case vendute al prezzo simbolico di un euro, contributi a fondo perduto per chi vi trasferisce la residenza, bandi per giovani imprenditori. Iniziative lodevoli, che hanno avuto il merito di riportare l'attenzione su territori a lungo dimenticati; ma è lecito chiedersi se siano all'altezza di un fenomeno dalle radici così profonde.\n\nChi lascia un paese dell'Appennino non lo fa per il costo delle abitazioni, che è già irrisorio, bensì perché vi mancano le condizioni minime per una vita dignitosa: la scuola più vicina dista un'ora di corriera, il punto nascita è stato chiuso, il medico di base riceve due mattine a settimana. Offrire una casa a prezzo stracciato a una famiglia senza garantirle questi servizi è come regalare un'automobile a chi vive in un luogo privo di strade.\n\nNon sostengo che gli incentivi siano inutili. Possono attirare chi, grazie al lavoro da remoto, è oggi libero di scegliere dove vivere, a condizione che la connessione sia adeguata: una banda larga affidabile è per un borgo ciò che fu la ferrovia per le città dell'Ottocento. Ma senza un investimento strutturale nei servizi pubblici, i nuovi arrivati rischiano di andarsene alla prima difficoltà.\n\nRipopolare le aree interne, in definitiva, non è un'operazione di marketing territoriale, ma una scelta politica di lungo periodo. Occorre decidere se il presidio umano delle montagne e delle colline sia un bene collettivo, indispensabile per la manutenzione del territorio e la prevenzione del dissesto idrogeologico, e, in caso affermativo, finanziarlo di conseguenza.",
+  "phrases": [
+   {
+    "it": "Iniziative lodevoli, che hanno avuto il merito di...",
+    "en": "Commendable initiatives, which have had the merit of...",
+    "ru": "Похвальные инициативы, заслуга которых в том, что..."
+   },
+   {
+    "it": "è lecito chiedersi se siano all'altezza di...",
+    "en": "it is legitimate to ask whether they are equal to...",
+    "ru": "правомерно спросить, соответствуют ли они масштабу..."
+   },
+   {
+    "it": "non lo fa per..., bensì perché...",
+    "en": "does not do so because of..., but because...",
+    "ru": "делает это не из-за..., а потому что..."
+   },
+   {
+    "it": "è come regalare X a chi...",
+    "en": "is like giving X to someone who...",
+    "ru": "это всё равно что дарить X тому, кто..."
+   },
+   {
+    "it": "Non sostengo che... siano inutili.",
+    "en": "I am not claiming that... are useless.",
+    "ru": "Я не утверждаю, что... бесполезны."
+   },
+   {
+    "it": "a condizione che + congiuntivo",
+    "en": "provided that",
+    "ru": "при условии, что"
+   },
+   {
+    "it": "è per X ciò che fu Y per Z",
+    "en": "is to X what Y was to Z",
+    "ru": "для X это то же, чем Y было для Z"
+   },
+   {
+    "it": "rischiano di andarsene alla prima difficoltà",
+    "en": "are likely to leave at the first difficulty",
+    "ru": "рискуют уехать при первой же трудности"
+   },
+   {
+    "it": "e, in caso affermativo, finanziarlo di conseguenza",
+    "en": "and, if so, fund it accordingly",
+    "ru": "и, если да, финансировать соответственно"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "a fondo perduto",
+    "lemma": "a fondo perduto",
+    "en": "non-repayable (grant)",
+    "ru": "безвозвратный (грант)"
+   },
+   {
+    "w": "lodevoli",
+    "lemma": "lodevole",
+    "en": "praiseworthy",
+    "ru": "похвальные"
+   },
+   {
+    "w": "irrisorio",
+    "lemma": "irrisorio",
+    "en": "negligible, derisory",
+    "ru": "ничтожный, смехотворный"
+   },
+   {
+    "w": "corriera",
+    "lemma": "corriera",
+    "en": "country bus, coach",
+    "ru": "междугородный (сельский) автобус"
+   },
+   {
+    "w": "prezzo stracciato",
+    "lemma": "prezzo stracciato",
+    "en": "rock-bottom price",
+    "ru": "бросовая цена"
+   },
+   {
+    "w": "presidio",
+    "lemma": "presidio",
+    "en": "(human) presence guarding a territory",
+    "ru": "присутствие (людей), охраняющее территорию"
+   },
+   {
+    "w": "dissesto idrogeologico",
+    "lemma": "dissesto idrogeologico",
+    "en": "landslide and flood instability",
+    "ru": "гидрогеологическая неустойчивость (оползни, наводнения)"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr008"
+ },
+ {
+  "type": "writing",
+  "title_it": "Linguaggio inclusivo e schwa",
+  "title_en": "Inclusive language and the schwa",
+  "title_ru": "Инклюзивный язык и шва",
+  "instr_it": "Legga attentamente la traccia. Poi scriva un testo argomentativo (da 250 a 300 parole).",
+  "instr_en": "Read the prompt carefully. Then write an argumentative text (250 to 300 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите аргументативный текст (от 250 до 300 слов).",
+  "genre": "testo argomentativo",
+  "min_words": 250,
+  "max_words": 300,
+  "task_it": "Un'università ha deciso di adottare lo schwa (ə) nei propri documenti ufficiali per evitare il maschile cosiddetto «non marcato» (ad esempio «carə studentə» invece di «cari studenti»). La scelta ha suscitato un acceso dibattito. Scriva un testo argomentativo per il periodico dell'ateneo in cui:\n- esprime la Sua opinione sulla decisione;\n- distingue tra il problema sollevato e la soluzione adottata;\n- indica eventuali alternative.\nDia un titolo al Suo testo.",
+  "task_en": "A university has decided to adopt the schwa (ə) in its official documents to avoid the so-called «unmarked» masculine (e.g. «carə studentə» instead of «cari studenti»). The choice has sparked a heated debate. Write an argumentative text for the university periodical in which you:\n- express your opinion on the decision;\n- distinguish between the problem raised and the solution adopted;\n- indicate possible alternatives.\nGive your text a title.",
+  "task_ru": "Один университет решил использовать шва (ə) в официальных документах, чтобы избежать так называемого «немаркированного» мужского рода (например, «carə studentə» вместо «cari studenti»). Это решение вызвало бурную дискуссию. Напишите аргументативный текст для университетского издания, в котором вы:\n- высказываете своё мнение о решении;\n- разграничиваете поднятую проблему и принятое решение;\n- указываете возможные альтернативы.\nОзаглавьте свой текст.",
+  "checklist_en": [
+   "Task fulfilment: an opinion on the decision, a clear distinction between problem and solution, at least one alternative, a title.",
+   "Argumentation: the writer avoids caricaturing either side and grounds the reasoning in linguistic and accessibility arguments.",
+   "Cohesion: contrastive structure (il problema esiste... lo schwa, invece...) with precise connectives and anaphora.",
+   "Lexical range: metalinguistic vocabulary (maschile non marcato, femminili professionali, accordi, sdoppiamento, perifrasi).",
+   "Accuracy: congiuntivo after 'non stupisce che', 'purché'; impersonal si with clitics ('le si lasci'); cleft sentences.",
+   "Register: academic-journalistic, balanced and precise; length 250-300 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: мнение о решении, чёткое разграничение проблемы и решения, хотя бы одна альтернатива, заголовок.",
+   "Аргументация: автор не карикатурит ни одну из сторон и опирается на лингвистические доводы и доводы доступности.",
+   "Связность: контрастная структура (il problema esiste... lo schwa, invece...) с точными связками и анафорой.",
+   "Лексический диапазон: металингвистическая лексика (maschile non marcato, femminili professionali, accordi, sdoppiamento, perifrasi).",
+   "Грамматическая точность: congiuntivo после «non stupisce che», «purché»; безличное si с клитиками («le si lasci»); выделительные конструкции.",
+   "Регистр: академически-публицистический, взвешенный и точный; объём 250–300 слов."
+  ],
+  "model_it": "La lingua cambia, ma non per decreto\n\nIl dibattito sul linguaggio inclusivo, e in particolare sull'uso dello schwa per evitare il maschile cosiddetto «non marcato», suscita reazioni di rara veemenza: c'è chi vi scorge un attentato alla lingua di Dante e chi, al contrario, considera ogni riserva un sintomo di conservatorismo. Vorrei provare a uscire da questa contrapposizione, distinguendo tra il problema, che considero reale, e la soluzione adottata, che mi lascia perplesso.\n\nIl problema esiste. Una lingua in cui «i professori» indica indifferentemente uomini e donne, mentre «le professoresse» esclude gli uomini, riflette una gerarchia sedimentata nei secoli, e non stupisce che molte persone non vi si riconoscano. L'uso dei femminili professionali, come la sindaca o l'ingegnera, è anzi del tutto conforme alle regole della grammatica italiana, e le resistenze che incontra hanno più a che fare con le abitudini che con la correttezza.\n\nLo schwa, invece, pone difficoltà di altra natura. Non ha una pronuncia condivisa nella maggior parte delle varietà regionali, complica la lettura per le persone con dislessia e per chi si serve di sintetizzatori vocali, e obbliga a ripensare l'intero sistema degli accordi. Introdurlo in documenti ufficiali, che devono essere comprensibili a tutti, rischierebbe di produrre un'esclusione nuova nel tentativo di sanarne una antica.\n\nEsistono del resto strategie meno dirompenti: le forme collettive («il personale docente»), lo sdoppiamento, le perifrasi. Sarà poi l'uso dei parlanti, e non un regolamento d'ateneo, a stabilire quali innovazioni attecchiranno. La storia dell'italiano insegna che la lingua sa accogliere il nuovo, purché le si lasci il tempo di metabolizzarlo.",
+  "phrases": [
+   {
+    "it": "suscita reazioni di rara veemenza",
+    "en": "provokes reactions of rare vehemence",
+    "ru": "вызывает реакции редкой горячности"
+   },
+   {
+    "it": "c'è chi vi scorge... e chi, al contrario,...",
+    "en": "some see in it..., while others, on the contrary,...",
+    "ru": "одни видят в этом..., а другие, напротив,..."
+   },
+   {
+    "it": "Vorrei provare a uscire da questa contrapposizione.",
+    "en": "I would like to try to move beyond this opposition.",
+    "ru": "Я хотел бы попытаться выйти за рамки этого противостояния."
+   },
+   {
+    "it": "la soluzione adottata, che mi lascia perplesso",
+    "en": "the solution adopted, which leaves me doubtful",
+    "ru": "принятое решение, которое вызывает у меня сомнения"
+   },
+   {
+    "it": "non stupisce che + congiuntivo",
+    "en": "it is not surprising that",
+    "ru": "неудивительно, что"
+   },
+   {
+    "it": "hanno più a che fare con... che con...",
+    "en": "have more to do with... than with...",
+    "ru": "больше связаны с..., чем с..."
+   },
+   {
+    "it": "pone difficoltà di altra natura",
+    "en": "raises difficulties of a different kind",
+    "ru": "создаёт трудности иного рода"
+   },
+   {
+    "it": "nel tentativo di sanarne una antica",
+    "en": "in the attempt to remedy an old one",
+    "ru": "в попытке исправить давнюю (несправедливость)"
+   },
+   {
+    "it": "Sarà l'uso dei parlanti, e non..., a stabilire...",
+    "en": "It will be the speakers' usage, not..., that decides...",
+    "ru": "Решать будет узус носителей, а не..."
+   },
+   {
+    "it": "purché le si lasci il tempo di metabolizzarlo",
+    "en": "provided it is given time to absorb it",
+    "ru": "при условии, что ему дадут время это усвоить"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "veemenza",
+    "lemma": "veemenza",
+    "en": "vehemence",
+    "ru": "горячность, неистовость"
+   },
+   {
+    "w": "scorge",
+    "lemma": "scorgere",
+    "en": "sees, discerns",
+    "ru": "усматривает, различает"
+   },
+   {
+    "w": "sedimentata",
+    "lemma": "sedimentare",
+    "en": "layered, deposited over time",
+    "ru": "накопившаяся, отложившаяся"
+   },
+   {
+    "w": "sanarne",
+    "lemma": "sanare",
+    "en": "to remedy (one of them)",
+    "ru": "исправить (одну из них)"
+   },
+   {
+    "w": "dirompenti",
+    "lemma": "dirompente",
+    "en": "disruptive",
+    "ru": "радикальные, подрывные"
+   },
+   {
+    "w": "attecchiranno",
+    "lemma": "attecchire",
+    "en": "will take root",
+    "ru": "приживутся"
+   },
+   {
+    "w": "metabolizzarlo",
+    "lemma": "metabolizzare",
+    "en": "to absorb, to digest (fig.)",
+    "ru": "усвоить, переварить (перен.)"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr009"
+ },
+ {
+  "type": "writing",
+  "title_it": "Il ritorno del nucleare in Italia",
+  "title_en": "The return of nuclear power in Italy",
+  "title_ru": "Возвращение атомной энергетики в Италию",
+  "instr_it": "Legga attentamente la traccia. Poi scriva un testo argomentativo (da 250 a 300 parole).",
+  "instr_en": "Read the prompt carefully. Then write an argumentative text (250 to 300 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите аргументативный текст (от 250 до 300 слов).",
+  "genre": "testo argomentativo",
+  "min_words": 250,
+  "max_words": 300,
+  "task_it": "Dopo i referendum del 1987 e del 2011, in Italia si torna a parlare di energia nucleare, in particolare di piccoli reattori modulari di nuova generazione. Scriva un testo argomentativo per un mensile di politica ed economia in cui:\n- presenta gli argomenti a favore e contro il ritorno al nucleare;\n- esprime e motiva la Sua posizione;\n- considera i tempi e le condizioni necessarie per un'eventuale reintroduzione.\nDia un titolo al Suo testo.",
+  "task_en": "After the referendums of 1987 and 2011, nuclear energy is being discussed again in Italy, in particular new-generation small modular reactors. Write an argumentative text for a monthly politics and economics magazine in which you:\n- present the arguments for and against a return to nuclear power;\n- state and justify your position;\n- consider the timescales and conditions needed for any reintroduction.\nGive your text a title.",
+  "task_ru": "После референдумов 1987 и 2011 годов в Италии вновь заговорили об атомной энергетике, в частности о малых модульных реакторах нового поколения. Напишите аргументативный текст для ежемесячного политико-экономического журнала, в котором вы:\n- представляете доводы за и против возвращения к атомной энергетике;\n- излагаете и обосновываете свою позицию;\n- рассматриваете сроки и условия, необходимые для возможного возвращения.\nОзаглавьте свой текст.",
+  "checklist_en": [
+   "Task fulfilment: pros and cons presented, a justified personal stance, timescales and preconditions (regulation, waste storage, skills) discussed, a title.",
+   "Argumentation: fair treatment of the opposing side; the decisive argument (time) is clearly identified and developed.",
+   "Cohesion: clear sequence (context, pros, key problem, conclusion) with connectives such as tuttavia, insomma, non per questo.",
+   "Lexical range: energy and policy vocabulary (decarbonizzazione, scorie, reti di accumulo, fornitura stabile).",
+   "Accuracy: congiuntivo after 'prima che', 'lasciare che'; condizionale for hypotheses; futuro anteriore/passive infinitive ('dovranno essere già stati raggiunti').",
+   "Register: formal analytical style suited to a politics-economics readership; length 250-300 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: представлены доводы за и против, обоснованная личная позиция, обсуждены сроки и предпосылки (регулирование, хранение отходов, кадры), заголовок.",
+   "Аргументация: честное изложение противоположной стороны; решающий довод (время) ясно обозначен и развит.",
+   "Связность: ясная последовательность (контекст, доводы «за», ключевая проблема, вывод) со связками tuttavia, insomma, non per questo.",
+   "Лексический диапазон: лексика энергетики и политики (decarbonizzazione, scorie, reti di accumulo, fornitura stabile).",
+   "Грамматическая точность: congiuntivo после «prima che», «lasciare che»; condizionale для гипотез; сложные пассивные формы («dovranno essere già stati raggiunti»).",
+   "Регистр: формальный аналитический стиль для политико-экономической аудитории; объём 250–300 слов."
+  ],
+  "model_it": "Il ritorno dell'atomo: una scommessa sul tempo\n\nL'Italia ha già detto no all'energia nucleare per due volte, con i referendum del 1987 e del 2011, entrambi celebrati all'indomani di gravi incidenti. Oggi, di fronte all'urgenza climatica e alla vulnerabilità di un Paese che importa gran parte dell'energia che consuma, se ne torna a ipotizzare la reintroduzione, puntando sui piccoli reattori modulari. È una prospettiva che merita di essere valutata senza tabù, ma anche senza illusioni.\n\nA favore dell'atomo militano argomenti non trascurabili: produce elettricità senza emissioni dirette di anidride carbonica e garantisce una fornitura stabile, indipendente dalle condizioni meteorologiche. Chi ne respinge a priori ogni forma dovrebbe almeno riconoscere che rinunciarvi ha significato, per decenni, bruciare più gas e carbone.\n\nIl nodo, tuttavia, è il tempo. I reattori modulari sono per lo più ancora prototipi; prima che possano entrare in funzione su scala industriale nel nostro Paese occorrerebbero una normativa ex novo, un'autorità di controllo, personale formato e, soprattutto, un deposito per le scorie, che l'Italia attende invano da oltre vent'anni. Nella migliore delle ipotesi, insomma, il nucleare contribuirebbe alla decarbonizzazione quando gli obiettivi più impegnativi dovranno essere già stati raggiunti.\n\nNon per questo la ricerca va abbandonata: sarebbe un errore precludersi un'opzione che potrebbe rivelarsi preziosa nella seconda metà del secolo. Ma sarebbe un errore ancora più grave lasciare che il dibattito sull'atomo distolga risorse e attenzione da ciò che si può fare subito, ossia rinnovabili, sistemi di accumulo ed efficienza energetica, o che diventi, per l'ennesima volta, un comodo alibi per rinviare scelte non più differibili.",
+  "phrases": [
+   {
+    "it": "merita di essere valutata senza tabù, ma anche senza illusioni",
+    "en": "deserves to be assessed without taboos, but also without illusions",
+    "ru": "заслуживает оценки без табу, но и без иллюзий"
+   },
+   {
+    "it": "A favore di X militano argomenti non trascurabili:",
+    "en": "There are significant arguments in favour of X:",
+    "ru": "В пользу X говорят немаловажные доводы:"
+   },
+   {
+    "it": "Chi... dovrebbe almeno riconoscere che...",
+    "en": "Those who... should at least acknowledge that...",
+    "ru": "Тем, кто..., следовало бы хотя бы признать, что..."
+   },
+   {
+    "it": "Il nodo, tuttavia, è...",
+    "en": "The crux, however, is...",
+    "ru": "Однако загвоздка в том, что..."
+   },
+   {
+    "it": "prima che possano..., occorrerebbero...",
+    "en": "before they could..., one would need...",
+    "ru": "прежде чем они смогут..., понадобились бы..."
+   },
+   {
+    "it": "Nella migliore delle ipotesi,...",
+    "en": "In the best-case scenario,...",
+    "ru": "В лучшем случае..."
+   },
+   {
+    "it": "Non per questo... va abbandonata.",
+    "en": "That is no reason to abandon...",
+    "ru": "Это не повод отказываться от..."
+   },
+   {
+    "it": "sarebbe un errore ancora più grave lasciare che + congiuntivo",
+    "en": "it would be an even graver mistake to let...",
+    "ru": "было бы ещё более серьёзной ошибкой позволить..."
+   },
+   {
+    "it": "un comodo alibi per rinviare scelte non più differibili",
+    "en": "a convenient excuse to postpone choices that can no longer be delayed",
+    "ru": "удобный предлог, чтобы откладывать решения, которые больше нельзя откладывать"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "all'indomani",
+    "lemma": "all'indomani di",
+    "en": "in the immediate aftermath of",
+    "ru": "сразу после"
+   },
+   {
+    "w": "militano",
+    "lemma": "militare (a favore di)",
+    "en": "weigh, speak (in favour of)",
+    "ru": "говорят (в пользу)"
+   },
+   {
+    "w": "ex novo",
+    "lemma": "ex novo",
+    "en": "from scratch",
+    "ru": "заново, с нуля"
+   },
+   {
+    "w": "scorie",
+    "lemma": "scorie",
+    "en": "(radioactive) waste",
+    "ru": "(радиоактивные) отходы"
+   },
+   {
+    "w": "invano",
+    "lemma": "invano",
+    "en": "in vain",
+    "ru": "напрасно"
+   },
+   {
+    "w": "distolga",
+    "lemma": "distogliere",
+    "en": "diverts",
+    "ru": "отвлекает"
+   },
+   {
+    "w": "differibili",
+    "lemma": "differibile",
+    "en": "postponable",
+    "ru": "допускающие отсрочку"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr010"
+ },
+ {
+  "type": "writing",
+  "title_it": "Reclamo per la riduzione degli orari della biblioteca",
+  "title_en": "Complaint about reduced library opening hours",
+  "title_ru": "Жалоба на сокращение часов работы библиотеки",
+  "instr_it": "Legga attentamente la traccia. Poi scriva una lettera formale (da 150 a 200 parole).",
+  "instr_en": "Read the prompt carefully. Then write a formal letter (150 to 200 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите официальное письмо (от 150 до 200 слов).",
+  "genre": "lettera formale (reclamo)",
+  "min_words": 150,
+  "max_words": 200,
+  "task_it": "Il Comune della Sua città ha deciso di ridurre drasticamente l'orario di apertura della biblioteca del Suo quartiere, per motivi di bilancio. Scriva una lettera all'Assessora alla Cultura in cui:\n- si presenta e spiega a nome di chi scrive;\n- descrive il provvedimento e le sue conseguenze per gli utenti;\n- esprime il Suo dissenso in modo argomentato;\n- avanza richieste e proposte concrete.",
+  "task_en": "Your city council has decided to cut drastically the opening hours of your neighbourhood library, for budget reasons. Write a letter to the councillor for culture in which you:\n- introduce yourself and explain on whose behalf you are writing;\n- describe the measure and its consequences for users;\n- express your disagreement with reasoned arguments;\n- make concrete requests and proposals.",
+  "task_ru": "Мэрия вашего города решила резко сократить часы работы библиотеки вашего района по бюджетным причинам. Напишите письмо советнице по культуре, в котором вы:\n- представляетесь и объясняете, от чьего имени пишете;\n- описываете принятую меру и её последствия для читателей;\n- аргументированно выражаете несогласие;\n- выдвигаете конкретные требования и предложения.",
+  "checklist_en": [
+   "Task fulfilment: all four points covered (who is writing, the measure and its effects, reasoned disagreement, concrete requests).",
+   "Letter conventions: appropriate opening (Gentile Assessora), formal closing formula, signature; capitalised courtesy pronouns (Lei, Suo).",
+   "Organisation: one function per paragraph, logical progression from facts to requests.",
+   "Lexical range: administrative and civic vocabulary (provvedimento, utenza, servizio di prossimità, riscontro).",
+   "Accuracy: concessive gerund (pur comprendendo), congiuntivo after 'riteniamo che', relative clauses, future for announced changes.",
+   "Register: firm but courteous, never aggressive; length 150-200 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: охвачены все четыре пункта (кто пишет, мера и её последствия, аргументированное несогласие, конкретные требования).",
+   "Конвенции письма: уместное обращение (Gentile Assessora), формальная заключительная формула, подпись; вежливые местоимения с заглавной буквы (Lei, Suo).",
+   "Организация: одна функция на абзац, логичный переход от фактов к требованиям.",
+   "Лексический диапазон: административная и гражданская лексика (provvedimento, utenza, servizio di prossimità, riscontro).",
+   "Грамматическая точность: уступительный герундий (pur comprendendo), congiuntivo после «riteniamo che», относительные придаточные, будущее время для объявленных изменений.",
+   "Регистр: твёрдый, но вежливый, без агрессии; объём 150–200 слов."
+  ],
+  "model_it": "Gentile Assessora,\n\nmi rivolgo a Lei in qualità di utente assidua della Biblioteca civica di San Lorenzo e a nome degli oltre duecento cittadini che hanno sottoscritto la petizione allegata.\n\nAbbiamo appreso con sconcerto che, a partire dal prossimo mese, l'orario di apertura sarà ridotto a tre mattine settimanali, con la chiusura totale del sabato e delle fasce pomeridiane. Tale decisione, comunicata con un semplice avviso affisso all'ingresso e senza alcun confronto con l'utenza, penalizza proprio chi della biblioteca fa un uso quotidiano: studenti, lavoratori, anziani che vi trovano un luogo di socialità.\n\nPur comprendendo le difficoltà di bilancio in cui versa l'Amministrazione, riteniamo che un servizio culturale di prossimità non possa essere considerato un costo da comprimere, bensì un investimento nella coesione del quartiere.\n\nLe chiediamo pertanto di riconsiderare il provvedimento, valutando soluzioni alternative quali il ricorso ai volontari del servizio civile o la condivisione del personale con altre sedi, e di convocare quanto prima un incontro pubblico con i cittadini.\n\nConfidando in un Suo cortese riscontro, porgo distinti saluti.\n\nMarta Ferri",
+  "phrases": [
+   {
+    "it": "Mi rivolgo a Lei in qualità di...",
+    "en": "I am writing to you in my capacity as...",
+    "ru": "Обращаюсь к Вам в качестве..."
+   },
+   {
+    "it": "a nome degli oltre duecento cittadini che hanno sottoscritto...",
+    "en": "on behalf of the more than two hundred citizens who have signed...",
+    "ru": "от имени более чем двухсот граждан, подписавших..."
+   },
+   {
+    "it": "Abbiamo appreso con sconcerto che...",
+    "en": "We were dismayed to learn that...",
+    "ru": "Мы с недоумением узнали, что..."
+   },
+   {
+    "it": "senza alcun confronto con l'utenza",
+    "en": "without any consultation with users",
+    "ru": "без какого-либо обсуждения с пользователями"
+   },
+   {
+    "it": "Pur comprendendo le difficoltà di bilancio in cui versa l'Amministrazione,...",
+    "en": "While understanding the budget difficulties the Administration faces,...",
+    "ru": "Понимая бюджетные трудности, в которых находится администрация,..."
+   },
+   {
+    "it": "non un costo da comprimere, bensì un investimento",
+    "en": "not a cost to be cut, but an investment",
+    "ru": "не расходы, которые надо урезать, а инвестиция"
+   },
+   {
+    "it": "Le chiediamo pertanto di riconsiderare il provvedimento.",
+    "en": "We therefore ask you to reconsider the measure.",
+    "ru": "Поэтому просим Вас пересмотреть это решение."
+   },
+   {
+    "it": "convocare quanto prima un incontro pubblico",
+    "en": "to call a public meeting as soon as possible",
+    "ru": "как можно скорее созвать публичную встречу"
+   },
+   {
+    "it": "Confidando in un Suo cortese riscontro, porgo distinti saluti.",
+    "en": "Looking forward to your kind reply, I remain yours faithfully.",
+    "ru": "Надеясь на Ваш любезный ответ, с уважением."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "assidua",
+    "lemma": "assiduo",
+    "en": "regular, frequent",
+    "ru": "постоянная, усердная"
+   },
+   {
+    "w": "sconcerto",
+    "lemma": "sconcerto",
+    "en": "dismay, bewilderment",
+    "ru": "замешательство, недоумение"
+   },
+   {
+    "w": "affisso",
+    "lemma": "affiggere",
+    "en": "posted, put up (a notice)",
+    "ru": "вывешенное (объявление)"
+   },
+   {
+    "w": "utenza",
+    "lemma": "utenza",
+    "en": "users (collectively)",
+    "ru": "пользователи (собир.)"
+   },
+   {
+    "w": "versa",
+    "lemma": "versare (in)",
+    "en": "finds itself (in difficulty)",
+    "ru": "находится (в затруднении)"
+   },
+   {
+    "w": "riscontro",
+    "lemma": "riscontro",
+    "en": "reply, feedback",
+    "ru": "ответ"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr011"
+ },
+ {
+  "type": "writing",
+  "title_it": "Reclamo a una compagnia ferroviaria",
+  "title_en": "Complaint to a railway company",
+  "title_ru": "Жалоба в железнодорожную компанию",
+  "instr_it": "Legga attentamente la traccia. Poi scriva una lettera formale (da 150 a 200 parole).",
+  "instr_en": "Read the prompt carefully. Then write a formal letter (150 to 200 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите официальное письмо (от 150 до 200 слов).",
+  "genre": "lettera formale (reclamo)",
+  "min_words": 150,
+  "max_words": 200,
+  "task_it": "Il treno ad alta velocità su cui viaggiava è arrivato con oltre due ore di ritardo; ha perso la coincidenza e ha dovuto comprare un altro biglietto. La Sua richiesta di indennizzo online è stata respinta con una risposta standard. Scriva una lettera di reclamo al Servizio Clienti della compagnia ferroviaria in cui:\n- ricostruisce con precisione i fatti;\n- contesta la risposta ricevuta richiamando i Suoi diritti;\n- formula richieste precise con una scadenza;\n- indica le iniziative che prenderà in caso di mancata risposta.",
+  "task_en": "The high-speed train you were travelling on arrived more than two hours late; you missed your connection and had to buy another ticket. Your online compensation claim was rejected with a standard reply. Write a letter of complaint to the railway company's Customer Service in which you:\n- give a precise account of the facts;\n- challenge the reply you received by referring to your rights;\n- make precise requests with a deadline;\n- state what action you will take if you receive no reply.",
+  "task_ru": "Скоростной поезд, на котором вы ехали, прибыл с опозданием более чем на два часа; вы опоздали на пересадку и были вынуждены купить другой билет. Ваш онлайн-запрос на компенсацию отклонили стандартным ответом. Напишите письмо-жалобу в службу поддержки клиентов железнодорожной компании, в котором вы:\n- точно излагаете факты;\n- оспариваете полученный ответ, ссылаясь на свои права;\n- формулируете чёткие требования со сроком;\n- указываете, что предпримете в случае отсутствия ответа.",
+  "checklist_en": [
+   "Task fulfilment: precise facts (date, train, delay, consequences), a reasoned challenge citing passengers' rights, clear requests with a deadline, a stated next step.",
+   "Letter conventions: 'Spettabile' or equivalent opening, reference numbers, mention of attachments, formal closing.",
+   "Organisation: chronological account first, then argument, then requests; each paragraph has a clear function.",
+   "Lexical range: transport and consumer-law vocabulary (convoglio, disservizio, indennizzo, coincidenza, pratica).",
+   "Accuracy: 'senza che' + congiuntivo, relative 'la quale', correlative 'sia... sia...', future of intention ('mi vedrò costretto').",
+   "Register: formal and assertive, factual rather than emotional; length 150-200 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: точные факты (дата, поезд, опоздание, последствия), аргументированное оспаривание со ссылкой на права пассажиров, ясные требования со сроком, указан следующий шаг.",
+   "Конвенции письма: обращение «Spettabile» или аналогичное, номера бронирования, упоминание приложений, формальная концовка.",
+   "Организация: сначала хронологическое изложение, затем аргументация, затем требования; у каждого абзаца ясная функция.",
+   "Лексический диапазон: лексика транспорта и защиты прав потребителей (convoglio, disservizio, indennizzo, coincidenza, pratica).",
+   "Грамматическая точность: «senza che» + congiuntivo, относительное «la quale», парная конструкция «sia... sia...», будущее намерения («mi vedrò costretto»).",
+   "Регистр: формальный и настойчивый, фактический, а не эмоциональный; объём 150–200 слов."
+  ],
+  "model_it": "Spettabile Servizio Clienti,\n\ncon la presente intendo presentare formale reclamo in merito al viaggio effettuato il 14 novembre scorso sul treno ad alta velocità n. 9542, da Napoli a Milano (prenotazione n. XK47TR).\n\nIl convoglio, la cui partenza era prevista per le ore 8.10, è giunto a destinazione con un ritardo di 140 minuti, senza che a bordo venisse fornita alcuna informazione attendibile sulle cause del disservizio né sui tempi di ripristino della circolazione. Di conseguenza ho perso la coincidenza per Torino e sono stato costretto ad acquistare un nuovo biglietto a prezzo pieno.\n\nLa richiesta di indennizzo da me inoltrata tramite il Vostro sito è stata respinta con una risposta standardizzata, che ignora del tutto la normativa europea sui diritti dei passeggeri, la quale contempla, per ritardi pari o superiori ai 120 minuti, un indennizzo del 50% del prezzo del biglietto.\n\nVi invito pertanto a riesaminare la pratica e a corrispondermi, entro trenta giorni dal ricevimento della presente, sia l'indennizzo dovuto sia il rimborso del biglietto supplementare, di cui allego copia. In mancanza di riscontro, mi vedrò costretto a rivolgermi all'Autorità di regolazione dei trasporti.\n\nDistinti saluti,\n\nPaolo Garzia",
+  "phrases": [
+   {
+    "it": "Con la presente intendo presentare formale reclamo in merito a...",
+    "en": "I hereby wish to lodge a formal complaint regarding...",
+    "ru": "Настоящим подаю официальную жалобу относительно..."
+   },
+   {
+    "it": "è giunto a destinazione con un ritardo di...",
+    "en": "arrived at its destination ... late",
+    "ru": "прибыл в пункт назначения с опозданием на..."
+   },
+   {
+    "it": "senza che venisse fornita alcuna informazione attendibile",
+    "en": "without any reliable information being provided",
+    "ru": "при этом не было предоставлено никакой достоверной информации"
+   },
+   {
+    "it": "sono stato costretto ad acquistare...",
+    "en": "I was forced to purchase...",
+    "ru": "я был вынужден купить..."
+   },
+   {
+    "it": "ignora del tutto la normativa europea, la quale contempla...",
+    "en": "completely disregards European legislation, which provides for...",
+    "ru": "полностью игнорирует европейское законодательство, которое предусматривает..."
+   },
+   {
+    "it": "Vi invito pertanto a riesaminare la pratica.",
+    "en": "I therefore ask you to review my claim.",
+    "ru": "Поэтому прошу вас пересмотреть моё дело."
+   },
+   {
+    "it": "entro trenta giorni dal ricevimento della presente",
+    "en": "within thirty days of receipt of this letter",
+    "ru": "в течение тридцати дней с момента получения настоящего письма"
+   },
+   {
+    "it": "sia l'indennizzo dovuto sia il rimborso...",
+    "en": "both the compensation due and the refund...",
+    "ru": "как положенную компенсацию, так и возмещение..."
+   },
+   {
+    "it": "In mancanza di riscontro, mi vedrò costretto a rivolgermi a...",
+    "en": "Failing a reply, I shall be obliged to refer the matter to...",
+    "ru": "В случае отсутствия ответа я буду вынужден обратиться в..."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "convoglio",
+    "lemma": "convoglio",
+    "en": "train (formal)",
+    "ru": "состав, поезд (офиц.)"
+   },
+   {
+    "w": "disservizio",
+    "lemma": "disservizio",
+    "en": "service failure",
+    "ru": "сбой в обслуживании"
+   },
+   {
+    "w": "ripristino",
+    "lemma": "ripristino",
+    "en": "restoration",
+    "ru": "восстановление"
+   },
+   {
+    "w": "indennizzo",
+    "lemma": "indennizzo",
+    "en": "compensation",
+    "ru": "компенсация, возмещение"
+   },
+   {
+    "w": "contempla",
+    "lemma": "contemplare",
+    "en": "provides for (of a law)",
+    "ru": "предусматривает (о законе)"
+   },
+   {
+    "w": "corrispondermi",
+    "lemma": "corrispondere",
+    "en": "to pay me",
+    "ru": "выплатить мне"
+   },
+   {
+    "w": "pratica",
+    "lemma": "pratica",
+    "en": "case file, claim",
+    "ru": "дело, заявка"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr012"
+ },
+ {
+  "type": "writing",
+  "title_it": "Liste d'attesa: lettera all'Azienda sanitaria",
+  "title_en": "Waiting lists: letter to the local health authority",
+  "title_ru": "Очереди на обследование: письмо в органы здравоохранения",
+  "instr_it": "Legga attentamente la traccia. Poi scriva una lettera formale (da 150 a 200 parole).",
+  "instr_en": "Read the prompt carefully. Then write a formal letter (150 to 200 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите официальное письмо (от 150 до 200 слов).",
+  "genre": "lettera formale (richiesta)",
+  "min_words": 150,
+  "max_words": 200,
+  "task_it": "Il Suo medico Le ha prescritto un esame diagnostico con priorità B (da eseguire entro dieci giorni), ma il Centro Unico di Prenotazione Le ha offerto il primo appuntamento disponibile dopo sette mesi. Scriva una lettera alla Direzione sanitaria dell'Azienda Sanitaria Locale in cui:\n- espone la situazione con precisione;\n- sottolinea le possibili conseguenze del ritardo;\n- richiama il diritto del paziente al rispetto dei tempi massimi;\n- chiede una soluzione concreta.\nIndichi l'oggetto della lettera.",
+  "task_en": "Your doctor has prescribed a diagnostic test with priority B (to be carried out within ten days), but the central booking office offered you the first available appointment seven months later. Write a letter to the Health Directorate of the local health authority in which you:\n- set out the situation precisely;\n- stress the possible consequences of the delay;\n- refer to the patient's right to have maximum waiting times respected;\n- ask for a concrete solution.\nState the subject of the letter.",
+  "task_ru": "Ваш врач назначил вам диагностическое обследование с приоритетом B (в течение десяти дней), но центральная служба записи предложила первую свободную дату только через семь месяцев. Напишите письмо в медицинскую дирекцию местного органа здравоохранения, в котором вы:\n- точно излагаете ситуацию;\n- подчёркиваете возможные последствия задержки;\n- ссылаетесь на право пациента на соблюдение максимальных сроков ожидания;\n- просите о конкретном решении.\nУкажите тему письма.",
+  "checklist_en": [
+   "Task fulfilment: facts with dates and priority class, consequences of delay, reference to the right to maximum waiting times, a specific request; subject line present.",
+   "Letter conventions: addressee block (with 'e p.c.' if relevant), 'Oggetto:', formal salutation, attachments mentioned, closing and signature.",
+   "Organisation: facts, concern, legal basis, request, in separate paragraphs.",
+   "Lexical range: health-administration vocabulary (prestazione, accertamento, medico curante, regime intramurario, ticket).",
+   "Accuracy: implicit participle clause ('Rivoltami al...'), 'qualora' + congiuntivo, passive 'che mi venga assegnato', 'ai sensi di'.",
+   "Register: polite and respectful toward staff yet firm about rights; length 150-200 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: факты с датами и классом приоритета, последствия задержки, ссылка на право на максимальные сроки ожидания, конкретная просьба; указана тема.",
+   "Конвенции письма: блок адресата (с «e p.c.» при необходимости), «Oggetto:», формальное обращение, упоминание приложений, концовка и подпись.",
+   "Организация: факты, обеспокоенность, правовое основание, просьба — в отдельных абзацах.",
+   "Лексический диапазон: лексика медицинской администрации (prestazione, accertamento, medico curante, regime intramurario, ticket).",
+   "Грамматическая точность: обособленный причастный оборот («Rivoltami al...»), «qualora» + congiuntivo, пассив «che mi venga assegnato», «ai sensi di».",
+   "Регистр: вежливый и уважительный к персоналу, но твёрдый в отношении прав; объём 150–200 слов."
+  ],
+  "model_it": "Alla Direzione Sanitaria dell'Azienda Sanitaria Locale\ne p.c. all'Ufficio Relazioni con il Pubblico\n\nOggetto: richiesta di rispetto dei tempi massimi di attesa per una prestazione con priorità B\n\nEgregio Direttore,\n\nil 3 dicembre il mio medico curante mi ha prescritto un ecocardiogramma con classe di priorità B, da eseguirsi quindi entro dieci giorni. Rivoltami al Centro Unico di Prenotazione, mi è stata proposta come prima data disponibile il 22 luglio, con oltre sette mesi di ritardo rispetto ai tempi previsti.\n\nNon intendo mettere in discussione l'impegno del personale, che so sottoposto a carichi di lavoro gravosi. Mi preme tuttavia sottolineare che, in presenza di sintomi che il medico ha ritenuto meritevoli di un accertamento sollecito, un'attesa di questa entità rischia di compromettere la tempestività della diagnosi.\n\nAi sensi della normativa vigente, qualora l'Azienda non sia in grado di garantire la prestazione entro i tempi massimi, l'assistito ha diritto a ottenerla in regime di libera professione intramuraria, con il solo pagamento del ticket. Chiedo pertanto che mi venga assegnato un appuntamento conforme alla priorità indicata.\n\nAllego copia della prescrizione e resto a disposizione per ogni chiarimento.\n\nDistinti saluti,\n\nGiovanna Lisi",
+  "phrases": [
+   {
+    "it": "Oggetto: richiesta di...",
+    "en": "Subject: request for...",
+    "ru": "Тема: просьба о..."
+   },
+   {
+    "it": "Rivoltami al Centro Unico di Prenotazione, mi è stata proposta...",
+    "en": "Having contacted the central booking office, I was offered...",
+    "ru": "Обратившись в центральную службу записи, я получила предложение..."
+   },
+   {
+    "it": "Non intendo mettere in discussione l'impegno del personale.",
+    "en": "I do not intend to question the commitment of the staff.",
+    "ru": "Я не намерена ставить под сомнение старания персонала."
+   },
+   {
+    "it": "Mi preme tuttavia sottolineare che...",
+    "en": "I am nevertheless anxious to stress that...",
+    "ru": "Тем не менее считаю важным подчеркнуть, что..."
+   },
+   {
+    "it": "un'attesa di questa entità rischia di compromettere...",
+    "en": "a wait of this length risks jeopardising...",
+    "ru": "ожидание такой продолжительности может поставить под угрозу..."
+   },
+   {
+    "it": "Ai sensi della normativa vigente,...",
+    "en": "Under current legislation,...",
+    "ru": "В соответствии с действующим законодательством,..."
+   },
+   {
+    "it": "qualora l'Azienda non sia in grado di...",
+    "en": "should the Authority be unable to...",
+    "ru": "в случае если учреждение не в состоянии..."
+   },
+   {
+    "it": "Chiedo pertanto che mi venga assegnato...",
+    "en": "I therefore request that I be given...",
+    "ru": "Поэтому прошу назначить мне..."
+   },
+   {
+    "it": "resto a disposizione per ogni chiarimento",
+    "en": "I remain available for any clarification",
+    "ru": "остаюсь в вашем распоряжении для любых разъяснений"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "e p.c.",
+    "lemma": "per conoscenza",
+    "en": "and cc (copied for information)",
+    "ru": "и к сведению (копия)"
+   },
+   {
+    "w": "gravosi",
+    "lemma": "gravoso",
+    "en": "heavy, burdensome",
+    "ru": "тяжёлые, обременительные"
+   },
+   {
+    "w": "Mi preme",
+    "lemma": "premere (a qualcuno)",
+    "en": "it matters to me, I am keen",
+    "ru": "для меня важно"
+   },
+   {
+    "w": "sollecito",
+    "lemma": "sollecito",
+    "en": "prompt, speedy",
+    "ru": "срочный, безотлагательный"
+   },
+   {
+    "w": "tempestività",
+    "lemma": "tempestività",
+    "en": "timeliness",
+    "ru": "своевременность"
+   },
+   {
+    "w": "intramuraria",
+    "lemma": "intramurario",
+    "en": "in-hospital private practice (by public doctors)",
+    "ru": "платная практика врачей внутри государственной больницы"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr013"
+ },
+ {
+  "type": "writing",
+  "title_it": "Richiesta di patrocinio per un festival",
+  "title_en": "Request for municipal sponsorship of a festival",
+  "title_ru": "Запрос о покровительстве мэрии для фестиваля",
+  "instr_it": "Legga attentamente la traccia. Poi scriva una lettera formale (da 150 a 200 parole).",
+  "instr_en": "Read the prompt carefully. Then write a formal letter (150 to 200 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите официальное письмо (от 150 до 200 слов).",
+  "genre": "lettera formale (richiesta)",
+  "min_words": 150,
+  "max_words": 200,
+  "task_it": "Lei presiede un'associazione culturale che sta organizzando la prima edizione di un festival dedicato agli scrittori che hanno scelto l'italiano come lingua di scrittura. Scriva una lettera all'Assessore alla Cultura del Comune in cui:\n- presenta l'associazione e il progetto;\n- descrive il programma e le risorse già disponibili;\n- chiede il patrocinio del Comune e l'uso gratuito di uno spazio pubblico;\n- specifica gli impegni che l'associazione si assume.\nIndichi l'oggetto della lettera.",
+  "task_en": "You chair a cultural association that is organising the first edition of a festival devoted to writers who have chosen Italian as their language of writing. Write a letter to the municipal councillor for culture in which you:\n- introduce the association and the project;\n- describe the programme and the resources already available;\n- ask for the municipality's sponsorship and free use of a public venue;\n- specify the commitments the association undertakes.\nState the subject of the letter.",
+  "task_ru": "Вы возглавляете культурную ассоциацию, которая организует первый фестиваль, посвящённый писателям, выбравшим итальянский языком своего творчества. Напишите письмо советнику по культуре мэрии, в котором вы:\n- представляете ассоциацию и проект;\n- описываете программу и уже имеющиеся ресурсы;\n- просите покровительства (патронажа) мэрии и бесплатного предоставления общественного помещения;\n- уточняете обязательства, которые берёт на себя ассоциация.\nУкажите тему письма.",
+  "checklist_en": [
+   "Task fulfilment: association and project introduced, programme and resources described, both requests (patronage and venue) stated, commitments specified; subject line present.",
+   "Letter conventions: 'Oggetto:', formal salutation, attachments, closing formula and signature with role.",
+   "Persuasiveness: the project's value for the community is made clear without overstatement.",
+   "Lexical range: vocabulary of events and administration (patrocinio, a titolo gratuito, allestimento, piano finanziario).",
+   "Accuracy: 'Le chiediamo di volerle concedere' (clitic combinations), future for planned events, 'al fine di' + infinitive.",
+   "Register: formal and courteous, institutional tone; length 150-200 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: представлены ассоциация и проект, описаны программа и ресурсы, сформулированы обе просьбы (патронаж и помещение), уточнены обязательства; указана тема.",
+   "Конвенции письма: «Oggetto:», формальное обращение, приложения, заключительная формула и подпись с указанием должности.",
+   "Убедительность: ценность проекта для города показана ясно и без преувеличений.",
+   "Лексический диапазон: лексика мероприятий и администрации (patrocinio, a titolo gratuito, allestimento, piano finanziario).",
+   "Грамматическая точность: «Le chiediamo di volerle concedere» (сочетания клитик), будущее время для запланированного, «al fine di» + инфинитив.",
+   "Регистр: формальный и вежливый, институциональный тон; объём 150–200 слов."
+  ],
+  "model_it": "Oggetto: richiesta di patrocinio e di concessione di spazi per il festival «Parole di confine»\n\nGentile Assessore,\n\nscrivo in qualità di presidente dell'associazione culturale «Il Ponte», attiva da dieci anni nella promozione della lettura e del dialogo interculturale, per sottoporre alla Sua attenzione il progetto del festival «Parole di confine», dedicato agli scrittori che hanno scelto l'italiano come lingua d'adozione.\n\nLa manifestazione, che si terrà dal 9 all'11 maggio, prevede incontri con gli autori, laboratori di scrittura nelle scuole e una serata di letture aperta alla cittadinanza. Gli ospiti hanno già confermato la propria partecipazione e le spese principali sono coperte dal contributo di una fondazione.\n\nAl fine di garantire all'iniziativa la massima visibilità, Le chiediamo di volerle concedere il patrocinio del Comune e di metterci a disposizione, a titolo gratuito, il chiostro di Santa Chiara per le giornate indicate. Da parte nostra, ci impegniamo a farci carico dell'allestimento, della sorveglianza e del ripristino degli spazi.\n\nAllego il programma provvisorio e il piano finanziario, e resto a Sua disposizione per un eventuale incontro di presentazione.\n\nCon i migliori saluti,\n\nElena Sartori\nPresidente dell'associazione «Il Ponte»",
+  "phrases": [
+   {
+    "it": "scrivo in qualità di presidente di...",
+    "en": "I am writing as chair of...",
+    "ru": "пишу в качестве председателя..."
+   },
+   {
+    "it": "per sottoporre alla Sua attenzione il progetto...",
+    "en": "to submit the project... for your consideration",
+    "ru": "чтобы представить Вашему вниманию проект..."
+   },
+   {
+    "it": "La manifestazione, che si terrà dal... al..., prevede...",
+    "en": "The event, which will take place from... to..., includes...",
+    "ru": "Мероприятие, которое пройдёт с... по..., предусматривает..."
+   },
+   {
+    "it": "Al fine di garantire all'iniziativa la massima visibilità,...",
+    "en": "In order to give the initiative maximum visibility,...",
+    "ru": "Чтобы обеспечить инициативе максимальную известность,..."
+   },
+   {
+    "it": "Le chiediamo di volerle concedere il patrocinio",
+    "en": "we kindly ask you to grant it your patronage",
+    "ru": "просим Вас оказать ему покровительство (патронаж)"
+   },
+   {
+    "it": "metterci a disposizione, a titolo gratuito,...",
+    "en": "to make... available to us free of charge",
+    "ru": "безвозмездно предоставить нам..."
+   },
+   {
+    "it": "Da parte nostra, ci impegniamo a farci carico di...",
+    "en": "For our part, we undertake to take responsibility for...",
+    "ru": "Со своей стороны, мы обязуемся взять на себя..."
+   },
+   {
+    "it": "resto a Sua disposizione per un eventuale incontro",
+    "en": "I remain at your disposal for a meeting, should you wish",
+    "ru": "остаюсь в Вашем распоряжении для возможной встречи"
+   },
+   {
+    "it": "Con i migliori saluti",
+    "en": "With best regards",
+    "ru": "С наилучшими пожеланиями"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "patrocinio",
+    "lemma": "patrocinio",
+    "en": "official patronage, endorsement",
+    "ru": "официальное покровительство, патронаж"
+   },
+   {
+    "w": "sottoporre",
+    "lemma": "sottoporre",
+    "en": "to submit",
+    "ru": "представить (на рассмотрение)"
+   },
+   {
+    "w": "lingua d'adozione",
+    "lemma": "lingua d'adozione",
+    "en": "adopted language",
+    "ru": "приёмный (избранный) язык"
+   },
+   {
+    "w": "a titolo gratuito",
+    "lemma": "a titolo gratuito",
+    "en": "free of charge",
+    "ru": "безвозмездно"
+   },
+   {
+    "w": "farci carico",
+    "lemma": "farsi carico",
+    "en": "to take responsibility",
+    "ru": "взять на себя"
+   },
+   {
+    "w": "allestimento",
+    "lemma": "allestimento",
+    "en": "setting up, staging",
+    "ru": "оборудование, подготовка (площадки)"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr014"
+ },
+ {
+  "type": "writing",
+  "title_it": "Recensione di un romanzo contemporaneo",
+  "title_en": "Review of a contemporary novel",
+  "title_ru": "Рецензия на современный роман",
+  "instr_it": "Legga attentamente la traccia. Poi scriva una recensione (da 220 a 280 parole).",
+  "instr_en": "Read the prompt carefully. Then write a review (220 to 280 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите рецензию (от 220 до 280 слов).",
+  "genre": "recensione",
+  "min_words": 220,
+  "max_words": 280,
+  "task_it": "Il supplemento culturale di un quotidiano invita i lettori a recensire un romanzo italiano contemporaneo letto di recente. Scriva una recensione in cui:\n- presenta brevemente trama, personaggi e ambientazione senza svelare il finale;\n- analizza lo stile e la struttura del libro;\n- esprime una valutazione motivata, evidenziandone pregi e limiti;\n- indica a quale tipo di lettore lo consiglierebbe.\nDia un titolo alla Sua recensione.",
+  "task_en": "The cultural supplement of a daily newspaper invites readers to review a contemporary Italian novel they have read recently. Write a review in which you:\n- briefly present the plot, characters and setting without revealing the ending;\n- analyse the style and structure of the book;\n- give a reasoned evaluation, highlighting strengths and weaknesses;\n- say what kind of reader you would recommend it to.\nGive your review a title.",
+  "task_ru": "Культурное приложение ежедневной газеты предлагает читателям написать рецензию на недавно прочитанный современный итальянский роман. Напишите рецензию, в которой вы:\n- кратко представляете сюжет, персонажей и место действия, не раскрывая финала;\n- анализируете стиль и структуру книги;\n- даёте обоснованную оценку, отмечая достоинства и недостатки;\n- указываете, какому читателю вы бы её порекомендовали.\nОзаглавьте рецензию.",
+  "checklist_en": [
+   "Task fulfilment: plot, characters and setting presented without spoilers; style and structure analysed; strengths and weaknesses; a target reader; a title.",
+   "Genre conventions: an engaging title, short quotations or examples from the text to support judgements, a clear final verdict.",
+   "Cohesion: a review-like progression (presentation, praise, reservations, recommendation) with smooth transitions.",
+   "Lexical range: literary-critical vocabulary (prosa asciutta, didascalico, ritmo narrativo, il non detto) and evaluative adjectives.",
+   "Accuracy: 'quasi che' + congiuntivo imperfetto, conditional for recommendations, relative clauses, agreement in complex noun phrases.",
+   "Register: cultured journalistic tone, personal but well-argued; length 220-280 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: сюжет, персонажи и место действия представлены без спойлеров; проанализированы стиль и структура; достоинства и недостатки; целевой читатель; заголовок.",
+   "Жанровые конвенции: цепляющий заголовок, короткие цитаты или примеры из текста в поддержку оценок, ясный итоговый вердикт.",
+   "Связность: характерное для рецензии развитие (представление, похвала, оговорки, рекомендация) с плавными переходами.",
+   "Лексический диапазон: литературно-критическая лексика (prosa asciutta, didascalico, ritmo narrativo, il non detto) и оценочные прилагательные.",
+   "Грамматическая точность: «quasi che» + congiuntivo imperfetto, condizionale для рекомендаций, относительные придаточные, согласование в сложных именных группах.",
+   "Регистр: культурный публицистический тон, личный, но аргументированный; объём 220–280 слов."
+  ],
+  "model_it": "«Il cartografo delle maree»: mappe di un mondo che scompare\n\nCon il suo terzo romanzo, Lucia Venturelli abbandona la Bologna universitaria dei libri precedenti per spingersi nel delta del Po, tra canneti, valli da pesca e argini che il mare rosicchia anno dopo anno. Protagonista è Ettore Bassi, geometra in pensione che, rimasto vedovo, ridisegna a mano la mappa della sua terra, registrando ogni metro sottratto dall'acqua salata. Attorno a lui ruotano una nipote ambientalista tornata da Rotterdam e un vecchio pescatore che di carte e catasti non vuole sentir parlare.\n\nLa prima parte del libro è semplicemente magistrale. Venturelli possiede una prosa asciutta, quasi notarile, che si accende all'improvviso di immagini folgoranti: le nebbie «che cancellano i confini prima ancora delle onde», le case abbandonate «con le finestre aperte come bocche stupite». L'alternanza tra il racconto e le annotazioni del taccuino di Ettore, riportate in corsivo, conferisce al romanzo un ritmo lento ma mai monotono, in sintonia con il paesaggio che descrive.\n\nMeno convincente risulta la seconda metà, in cui i dialoghi tra nonno e nipote scivolano talvolta nel didascalico, quasi che l'autrice temesse che il lettore non cogliesse da solo la portata del tema climatico. È un peccato, perché la forza del libro sta proprio nel non detto, nella malinconia trattenuta di un uomo che misura ciò che non può salvare.\n\nNonostante questi limiti, «Il cartografo delle maree» è un romanzo che resta addosso. Lo consiglierei a chi ama la narrativa di paesaggio e non teme i tempi distesi, ma anche a chi cerca nella letteratura un modo meno urlato di pensare la crisi ambientale.",
+  "phrases": [
+   {
+    "it": "Con il suo terzo romanzo, X abbandona... per spingersi...",
+    "en": "With her third novel, X leaves... behind to venture into...",
+    "ru": "В своём третьем романе X оставляет... и отправляется в..."
+   },
+   {
+    "it": "Protagonista è..., che...",
+    "en": "The protagonist is..., who...",
+    "ru": "Главный герой — ..., который..."
+   },
+   {
+    "it": "Attorno a lui ruotano...",
+    "en": "Revolving around him are...",
+    "ru": "Вокруг него вращаются..."
+   },
+   {
+    "it": "una prosa asciutta che si accende di immagini folgoranti",
+    "en": "spare prose that suddenly lights up with dazzling images",
+    "ru": "сдержанная проза, которая вспыхивает ослепительными образами"
+   },
+   {
+    "it": "conferisce al romanzo un ritmo lento ma mai monotono",
+    "en": "gives the novel a slow but never monotonous pace",
+    "ru": "придаёт роману медленный, но никогда не монотонный ритм"
+   },
+   {
+    "it": "Meno convincente risulta...",
+    "en": "Less convincing is...",
+    "ru": "Менее убедительной оказывается..."
+   },
+   {
+    "it": "scivolano talvolta nel didascalico",
+    "en": "sometimes slip into didacticism",
+    "ru": "порой скатываются в назидательность"
+   },
+   {
+    "it": "quasi che l'autrice temesse che...",
+    "en": "as if the author feared that...",
+    "ru": "словно автор опасалась, что..."
+   },
+   {
+    "it": "la forza del libro sta proprio nel non detto",
+    "en": "the book's strength lies precisely in what is left unsaid",
+    "ru": "сила книги именно в недосказанном"
+   },
+   {
+    "it": "Lo consiglierei a chi...",
+    "en": "I would recommend it to anyone who...",
+    "ru": "Я бы порекомендовал её тем, кто..."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "canneti",
+    "lemma": "canneto",
+    "en": "reed beds",
+    "ru": "заросли камыша"
+   },
+   {
+    "w": "rosicchia",
+    "lemma": "rosicchiare",
+    "en": "nibbles away at",
+    "ru": "подгрызает, разъедает"
+   },
+   {
+    "w": "catasti",
+    "lemma": "catasto",
+    "en": "land registries",
+    "ru": "кадастры"
+   },
+   {
+    "w": "notarile",
+    "lemma": "notarile",
+    "en": "notarial, matter-of-fact",
+    "ru": "нотариальный, протокольно точный"
+   },
+   {
+    "w": "folgoranti",
+    "lemma": "folgorante",
+    "en": "dazzling, striking",
+    "ru": "ослепительные, поразительные"
+   },
+   {
+    "w": "didascalico",
+    "lemma": "didascalico",
+    "en": "didactic, preachy",
+    "ru": "назидательный, дидактичный"
+   },
+   {
+    "w": "resta addosso",
+    "lemma": "restare addosso",
+    "en": "stays with you",
+    "ru": "не отпускает, остаётся с тобой"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr015"
+ },
+ {
+  "type": "writing",
+  "title_it": "Recensione di uno spettacolo teatrale",
+  "title_en": "Review of a theatre production",
+  "title_ru": "Рецензия на театральный спектакль",
+  "instr_it": "Legga attentamente la traccia. Poi scriva una recensione (da 220 a 280 parole).",
+  "instr_en": "Read the prompt carefully. Then write a review (220 to 280 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите рецензию (от 220 до 280 слов).",
+  "genre": "recensione",
+  "min_words": 220,
+  "max_words": 280,
+  "task_it": "Ha assistito a una nuova messa in scena di un classico del teatro italiano che ha diviso pubblico e critica. Scriva una recensione per un sito di informazione culturale in cui:\n- presenta lo spettacolo e l'idea registica;\n- valuta l'interpretazione degli attori e le scelte sceniche;\n- discute in che misura la regia rispetti o tradisca lo spirito del testo originale;\n- conclude con un giudizio complessivo.\nDia un titolo alla Sua recensione.",
+  "task_en": "You have seen a new staging of a classic of Italian theatre that has divided audiences and critics. Write a review for a cultural news website in which you:\n- present the production and the director's concept;\n- assess the actors' performances and the staging choices;\n- discuss to what extent the direction respects or betrays the spirit of the original text;\n- conclude with an overall judgement.\nGive your review a title.",
+  "task_ru": "Вы посмотрели новую постановку классической итальянской пьесы, которая разделила зрителей и критиков. Напишите рецензию для сайта культурных новостей, в которой вы:\n- представляете спектакль и режиссёрский замысел;\n- оцениваете игру актёров и сценические решения;\n- обсуждаете, насколько режиссура соблюдает или предаёт дух оригинального текста;\n- завершаете общей оценкой.\nОзаглавьте рецензию.",
+  "checklist_en": [
+   "Task fulfilment: the production and concept presented, acting and staging assessed, fidelity to the original discussed, an overall verdict, a title.",
+   "Genre conventions: precise details from the performance (scenes, actors, devices) support each judgement.",
+   "Balance: praise and criticism are both argued; the verdict follows logically from them.",
+   "Lexical range: theatre vocabulary (messa in scena, regia, cast affiatato, macchina scenica, battuta) and nuanced evaluative language.",
+   "Accuracy: congiuntivo after 'si ha l'impressione che', 'il miglior complimento che si possa fare'; gerunds and participles.",
+   "Register: lively but cultured critical prose; length 220-280 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: представлены спектакль и замысел, оценены игра и сценография, обсуждена верность оригиналу, общий вердикт, заголовок.",
+   "Жанровые конвенции: точные детали спектакля (сцены, актёры, приёмы) подкрепляют каждую оценку.",
+   "Взвешенность: и похвала, и критика аргументированы; вердикт логически из них вытекает.",
+   "Лексический диапазон: театральная лексика (messa in scena, regia, cast affiatato, macchina scenica, battuta) и нюансированная оценочная лексика.",
+   "Грамматическая точность: congiuntivo после «si ha l'impressione che», «il miglior complimento che si possa fare»; герундий и причастия.",
+   "Регистр: живая, но культурная критическая проза; объём 220–280 слов."
+  ],
+  "model_it": "Sei personaggi in diretta: Pirandello tra le luci di un talk show\n\nTrasportare «Sei personaggi in cerca d'autore» nello studio di un talk show pomeridiano poteva sembrare, sulla carta, l'ennesima trovata modernizzatrice destinata a esaurirsi nei primi dieci minuti. La regia di Carlo Mainardi, in scena in questi giorni al Teatro Comunale, dimostra invece che l'intuizione regge, almeno per buona parte dello spettacolo.\n\nAl posto della compagnia che prova una commedia troviamo una troupe alle prese con un programma di «storie vere»; i sei personaggi irrompono durante la registrazione pretendendo che il loro dramma vada in onda. L'effetto è spiazzante: la conduttrice, interpretata da una Giulia Serra di straordinaria precisione, riduce ogni sofferenza a una battuta da prima serata, e il pubblico in sala, ripreso dalle telecamere e proiettato sugli schermi, si scopre parte del meccanismo. Il conflitto pirandelliano tra vita e forma acquista così un'attualità sorprendente: oggi è lo spettacolo del dolore altrui a cristallizzare le persone in personaggi.\n\nNon tutto, però, funziona. Nella seconda parte la macchina scenica, fatta di cambi di luce, sigle e collegamenti in esterna, finisce per sovrastare il testo, e la scena nel retrobottega di Madama Pace perde gran parte della sua carica perturbante. Si ha talvolta l'impressione che la regia si compiaccia della propria ingegnosità anziché metterla al servizio della parola.\n\nResta uno spettacolo coraggioso, sostenuto da un cast affiatato e capace di far discutere, il che è forse il miglior complimento che si possa fare alla rilettura di un classico. Da vedere, magari dopo aver riletto l'originale.",
+  "phrases": [
+   {
+    "it": "poteva sembrare, sulla carta, l'ennesima trovata...",
+    "en": "might have looked, on paper, like yet another gimmick...",
+    "ru": "на бумаге могло показаться очередной уловкой..."
+   },
+   {
+    "it": "dimostra invece che l'intuizione regge",
+    "en": "shows instead that the idea holds up",
+    "ru": "показывает, напротив, что замысел себя оправдывает"
+   },
+   {
+    "it": "alle prese con...",
+    "en": "grappling with...",
+    "ru": "занятые..., бьющиеся над..."
+   },
+   {
+    "it": "L'effetto è spiazzante:",
+    "en": "The effect is disconcerting:",
+    "ru": "Эффект обескураживающий:"
+   },
+   {
+    "it": "interpretata da una... di straordinaria precisione",
+    "en": "played by a remarkably precise...",
+    "ru": "в исполнении поразительно точной..."
+   },
+   {
+    "it": "acquista così un'attualità sorprendente",
+    "en": "thus takes on surprising relevance",
+    "ru": "приобретает, таким образом, удивительную актуальность"
+   },
+   {
+    "it": "Non tutto, però, funziona.",
+    "en": "Not everything works, however.",
+    "ru": "Однако не всё удаётся."
+   },
+   {
+    "it": "Si ha talvolta l'impressione che...",
+    "en": "At times one has the impression that...",
+    "ru": "Порой возникает впечатление, что..."
+   },
+   {
+    "it": "il miglior complimento che si possa fare a...",
+    "en": "the best compliment one can pay to...",
+    "ru": "лучший комплимент, который можно сделать..."
+   },
+   {
+    "it": "Da vedere, magari dopo aver riletto l'originale.",
+    "en": "Worth seeing, perhaps after rereading the original.",
+    "ru": "Стоит посмотреть — возможно, перечитав оригинал."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "trovata",
+    "lemma": "trovata",
+    "en": "gimmick, clever idea",
+    "ru": "находка, трюк"
+   },
+   {
+    "w": "spiazzante",
+    "lemma": "spiazzante",
+    "en": "disconcerting, wrong-footing",
+    "ru": "обескураживающий"
+   },
+   {
+    "w": "cristallizzare",
+    "lemma": "cristallizzare",
+    "en": "to freeze, to fix (in a form)",
+    "ru": "кристаллизовать, застывать в форме"
+   },
+   {
+    "w": "perturbante",
+    "lemma": "perturbante",
+    "en": "unsettling, uncanny",
+    "ru": "тревожащий, жуткий"
+   },
+   {
+    "w": "si compiaccia",
+    "lemma": "compiacersi",
+    "en": "is self-satisfied with",
+    "ru": "любуется (собой), упивается"
+   },
+   {
+    "w": "affiatato",
+    "lemma": "affiatato",
+    "en": "close-knit, well-matched",
+    "ru": "сыгранный, слаженный"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr016"
+ },
+ {
+  "type": "writing",
+  "title_it": "Articolo: i giovani e il ritorno dei dialetti",
+  "title_en": "Article: young people and the return of dialects",
+  "title_ru": "Статья: молодёжь и возвращение диалектов",
+  "instr_it": "Legga attentamente la traccia. Poi scriva un articolo (da 220 a 280 parole).",
+  "instr_en": "Read the prompt carefully. Then write an article (220 to 280 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите статью (от 220 до 280 слов).",
+  "genre": "articolo",
+  "min_words": 220,
+  "max_words": 280,
+  "task_it": "Una rivista online dedicata alla cultura italiana Le chiede un articolo sul rinnovato interesse dei giovani per i dialetti, che ricompaiono nella musica, nei video sui social e nel teatro. Scriva un articolo in cui:\n- descrive il fenomeno con esempi;\n- ne indaga le possibili cause;\n- ne valuta i limiti;\n- riflette sul rapporto tra dialetto e italiano standard.\nDia un titolo al Suo articolo.",
+  "task_en": "An online magazine devoted to Italian culture asks you for an article on young people's renewed interest in dialects, which are reappearing in music, social-media videos and theatre. Write an article in which you:\n- describe the phenomenon with examples;\n- explore its possible causes;\n- assess its limits;\n- reflect on the relationship between dialect and standard Italian.\nGive your article a title.",
+  "task_ru": "Онлайн-журнал об итальянской культуре заказывает вам статью о возрождении интереса молодёжи к диалектам, которые снова звучат в музыке, видео в соцсетях и театре. Напишите статью, в которой вы:\n- описываете явление с примерами;\n- исследуете его возможные причины;\n- оцениваете его ограничения;\n- размышляете о соотношении диалекта и стандартного итальянского.\nОзаглавьте статью.",
+  "checklist_en": [
+   "Task fulfilment: the phenomenon described with examples, causes explored, limits assessed, reflection on dialect vs. standard Italian, a title.",
+   "Genre conventions: catchy title, engaging opening that contrasts past and present, a closing line with a twist or insight.",
+   "Cohesion: clear paragraph functions signalled by connectives (anzitutto, poi, tuttavia, eppure).",
+   "Lexical range: sociolinguistic vocabulary (codice, repertorio, stigma, radicamento) and vivid journalistic verbs (spopolare, rimbalzare).",
+   "Accuracy: congiuntivo where required, comparatives (più che), clitic 'ne', relative clauses.",
+   "Register: magazine journalism, informed and readable; length 220-280 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: явление описано с примерами, исследованы причины, оценены ограничения, есть размышление о диалекте и стандартном итальянском, заголовок.",
+   "Жанровые конвенции: броский заголовок, увлекательное начало с контрастом прошлого и настоящего, финальная фраза с неожиданным выводом.",
+   "Связность: ясные функции абзацев, обозначенные связками (anzitutto, poi, tuttavia, eppure).",
+   "Лексический диапазон: социолингвистическая лексика (codice, repertorio, stigma, radicamento) и яркие публицистические глаголы (spopolare, rimbalzare).",
+   "Грамматическая точность: congiuntivo там, где нужно, сравнительные конструкции (più che), клитика «ne», относительные придаточные.",
+   "Регистр: журнальная публицистика, информированная и легко читаемая; объём 220–280 слов."
+  ],
+  "model_it": "Il dialetto non è morto: ha solo cambiato pubblico\n\nFino a qualche decennio fa, parlare dialetto era per molti giovani italiani un marchio da cui affrancarsi: la lingua dei nonni, della campagna, di un mondo che la scuola e la televisione invitavano a lasciarsi alle spalle. Oggi, a sorpresa, quello stesso dialetto rimbalza nelle canzoni dei rapper, nei video comici che spopolano sui social, nei laboratori teatrali di periferia frequentati da ventenni che lo hanno appreso più dagli schermi che in famiglia.\n\nLe ragioni di questo ritorno sono molteplici. C'è, anzitutto, un bisogno di radicamento in un'epoca in cui tutto sembra uniformarsi: in un panorama musicale globalizzato, una strofa in napoletano o in salentino è un segno di riconoscimento immediato, quasi un certificato di autenticità. C'è poi la scoperta della sua espressività: il dialetto offre sfumature, parole intraducibili e una carica ironica che l'italiano standard, levigato da decenni di uso burocratico e mediatico, sembra aver smarrito.\n\nSarebbe tuttavia azzardato parlare di una rinascita tout court. Il dialetto che circola in rete è spesso ibrido, ridotto a poche espressioni-simbolo trascritte in modo approssimativo, e il numero di chi lo usa abitualmente in famiglia continua a calare. Più che una lingua viva in senso pieno, sembra un repertorio da cui attingere per marcare un'appartenenza o strappare una risata.\n\nEppure proprio questa nuova funzione ne capovolge lo statuto: da stigma sociale, il dialetto diventa risorsa creativa. E i linguisti ricordano che conoscerlo non nuoce all'italiano, anzi: chi si muove con disinvoltura tra più codici ha in genere una consapevolezza linguistica maggiore. Forse la vera notizia è che non c'è più bisogno di scegliere.",
+  "phrases": [
+   {
+    "it": "Fino a qualche decennio fa,... Oggi, a sorpresa,...",
+    "en": "Until a few decades ago,... Today, surprisingly,...",
+    "ru": "Ещё несколько десятилетий назад... Сегодня, как ни странно,..."
+   },
+   {
+    "it": "un marchio da cui affrancarsi",
+    "en": "a stigma to free oneself from",
+    "ru": "клеймо, от которого надо освободиться"
+   },
+   {
+    "it": "Le ragioni di questo ritorno sono molteplici.",
+    "en": "The reasons for this comeback are many.",
+    "ru": "Причины этого возвращения многочисленны."
+   },
+   {
+    "it": "C'è, anzitutto,... C'è poi...",
+    "en": "There is, first of all,... Then there is...",
+    "ru": "Прежде всего, есть... Кроме того, есть..."
+   },
+   {
+    "it": "Sarebbe tuttavia azzardato parlare di...",
+    "en": "It would, however, be rash to speak of...",
+    "ru": "Однако было бы рискованно говорить о..."
+   },
+   {
+    "it": "Più che una lingua viva, sembra un repertorio da cui attingere",
+    "en": "Rather than a living language, it seems a repertoire to draw on",
+    "ru": "Это скорее не живой язык, а репертуар, из которого черпают"
+   },
+   {
+    "it": "marcare un'appartenenza o strappare una risata",
+    "en": "to signal belonging or get a laugh",
+    "ru": "обозначить принадлежность или вызвать смех"
+   },
+   {
+    "it": "ne capovolge lo statuto",
+    "en": "turns its status upside down",
+    "ru": "переворачивает его статус"
+   },
+   {
+    "it": "non nuoce all'italiano, anzi:",
+    "en": "does no harm to Italian; on the contrary:",
+    "ru": "не вредит итальянскому, наоборот:"
+   },
+   {
+    "it": "Forse la vera notizia è che...",
+    "en": "Perhaps the real news is that...",
+    "ru": "Возможно, настоящая новость в том, что..."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "affrancarsi",
+    "lemma": "affrancarsi",
+    "en": "to free oneself",
+    "ru": "освободиться"
+   },
+   {
+    "w": "spopolano",
+    "lemma": "spopolare",
+    "en": "are hugely popular, go viral",
+    "ru": "пользуются бешеной популярностью"
+   },
+   {
+    "w": "radicamento",
+    "lemma": "radicamento",
+    "en": "rootedness",
+    "ru": "укоренённость"
+   },
+   {
+    "w": "levigato",
+    "lemma": "levigare",
+    "en": "smoothed, polished",
+    "ru": "отшлифованный, сглаженный"
+   },
+   {
+    "w": "tout court",
+    "lemma": "tout court",
+    "en": "pure and simple, outright",
+    "ru": "в чистом виде, безоговорочно"
+   },
+   {
+    "w": "attingere",
+    "lemma": "attingere",
+    "en": "to draw on",
+    "ru": "черпать"
+   },
+   {
+    "w": "disinvoltura",
+    "lemma": "disinvoltura",
+    "en": "ease, nonchalance",
+    "ru": "непринуждённость"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr017"
+ }
+]

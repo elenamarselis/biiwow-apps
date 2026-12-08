@@ -1,0 +1,2084 @@
+{
+ "id": "mock3",
+ "sections": {
+  "ascolto": [
+   {
+    "type": "mc",
+    "title_it": "La prescrizione sociale",
+    "title_en": "Social prescribing",
+    "title_ru": "Социальное назначение",
+    "instr_it": "Ascolti il testo. Poi scelga l'alternativa corretta tra quelle proposte.",
+    "instr_en": "Listen to the text. Then choose the correct option among those given.",
+    "instr_ru": "Прослушайте текст. Затем выберите правильный вариант из предложенных.",
+    "text": "Giornalista: Bentrovati. Oggi parliamo di un'espressione che a molti suonerà come un ossimoro: la «prescrizione sociale». Ne discutiamo con la dottoressa Elena Marchetti, medico di medicina generale e ricercatrice in sanità pubblica. Dottoressa, di che cosa si tratta, esattamente?\nOspite: Si tratta, detto in soldoni, di riconoscere che una parte non trascurabile di ciò che approda nei nostri ambulatori non ha un'origine strettamente clinica. Penso al pensionato che viene tre volte al mese per un mal di schiena che nessun esame riesce a spiegare, o alla giovane madre che lamenta un'insonnia ostinata. Spesso, scavando un po', ciò che emerge è la solitudine, la mancanza di legami, un senso di inutilità. Ecco, la prescrizione sociale consiste nell'indirizzare queste persone, attraverso una figura di raccordo, verso attività della comunità: un coro, un orto condiviso, un gruppo di cammino, il volontariato in biblioteca.\nGiornalista: Non c'è il rischio di scaricare sul terzo settore ciò che spetterebbe al servizio sanitario?\nOspite: È un'obiezione sacrosanta, e non la liquiderei con un'alzata di spalle. Se la prescrizione sociale diventasse l'alibi per tagliare servizi, sarebbe una foglia di fico, niente di più. Il punto è un altro: il farmaco resta là dove serve, ma smettiamo di medicalizzare ciò che medico non è. Quanto al terzo settore, va finanziato, non sfruttato: un coro che si regge sulle spalle di due volontari ottantenni non può assorbire i pazienti di un intero distretto.\nGiornalista: Le evidenze, però, sono ancora controverse.\nOspite: Lo ammetto senza difficoltà. Gli studi disponibili sono per lo più osservazionali, i campioni ridotti, e misurare il benessere è notoriamente scivoloso. Detto ciò, alcuni segnali sono incoraggianti: in un progetto pilota che abbiamo condotto in tre comuni dell'Appennino, gli accessi impropri al pronto soccorso si sono ridotti in misura apprezzabile. Non griderei al miracolo, ma nemmeno lo archivierei come un dato casuale.\nGiornalista: Che cosa servirebbe per passare dalla sperimentazione al sistema?\nOspite: Anzitutto, che la figura del cosiddetto «facilitatore» venisse riconosciuta e retribuita, anziché affidata alla buona volontà. In secondo luogo, una formazione dei medici che non consideri il colloquio una perdita di tempo. Da ultimo, e qui forse peccherò d'ottimismo, una cultura che smetta di vedere nella ricetta l'unico gesto di cura legittimo. Più d'un paziente, glielo assicuro, rimane deluso quando esce dallo studio senza un farmaco in mano.",
+    "items": [
+     {
+      "q": "Secondo la dottoressa, molti dei pazienti di cui parla",
+      "options": [
+       "soffrono di patologie che gli esami non hanno ancora individuato",
+       "presentano disturbi riconducibili all'isolamento e alla perdita di senso",
+       "si rivolgono al medico soprattutto per ottenere certificati",
+       "rifiutano per principio qualsiasi terapia farmacologica"
+      ],
+      "answer": 1,
+      "explain_en": "She says that, «scavando un po'», what emerges is «la solitudine, la mancanza di legami, un senso di inutilità». She does not suggest undiagnosed diseases (the back pain is unexplained, not undiscovered), certificates are never mentioned, and patients actually expect drugs rather than refusing them.",
+      "explain_ru": "Она говорит, что, «если копнуть глубже», обнаруживаются «одиночество, отсутствие связей, чувство ненужности». О невыявленных болезнях речи нет (боль в спине просто не объясняется анализами), справки не упоминаются, а пациенты, наоборот, ждут лекарств, а не отказываются от них."
+     },
+     {
+      "q": "Nella prescrizione sociale il paziente",
+      "options": [
+       "sceglie liberamente un'attività senza alcuna mediazione",
+       "viene invitato a sospendere i farmaci prescritti",
+       "viene orientato, tramite una figura intermedia, verso attività della comunità",
+       "partecipa a sedute di psicoterapia di gruppo in ambulatorio"
+      ],
+      "answer": 2,
+      "explain_en": "The patient is directed «attraverso una figura di raccordo» (later called «facilitatore») towards community activities. There is a mediator, so the first option is wrong; drugs «restano là dove servono»; group psychotherapy is not mentioned.",
+      "explain_ru": "Пациента направляют «через посредника» (позже он назван «фасилитатором») к деятельности в сообществе. Посредник есть, поэтому первый вариант неверен; лекарства «остаются там, где нужны»; групповая психотерапия не упоминается."
+     },
+     {
+      "q": "Di fronte all'obiezione del giornalista sul terzo settore, la dottoressa",
+      "options": [
+       "la ritiene legittima e chiarisce a quali condizioni il rischio diventerebbe reale",
+       "la respinge come un pregiudizio ideologico",
+       "ammette che il terzo settore finirà per sostituire il servizio sanitario",
+       "suggerisce di affidare i pazienti esclusivamente ai volontari"
+      ],
+      "answer": 0,
+      "explain_en": "She calls the objection «sacrosanta» and says she would not dismiss it; the risk is real «se la prescrizione sociale diventasse l'alibi per tagliare servizi». She neither rejects it nor accepts substitution, and she insists the third sector must be funded, not exploited.",
+      "explain_ru": "Она называет возражение «совершенно справедливым» и не собирается от него отмахиваться; риск реален, «если социальное назначение станет предлогом для сокращения услуг». Она не отвергает возражение и не соглашается с заменой здравоохранения; наоборот, настаивает, что третий сектор нужно финансировать, а не эксплуатировать."
+     },
+     {
+      "q": "Con l'espressione «foglia di fico» la dottoressa intende",
+      "options": [
+       "un rimedio naturale alternativo ai farmaci",
+       "un pretesto che copre un'operazione di natura diversa",
+       "un intervento marginale ma comunque utile",
+       "un risparmio legittimo per le casse pubbliche"
+      ],
+      "answer": 1,
+      "explain_en": "«Foglia di fico» is an idiom for something that hides an embarrassing reality: here social prescribing would merely mask cuts to services. It has nothing to do with herbal remedies, and the speaker clearly does not consider such cuts useful or legitimate.",
+      "explain_ru": "«Фиговый листок» — идиома для того, что прикрывает неприглядную реальность: здесь социальное назначение лишь маскировало бы сокращение услуг. С фитотерапией это не связано, и выступающая явно не считает такие сокращения полезными или законными."
+     },
+     {
+      "q": "Con l'esempio del coro sostenuto da due volontari ottantenni, l'ospite vuole sottolineare che",
+      "options": [
+       "le attività musicali sono le più efficaci per i pazienti soli",
+       "gli anziani sono i volontari più affidabili",
+       "ogni distretto dovrebbe dotarsi di un proprio coro",
+       "le realtà associative hanno bisogno di risorse adeguate per accogliere i pazienti"
+      ],
+      "answer": 3,
+      "explain_en": "The example illustrates «va finanziato, non sfruttato»: a fragile association cannot absorb a whole district's patients without funding. No ranking of activities or volunteers is made, and no district choir is proposed.",
+      "explain_ru": "Пример иллюстрирует мысль «его нужно финансировать, а не эксплуатировать»: хрупкая ассоциация не может без средств принять пациентов целого округа. Никакого сравнения видов деятельности или волонтёров нет, и создавать хоры в каждом округе никто не предлагает."
+     },
+     {
+      "q": "Rispetto ai risultati del progetto pilota, l'atteggiamento della dottoressa è",
+      "options": [
+       "apertamente entusiasta",
+       "sostanzialmente scettico",
+       "cautamente positivo",
+       "del tutto indifferente"
+      ],
+      "answer": 2,
+      "explain_en": "She admits the evidence is weak (observational studies, small samples) but calls the signals «incoraggianti»: «Non griderei al miracolo, ma nemmeno lo archivierei come un dato casuale» — a balanced, cautiously positive stance, neither enthusiastic nor sceptical.",
+      "explain_ru": "Она признаёт слабость доказательной базы (наблюдательные исследования, малые выборки), но называет сигналы «обнадёживающими»: «Чуда я бы не провозглашала, но и списывать это на случайность не стала бы» — взвешенная, осторожно-позитивная позиция, без восторга и без скепсиса."
+     },
+     {
+      "q": "Quale ostacolo culturale individua l'ospite nella parte finale?",
+      "options": [
+       "l'idea, condivisa anche dai pazienti, che curare significhi prescrivere un farmaco",
+       "la diffidenza dei medici di base verso il volontariato",
+       "lo scarso interesse delle istituzioni per le attività artistiche",
+       "l'eccessivo ottimismo dei ricercatori in sanità pubblica"
+      ],
+      "answer": 0,
+      "explain_en": "She hopes for a culture «che smetta di vedere nella ricetta l'unico gesto di cura legittimo» and adds that many patients are disappointed to leave without a drug. Her «peccherò d'ottimismo» refers to her own hope, not to researchers as an obstacle.",
+      "explain_ru": "Она надеется на культуру, «которая перестанет видеть в рецепте единственный законный жест лечения», и добавляет, что многие пациенты разочарованы, уходя без лекарства. «Возможно, я грешу оптимизмом» относится к её собственной надежде, а не к исследователям как препятствию."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "detto in soldoni",
+      "lemma": "in soldoni",
+      "en": "put simply, in plain terms",
+      "ru": "попросту говоря"
+     },
+     {
+      "w": "approda",
+      "lemma": "approdare",
+      "en": "ends up in, arrives at",
+      "ru": "попадает, оказывается"
+     },
+     {
+      "w": "scavando un po'",
+      "lemma": "scavare",
+      "en": "digging a little deeper",
+      "ru": "если копнуть глубже"
+     },
+     {
+      "w": "figura di raccordo",
+      "lemma": "raccordo",
+      "en": "liaison figure, intermediary",
+      "ru": "связующее звено, посредник"
+     },
+     {
+      "w": "sacrosanta",
+      "lemma": "sacrosanto",
+      "en": "entirely legitimate, well-founded",
+      "ru": "совершенно справедливый"
+     },
+     {
+      "w": "alzata di spalle",
+      "lemma": "alzata di spalle",
+      "en": "shrug, dismissive gesture",
+      "ru": "пожатие плечами (пренебрежение)"
+     },
+     {
+      "w": "foglia di fico",
+      "lemma": "foglia di fico",
+      "en": "fig leaf, cover for something embarrassing",
+      "ru": "фиговый листок, прикрытие"
+     },
+     {
+      "w": "scivoloso",
+      "lemma": "scivoloso",
+      "en": "slippery, tricky",
+      "ru": "скользкий, ненадёжный"
+     },
+     {
+      "w": "accessi impropri",
+      "lemma": "accesso improprio",
+      "en": "inappropriate (non-urgent) visits",
+      "ru": "необоснованные обращения"
+     },
+     {
+      "w": "Non griderei al miracolo",
+      "lemma": "gridare al miracolo",
+      "en": "I wouldn't hail it as a miracle",
+      "ru": "я бы не стала кричать о чуде"
+     },
+     {
+      "w": "peccherò d'ottimismo",
+      "lemma": "peccare di ottimismo",
+      "en": "I may be overly optimistic",
+      "ru": "возможно, я грешу оптимизмом"
+     }
+    ],
+    "skill": "ascolto",
+    "id": "m3asc1"
+   },
+   {
+    "type": "tfn",
+    "title_it": "La dispersione implicita",
+    "title_en": "Hidden school failure",
+    "title_ru": "Скрытый школьный отсев",
+    "instr_it": "Ascolti il testo. Poi indichi se le affermazioni sono vere (V), false (F) o non dette (ND).",
+    "instr_en": "Listen to the text. Then indicate whether the statements are true (V), false (F) or not stated (ND).",
+    "instr_ru": "Прослушайте текст. Затем укажите, верны ли утверждения (V), неверны (F) или об этом не сказано (ND).",
+    "text": "Docente: Buongiorno a tutti. Nella lezione di oggi vorrei soffermarmi su un fenomeno che, a differenza dell'abbandono vero e proprio, non lascia tracce nei registri: la cosiddetta dispersione implicita. Con questa formula si designano quegli studenti che portano regolarmente a termine il percorso, conseguono il diploma, eppure ne escono con competenze di base largamente inferiori a quanto ci si aspetterebbe: ragazzi che, per intenderci, faticano a ricavare il senso complessivo di un articolo di giornale o a risolvere un problema di proporzionalità.\nIl primo paradosso è evidente: si tratta di una dispersione che le statistiche tradizionali non vedono, perché il ragazzo c'è, frequenta, viene promosso. Non è un caso che per anni il fenomeno sia rimasto sottotraccia. A farlo emergere sono state le rilevazioni standardizzate, che, lo dico a scanso di equivoci, non vanno né idolatrate né demonizzate: sono un termometro, non una diagnosi.\nIl secondo aspetto riguarda la distribuzione territoriale e sociale. I dati mostrano che la dispersione implicita si addensa là dove già si concentrano altri svantaggi: periferie urbane, aree interne, famiglie con un basso livello d'istruzione. Sarebbe tuttavia un errore leggervi una sorta di destino. Alcune scuole, a parità di contesto, ottengono risultati sensibilmente migliori, e questo ci dice che l'azione didattica conta, eccome.\nChe cosa accomuna queste scuole? Non ricette miracolose, ma una certa ostinazione: il lavoro collegiale dei docenti, la continuità degli insegnanti, che, come sapete, da noi è tutt'altro che scontata, un'attenzione precoce alle difficoltà, prima che si cronicizzino. Si potrebbe obiettare che sono banalità. Lo sono, ma sono banalità che raramente vengono messe in pratica con coerenza.\nInfine, una considerazione che vi sottopongo come provocazione. Una scuola che promuove chi non ha acquisito gli strumenti essenziali non è una scuola indulgente: è una scuola che rinvia il conto, e lo fa pagare, con gli interessi, proprio a chi ha meno risorse per saldarlo. Ne riparleremo giovedì, quando analizzeremo alcuni casi concreti.",
+    "items": [
+     {
+      "s": "La dispersione implicita riguarda gli studenti che abbandonano la scuola prima del diploma.",
+      "answer": "F",
+      "explain_en": "False: these students «portano regolarmente a termine il percorso, conseguono il diploma»; the phenomenon is explicitly contrasted with «l'abbandono vero e proprio».",
+      "explain_ru": "Неверно: эти ученики «нормально завершают обучение и получают аттестат»; явление прямо противопоставлено «настоящему отсеву»."
+     },
+     {
+      "s": "Secondo la docente, le statistiche tradizionali non sono in grado di rilevare il fenomeno.",
+      "answer": "V",
+      "explain_en": "True: «si tratta di una dispersione che le statistiche tradizionali non vedono, perché il ragazzo c'è, frequenta, viene promosso».",
+      "explain_ru": "Верно: «это отсев, которого традиционная статистика не видит, потому что ученик присутствует, посещает занятия, его переводят в следующий класс»."
+     },
+     {
+      "s": "La docente ritiene che le prove standardizzate permettano di individuare con precisione le cause del fenomeno.",
+      "answer": "F",
+      "explain_en": "False: the tests are «un termometro, non una diagnosi»: they measure, but do not explain causes. They should be «né idolatrate né demonizzate».",
+      "explain_ru": "Неверно: тесты — «термометр, а не диагноз»: они измеряют, но не объясняют причины. Их «не следует ни обожествлять, ни демонизировать»."
+     },
+     {
+      "s": "Il fenomeno è più diffuso nei contesti già segnati da altri svantaggi.",
+      "answer": "V",
+      "explain_en": "True: it «si addensa là dove già si concentrano altri svantaggi: periferie urbane, aree interne, famiglie con un basso livello d'istruzione».",
+      "explain_ru": "Верно: он «сгущается там, где уже сосредоточены другие неблагоприятные факторы: городские окраины, внутренние районы, семьи с низким уровнем образования»."
+     },
+     {
+      "s": "Secondo la docente, il contesto sociale determina in modo inevitabile i risultati degli studenti.",
+      "answer": "F",
+      "explain_en": "False: «Sarebbe tuttavia un errore leggervi una sorta di destino»; some schools in the same context get much better results, so teaching matters.",
+      "explain_ru": "Неверно: «было бы ошибкой видеть в этом своего рода судьбу»; некоторые школы в том же контексте добиваются гораздо лучших результатов, значит, преподавание имеет значение."
+     },
+     {
+      "s": "Le scuole con risultati migliori hanno investito soprattutto in tecnologie digitali.",
+      "answer": "ND",
+      "explain_en": "Not stated: the lecturer lists collegial work, teacher continuity and early attention to difficulties; digital technology is never mentioned.",
+      "explain_ru": "Не сказано: преподаватель перечисляет коллегиальную работу, преемственность учителей и раннее внимание к трудностям; цифровые технологии не упоминаются."
+     },
+     {
+      "s": "La docente riconosce che le soluzioni da lei indicate possono apparire ovvie.",
+      "answer": "V",
+      "explain_en": "True: «Si potrebbe obiettare che sono banalità. Lo sono», though they are rarely applied consistently.",
+      "explain_ru": "Верно: «Можно возразить, что это банальности. Так и есть», хотя применяются они редко и непоследовательно."
+     },
+     {
+      "s": "Per la lezione di giovedì gli studenti dovranno preparare una relazione scritta.",
+      "answer": "ND",
+      "explain_en": "Not stated: she only says that on Thursday they will analyse some concrete cases; no written assignment is mentioned.",
+      "explain_ru": "Не сказано: она лишь говорит, что в четверг они разберут конкретные случаи; о письменном задании речи нет."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "si designano",
+      "lemma": "designare",
+      "en": "are referred to, are named",
+      "ru": "обозначаются"
+     },
+     {
+      "w": "sottotraccia",
+      "lemma": "sottotraccia",
+      "en": "beneath the surface, unnoticed",
+      "ru": "незаметно, подспудно"
+     },
+     {
+      "w": "a scanso di equivoci",
+      "lemma": "a scanso di equivoci",
+      "en": "to avoid any misunderstanding",
+      "ru": "во избежание недоразумений"
+     },
+     {
+      "w": "idolatrate",
+      "lemma": "idolatrare",
+      "en": "idolised",
+      "ru": "обожествляемые"
+     },
+     {
+      "w": "si addensa",
+      "lemma": "addensarsi",
+      "en": "concentrates, clusters",
+      "ru": "сгущается, концентрируется"
+     },
+     {
+      "w": "aree interne",
+      "lemma": "area interna",
+      "en": "remote inland areas (far from services)",
+      "ru": "отдалённые внутренние районы"
+     },
+     {
+      "w": "a parità di contesto",
+      "lemma": "a parità di",
+      "en": "in the same context, all else being equal",
+      "ru": "при прочих равных условиях"
+     },
+     {
+      "w": "eccome",
+      "lemma": "eccome",
+      "en": "and how!, very much so",
+      "ru": "ещё как"
+     },
+     {
+      "w": "si cronicizzino",
+      "lemma": "cronicizzarsi",
+      "en": "become chronic, entrenched",
+      "ru": "стали хроническими"
+     },
+     {
+      "w": "rinvia il conto",
+      "lemma": "rinviare il conto",
+      "en": "postpones the reckoning",
+      "ru": "откладывает расплату"
+     },
+     {
+      "w": "saldarlo",
+      "lemma": "saldare",
+      "en": "to settle it (a bill, a debt)",
+      "ru": "оплатить его, погасить"
+     }
+    ],
+    "skill": "ascolto",
+    "id": "m3asc2"
+   },
+   {
+    "type": "presence",
+    "title_it": "Il cantiere aperto",
+    "title_en": "The open restoration site",
+    "title_ru": "Открытая реставрация",
+    "instr_it": "Ascolti il testo. Poi individui le informazioni presenti nel testo.",
+    "instr_en": "Listen to the text. Then identify the information that is present in the text.",
+    "instr_ru": "Прослушайте текст. Затем определите, какая информация содержится в тексте.",
+    "text": "Giornalista: Siamo nella piccola chiesa di San Michele, in un borgo dell'entroterra marchigiano dove vivono poco più di trecento persone. Sui ponteggi, a pochi metri dalle nostre teste, lavora l'équipe che da otto mesi sta restaurando un ciclo di affreschi quattrocenteschi dedicato alle storie del santo. La particolarità? Il cantiere è aperto al pubblico ogni sabato mattina. Accanto a me c'è la restauratrice che dirige i lavori, Giulia Ferranti.\nFerranti: Buongiorno. Sì, abbiamo scelto di non nasconderci dietro i teli. Per secoli il restauro è stato una pratica quasi iniziatica, da svolgere a porte chiuse; il risultato veniva poi svelato come un colpo di teatro. A noi sembrava più onesto mostrare il processo, con le sue incertezze.\nGiornalista: Incertezze di che tipo?\nFerranti: Le faccio un esempio. Sotto lo scialbo, cioè la tinteggiatura a calce che fu stesa probabilmente durante un'epidemia, per ragioni igieniche, sono riemerse due figure che nessun documento menzionava. A quel punto ci si pone un dilemma: le riportiamo alla luce, sacrificando una ridipintura seicentesca che ha a sua volta un valore storico, oppure no? Ne abbiamo discusso a lungo con la Soprintendenza, e i visitatori hanno potuto assistere, per così dire, al dubbio in diretta.\nGiornalista: E come hanno reagito gli abitanti?\nFerranti: All'inizio con una certa diffidenza, lo confesso. Temevano che la chiesa diventasse un museo e che, a lavori finiti, nessuno potesse più celebrarvi i matrimoni. Poi è scattato qualcosa: un'anziana signora ci ha portato una fotografia degli anni Cinquanta in cui si intravede una porzione dell'affresco oggi perduta. Quella foto ci è stata preziosissima.\nGiornalista: Il finanziamento da dove arriva?\nFerranti: In parte da un bando regionale, in parte da una fondazione bancaria. Le offerte raccolte il sabato coprono a malapena le spese per l'illuminazione, ma non è quello il punto.\nGiornalista: Qual è, allora, il punto?\nFerranti: Che un'opera d'arte non appartiene soltanto a chi la studia. Se le persone capiscono perché un restauratore lascia una lacuna a vista anziché ridipingerla, smettono di pretendere il «come nuovo». E questo, mi creda, è una piccola rivoluzione culturale.",
+    "items": [
+     {
+      "s": "Il borgo in cui si trova la chiesa conta circa trecento abitanti.",
+      "present": true,
+      "explain_en": "Present: the reporter says «dove vivono poco più di trecento persone».",
+      "explain_ru": "Есть в тексте: журналист говорит, что там «живёт чуть больше трёхсот человек»."
+     },
+     {
+      "s": "I lavori di restauro sono iniziati più di un anno fa.",
+      "present": false,
+      "explain_en": "Absent: the team has been working «da otto mesi», i.e. for less than a year.",
+      "explain_ru": "Нет в тексте: команда работает «восемь месяцев», то есть меньше года."
+     },
+     {
+      "s": "Il pubblico può visitare il cantiere una volta alla settimana.",
+      "present": true,
+      "explain_en": "Present: «Il cantiere è aperto al pubblico ogni sabato mattina».",
+      "explain_ru": "Есть в тексте: «объект открыт для публики каждую субботу утром»."
+     },
+     {
+      "s": "Tradizionalmente i restauri si svolgevano lontano dagli sguardi del pubblico.",
+      "present": true,
+      "explain_en": "Present: restoration was «una pratica quasi iniziatica, da svolgere a porte chiuse».",
+      "explain_ru": "Есть в тексте: реставрация была «почти посвящённой практикой, которую вели за закрытыми дверями»."
+     },
+     {
+      "s": "La tinteggiatura a calce fu applicata con ogni probabilità per motivi igienici.",
+      "present": true,
+      "explain_en": "Present: the whitewash «fu stesa probabilmente durante un'epidemia, per ragioni igieniche».",
+      "explain_ru": "Есть в тексте: известковая побелка «была нанесена, вероятно, во время эпидемии, из гигиенических соображений»."
+     },
+     {
+      "s": "Le due figure riemerse erano descritte in un inventario settecentesco.",
+      "present": false,
+      "explain_en": "Absent, and contradicted: the figures are ones «che nessun documento menzionava».",
+      "explain_ru": "Нет в тексте, более того, противоречит ему: эти фигуры «не упоминались ни в одном документе»."
+     },
+     {
+      "s": "La restauratrice ha deciso da sola se riportare alla luce le due figure.",
+      "present": false,
+      "explain_en": "Absent: the dilemma was discussed «a lungo con la Soprintendenza»; no solitary decision is reported.",
+      "explain_ru": "Нет в тексте: дилемму «долго обсуждали с Управлением охраны памятников»; ни о каком единоличном решении не говорится."
+     },
+     {
+      "s": "Alcuni abitanti temevano che la chiesa non potesse più ospitare celebrazioni nuziali.",
+      "present": true,
+      "explain_en": "Present: they feared that «nessuno potesse più celebrarvi i matrimoni».",
+      "explain_ru": "Есть в тексте: жители боялись, что «там больше никто не сможет венчаться»."
+     },
+     {
+      "s": "Una fotografia conservata da un'abitante si è rivelata molto utile ai restauratori.",
+      "present": true,
+      "explain_en": "Present: an elderly lady brought a 1950s photo showing a now lost part of the fresco: «Quella foto ci è stata preziosissima».",
+      "explain_ru": "Есть в тексте: пожилая женщина принесла фото 1950-х годов с ныне утраченной частью фрески: «Это фото было для нас бесценным»."
+     },
+     {
+      "s": "Le offerte dei visitatori coprono la maggior parte delle spese del restauro.",
+      "present": false,
+      "explain_en": "Absent, and contradicted: donations «coprono a malapena le spese per l'illuminazione»; funding comes from a regional call and a banking foundation.",
+      "explain_ru": "Нет в тексте, и противоречит ему: пожертвования «едва покрывают расходы на освещение»; финансирование идёт от регионального конкурса и банковского фонда."
+     },
+     {
+      "s": "Al termine dei lavori la chiesa sarà trasformata in museo civico.",
+      "present": false,
+      "explain_en": "Absent: this was only the residents' initial fear; nothing says it will happen.",
+      "explain_ru": "Нет в тексте: это лишь первоначальное опасение жителей; нигде не сказано, что так и будет."
+     },
+     {
+      "s": "La restauratrice auspica che il pubblico accetti la presenza di lacune visibili.",
+      "present": true,
+      "explain_en": "Present: if people understand why a gap is left «a vista», they stop demanding the «come nuovo», which she calls «una piccola rivoluzione culturale».",
+      "explain_ru": "Есть в тексте: если люди понимают, почему утрата оставлена «на виду», они перестают требовать «как новое», и это она называет «маленькой культурной революцией»."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "ponteggi",
+      "lemma": "ponteggio",
+      "en": "scaffolding",
+      "ru": "строительные леса"
+     },
+     {
+      "w": "quattrocenteschi",
+      "lemma": "quattrocentesco",
+      "en": "fifteenth-century",
+      "ru": "XV века"
+     },
+     {
+      "w": "teli",
+      "lemma": "telo",
+      "en": "sheets, tarpaulins",
+      "ru": "полотнища, завесы"
+     },
+     {
+      "w": "iniziatica",
+      "lemma": "iniziatico",
+      "en": "initiatory, reserved for insiders",
+      "ru": "посвящённый, для избранных"
+     },
+     {
+      "w": "colpo di teatro",
+      "lemma": "colpo di teatro",
+      "en": "dramatic coup, sensational reveal",
+      "ru": "театральный эффект"
+     },
+     {
+      "w": "scialbo",
+      "lemma": "scialbo",
+      "en": "whitewash layer covering a painting",
+      "ru": "слой побелки поверх росписи"
+     },
+     {
+      "w": "tinteggiatura a calce",
+      "lemma": "tinteggiatura",
+      "en": "lime wash",
+      "ru": "известковая побелка"
+     },
+     {
+      "w": "ridipintura",
+      "lemma": "ridipintura",
+      "en": "overpainting",
+      "ru": "поздняя переписка, записи"
+     },
+     {
+      "w": "Soprintendenza",
+      "lemma": "Soprintendenza",
+      "en": "state heritage protection office",
+      "ru": "управление по охране памятников"
+     },
+     {
+      "w": "diffidenza",
+      "lemma": "diffidenza",
+      "en": "distrust, wariness",
+      "ru": "недоверие"
+     },
+     {
+      "w": "si intravede",
+      "lemma": "intravedere",
+      "en": "can be glimpsed",
+      "ru": "едва виднеется"
+     },
+     {
+      "w": "a malapena",
+      "lemma": "a malapena",
+      "en": "barely, hardly",
+      "ru": "едва"
+     },
+     {
+      "w": "lacuna a vista",
+      "lemma": "lacuna",
+      "en": "visible loss (unfilled gap in a painting)",
+      "ru": "утрата, оставленная на виду"
+     }
+    ],
+    "skill": "ascolto",
+    "id": "m3asc3"
+   }
+  ],
+  "lettura": [
+   {
+    "type": "tfn",
+    "title_it": "Sani da morire",
+    "title_en": "Healthy to a fault",
+    "title_ru": "Здоровы до смерти",
+    "instr_it": "Legga il testo. Poi indichi se le affermazioni sono vere (V), false (F) o non dette (ND).",
+    "instr_en": "Read the text. Then indicate whether the statements are true (V), false (F) or not stated (ND).",
+    "instr_ru": "Прочитайте текст. Затем укажите, верны ли утверждения (V), неверны (F) или об этом не сказано (ND).",
+    "text": "C'è stato un tempo, non lontanissimo, in cui la salute era definita per sottrazione: sano era chi non era malato, e il medico interveniva quando qualcosa, nel silenzio degli organi, per riprendere una celebre formula, cominciava a farsi sentire. Quel tempo sembra tramontato. Oggi la salute non è più uno stato da preservare, ma un obiettivo da perseguire, un traguardo sempre spostato un po' più in là, che si misura in passi giornalieri, ore di sonno profondo, battiti a riposo.\n\nSarebbe ingeneroso liquidare questa trasformazione come una moda. Dietro di essa c'è un dato incontrovertibile: la prevenzione funziona, e molte patologie croniche, se intercettate per tempo, possono essere contenute o addirittura evitate. Il problema nasce quando la logica della prevenzione si dilata fino a colonizzare ogni ambito dell'esistenza, e la soglia oltre la quale un valore viene considerato anomalo si abbassa di revisione in revisione. È il fenomeno che gli epidemiologi chiamano sovradiagnosi: l'individuazione di condizioni che, lasciate a sé stesse, non avrebbero mai dato sintomi né accorciato la vita, ma che, una volta etichettate, innescano esami, terapie e, non da ultimo, ansia.\n\nNon si tratta di una questione meramente tecnica. Chi riceve una diagnosi, anche lieve, cambia il modo in cui si percepisce: da persona diventa paziente, da paziente «a rischio» soggetto perennemente sotto osservazione. Si è parlato, a questo proposito, di malati immaginari indotti: individui che non si sarebbero mai creduti malati se qualcuno non avesse loro suggerito di esserlo. Né va trascurato il costo collettivo: ogni euro speso per trattare chi non ne aveva bisogno è un euro sottratto a chi ne avrebbe un bisogno urgente.\n\nA rendere il quadro più intricato concorre l'industria del benessere, che ha fiutato con largo anticipo le potenzialità del mercato. Braccialetti, applicazioni e integratori promettono di tradurre il corpo in dati, e i dati in decisioni. Ma il corpo non è un cruscotto, e la variabilità individuale, che la medicina conosce bene, mal si presta a essere ridotta a una soglia uguale per tutti. Il risultato paradossale è che una popolazione mediamente più longeva e in salute di qualunque generazione precedente si dichiara, nei sondaggi, sempre più preoccupata per il proprio stato fisico.\n\nChe fare, dunque? Non certo rinunciare alla prevenzione, né cedere alla tentazione opposta, quella di un sospetto generalizzato verso la medicina, che ha già prodotto danni ben documentati. Più ragionevole sarebbe recuperare un'idea che i medici più accorti non hanno mai abbandonato: che esiste anche una medicina del «non fare», dell'attesa vigile, del controllo che si sceglie di non prescrivere. Richiede tempo, fiducia reciproca e la disponibilità ad accettare un margine di incertezza. Tre beni che, a ben vedere, scarseggiano proprio là dove ce ne sarebbe più bisogno.",
+    "items": [
+     {
+      "s": "Secondo l'autore, in passato la salute veniva concepita come semplice assenza di malattia.",
+      "answer": "V",
+      "explain_en": "True: health «era definita per sottrazione: sano era chi non era malato».",
+      "explain_ru": "Верно: здоровье «определялось через вычитание: здоров тот, кто не болен»."
+     },
+     {
+      "s": "L'autore considera la crescente attenzione alla salute una moda passeggera priva di fondamento.",
+      "answer": "F",
+      "explain_en": "False: «Sarebbe ingeneroso liquidare questa trasformazione come una moda»; behind it lies the indisputable fact that prevention works.",
+      "explain_ru": "Неверно: «было бы несправедливо отмахнуться от этой перемены как от моды»; за ней стоит неоспоримый факт: профилактика работает."
+     },
+     {
+      "s": "Per sovradiagnosi si intende l'individuazione di condizioni che non avrebbero avuto conseguenze sulla vita della persona.",
+      "answer": "V",
+      "explain_en": "True: conditions «che, lasciate a sé stesse, non avrebbero mai dato sintomi né accorciato la vita».",
+      "explain_ru": "Верно: это состояния, «которые, будучи предоставлены сами себе, никогда не дали бы симптомов и не сократили бы жизнь»."
+     },
+     {
+      "s": "Le soglie diagnostiche sono state abbassate soprattutto per le pressioni dell'industria farmaceutica.",
+      "answer": "ND",
+      "explain_en": "Not stated: the text says thresholds fall «di revisione in revisione» but gives no reason; the industry mentioned later is the wellness industry, not the pharmaceutical one, and it is not linked to thresholds.",
+      "explain_ru": "Не сказано: в тексте говорится, что пороги снижаются «от пересмотра к пересмотру», но причина не названа; позже упомянута индустрия велнеса, а не фармацевтическая, и с порогами она не связывается."
+     },
+     {
+      "s": "Ricevere una diagnosi può modificare l'immagine che una persona ha di sé.",
+      "answer": "V",
+      "explain_en": "True: «Chi riceve una diagnosi, anche lieve, cambia il modo in cui si percepisce: da persona diventa paziente».",
+      "explain_ru": "Верно: «Тот, кто получает диагноз, даже лёгкий, меняет восприятие себя: из человека он превращается в пациента»."
+     },
+     {
+      "s": "Secondo l'autore, i dispositivi indossabili tengono adeguatamente conto delle differenze tra individui.",
+      "answer": "F",
+      "explain_en": "False: individual variability «mal si presta a essere ridotta a una soglia uguale per tutti», which is exactly what such devices do; «il corpo non è un cruscotto».",
+      "explain_ru": "Неверно: индивидуальная вариабельность «плохо поддаётся сведению к единому для всех порогу», а именно это и делают такие устройства; «тело — не приборная панель»."
+     },
+     {
+      "s": "Sono soprattutto i giovani a dichiararsi preoccupati per il proprio stato fisico.",
+      "answer": "ND",
+      "explain_en": "Not stated: the surveys refer to the population as a whole; no age group is singled out.",
+      "explain_ru": "Не сказано: опросы касаются населения в целом; никакая возрастная группа не выделяется."
+     },
+     {
+      "s": "La «medicina del non fare» è, secondo l'autore, un'idea nata di recente.",
+      "answer": "F",
+      "explain_en": "False: it is an idea «che i medici più accorti non hanno mai abbandonato», so it is old, to be recovered («recuperare»).",
+      "explain_ru": "Неверно: это идея, «от которой самые прозорливые врачи никогда не отказывались», то есть старая, её нужно «вернуть»."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "per sottrazione",
+      "lemma": "sottrazione",
+      "en": "by subtraction, negatively",
+      "ru": "через вычитание, от противного"
+     },
+     {
+      "w": "silenzio degli organi",
+      "lemma": "silenzio",
+      "en": "silence of the organs (health as unnoticed bodily functioning)",
+      "ru": "молчание органов"
+     },
+     {
+      "w": "tramontato",
+      "lemma": "tramontare",
+      "en": "gone, faded away",
+      "ru": "ушёл в прошлое"
+     },
+     {
+      "w": "ingeneroso",
+      "lemma": "ingeneroso",
+      "en": "unfair, ungenerous",
+      "ru": "несправедливый"
+     },
+     {
+      "w": "incontrovertibile",
+      "lemma": "incontrovertibile",
+      "en": "indisputable",
+      "ru": "неоспоримый"
+     },
+     {
+      "w": "intercettate",
+      "lemma": "intercettare",
+      "en": "caught, detected",
+      "ru": "перехваченные, выявленные"
+     },
+     {
+      "w": "si dilata",
+      "lemma": "dilatarsi",
+      "en": "expands",
+      "ru": "расширяется"
+     },
+     {
+      "w": "innescano",
+      "lemma": "innescare",
+      "en": "trigger",
+      "ru": "запускают"
+     },
+     {
+      "w": "intricato",
+      "lemma": "intricato",
+      "en": "tangled, complicated",
+      "ru": "запутанный"
+     },
+     {
+      "w": "ha fiutato",
+      "lemma": "fiutare",
+      "en": "sniffed out, sensed",
+      "ru": "почуяла"
+     },
+     {
+      "w": "cruscotto",
+      "lemma": "cruscotto",
+      "en": "dashboard",
+      "ru": "приборная панель"
+     },
+     {
+      "w": "mal si presta",
+      "lemma": "prestarsi",
+      "en": "lends itself poorly",
+      "ru": "плохо поддаётся"
+     },
+     {
+      "w": "longeva",
+      "lemma": "longevo",
+      "en": "long-lived",
+      "ru": "долгоживущая"
+     },
+     {
+      "w": "attesa vigile",
+      "lemma": "attesa vigile",
+      "en": "watchful waiting",
+      "ru": "активное наблюдение"
+     },
+     {
+      "w": "scarseggiano",
+      "lemma": "scarseggiare",
+      "en": "are in short supply",
+      "ru": "в дефиците"
+     }
+    ],
+    "skill": "lettura",
+    "id": "m3let1"
+   },
+   {
+    "type": "match",
+    "title_it": "Elogio della lezione frontale",
+    "title_en": "In praise of the lecture",
+    "title_ru": "Похвала лекции",
+    "instr_it": "Legga il testo. Poi abbini a ogni paragrafo il titolo corretto. Attenzione: c'è un titolo in più.",
+    "instr_en": "Read the text. Then match each paragraph with the correct heading. Note: there is one extra heading.",
+    "instr_ru": "Прочитайте текст. Затем подберите к каждому абзацу правильный заголовок. Внимание: один заголовок лишний.",
+    "paragraphs": [
+     "Da qualche anno la lezione frontale è diventata il bersaglio prediletto di convegni e manuali di didattica. Viene descritta come un relitto ottocentesco, un monologo che condanna gli studenti alla passività e che sopravviverebbe soltanto per inerzia, o per pigrizia dei docenti. Il tono di certe requisitorie ricorda quello dei processi sommari: l'imputato è colpevole prima ancora che si apra il dibattimento.",
+     "Eppure, a guardar bene, molte delle accuse poggiano su una caricatura. La lezione frontale che si critica è quella del professore che legge i propri appunti con voce monocorde, senza mai alzare lo sguardo dalla cattedra. Ma questa non è la lezione frontale: ne è la degenerazione, così come la cattiva cucina non è un argomento contro i fornelli.",
+     "Una buona lezione, del resto, è tutt'altro che un atto unidirezionale. Chi l'ha praticata con passione sa che essa vive di pause, di domande lanciate alla classe, di deviazioni improvvise suggerite da uno sguardo perplesso in terza fila. È, in fondo, una forma di dialogo in cui uno dei due interlocutori parla più a lungo, ma non per questo in solitudine.",
+     "Vi è poi un argomento che i detrattori trascurano: la lezione è anche un modello di pensiero. Assistere a un ragionamento che si costruisce davanti ai propri occhi, con le sue ipotesi, i suoi inciampi e le sue correzioni, insegna qualcosa che nessuna scheda di lavoro può trasmettere: come si argomenta, come si collega un'idea all'altra, come si regge l'attenzione su un problema complesso per più di qualche minuto.",
+     "Ciò non significa che le metodologie attive siano inutili, tutt'altro. Il lavoro di gruppo, la discussione guidata, i progetti interdisciplinari hanno meriti indiscutibili. Il guaio comincia quando vengono presentati come alternative esclusive, quasi che l'adozione degli uni comportasse necessariamente la rinuncia all'altra. Un docente avveduto alterna gli strumenti a seconda degli obiettivi, come un musicista sceglie il tempo in funzione del brano.",
+     "C'è infine un rischio più sottile. Se la scuola rinuncia a chiedere agli studenti di seguire con attenzione un discorso articolato, rinuncia anche a coltivare una facoltà che la società digitale tende a erodere. Proprio perché fuori dalle aule tutto spinge alla frammentazione, l'aula potrebbe essere uno dei pochi luoghi in cui si impara la pazienza dell'ascolto."
+    ],
+    "headings": [
+     "Una falsa alternativa",
+     "Un imputato giudicato prima del processo",
+     "L'ascolto come esercizio controcorrente",
+     "Il fallimento delle metodologie attive",
+     "Una forma di dialogo sotto mentite spoglie",
+     "Il bersaglio sbagliato",
+     "Un ragionamento in diretta"
+    ],
+    "items": [
+     {
+      "p": 0,
+      "answer": 1,
+      "explain_en": "The paragraph compares critics' tone to «processi sommari»: «l'imputato è colpevole prima ancora che si apra il dibattimento» — a defendant judged before the trial.",
+      "explain_ru": "Абзац сравнивает тон критиков с «показательными процессами»: «обвиняемый виновен ещё до начала слушаний» — подсудимый осуждён до суда."
+     },
+     {
+      "p": 1,
+      "answer": 5,
+      "explain_en": "The accusations «poggiano su una caricatura»: critics attack the degenerate version of the lecture, not the lecture itself — the wrong target.",
+      "explain_ru": "Обвинения «опираются на карикатуру»: критики нападают на выродившуюся форму лекции, а не на саму лекцию — то есть бьют не в ту цель."
+     },
+     {
+      "p": 2,
+      "answer": 4,
+      "explain_en": "A good lecture is «una forma di dialogo» even though only one person speaks at length: a dialogue in disguise («sotto mentite spoglie»).",
+      "explain_ru": "Хорошая лекция — это «форма диалога», хотя долго говорит один человек: диалог в маскировке («под чужой личиной»)."
+     },
+     {
+      "p": 3,
+      "answer": 6,
+      "explain_en": "Students watch «un ragionamento che si costruisce davanti ai propri occhi», with hypotheses and corrections: reasoning live.",
+      "explain_ru": "Студенты наблюдают, как «рассуждение выстраивается у них на глазах», с гипотезами и поправками: рассуждение в прямом эфире."
+     },
+     {
+      "p": 4,
+      "answer": 0,
+      "explain_en": "Active methods are valuable; the problem arises when they are presented «come alternative esclusive». The heading «Il fallimento delle metodologie attive» is the distractor: the author says they have «meriti indiscutibili».",
+      "explain_ru": "Активные методы ценны; проблема возникает, когда их подают «как взаимоисключающие альтернативы». Заголовок «Провал активных методик» — ловушка: автор признаёт за ними «бесспорные достоинства»."
+     },
+     {
+      "p": 5,
+      "answer": 2,
+      "explain_en": "School could teach «la pazienza dell'ascolto» precisely because everything outside pushes towards fragmentation: listening as a counter-current skill.",
+      "explain_ru": "Школа могла бы учить «терпению слушать» именно потому, что всё вокруг подталкивает к фрагментарности: слушание как навык против течения."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "bersaglio prediletto",
+      "lemma": "bersaglio",
+      "en": "favourite target",
+      "ru": "излюбленная мишень"
+     },
+     {
+      "w": "relitto",
+      "lemma": "relitto",
+      "en": "relic, wreck",
+      "ru": "пережиток, обломок"
+     },
+     {
+      "w": "inerzia",
+      "lemma": "inerzia",
+      "en": "inertia",
+      "ru": "инерция"
+     },
+     {
+      "w": "requisitorie",
+      "lemma": "requisitoria",
+      "en": "indictments, harsh attacks",
+      "ru": "обвинительные речи"
+     },
+     {
+      "w": "processi sommari",
+      "lemma": "processo sommario",
+      "en": "summary trials, show trials",
+      "ru": "скорые (показательные) суды"
+     },
+     {
+      "w": "dibattimento",
+      "lemma": "dibattimento",
+      "en": "trial hearing",
+      "ru": "судебное разбирательство"
+     },
+     {
+      "w": "poggiano",
+      "lemma": "poggiare",
+      "en": "rest on, are based on",
+      "ru": "опираются"
+     },
+     {
+      "w": "monocorde",
+      "lemma": "monocorde",
+      "en": "monotonous",
+      "ru": "монотонный"
+     },
+     {
+      "w": "detrattori",
+      "lemma": "detrattore",
+      "en": "detractors",
+      "ru": "хулители, критики"
+     },
+     {
+      "w": "inciampi",
+      "lemma": "inciampo",
+      "en": "stumbles, hitches",
+      "ru": "запинки, спотыкания"
+     },
+     {
+      "w": "avveduto",
+      "lemma": "avveduto",
+      "en": "shrewd, judicious",
+      "ru": "благоразумный, предусмотрительный"
+     },
+     {
+      "w": "erodere",
+      "lemma": "erodere",
+      "en": "to erode",
+      "ru": "подтачивать, разрушать"
+     },
+     {
+      "w": "mentite spoglie",
+      "lemma": "sotto mentite spoglie",
+      "en": "in disguise",
+      "ru": "под чужой личиной"
+     }
+    ],
+    "skill": "lettura",
+    "id": "m3let2"
+   },
+   {
+    "type": "order",
+    "title_it": "La fortuna del non finito",
+    "title_en": "The fortunes of the unfinished",
+    "title_ru": "Судьба незавершённого",
+    "instr_it": "Ricostruisca il testo mettendo i frammenti nell'ordine corretto.",
+    "instr_en": "Reconstruct the text by putting the fragments in the correct order.",
+    "instr_ru": "Восстановите текст, расположив фрагменты в правильном порядке.",
+    "segments": [
+     "Tra le parole che la critica d'arte ha consegnato al lessico comune, poche hanno avuto una fortuna paragonabile a quella di «non finito». Nata per designare un tratto specifico della scultura michelangiolesca, l'espressione ha finito per indicare, in senso lato, qualunque opera che rechi visibili le tracce del proprio farsi.",
+     "Il caso più celebre è quello dei cosiddetti Prigioni: figure che sembrano divincolarsi dal blocco di marmo senza riuscire a liberarsene del tutto. Davanti a esse, generazioni di visitatori hanno avuto l'impressione di assistere non a un'opera compiuta, ma a un'apparizione colta nel suo stesso compiersi.",
+     "Questa impressione, tuttavia, va maneggiata con cautela. È infatti tutt'altro che certo che l'incompiutezza fosse voluta: commissioni revocate, cambi di programma, la cronica sovrabbondanza di impegni dell'artista spiegano molte di quelle superfici grezze assai più prosaicamente di qualsiasi poetica dell'abbozzo.",
+     "Ciò non toglie che, a partire dall'Ottocento, il non finito sia stato letto proprio come una scelta consapevole. I romantici vi riconobbero l'emblema dello scarto tra l'idea e la materia, tra l'aspirazione all'infinito e i limiti della mano umana.",
+     "Da quel momento in poi, l'interpretazione ha inciso sulla produzione. Gli scultori successivi, da Rodin in giù, non si limitarono ad ammirare quelle superfici: le imitarono deliberatamente, lasciando parti del blocco intatte per suggerire una forma che emerge dal caos.",
+     "Si assiste così a un curioso rovesciamento: ciò che in origine era forse un incidente diventa un modello, e il modello genera a sua volta una tradizione. La lettura postuma, insomma, finisce per riscrivere retroattivamente le intenzioni dell'autore.",
+     "Il fenomeno, d'altra parte, non è esclusivo delle arti figurative. Anche in letteratura frammenti, abbozzi e opere interrotte dalla morte godono talvolta di un prestigio superiore a quello di testi compiuti, come se l'incompiuto custodisse una verità che la forma definitiva avrebbe irrimediabilmente tradito.",
+     "Forse è proprio qui il nucleo della questione. Il non finito ci attrae perché ci lascia uno spazio: in esso lo spettatore non è più soltanto colui che contempla, ma colui che completa, prolungando con l'immaginazione il gesto che l'artista ha interrotto."
+    ],
+    "explain_en": "1) The opening introduces the term «non finito» and its origin in Michelangelo's sculpture. 2) «Il caso più celebre» refers back to «scultura michelangiolesca» and introduces the Prigioni and the visitors' «impressione». 3) «Questa impressione, tuttavia» picks up that word and casts doubt on it (unfinishedness may not have been intended). 4) «Ciò non toglie che» concedes the doubt and moves to the nineteenth-century reading as a conscious choice. 5) «Da quel momento in poi» points back to the Ottocento/Romantics; «quelle superfici» refers to the unfinished surfaces. 6) «Si assiste così» sums up the reversal: an accident becomes a model. 7) «Il fenomeno, d'altra parte» widens the discussion beyond the figurative arts to literature. 8) «Forse è proprio qui il nucleo della questione» draws the conclusion about the viewer as co-author.",
+    "explain_ru": "1) Вступление вводит термин «non finito» и его происхождение в скульптуре Микеланджело. 2) «Самый знаменитый случай» отсылает к «микеланджеловской скульптуре» и вводит «Рабов» и «впечатление» зрителей. 3) «Это впечатление, однако» подхватывает слово и ставит его под сомнение (незавершённость могла быть не намеренной). 4) «Это не отменяет того, что» — уступка: переход к прочтению XIX века как осознанного выбора. 5) «С того момента» отсылает к XIX веку и романтикам; «те поверхности» — к незавершённым поверхностям. 6) «Так происходит» подытоживает переворот: случайность становится образцом. 7) «Впрочем, это явление» расширяет тему от изобразительного искусства к литературе. 8) «Возможно, именно здесь суть вопроса» — вывод о зрителе как соавторе.",
+    "gloss": [
+     {
+      "w": "in senso lato",
+      "lemma": "in senso lato",
+      "en": "in a broad sense",
+      "ru": "в широком смысле"
+     },
+     {
+      "w": "rechi",
+      "lemma": "recare",
+      "en": "bears, carries",
+      "ru": "несёт (на себе)"
+     },
+     {
+      "w": "del proprio farsi",
+      "lemma": "farsi",
+      "en": "of its own making, its process of creation",
+      "ru": "своего становления"
+     },
+     {
+      "w": "divincolarsi",
+      "lemma": "divincolarsi",
+      "en": "to wriggle free",
+      "ru": "вырываться, извиваться"
+     },
+     {
+      "w": "maneggiata con cautela",
+      "lemma": "maneggiare con cautela",
+      "en": "handled with care",
+      "ru": "обращаться с осторожностью"
+     },
+     {
+      "w": "incompiutezza",
+      "lemma": "incompiutezza",
+      "en": "unfinished state",
+      "ru": "незавершённость"
+     },
+     {
+      "w": "sovrabbondanza",
+      "lemma": "sovrabbondanza",
+      "en": "overabundance",
+      "ru": "переизбыток"
+     },
+     {
+      "w": "prosaicamente",
+      "lemma": "prosaicamente",
+      "en": "prosaically, mundanely",
+      "ru": "прозаично, буднично"
+     },
+     {
+      "w": "abbozzo",
+      "lemma": "abbozzo",
+      "en": "sketch, rough draft",
+      "ru": "набросок, эскиз"
+     },
+     {
+      "w": "scarto",
+      "lemma": "scarto",
+      "en": "gap, discrepancy",
+      "ru": "разрыв, расхождение"
+     },
+     {
+      "w": "da Rodin in giù",
+      "lemma": "in giù",
+      "en": "from Rodin onwards",
+      "ru": "начиная с Родена"
+     },
+     {
+      "w": "rovesciamento",
+      "lemma": "rovesciamento",
+      "en": "reversal",
+      "ru": "переворот"
+     },
+     {
+      "w": "postuma",
+      "lemma": "postumo",
+      "en": "posthumous, later",
+      "ru": "посмертный, позднейший"
+     },
+     {
+      "w": "retroattivamente",
+      "lemma": "retroattivamente",
+      "en": "retroactively",
+      "ru": "задним числом"
+     },
+     {
+      "w": "custodisse",
+      "lemma": "custodire",
+      "en": "guarded, held",
+      "ru": "хранило"
+     }
+    ],
+    "skill": "lettura",
+    "id": "m3let3"
+   }
+  ],
+  "strutture": [
+   {
+    "type": "cloze",
+    "title_it": "Quarant'anni di sanità pubblica",
+    "title_en": "Forty years of public health care",
+    "title_ru": "Сорок лет общественного здравоохранения",
+    "instr_it": "Completi il testo inserendo negli spazi la parola o la forma verbale adatta. Dove indicato, coniughi il verbo tra parentesi.",
+    "instr_en": "Complete the text by writing the appropriate word or verb form in each gap. Where indicated, conjugate the verb in brackets.",
+    "instr_ru": "Дополните текст, вписав в пропуски подходящее слово или глагольную форму. Где указано, проспрягайте глагол в скобках.",
+    "text": "Quando, nel dicembre del 1978, il Parlamento approvò la legge {1} istituiva il Servizio sanitario nazionale, l'Italia si lasciò alle spalle un sistema frammentato in decine di casse mutue, ciascuna delle {2} garantiva prestazioni diverse a seconda della categoria professionale dell'assistito. Chi non lavorava, o lavorava in nero, rischiava di restare {3} margini del sistema. Il principio nuovo era semplice da enunciare, assai meno da attuare: la salute andava tutelata come diritto della persona, a prescindere {4} reddito e dalla condizione lavorativa.\n\nMolti, all'epoca, dubitavano che la riforma {5} (potere) reggere all'urto della realtà. I costi crebbero più rapidamente del previsto, e già negli anni Novanta si rese necessario un profondo riordino. Eppure, se oggi proponessimo a un cittadino di rinunciare all'universalità del servizio, con ogni probabilità {6} riceveremmo un netto rifiuto: per quanto {7} lamentiamo delle liste d'attesa, pochi vorrebbero davvero tornare indietro.\n\nIl vero nodo, semmai, è un altro. Un sistema pensato in un'epoca in {8} prevalevano le malattie acute si trova oggi a fare i conti con una popolazione anziana, affetta da patologie croniche che richiedono non tanto ricoveri {9} un'assistenza continua sul territorio. Se si {10} (investire) per tempo nella medicina di prossimità, forse oggi non assisteremmo all'affollamento dei pronto soccorso. Il tempo, insomma, stringe: occorre che le risorse {11} (venire) spese con lungimiranza, {12} evitare che l'universalismo resti una promessa {13} carta.",
+    "items": [
+     {
+      "n": 1,
+      "answers": [
+       "che",
+       "la quale"
+      ],
+      "explain_en": "Relative pronoun as subject of «istituiva»: «la legge che istituiva». «La quale» is grammatical but heavier; «cui» cannot be a subject.",
+      "explain_ru": "Относительное местоимение в роли подлежащего при «istituiva»: «закон, который учреждал». «La quale» допустимо, но тяжеловеснее; «cui» не может быть подлежащим."
+     },
+     {
+      "n": 2,
+      "answers": [
+       "quali"
+      ],
+      "explain_en": "After a preposition plus article inside «ciascuna delle ___», only «quali» works: «ciascuna delle quali» (each of which). «Cui» does not take the article here.",
+      "explain_ru": "После предлога с артиклем в конструкции «ciascuna delle ___» возможно только «quali»: «каждая из которых». «Cui» здесь с артиклем не употребляется."
+     },
+     {
+      "n": 3,
+      "answers": [
+       "ai"
+      ],
+      "explain_en": "Fixed expression «restare ai margini (di)» = to remain on the fringes: preposition «a» + article «i».",
+      "explain_ru": "Устойчивое выражение «restare ai margini (di)» — оставаться на обочине: предлог «a» + артикль «i»."
+     },
+     {
+      "n": 4,
+      "answers": [
+       "dal"
+      ],
+      "explain_en": "«A prescindere da» takes «da»: «a prescindere dal reddito» (parallel to «e dalla condizione lavorativa»). «Del» is a frequent error.",
+      "explain_ru": "«A prescindere da» требует предлога «da»: «a prescindere dal reddito» (параллельно «e dalla condizione lavorativa»). «Del» — частая ошибка."
+     },
+     {
+      "n": 5,
+      "answers": [
+       "potesse"
+      ],
+      "explain_en": "«Dubitare che» requires the subjunctive; main verb in the past (dubitavano) + simultaneity → imperfect subjunctive «potesse». «Avrebbe potuto» (future in the past) is less accurate after a verb of doubt.",
+      "explain_ru": "«Dubitare che» требует конъюнктива; главный глагол в прошедшем (dubitavano) + одновременность → imperfetto del congiuntivo «potesse»."
+     },
+     {
+      "n": 6,
+      "answers": [
+       "ne"
+      ],
+      "explain_en": "«Ne» = «da lui» (from that citizen): «ne riceveremmo un netto rifiuto». It replaces a complement introduced by «da».",
+      "explain_ru": "«Ne» = «от него» (от этого гражданина): «ne riceveremmo un netto rifiuto». Заменяет дополнение с предлогом «da»."
+     },
+     {
+      "n": 7,
+      "answers": [
+       "ci"
+      ],
+      "explain_en": "Pronominal verb «lamentarsi di»: first person plural «ci lamentiamo». «Per quanto» requires the subjunctive, and «lamentiamo» is also the present subjunctive form.",
+      "explain_ru": "Возвратный глагол «lamentarsi di»: 1-е лицо мн. ч. «ci lamentiamo». «Per quanto» требует конъюнктива, и «lamentiamo» совпадает с формой congiuntivo presente."
+     },
+     {
+      "n": 8,
+      "answers": [
+       "cui"
+      ],
+      "explain_en": "After a preposition the relative is «cui»: «un'epoca in cui» (also «nella quale», but the gap allows one word after «in»).",
+      "explain_ru": "После предлога используется «cui»: «un'epoca in cui» — «эпоха, в которую» (также «nella quale», но здесь после «in» нужно одно слово)."
+     },
+     {
+      "n": 9,
+      "answers": [
+       "quanto"
+      ],
+      "explain_en": "Correlative «non tanto… quanto…» = not so much… as…",
+      "explain_ru": "Парная конструкция «non tanto… quanto…» — «не столько…, сколько…»."
+     },
+     {
+      "n": 10,
+      "answers": [
+       "fosse investito"
+      ],
+      "explain_en": "Type-3 (mixed) conditional: past unreal condition → pluperfect subjunctive. With impersonal «si», compound tenses take «essere»: «se si fosse investito».",
+      "explain_ru": "Смешанное условное предложение: нереальное условие в прошлом → trapassato del congiuntivo. С безличным «si» сложные времена образуются с «essere»: «se si fosse investito»."
+     },
+     {
+      "n": 11,
+      "answers": [
+       "vengano"
+      ],
+      "explain_en": "«Occorre che» + present subjunctive; «venire» + past participle forms the passive: «che le risorse vengano spese».",
+      "explain_ru": "«Occorre che» + congiuntivo presente; «venire» + причастие образует пассив: «чтобы ресурсы тратились»."
+     },
+     {
+      "n": 12,
+      "answers": [
+       "per",
+       "onde"
+      ],
+      "explain_en": "Final clause «per evitare che» (in order to avoid). The formal «onde evitare» is also accepted.",
+      "explain_ru": "Придаточное цели «per evitare che» — «чтобы избежать того, что». Книжное «onde evitare» тоже принимается."
+     },
+     {
+      "n": 13,
+      "answers": [
+       "sulla"
+      ],
+      "explain_en": "Idiom «sulla carta» = on paper, only in theory.",
+      "explain_ru": "Идиома «sulla carta» — «на бумаге», то есть только в теории."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "casse mutue",
+      "lemma": "cassa mutua",
+      "en": "mutual health insurance funds",
+      "ru": "больничные кассы взаимопомощи"
+     },
+     {
+      "w": "assistito",
+      "lemma": "assistito",
+      "en": "insured person, patient covered",
+      "ru": "застрахованный, получатель помощи"
+     },
+     {
+      "w": "lavorava in nero",
+      "lemma": "lavorare in nero",
+      "en": "worked off the books",
+      "ru": "работал неофициально"
+     },
+     {
+      "w": "enunciare",
+      "lemma": "enunciare",
+      "en": "to state, formulate",
+      "ru": "сформулировать"
+     },
+     {
+      "w": "reggere all'urto",
+      "lemma": "reggere all'urto",
+      "en": "to withstand the impact",
+      "ru": "выдержать удар"
+     },
+     {
+      "w": "riordino",
+      "lemma": "riordino",
+      "en": "reorganisation, overhaul",
+      "ru": "реорганизация"
+     },
+     {
+      "w": "nodo",
+      "lemma": "nodo",
+      "en": "crux, sticking point",
+      "ru": "узел, суть проблемы"
+     },
+     {
+      "w": "fare i conti",
+      "lemma": "fare i conti con",
+      "en": "to come to terms with, to face",
+      "ru": "считаться с, иметь дело с"
+     },
+     {
+      "w": "medicina di prossimità",
+      "lemma": "medicina di prossimità",
+      "en": "community-based primary care",
+      "ru": "медицина шаговой доступности"
+     },
+     {
+      "w": "stringe",
+      "lemma": "stringere",
+      "en": "(time) is running short",
+      "ru": "(время) поджимает"
+     },
+     {
+      "w": "lungimiranza",
+      "lemma": "lungimiranza",
+      "en": "foresight",
+      "ru": "дальновидность"
+     }
+    ],
+    "skill": "strutture",
+    "id": "m3str1"
+   },
+   {
+    "type": "cloze_mc",
+    "title_it": "La Natività scomparsa",
+    "title_en": "The vanished Nativity",
+    "title_ru": "Пропавшее «Рождество»",
+    "instr_it": "Completi il testo scegliendo per ogni spazio l'alternativa corretta tra quelle proposte.",
+    "instr_en": "Complete the text by choosing the correct option for each gap.",
+    "instr_ru": "Дополните текст, выбрав для каждого пропуска правильный вариант.",
+    "text": "Nella notte tra il 17 e il 18 ottobre del 1969, ignoti si introdussero nell'Oratorio di San Lorenzo, a Palermo, e {1} la grande tela della Natività di Caravaggio, ritagliandola dalla cornice con una lama. Da allora dell'opera si sono perse le {2}: ipotesi, rivelazioni di collaboratori di giustizia e piste investigative si sono susseguite senza mai approdare a un esito {3}.\n\nIl furto ha assunto, col passare dei decenni, un valore quasi simbolico, {4} che la vicenda ha finito per incarnare il rapporto tormentato tra il patrimonio artistico e la criminalità organizzata. Per anni, nel luogo in cui la tela era stata collocata, è rimasto soltanto un vuoto, che molti visitatori percepivano come una ferita mai {5}.\n\nIn tempi più recenti, nell'oratorio è stata collocata una riproduzione realizzata con tecnologie digitali ad altissima fedeltà. L'iniziativa ha suscitato reazioni {6}: c'è chi vi ha visto un gesto di riparazione, capace di restituire alla città almeno l'immagine di ciò che le era stato sottratto, e chi, al contrario, l'ha giudicata un'operazione {7}, che rischia di far dimenticare l'originale e di {8} l'urgenza delle ricerche.\n\n{9} si pensi, il dibattito tocca una questione di fondo: che cosa resta di un'opera quando ne sopravvive soltanto l'immagine? La copia non ha la pretesa di prendere il {10} dell'originale; semmai ne tiene viva la memoria, come una fotografia sul comodino tiene vivo il ricordo di chi non c'è più.",
+    "items": [
+     {
+      "n": 1,
+      "options": [
+       "sventarono",
+       "trafugarono",
+       "smarrirono",
+       "saccheggiarono"
+      ],
+      "answer": 1,
+      "explain_en": "«Trafugare» = to steal (especially valuables, artworks). «Sventare» = to foil a plot; «smarrire» = to lose by accident; «saccheggiare» = to loot a place, not a single object.",
+      "explain_ru": "«Trafugare» — похитить (особенно ценности, произведения искусства). «Sventare» — сорвать (замысел); «smarrire» — потерять по неосторожности; «saccheggiare» — разграбить место, а не отдельный предмет."
+     },
+     {
+      "n": 2,
+      "options": [
+       "orme",
+       "scie",
+       "tracce",
+       "impronte"
+      ],
+      "answer": 2,
+      "explain_en": "Fixed collocation «perdere le tracce di qualcosa» = to lose track of. «Orme» (footprints) is used with «seguire le orme»; «scie» = wakes/trails; «impronte» = prints.",
+      "explain_ru": "Устойчивое сочетание «perdere le tracce» — потерять след. «Orme» (следы ног) употребляется в «seguire le orme»; «scie» — кильватер, шлейф; «impronte» — отпечатки."
+     },
+     {
+      "n": 3,
+      "options": [
+       "risoluto",
+       "assolutorio",
+       "irrisolto",
+       "risolutivo"
+      ],
+      "answer": 3,
+      "explain_en": "«Esito risolutivo» = a decisive outcome. «Risoluto» means determined (of a person); «assolutorio» refers to an acquittal; «irrisolto» contradicts «approdare a».",
+      "explain_ru": "«Esito risolutivo» — окончательный, решающий результат. «Risoluto» — решительный (о человеке); «assolutorio» — оправдательный; «irrisolto» противоречит смыслу «approdare a» (прийти к)."
+     },
+     {
+      "n": 4,
+      "options": [
+       "al punto",
+       "nonostante",
+       "dopo",
+       "a patto"
+      ],
+      "answer": 0,
+      "explain_en": "«Al punto che» introduces a consequence with the indicative («ha finito»). «Nonostante che» is concessive with the subjunctive; «dopo che» is temporal; «a patto che» is conditional with the subjunctive.",
+      "explain_ru": "«Al punto che» вводит следствие с индикативом («ha finito»). «Nonostante che» — уступка с конъюнктивом; «dopo che» — время; «a patto che» — условие с конъюнктивом."
+     },
+     {
+      "n": 5,
+      "options": [
+       "rammendata",
+       "rimarginata",
+       "risarcita",
+       "ricomposta"
+      ],
+      "answer": 1,
+      "explain_en": "A wound «si rimargina» (heals, closes up): «una ferita mai rimarginata». «Rammendare» is for fabric; «risarcire» means to compensate; «ricomporre» fits fragments or a quarrel.",
+      "explain_ru": "Рана «si rimargina» — затягивается: «так и не зажившая рана». «Rammendare» — штопать ткань; «risarcire» — возмещать ущерб; «ricomporre» — собирать фрагменты или улаживать ссору."
+     },
+     {
+      "n": 6,
+      "options": [
+       "contraffatte",
+       "contingenti",
+       "contrastanti",
+       "contratte"
+      ],
+      "answer": 2,
+      "explain_en": "«Reazioni contrastanti» = mixed, conflicting reactions, as the following «c'è chi… e chi, al contrario» shows. «Contraffatte» = counterfeit; «contingenti» = incidental; «contratte» = contracted, tense.",
+      "explain_ru": "«Reazioni contrastanti» — противоречивые реакции, что подтверждает «одни… а другие, наоборот». «Contraffatte» — поддельные; «contingenti» — случайные; «contratte» — сжатые, напряжённые."
+     },
+     {
+      "n": 7,
+      "options": [
+       "di spessore",
+       "a regola d'arte",
+       "di largo respiro",
+       "di facciata"
+      ],
+      "answer": 3,
+      "explain_en": "Critics see it negatively: «un'operazione di facciata» = a merely cosmetic, window-dressing operation. The other three expressions are all positive.",
+      "explain_ru": "Критики оценивают её негативно: «un'operazione di facciata» — показная, косметическая акция. Остальные три выражения положительные."
+     },
+     {
+      "n": 8,
+      "options": [
+       "acuire",
+       "attenuare",
+       "attizzare",
+       "aggravare"
+      ],
+      "answer": 1,
+      "explain_en": "The risk is that the replica may «attenuare» (lessen) the urgency of the search. «Acuire», «attizzare» and «aggravare» would all mean increasing it, which contradicts the critics' fear.",
+      "explain_ru": "Опасность в том, что копия может «ослабить» срочность поисков. «Acuire», «attizzare» и «aggravare» означают усиление, что противоречит опасениям критиков."
+     },
+     {
+      "n": 9,
+      "options": [
+       "Dovunque la",
+       "Comunque la",
+       "Qualora la",
+       "Siccome la"
+      ],
+      "answer": 1,
+      "explain_en": "«Comunque la si pensi» = whatever one thinks about it (concessive + subjunctive). «Dovunque» is spatial; «qualora» is conditional; «siccome» is causal and takes the indicative.",
+      "explain_ru": "«Comunque la si pensi» — как бы к этому ни относиться (уступка + конъюнктив). «Dovunque» — пространственное «где бы ни»; «qualora» — условие; «siccome» — причина с индикативом."
+     },
+     {
+      "n": 10,
+      "options": [
+       "luogo",
+       "sito",
+       "posto",
+       "seggio"
+      ],
+      "answer": 2,
+      "explain_en": "«Prendere il posto di» = to take the place of, replace. «Luogo», «sito» and «seggio» do not form this idiom («seggio» = a seat in parliament).",
+      "explain_ru": "«Prendere il posto di» — занять место, заменить. «Luogo», «sito» и «seggio» в эту идиому не входят («seggio» — место в парламенте)."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "ignoti",
+      "lemma": "ignoto",
+      "en": "persons unknown",
+      "ru": "неизвестные (лица)"
+     },
+     {
+      "w": "ritagliandola",
+      "lemma": "ritagliare",
+      "en": "cutting it out",
+      "ru": "вырезав её"
+     },
+     {
+      "w": "collaboratori di giustizia",
+      "lemma": "collaboratore di giustizia",
+      "en": "state witnesses, informers (ex-mafiosi)",
+      "ru": "сотрудничающие со следствием (бывшие мафиози)"
+     },
+     {
+      "w": "piste investigative",
+      "lemma": "pista",
+      "en": "lines of investigation, leads",
+      "ru": "следственные версии"
+     },
+     {
+      "w": "approdare",
+      "lemma": "approdare",
+      "en": "to arrive at, reach",
+      "ru": "прийти к, достичь"
+     },
+     {
+      "w": "incarnare",
+      "lemma": "incarnare",
+      "en": "to embody",
+      "ru": "воплощать"
+     },
+     {
+      "w": "tormentato",
+      "lemma": "tormentato",
+      "en": "troubled, fraught",
+      "ru": "мучительный, непростой"
+     },
+     {
+      "w": "trafugarono",
+      "lemma": "trafugare",
+      "en": "stole (secretly)",
+      "ru": "похитили"
+     },
+     {
+      "w": "rimarginata",
+      "lemma": "rimarginarsi",
+      "en": "healed (of a wound)",
+      "ru": "зажившая"
+     },
+     {
+      "w": "di facciata",
+      "lemma": "di facciata",
+      "en": "cosmetic, for show",
+      "ru": "показной"
+     },
+     {
+      "w": "semmai",
+      "lemma": "semmai",
+      "en": "if anything, rather",
+      "ru": "скорее, если уж на то пошло"
+     },
+     {
+      "w": "tiene viva",
+      "lemma": "tenere vivo",
+      "en": "keeps alive",
+      "ru": "сохраняет живой"
+     }
+    ],
+    "skill": "strutture",
+    "id": "m3str2"
+   },
+   {
+    "type": "error",
+    "title_it": "Corsie, aule e musei",
+    "title_en": "Wards, classrooms and museums",
+    "title_ru": "Больницы, классы и музеи",
+    "instr_it": "In ognuna delle frasi seguenti c'è un errore. Lo individui e lo corregga.",
+    "instr_en": "Each of the following sentences contains one error. Find it and correct it.",
+    "instr_ru": "В каждом из следующих предложений есть одна ошибка. Найдите и исправьте её.",
+    "items": [
+     {
+      "sentence": "Sebbene i sintomi erano lievi, il medico ha preferito prescrivere ulteriori accertamenti.",
+      "wrong": "erano",
+      "correct": [
+       "fossero"
+      ],
+      "explain_en": "Concessive «sebbene» always requires the subjunctive: «sebbene i sintomi fossero lievi» (imperfect subjunctive for simultaneity in the past).",
+      "explain_ru": "Уступительный союз «sebbene» всегда требует конъюнктива: «sebbene i sintomi fossero lievi» (imperfetto congiuntivo для одновременности в прошлом)."
+     },
+     {
+      "sentence": "Se il ministero avrebbe stanziato i fondi in tempo, le scuole avrebbero potuto avviare i corsi di recupero già a settembre.",
+      "wrong": "avrebbe stanziato",
+      "correct": [
+       "avesse stanziato"
+      ],
+      "explain_en": "In a past unreal conditional the «se» clause takes the pluperfect subjunctive, never the conditional: «se il ministero avesse stanziato».",
+      "explain_ru": "В нереальном условии прошлого после «se» ставится trapassato del congiuntivo, а не кондиционал: «se il ministero avesse stanziato»."
+     },
+     {
+      "sentence": "La mostra, che inaugurerà sabato prossimo, raccoglie per la prima volta i disegni preparatori dispersi tra collezioni private.",
+      "wrong": "inaugurerà",
+      "correct": [
+       "si inaugurerà",
+       "sarà inaugurata",
+       "verrà inaugurata"
+      ],
+      "explain_en": "The exhibition does not inaugurate anything; it is inaugurated. Use the pronominal or passive form: «che si inaugurerà / sarà inaugurata sabato».",
+      "explain_ru": "Выставка ничего не открывает — её открывают. Нужна возвратная или пассивная форма: «che si inaugurerà / sarà inaugurata sabato»."
+     },
+     {
+      "sentence": "Il dirigente scolastico ha ricordato ai genitori che l'uso del cellulare in classe era vietato e gli ha invitati a vigilare.",
+      "wrong": "gli ha invitati",
+      "correct": [
+       "li ha invitati"
+      ],
+      "explain_en": "«Invitare qualcuno a» takes a direct object: «li ha invitati» (the participle agrees with «li»). «Gli» is an indirect object pronoun.",
+      "explain_ru": "«Invitare qualcuno a» требует прямого дополнения: «li ha invitati» (причастие согласуется с «li»). «Gli» — косвенное местоимение."
+     },
+     {
+      "sentence": "Il restauratore ha spiegato che ridipingere le lacune significherebbe falsificare l'opera e di tradire la sua storia.",
+      "wrong": "e di tradire",
+      "correct": [
+       "e tradire"
+      ],
+      "explain_en": "«Significare» is followed by a bare infinitive («significherebbe falsificare»); the coordinated infinitive must match: «e tradire», not «e di tradire».",
+      "explain_ru": "После «significare» инфинитив идёт без предлога («significherebbe falsificare»); однородный инфинитив должен быть таким же: «e tradire», а не «e di tradire»."
+     },
+     {
+      "sentence": "Il nuovo primario è una persona molto sensibile: prende sempre decisioni ponderate e mai impulsive.",
+      "wrong": "sensibile",
+      "correct": [
+       "assennata",
+       "giudiziosa",
+       "ragionevole",
+       "equilibrata"
+      ],
+      "explain_en": "False friend: Italian «sensibile» means sensitive, not «sensible». The context (well-weighed decisions) requires «assennata / giudiziosa».",
+      "explain_ru": "Ложный друг переводчика: итальянское «sensibile» значит «чувствительный», а не «здравомыслящий» (англ. sensible). Контекст (взвешенные решения) требует «assennata / giudiziosa»."
+     },
+     {
+      "sentence": "Fu soltanto dopo che il critico ebbe esaminato la tela ai raggi X che si scoprisse la presenza di un secondo volto sotto la superficie.",
+      "wrong": "si scoprisse",
+      "correct": [
+       "si scoprì"
+      ],
+      "explain_en": "In a cleft sentence («fu… che…») the «che» clause states a fact and takes the indicative: «che si scoprì», consistent with the passato remoto «fu».",
+      "explain_ru": "В выделительной конструкции («fu… che…») придаточное с «che» сообщает факт и требует индикатива: «che si scoprì», в согласии с passato remoto «fu»."
+     },
+     {
+      "sentence": "La ricerca dimostra che chi legge regolarmente ottiene risultati scolastici migliori di chi non lo fa, a prescindere del contesto familiare.",
+      "wrong": "a prescindere del",
+      "correct": [
+       "a prescindere dal"
+      ],
+      "explain_en": "«Prescindere» governs «da»: «a prescindere dal contesto familiare».",
+      "explain_ru": "«Prescindere» управляет предлогом «da»: «a prescindere dal contesto familiare»."
+     },
+     {
+      "sentence": "Due anni fa gli studenti chiesero al docente di rinviare l'esame, ma lui rispose che ne avrebbe parlato al consiglio di corso domani.",
+      "wrong": "domani",
+      "correct": [
+       "il giorno dopo",
+       "l'indomani",
+       "il giorno seguente",
+       "il giorno successivo"
+      ],
+      "explain_en": "In reported speech set in the past, time deictics shift: «domani» becomes «il giorno dopo / l'indomani», since the event is two years ago.",
+      "explain_ru": "В косвенной речи о прошлом указатели времени смещаются: «domani» становится «il giorno dopo / l'indomani», ведь событие было два года назад."
+     },
+     {
+      "sentence": "Egregio Direttore, Le scrivo per segnalarLe che il reparto di pediatria è da mesi un gran casino a causa della carenza di personale.",
+      "wrong": "un gran casino",
+      "correct": [
+       "in grave difficoltà",
+       "in una situazione critica",
+       "in condizioni critiche"
+      ],
+      "explain_en": "Register error: «un gran casino» is vulgar/colloquial and incompatible with a formal letter («Egregio Direttore», «Le scrivo»). Use «in grave difficoltà / in una situazione critica».",
+      "explain_ru": "Ошибка регистра: «un gran casino» («полный бардак») — грубо-разговорное выражение, недопустимое в официальном письме («Egregio Direttore», «Le scrivo»). Нужно «in grave difficoltà / in una situazione critica»."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "accertamenti",
+      "lemma": "accertamento",
+      "en": "medical tests, further checks",
+      "ru": "обследования"
+     },
+     {
+      "w": "stanziato",
+      "lemma": "stanziare",
+      "en": "allocated (funds)",
+      "ru": "выделил (средства)"
+     },
+     {
+      "w": "disegni preparatori",
+      "lemma": "disegno preparatorio",
+      "en": "preparatory drawings",
+      "ru": "подготовительные рисунки"
+     },
+     {
+      "w": "lacune",
+      "lemma": "lacuna",
+      "en": "losses (gaps in a painting)",
+      "ru": "утраты (в живописи)"
+     },
+     {
+      "w": "ponderate",
+      "lemma": "ponderato",
+      "en": "carefully weighed",
+      "ru": "взвешенные"
+     },
+     {
+      "w": "primario",
+      "lemma": "primario",
+      "en": "head physician of a hospital ward",
+      "ru": "заведующий отделением"
+     }
+    ],
+    "skill": "strutture",
+    "id": "m3str3"
+   },
+   {
+    "type": "wordform",
+    "title_it": "Parole in trasformazione",
+    "title_en": "Words in transformation",
+    "title_ru": "Слова в преобразовании",
+    "instr_it": "Completi le frasi con una parola derivata da quella indicata tra parentesi.",
+    "instr_en": "Complete the sentences with a word derived from the one given in brackets.",
+    "instr_ru": "Дополните предложения словом, образованным от указанного в скобках.",
+    "items": [
+     {
+      "sentence": "La ___ delle cure palliative sul territorio nazionale resta ancora fortemente disomogenea.",
+      "base": "diffondere",
+      "answers": [
+       "diffusione"
+      ],
+      "explain_en": "Nominalisation of «diffondere» with the suffix -sione (past participle diffuso): «la diffusione».",
+      "explain_ru": "Номинализация глагола «diffondere» суффиксом -sione (причастие diffuso): «la diffusione» — распространение."
+     },
+     {
+      "sentence": "Senza un investimento serio nella formazione dei docenti, molti esperti giudicano la riforma del tutto ___.",
+      "base": "attuare",
+      "answers": [
+       "inattuabile"
+      ],
+      "explain_en": "Negative prefix in- + suffix -abile: «inattuabile» = impossible to implement.",
+      "explain_ru": "Отрицательная приставка in- + суффикс -abile: «inattuabile» — неосуществимый."
+     },
+     {
+      "sentence": "Il restauro ha restituito ai colori una ___ che nessun visitatore avrebbe sospettato.",
+      "base": "luminoso",
+      "answers": [
+       "luminosità"
+      ],
+      "explain_en": "Abstract noun from an adjective with -ità: «luminosità» (brightness).",
+      "explain_ru": "Абстрактное существительное от прилагательного с суффиксом -ità: «luminosità» — яркость, светоносность."
+     },
+     {
+      "sentence": "La ___ dei sintomi iniziali rende spesso difficile una diagnosi precoce.",
+      "base": "vago",
+      "answers": [
+       "vaghezza"
+      ],
+      "explain_en": "Noun from «vago» with the suffix -ezza (and -h- to keep the hard g): «vaghezza».",
+      "explain_ru": "Существительное от «vago» с суффиксом -ezza (с -h- для сохранения твёрдого g): «vaghezza» — расплывчатость."
+     },
+     {
+      "sentence": "Il pittore lavorava con una cura quasi ___, ritoccando la stessa tela per anni.",
+      "base": "maniaco",
+      "answers": [
+       "maniacale"
+      ],
+      "explain_en": "Adjective in -ale from «maniaco»: «una cura maniacale» = obsessive care.",
+      "explain_ru": "Прилагательное на -ale от «maniaco»: «una cura maniacale» — маниакальная тщательность."
+     },
+     {
+      "sentence": "Molti sindaci denunciano il progressivo ___ dell'offerta formativa nelle aree interne.",
+      "base": "impoverire",
+      "answers": [
+       "impoverimento"
+      ],
+      "explain_en": "Nominalisation of a verb in -ire with -imento: «impoverimento» (impoverishment).",
+      "explain_ru": "Номинализация глагола на -ire суффиксом -imento: «impoverimento» — обеднение."
+     },
+     {
+      "sentence": "La scarsa ___ alle terapie è una delle principali cause delle ricadute nei pazienti cronici.",
+      "base": "aderire",
+      "answers": [
+       "aderenza",
+       "adesione"
+      ],
+      "explain_en": "From «aderire»: in medical language «aderenza alla terapia» (adherence); «adesione» is also accepted.",
+      "explain_ru": "От «aderire»: в медицинском языке «aderenza alla terapia» — приверженность лечению; «adesione» тоже принимается."
+     },
+     {
+      "sentence": "Più che un saggio, il suo è un ___ di poche pagine, scritto in fretta e pieno di luoghi comuni. (alterato dispregiativo)",
+      "base": "libro",
+      "answers": [
+       "libercolo"
+      ],
+      "explain_en": "Pejorative alteration of «libro»: «libercolo» = a worthless little book. «Libretto» or «libriccino» are diminutives without a negative tone.",
+      "explain_ru": "Уничижительная форма от «libro»: «libercolo» — жалкая книжонка. «Libretto» или «libriccino» — уменьшительные формы без негативной окраски."
+     },
+     {
+      "sentence": "Affidare ogni valutazione ai test standardizzati rischia di produrre una ___ degli insegnanti.",
+      "base": "responsabile",
+      "answers": [
+       "deresponsabilizzazione"
+      ],
+      "explain_en": "Prefix de- + verb «responsabilizzare» + suffix -zione: «deresponsabilizzazione» = removal of responsibility.",
+      "explain_ru": "Приставка de- + глагол «responsabilizzare» + суффикс -zione: «deresponsabilizzazione» — снятие ответственности."
+     },
+     {
+      "sentence": "Le opere giovanili del pittore, a lungo ritenute ___, sono oggi considerate fondamentali per capirne l'evoluzione.",
+      "base": "rilevare",
+      "answers": [
+       "irrilevanti"
+      ],
+      "explain_en": "Present-participle adjective «rilevante» + negative prefix ir- (assimilated in-), plural agreement: «irrilevanti».",
+      "explain_ru": "Прилагательное «rilevante» + отрицательная приставка ir- (ассимилированное in-), во множественном числе: «irrilevanti» — несущественные."
+     },
+     {
+      "sentence": "La ___ con cui l'ospedale ha gestito l'emergenza è stata elogiata anche dalla stampa estera.",
+      "base": "tempestivo",
+      "answers": [
+       "tempestività"
+      ],
+      "explain_en": "Abstract noun in -ità from «tempestivo»: «tempestività» = promptness, timeliness.",
+      "explain_ru": "Абстрактное существительное на -ità от «tempestivo»: «tempestività» — своевременность, оперативность."
+     }
+    ],
+    "gloss": [
+     {
+      "w": "cure palliative",
+      "lemma": "cure palliative",
+      "en": "palliative care",
+      "ru": "паллиативная помощь"
+     },
+     {
+      "w": "disomogenea",
+      "lemma": "disomogeneo",
+      "en": "uneven, patchy",
+      "ru": "неоднородный"
+     },
+     {
+      "w": "ricadute",
+      "lemma": "ricaduta",
+      "en": "relapses",
+      "ru": "рецидивы"
+     },
+     {
+      "w": "luoghi comuni",
+      "lemma": "luogo comune",
+      "en": "clichés",
+      "ru": "общие места, клише"
+     },
+     {
+      "w": "elogiata",
+      "lemma": "elogiare",
+      "en": "praised",
+      "ru": "получила похвалу"
+     }
+    ],
+    "skill": "strutture",
+    "id": "m3str4"
+   }
+  ],
+  "scritta": [
+   {
+    "type": "writing",
+    "title_it": "Il voto e il suo rovescio",
+    "title_en": "Grades: the other side",
+    "title_ru": "Оценка и её обратная сторона",
+    "instr_it": "Svolga il compito seguente.",
+    "instr_en": "Carry out the following task.",
+    "instr_ru": "Выполните следующее задание.",
+    "genre": "testo argomentativo",
+    "task_it": "Una rivista di cultura dedica un numero speciale alla scuola e invita i lettori a intervenire nel dibattito sulla valutazione. Alcuni propongono di abolire i voti numerici e di sostituirli con giudizi descrittivi; altri sostengono che il voto sia uno strumento chiaro e indispensabile. Scriva un testo argomentativo in cui esprime la Sua posizione, discutendo vantaggi e limiti di entrambe le soluzioni e confutando almeno un argomento contrario. (250-300 parole)",
+    "task_en": "A cultural magazine is publishing a special issue on schools and invites readers to join the debate on assessment. Some propose abolishing numerical grades and replacing them with descriptive feedback; others argue that grades are a clear and indispensable tool. Write an argumentative text expressing your position, discussing the advantages and limits of both solutions and refuting at least one opposing argument. (250-300 words)",
+    "task_ru": "Культурный журнал посвящает специальный выпуск школе и приглашает читателей принять участие в дискуссии об оценивании. Одни предлагают отменить цифровые оценки и заменить их описательными отзывами; другие считают оценку ясным и незаменимым инструментом. Напишите аргументативный текст, в котором выразите свою позицию, обсудите достоинства и недостатки обоих решений и опровергните хотя бы один противоположный аргумент. (250–300 слов)",
+    "min_words": 250,
+    "max_words": 300,
+    "checklist_en": [
+     "Clear thesis stated early and restated in the conclusion",
+     "Both positions discussed fairly, with advantages and limits",
+     "At least one opposing argument explicitly refuted",
+     "Logical progression with varied connectives (tuttavia, proprio per questo, ciò non significa che, in definitiva)",
+     "Wide, precise lexis on education and assessment (valutazione in itinere, giudizio descrittivo, processo vs esito)",
+     "Complex syntax used accurately: subjunctive after opinion verbs, concessive clauses, hypotheticals",
+     "Formal, impersonal register suitable for a magazine",
+     "Word count within 250-300"
+    ],
+    "checklist_ru": [
+     "Чёткий тезис в начале и его повторение в заключении",
+     "Обе позиции рассмотрены объективно, с достоинствами и недостатками",
+     "Хотя бы один противоположный аргумент явно опровергнут",
+     "Логичное развитие мысли и разнообразные связки (tuttavia, proprio per questo, ciò non significa che, in definitiva)",
+     "Широкая и точная лексика по теме образования и оценивания (valutazione in itinere, giudizio descrittivo, processo/esito)",
+     "Правильное использование сложного синтаксиса: конъюнктив после глаголов мнения, уступительные и условные предложения",
+     "Формальный, безличный регистр, уместный для журнала",
+     "Объём 250–300 слов"
+    ],
+    "model_it": "Pochi oggetti scolastici suscitano passioni paragonabili a quelle del voto numerico. Per alcuni è un presidio di serietà, l'ultimo argine contro una scuola percepita come sempre più indulgente; per altri è una semplificazione brutale, che riduce un percorso di apprendimento a una cifra da esibire o da nascondere. Ritengo che entrambe le posizioni colgano una parte di verità, ma che la seconda, se ben intesa, sia più convincente.\n\nIl principale merito del voto è la sua leggibilità: chiunque, dallo studente al genitore, sa che cosa significhi un quattro o un nove. Proprio questa immediatezza, tuttavia, ne costituisce il limite. Un sei in matematica non dice se l'allievo fatichi nel calcolo o nella comprensione del problema, né se stia migliorando o regredendo. Il voto, insomma, informa sull'esito, ma tace sul processo.\n\nV'è poi un effetto meno visibile ma non meno insidioso. Quando la cifra diventa l'obiettivo, lo studente impara a studiare per il voto anziché per la materia: memorizza alla vigilia e dimentica il giorno dopo.\n\nSi obietta spesso che, senza numeri, verrebbe meno ogni criterio oggettivo. L'argomento è più fragile di quanto sembri: un voto non è meno soggettivo di un giudizio, è soltanto più laconico. Ciò non significa, beninteso, che basti abolire i numeri per rendere la scuola più giusta: un giudizio vago o stereotipato è persino peggiore di un voto onesto. La soluzione più ragionevole mi pare dunque graduale: riservare il voto ai momenti conclusivi e affidare la valutazione in itinere a commenti precisi, che indichino che cosa è stato acquisito e che cosa resta da fare.\n\nIn definitiva, il problema non è il numero in sé, ma la pretesa che basti a dire tutto.",
+    "phrases": [
+     {
+      "it": "Ritengo che entrambe le posizioni colgano una parte di verità",
+      "en": "I believe both positions capture part of the truth",
+      "ru": "Я считаю, что обе позиции отчасти верны"
+     },
+     {
+      "it": "Proprio questa immediatezza ne costituisce il limite",
+      "en": "This very immediacy is its limitation",
+      "ru": "Именно эта непосредственность и составляет его ограничение"
+     },
+     {
+      "it": "V'è poi un effetto meno visibile ma non meno insidioso",
+      "en": "There is also a less visible but no less insidious effect",
+      "ru": "Есть и менее заметный, но не менее коварный эффект"
+     },
+     {
+      "it": "Si obietta spesso che…",
+      "en": "It is often objected that…",
+      "ru": "Часто возражают, что…"
+     },
+     {
+      "it": "L'argomento è più fragile di quanto sembri",
+      "en": "The argument is weaker than it seems",
+      "ru": "Этот аргумент слабее, чем кажется"
+     },
+     {
+      "it": "Ciò non significa, beninteso, che…",
+      "en": "This does not mean, of course, that…",
+      "ru": "Это, разумеется, не означает, что…"
+     },
+     {
+      "it": "La soluzione più ragionevole mi pare…",
+      "en": "The most reasonable solution seems to me…",
+      "ru": "Самым разумным решением мне представляется…"
+     },
+     {
+      "it": "informa sull'esito, ma tace sul processo",
+      "en": "tells you about the result but is silent on the process",
+      "ru": "говорит о результате, но молчит о процессе"
+     },
+     {
+      "it": "In definitiva, il problema non è… ma…",
+      "en": "Ultimately, the problem is not… but…",
+      "ru": "В конечном счёте проблема не в…, а в…"
+     }
+    ],
+    "gloss": [
+     {
+      "w": "presidio di serietà",
+      "lemma": "presidio",
+      "en": "bulwark of seriousness",
+      "ru": "оплот серьёзности"
+     },
+     {
+      "w": "argine",
+      "lemma": "argine",
+      "en": "barrier, dam",
+      "ru": "заслон, плотина"
+     },
+     {
+      "w": "leggibilità",
+      "lemma": "leggibilità",
+      "en": "readability, transparency",
+      "ru": "понятность"
+     },
+     {
+      "w": "regredendo",
+      "lemma": "regredire",
+      "en": "regressing",
+      "ru": "регрессируя"
+     },
+     {
+      "w": "insidioso",
+      "lemma": "insidioso",
+      "en": "insidious",
+      "ru": "коварный"
+     },
+     {
+      "w": "laconico",
+      "lemma": "laconico",
+      "en": "terse, laconic",
+      "ru": "лаконичный"
+     },
+     {
+      "w": "valutazione in itinere",
+      "lemma": "in itinere",
+      "en": "ongoing (formative) assessment",
+      "ru": "текущее (формирующее) оценивание"
+     }
+    ],
+    "skill": "scritta",
+    "id": "m3scr1"
+   },
+   {
+    "type": "writing",
+    "title_it": "Un ambulatorio a mezzo servizio",
+    "title_en": "A clinic at half capacity",
+    "title_ru": "Поликлиника на полставки",
+    "instr_it": "Svolga il compito seguente.",
+    "instr_en": "Carry out the following task.",
+    "instr_ru": "Выполните следующее задание.",
+    "genre": "lettera formale",
+    "task_it": "Lei abita in un piccolo comune di montagna. Da alcuni mesi, dopo il pensionamento della pediatra, l'ambulatorio pediatrico locale è aperto un solo giorno alla settimana e il presidio più vicino si trova a oltre quaranta chilometri. Scriva una lettera al Direttore generale dell'Azienda sanitaria locale in cui: descrive la situazione e le sue conseguenze per le famiglie; chiede informazioni sui tempi di sostituzione della pediatra; propone almeno una soluzione provvisoria. (150-200 parole)",
+    "task_en": "You live in a small mountain town. For some months, since the paediatrician retired, the local paediatric clinic has been open only one day a week, and the nearest facility is over forty kilometres away. Write a letter to the General Director of the local health authority in which you: describe the situation and its consequences for families; ask when the paediatrician will be replaced; propose at least one temporary solution. (150-200 words)",
+    "task_ru": "Вы живёте в небольшом горном посёлке. Уже несколько месяцев, после ухода педиатра на пенсию, местный детский кабинет открыт лишь один день в неделю, а ближайшее медучреждение находится более чем в сорока километрах. Напишите письмо генеральному директору местной службы здравоохранения, в котором: опишите ситуацию и её последствия для семей; спросите о сроках замены педиатра; предложите хотя бы одно временное решение. (150–200 слов)",
+    "min_words": 150,
+    "max_words": 200,
+    "checklist_en": [
+     "All three content points covered: situation and consequences, request for information, temporary solution",
+     "Correct formal letter layout: salutation, opening, body, closing formula, signature",
+     "Consistent courtesy form (Lei, Le, La, Sua) with capital letters",
+     "Polite but firm tone: complaint expressed without aggression",
+     "Formal lexis of administration and health (presidio, nelle more, turnazione, riscontro)",
+     "Indirect questions with the subjunctive (se sia prevista…)",
+     "Cohesion: pur + gerund, pertanto, eventualmente",
+     "Word count within 150-200"
+    ],
+    "checklist_ru": [
+     "Раскрыты все три пункта: ситуация и последствия, запрос информации, временное решение",
+     "Правильная структура официального письма: обращение, вступление, основная часть, заключительная формула, подпись",
+     "Последовательная вежливая форма (Lei, Le, La, Sua) с заглавной буквы",
+     "Вежливый, но твёрдый тон: жалоба без агрессии",
+     "Официальная лексика администрации и здравоохранения (presidio, nelle more, turnazione, riscontro)",
+     "Косвенные вопросы с конъюнктивом (se sia prevista…)",
+     "Связность: pur + деепричастие, pertanto, eventualmente",
+     "Объём 150–200 слов"
+    ],
+    "model_it": "Egregio Direttore,\n\nmi rivolgo a Lei in qualità di madre di due bambini e di residente nel comune di Valdorno, dove da quattro mesi l'ambulatorio pediatrico è aperto un solo giorno alla settimana, in seguito al pensionamento della pediatra titolare.\n\nPur comprendendo le difficoltà legate alla carenza di specialisti, desidero segnalarLe le gravi ripercussioni che tale riduzione sta avendo sulle famiglie del territorio. Il presidio più vicino dista oltre quaranta chilometri, percorribili d'inverno in non meno di un'ora, e molti genitori, privi di alternative, finiscono per ricorrere impropriamente al pronto soccorso anche per disturbi di lieve entità.\n\nMi permetto pertanto di chiederLe se sia già prevista la nomina di un nuovo pediatra e in quali tempi. Nelle more, Le chiederei di valutare un ampliamento dell'orario di apertura, eventualmente attraverso una turnazione tra i pediatri dei comuni limitrofi, affiancata da un servizio di consulenza telefonica o di telemedicina per i casi non urgenti.\n\nConfidando in un Suo cortese riscontro, resto a disposizione per qualsiasi chiarimento e La ringrazio per l'attenzione.\n\nDistinti saluti,\n\nChiara Molinari",
+    "phrases": [
+     {
+      "it": "Mi rivolgo a Lei in qualità di…",
+      "en": "I am writing to you as…",
+      "ru": "Обращаюсь к Вам в качестве…"
+     },
+     {
+      "it": "Pur comprendendo le difficoltà legate a…",
+      "en": "While understanding the difficulties related to…",
+      "ru": "Хотя я понимаю трудности, связанные с…"
+     },
+     {
+      "it": "desidero segnalarLe le gravi ripercussioni che…",
+      "en": "I wish to draw your attention to the serious repercussions that…",
+      "ru": "хочу обратить Ваше внимание на серьёзные последствия, которые…"
+     },
+     {
+      "it": "Mi permetto pertanto di chiederLe se sia prevista…",
+      "en": "I therefore take the liberty of asking whether… is planned",
+      "ru": "Поэтому позволю себе спросить, предусмотрено ли…"
+     },
+     {
+      "it": "Nelle more di…",
+      "en": "Pending…, in the meantime",
+      "ru": "В ожидании…, тем временем"
+     },
+     {
+      "it": "eventualmente attraverso una turnazione",
+      "en": "possibly through a rota system",
+      "ru": "возможно, посредством дежурств по очереди"
+     },
+     {
+      "it": "Confidando in un Suo cortese riscontro",
+      "en": "Looking forward to your kind reply",
+      "ru": "Надеясь на Ваш любезный ответ"
+     },
+     {
+      "it": "resto a disposizione per qualsiasi chiarimento",
+      "en": "I remain available for any clarification",
+      "ru": "остаюсь в Вашем распоряжении для любых разъяснений"
+     },
+     {
+      "it": "disturbi di lieve entità",
+      "en": "minor ailments",
+      "ru": "лёгкие недомогания"
+     }
+    ],
+    "gloss": [
+     {
+      "w": "pediatra titolare",
+      "lemma": "titolare",
+      "en": "the paediatrician holding the post",
+      "ru": "штатный педиатр"
+     },
+     {
+      "w": "presidio",
+      "lemma": "presidio",
+      "en": "health facility",
+      "ru": "медицинское учреждение"
+     },
+     {
+      "w": "impropriamente",
+      "lemma": "impropriamente",
+      "en": "inappropriately",
+      "ru": "необоснованно"
+     },
+     {
+      "w": "Nelle more",
+      "lemma": "nelle more",
+      "en": "in the meantime, pending",
+      "ru": "тем временем, до решения"
+     },
+     {
+      "w": "turnazione",
+      "lemma": "turnazione",
+      "en": "rota, shift rotation",
+      "ru": "чередование дежурств"
+     },
+     {
+      "w": "limitrofi",
+      "lemma": "limitrofo",
+      "en": "neighbouring",
+      "ru": "соседние"
+     },
+     {
+      "w": "riscontro",
+      "lemma": "riscontro",
+      "en": "reply, response (formal)",
+      "ru": "ответ (офиц.)"
+     }
+    ],
+    "skill": "scritta",
+    "id": "m3scr2"
+   }
+  ],
+  "orale": [
+   {
+    "type": "speaking",
+    "kind": "monologo",
+    "title_it": "Muri che parlano",
+    "title_en": "Walls that speak",
+    "title_ru": "Говорящие стены",
+    "instr_it": "Legga il compito, si prepari e poi parli per il tempo indicato.",
+    "instr_en": "Read the task, prepare and then speak for the time indicated.",
+    "instr_ru": "Прочитайте задание, подготовьтесь и затем говорите в течение указанного времени.",
+    "task_it": "Negli ultimi anni molte amministrazioni comunali hanno commissionato grandi murales ad artisti di strada per riqualificare quartieri periferici. C'è chi parla di una nuova stagione dell'arte pubblica e chi, invece, di un'operazione di facciata che abbellisce i muri senza cambiare le condizioni di vita degli abitanti, o che addirittura favorisce la speculazione immobiliare. Esponga la Sua opinione: che cosa può fare, realmente, l'arte per un quartiere? Porti esempi concreti, anche tratti dalla Sua esperienza o dal Suo Paese.",
+    "task_en": "In recent years many city councils have commissioned large murals from street artists to regenerate suburban neighbourhoods. Some speak of a new season of public art; others of a cosmetic operation that decorates walls without changing residents' living conditions, or that even fuels property speculation. Give your opinion: what can art really do for a neighbourhood? Give concrete examples, including from your own experience or your country.",
+    "task_ru": "В последние годы многие городские администрации заказывают уличным художникам большие муралы, чтобы преобразить окраинные районы. Одни говорят о новой эпохе публичного искусства, другие — о показной акции, которая украшает стены, не меняя условий жизни жителей, или даже способствует спекуляции недвижимостью. Выскажите своё мнение: что на самом деле может сделать искусство для района? Приведите конкретные примеры, в том числе из собственного опыта или из своей страны.",
+    "prep_sec": 120,
+    "speak_sec": 180,
+    "prompts_it": [
+     "Secondo Lei, gli abitanti dovrebbero essere coinvolti nella scelta dei soggetti dei murales? In che modo?",
+     "Come risponderebbe a chi sostiene che i murales accelerano la gentrificazione dei quartieri popolari?",
+     "La street art nasce come pratica illegale: perde qualcosa quando diventa committenza pubblica?",
+     "Quali altre forme d'arte, oltre ai murales, potrebbero contribuire alla vita di un quartiere?"
+    ],
+    "model_it": "Allora, partirei da una constatazione: un muro dipinto, da solo, non ha mai risanato un quartiere. Se in una periferia mancano trasporti decenti, una biblioteca, un presidio sanitario, nessun murale, per quanto bello, potrà colmare quelle lacune. In questo senso capisco chi parla di operazione di facciata, nel senso letterale del termine: si interviene sulla superficie, mentre i problemi stanno altrove.\n\nDetto questo, credo che sarebbe sbagliato liquidare l'arte pubblica come un semplice belletto. Io stessa ho vissuto per qualche anno in un quartiere popolare dove era stato realizzato un grande ritratto di una donna anziana del posto, una sarta che aveva lavorato lì per cinquant'anni. Ecco, quel dipinto aveva un effetto curioso: le persone si fermavano, raccontavano chi era, e per la prima volta il quartiere si vedeva rappresentato non come un problema, ma come una comunità con una storia. Non è poco, perché la percezione che un luogo ha di sé incide anche sul modo in cui viene trattato.\n\nIl punto decisivo, secondo me, è il processo. Se l'opera cala dall'alto, decisa in un ufficio comunale e affidata a un artista di grido che non conosce nessuno, rischia di diventare un'attrazione per turisti e fotografi, e magari di far salire gli affitti. Se invece nasce da un percorso partecipato, con laboratori nelle scuole e incontri con i residenti, allora può diventare un'occasione di cura dello spazio comune.\n\nIn conclusione, direi che l'arte non può sostituire le politiche sociali, ma può accompagnarle, a patto che non venga usata come alibi per non fare il resto.",
+    "phrases": [
+     {
+      "it": "Partirei da una constatazione",
+      "en": "I would start from an observation",
+      "ru": "Я бы начала с констатации факта"
+     },
+     {
+      "it": "per quanto bello, non potrà colmare quelle lacune",
+      "en": "however beautiful, it cannot fill those gaps",
+      "ru": "каким бы красивым он ни был, он не восполнит этих пробелов"
+     },
+     {
+      "it": "nel senso letterale del termine",
+      "en": "in the literal sense of the word",
+      "ru": "в буквальном смысле слова"
+     },
+     {
+      "it": "Detto questo, sarebbe sbagliato liquidare…",
+      "en": "That said, it would be wrong to dismiss…",
+      "ru": "При этом было бы неверно отмахнуться от…"
+     },
+     {
+      "it": "Non è poco, perché…",
+      "en": "That is no small thing, because…",
+      "ru": "Это немало, потому что…"
+     },
+     {
+      "it": "Il punto decisivo, secondo me, è…",
+      "en": "The crucial point, in my view, is…",
+      "ru": "Решающий момент, по-моему, в том, что…"
+     },
+     {
+      "it": "Se l'opera cala dall'alto…",
+      "en": "If the work is imposed from above…",
+      "ru": "Если работа навязана сверху…"
+     },
+     {
+      "it": "a patto che non venga usata come alibi",
+      "en": "provided it is not used as an excuse",
+      "ru": "при условии, что оно не станет оправданием"
+     },
+     {
+      "it": "In conclusione, direi che…",
+      "en": "In conclusion, I would say that…",
+      "ru": "В заключение я бы сказала, что…"
+     }
+    ],
+    "gloss": [
+     {
+      "w": "riqualificare",
+      "lemma": "riqualificare",
+      "en": "to regenerate (an urban area)",
+      "ru": "благоустроить, реконструировать"
+     },
+     {
+      "w": "speculazione immobiliare",
+      "lemma": "speculazione",
+      "en": "property speculation",
+      "ru": "спекуляция недвижимостью"
+     },
+     {
+      "w": "risanato",
+      "lemma": "risanare",
+      "en": "revitalised, rehabilitated",
+      "ru": "оздоровил, восстановил"
+     },
+     {
+      "w": "belletto",
+      "lemma": "belletto",
+      "en": "make-up, cosmetic veneer",
+      "ru": "румяна, косметика (прикраса)"
+     },
+     {
+      "w": "artista di grido",
+      "lemma": "di grido",
+      "en": "a famous, fashionable artist",
+      "ru": "модный, знаменитый художник"
+     },
+     {
+      "w": "cala dall'alto",
+      "lemma": "calare dall'alto",
+      "en": "is imposed from above",
+      "ru": "спускается сверху"
+     },
+     {
+      "w": "percorso partecipato",
+      "lemma": "partecipato",
+      "en": "participatory process",
+      "ru": "процесс с участием жителей"
+     },
+     {
+      "w": "gentrificazione",
+      "lemma": "gentrificazione",
+      "en": "gentrification",
+      "ru": "джентрификация"
+     }
+    ],
+    "skill": "orale",
+    "id": "m3ora1"
+   },
+   {
+    "type": "speaking",
+    "kind": "interazione",
+    "title_it": "La salute si impara a scuola",
+    "title_en": "Health is learnt at school",
+    "title_ru": "Здоровью учатся в школе",
+    "instr_it": "Legga la situazione, si prepari e poi interagisca con l'esaminatore, che interpreterà il ruolo indicato.",
+    "instr_en": "Read the situation, prepare and then interact with the examiner, who will play the role indicated.",
+    "instr_ru": "Прочитайте ситуацию, подготовьтесь и затем ведите диалог с экзаменатором, который будет играть указанную роль.",
+    "task_it": "Lei è rappresentante dei genitori nel consiglio d'istituto di una scuola media. Un gruppo di famiglie Le ha chiesto di proporre alla dirigente scolastica due iniziative: l'introduzione di un'ora settimanale di educazione alla salute (alimentazione, sonno, uso degli schermi), tenuta anche con il contributo di medici e psicologi dell'Azienda sanitaria, e una revisione del menù della mensa. L'esaminatore interpreta la dirigente, che è favorevole in linea di principio ma solleva obiezioni sull'orario già pieno, sui costi e sul rischio di invadere la sfera educativa delle famiglie. Presenti la proposta, risponda alle obiezioni e cerchi un compromesso.",
+    "task_en": "You are the parents' representative on the school council of a lower secondary school. A group of families has asked you to propose two initiatives to the head teacher: a weekly hour of health education (nutrition, sleep, screen use), delivered partly with doctors and psychologists from the local health authority, and a revision of the canteen menu. The examiner plays the head teacher, who agrees in principle but raises objections about the already full timetable, costs and the risk of intruding on families' educational role. Present the proposal, respond to the objections and seek a compromise.",
+    "task_ru": "Вы представитель родителей в совете средней школы. Группа семей попросила вас предложить директору две инициативы: еженедельный час обучения здоровому образу жизни (питание, сон, использование экранов), в том числе с участием врачей и психологов местной службы здравоохранения, и пересмотр меню школьной столовой. Экзаменатор играет директора, которая в принципе согласна, но возражает: расписание и так перегружено, есть вопрос расходов и риск вторжения в воспитательную сферу семьи. Изложите предложение, ответьте на возражения и постарайтесь найти компромисс.",
+    "prep_sec": 120,
+    "speak_sec": 240,
+    "prompts_it": [
+     "Capisco le vostre ragioni, ma l'orario è già saturo: a quale disciplina dovremmo togliere un'ora?",
+     "Chi pagherebbe gli esperti esterni? Il bilancio della scuola non lo consente.",
+     "Non teme che alcune famiglie vivano questi incontri come un'ingerenza nelle loro scelte educative?",
+     "Per la mensa abbiamo un contratto con la ditta fino al prossimo anno: che cosa possiamo fare nel frattempo?"
+    ],
+    "model_it": "Candidato: Buongiorno, dottoressa, e grazie per avermi ricevuto. Come Le anticipavo, mi faccio portavoce di un gruppo piuttosto ampio di famiglie, preoccupate per alcune abitudini dei ragazzi: si dorme poco, si mangia male e si passa davanti agli schermi un tempo che, onestamente, ci sfugge di mano. Ci piacerebbe che la scuola diventasse un alleato in questo senso.\nEsaminatore: Capisco, ma l'orario è già saturo. A quale disciplina dovremmo togliere un'ora?\nCandidato: Ha perfettamente ragione, e non vorremmo sottrarre tempo alle materie curricolari. Mi domandavo, però, se non si potessero integrare questi temi in attività già esistenti: scienze, educazione fisica, educazione civica. Potremmo pensare a un modulo di dieci incontri distribuiti nell'anno, anziché a un'ora fissa settimanale.\nEsaminatore: E gli esperti esterni? Il bilancio non lo consente.\nCandidato: Da quanto ci risulta, l'Azienda sanitaria ha già programmi di promozione della salute rivolti alle scuole, a costo zero. Se così non fosse, il comitato dei genitori sarebbe disposto a organizzare una raccolta fondi per coprire almeno una parte delle spese.\nEsaminatore: Non teme un'ingerenza nelle scelte delle famiglie?\nCandidato: È una preoccupazione legittima. Proprio per questo proporrei di aprire alcuni incontri anche ai genitori: non si tratterebbe di impartire lezioni a nessuno, ma di condividere informazioni scientificamente fondate. Quanto alla mensa, capisco che il contratto vincoli la scuola fino al prossimo anno; nel frattempo, però, si potrebbe istituire una commissione mista, con docenti e genitori, che monitori la qualità dei pasti e prepari le richieste per il nuovo capitolato.\nEsaminatore: Mi sembra un compromesso ragionevole.\nCandidato: La ringrazio. Se è d'accordo, preparerei una proposta scritta da presentare al prossimo consiglio d'istituto.",
+    "phrases": [
+     {
+      "it": "Mi faccio portavoce di…",
+      "en": "I am speaking on behalf of…",
+      "ru": "Я выступаю от имени…"
+     },
+     {
+      "it": "Ha perfettamente ragione, e non vorremmo…",
+      "en": "You are absolutely right, and we would not want to…",
+      "ru": "Вы совершенно правы, и мы не хотели бы…"
+     },
+     {
+      "it": "Mi domandavo se non si potesse…",
+      "en": "I was wondering whether it might be possible to…",
+      "ru": "Я хотел(а) бы спросить, нельзя ли…"
+     },
+     {
+      "it": "Da quanto ci risulta…",
+      "en": "As far as we know…",
+      "ru": "Насколько нам известно…"
+     },
+     {
+      "it": "Se così non fosse…",
+      "en": "Should that not be the case…",
+      "ru": "Если бы это было не так…"
+     },
+     {
+      "it": "È una preoccupazione legittima. Proprio per questo…",
+      "en": "That is a legitimate concern. That is exactly why…",
+      "ru": "Это обоснованное беспокойство. Именно поэтому…"
+     },
+     {
+      "it": "Non si tratterebbe di impartire lezioni a nessuno",
+      "en": "It would not be about lecturing anyone",
+      "ru": "Речь не шла бы о том, чтобы кого-то поучать"
+     },
+     {
+      "it": "Mi sembra un compromesso ragionevole",
+      "en": "That seems a reasonable compromise",
+      "ru": "Мне кажется, это разумный компромисс"
+     },
+     {
+      "it": "Se è d'accordo, preparerei una proposta scritta",
+      "en": "If you agree, I would draw up a written proposal",
+      "ru": "Если вы согласны, я подготовил(а) бы письменное предложение"
+     }
+    ],
+    "gloss": [
+     {
+      "w": "consiglio d'istituto",
+      "lemma": "consiglio d'istituto",
+      "en": "school council (governing body)",
+      "ru": "совет школы"
+     },
+     {
+      "w": "saturo",
+      "lemma": "saturo",
+      "en": "full, saturated",
+      "ru": "перегруженный, насыщенный"
+     },
+     {
+      "w": "ingerenza",
+      "lemma": "ingerenza",
+      "en": "interference",
+      "ru": "вмешательство"
+     },
+     {
+      "w": "ci sfugge di mano",
+      "lemma": "sfuggire di mano",
+      "en": "gets out of hand",
+      "ru": "выходит из-под контроля"
+     },
+     {
+      "w": "materie curricolari",
+      "lemma": "curricolare",
+      "en": "core curriculum subjects",
+      "ru": "обязательные предметы программы"
+     },
+     {
+      "w": "impartire lezioni",
+      "lemma": "impartire",
+      "en": "to lecture, give lessons",
+      "ru": "поучать, давать уроки"
+     },
+     {
+      "w": "capitolato",
+      "lemma": "capitolato",
+      "en": "tender specifications (for a contract)",
+      "ru": "техническое задание (тендерные условия)"
+     },
+     {
+      "w": "vincoli",
+      "lemma": "vincolare",
+      "en": "binds",
+      "ru": "связывает обязательствами"
+     }
+    ],
+    "skill": "orale",
+    "id": "m3ora2"
+   }
+  ]
+ }
+}

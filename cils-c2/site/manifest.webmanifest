@@ -1,0 +1,32 @@
+{
+ "name": "biiwow Italiano CILS C2",
+ "short_name": "CILS C2",
+ "description": "CILS C2 exam preparation: listening, reading, language structures, writing, speaking, mock exams.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#fdfaf5",
+ "theme_color": "#fa712d",
+ "lang": "it",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
