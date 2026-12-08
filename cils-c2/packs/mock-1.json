@@ -860,10 +860,11 @@
      {
       "n": 1,
       "answers": [
-       "trasferirono"
+       "trasferirono",
+       "sono trasferiti"
       ],
-      "explain_en": "Passato remoto: a completed action in a specific past period («nella primavera del 2020») in a narrative written register. «si sono trasferiti» would clash with «immaginavano» in this formal narrative and is not expected here.",
-      "explain_ru": "Passato remoto: завершённое действие в конкретный прошлый период («весной 2020 года») в повествовательном письменном регистре."
+      "explain_en": "Passato remoto «trasferirono» is the expected form in a formal narrative about a completed event in a specific past period («nella primavera del 2020»), consistent with «immaginavano». The passato prossimo «si sono trasferiti» is also accepted, as is common in journalistic prose.",
+      "explain_ru": "Ожидается passato remoto «trasferirono»: в книжном повествовании о завершённом событии в конкретный прошлый период («весной 2020 года»), в соответствии с «immaginavano». Passato prossimo «si sono trasferiti» тоже принимается, как это часто бывает в публицистике."
      },
      {
       "n": 2,
@@ -1732,6 +1733,238 @@
     ],
     "skill": "scritta",
     "id": "m1scr2"
+   }
+  ],
+  "orale": [
+   {
+    "type": "speaking",
+    "kind": "monologo",
+    "prep_sec": 120,
+    "speak_sec": 180,
+    "title_it": "Latino e greco: un lusso o una risorsa?",
+    "title_en": "Latin and Greek: a luxury or a resource?",
+    "title_ru": "Латынь и греческий: роскошь или ресурс?",
+    "instr_it": "Ha 2 minuti per prepararsi. Poi parli per circa 3 minuti sul tema proposto.",
+    "instr_en": "You have 2 minutes to prepare. Then speak for about 3 minutes on the given topic.",
+    "instr_ru": "У вас 2 минуты на подготовку. Затем говорите около 3 минут на предложенную тему.",
+    "task_it": "«Nell'epoca dell'intelligenza artificiale e dell'inglese globale, studiare il latino e il greco antico a scuola è un lusso che non possiamo più permetterci». Esprima la sua opinione su questa affermazione: consideri le ragioni dei sostenitori e dei critici delle lingue classiche, porti esempi concreti (anche tratti dalla sua esperienza o dal suo Paese) e indichi come, secondo lei, dovrebbe cambiare l'insegnamento di queste materie.",
+    "task_en": "«In the age of artificial intelligence and global English, studying Latin and Ancient Greek at school is a luxury we can no longer afford.» Give your opinion on this statement: consider the arguments of supporters and critics of classical languages, give concrete examples (also from your own experience or country) and say how, in your view, the teaching of these subjects should change.",
+    "task_ru": "«В эпоху искусственного интеллекта и глобального английского изучение латыни и древнегреческого в школе — роскошь, которую мы больше не можем себе позволить». Выскажите своё мнение об этом утверждении: рассмотрите доводы сторонников и критиков классических языков, приведите конкретные примеры (в том числе из собственного опыта или из вашей страны) и скажите, как, по-вашему, должно измениться преподавание этих предметов.",
+    "prompts_it": [
+     "Lei ha studiato una lingua antica? Che ricordo ne conserva?",
+     "Che cosa risponderebbe a un genitore che preferirebbe far studiare al figlio informatica anziché latino?",
+     "Ritiene che lo studio delle lingue classiche aiuti davvero a sviluppare il pensiero critico, o si tratta di un luogo comune?",
+     "Nel suo Paese esistono percorsi scolastici paragonabili al liceo classico? Come sono considerati?",
+     "Se dovesse riformare l'insegnamento del latino, quale sarebbe la prima cosa che cambierebbe?"
+    ],
+    "model_it": "Allora, il tema che mi è stato proposto è se abbia ancora senso, oggi, studiare il latino e il greco a scuola. Premetto che io stessa ho frequentato un liceo classico, quindi forse non sono del tutto imparziale, ma cercherò di guardare la questione da più angolazioni.\nDa un lato, capisco benissimo le obiezioni. Viviamo in un mondo che cambia a una velocità vertiginosa, e molte famiglie si chiedono perché un ragazzo debba passare ore a tradurre Cicerone invece di imparare a programmare o di perfezionare l'inglese. È una domanda legittima, e non credo che la si possa liquidare con un'alzata di spalle.\nD'altro canto, però, ridurre le lingue antiche a un sapere inutile mi sembra un errore di prospettiva. Tradurre un testo latino non significa soltanto applicare regole grammaticali: vuol dire formulare ipotesi, scartarle, scegliere tra più soluzioni possibili, in un certo senso risolvere un problema. È un esercizio di rigore che, a mio avviso, si trasferisce anche ad altri ambiti. Non a caso, diverse facoltà scientifiche guardano con interesse a chi esce dal classico.\nC'è poi un aspetto che mi sta particolarmente a cuore: il rapporto con la nostra lingua. Gran parte del lessico italiano, soprattutto quello colto e specialistico, affonda le radici nel latino e nel greco. Conoscerne l'etimologia significa padroneggiare meglio le parole, e chi padroneggia le parole difficilmente si lascia manipolare.\nDetto questo, non penso che il modo in cui si insegnano queste materie sia intoccabile. Forse bisognerebbe dare meno spazio all'analisi grammaticale fine a se stessa e più spazio alla lettura dei testi, al loro contesto storico, al confronto con il presente.\nIn conclusione, direi che studiare il latino e il greco non è un lusso per pochi nostalgici, ma un investimento sul pensiero critico, a patto che la scuola sappia rinnovare il modo di proporlo.",
+    "phrases": [
+     {
+      "it": "Premetto che…",
+      "en": "Let me say first that…",
+      "ru": "Сразу оговорюсь, что…"
+     },
+     {
+      "it": "guardare la questione da più angolazioni",
+      "en": "to look at the issue from several angles",
+      "ru": "рассмотреть вопрос с разных сторон"
+     },
+     {
+      "it": "non la si può liquidare con un'alzata di spalle",
+      "en": "it cannot be dismissed with a shrug",
+      "ru": "от этого нельзя просто отмахнуться"
+     },
+     {
+      "it": "D'altro canto, però,…",
+      "en": "On the other hand, however,…",
+      "ru": "С другой стороны, однако…"
+     },
+     {
+      "it": "mi sembra un errore di prospettiva",
+      "en": "it seems to me a mistake of perspective",
+      "ru": "мне кажется, это ошибка в расстановке акцентов"
+     },
+     {
+      "it": "C'è poi un aspetto che mi sta particolarmente a cuore",
+      "en": "There is also an aspect I particularly care about",
+      "ru": "Есть ещё один аспект, который мне особенно важен"
+     },
+     {
+      "it": "affonda le radici in…",
+      "en": "has its roots in…",
+      "ru": "уходит корнями в…"
+     },
+     {
+      "it": "Detto questo,…",
+      "en": "That said,…",
+      "ru": "При этом…, Сказав это,…"
+     },
+     {
+      "it": "fine a se stesso",
+      "en": "as an end in itself",
+      "ru": "самоцельный, ради самого себя"
+     },
+     {
+      "it": "a patto che…",
+      "en": "provided that…",
+      "ru": "при условии, что…"
+     }
+    ],
+    "gloss": [
+     {
+      "w": "imparziale",
+      "lemma": "imparziale",
+      "en": "impartial",
+      "ru": "беспристрастный"
+     },
+     {
+      "w": "vertiginosa",
+      "lemma": "vertiginoso",
+      "en": "dizzying",
+      "ru": "головокружительный"
+     },
+     {
+      "w": "un'alzata di spalle",
+      "lemma": "alzata di spalle",
+      "en": "a shrug",
+      "ru": "пожатие плечами"
+     },
+     {
+      "w": "scartarle",
+      "lemma": "scartare",
+      "en": "to discard, rule out",
+      "ru": "отбрасывать"
+     },
+     {
+      "w": "padroneggiare",
+      "lemma": "padroneggiare",
+      "en": "to master",
+      "ru": "владеть в совершенстве"
+     },
+     {
+      "w": "intoccabile",
+      "lemma": "intoccabile",
+      "en": "untouchable, sacrosanct",
+      "ru": "неприкосновенный"
+     },
+     {
+      "w": "fine a se stessa",
+      "lemma": "fine a se stesso",
+      "en": "as an end in itself",
+      "ru": "самоцельный"
+     }
+    ],
+    "skill": "orale",
+    "id": "m1ora1"
+   },
+   {
+    "type": "speaking",
+    "kind": "interazione",
+    "prep_sec": 60,
+    "speak_sec": 240,
+    "title_it": "Un assistente virtuale in segreteria",
+    "title_en": "A virtual assistant at the front desk",
+    "title_ru": "Виртуальный ассистент вместо секретаря",
+    "instr_it": "Legga la situazione. Ha 1 minuto per prepararsi. Poi interagisca con l'esaminatore per circa 4 minuti.",
+    "instr_en": "Read the situation. You have 1 minute to prepare. Then interact with the examiner for about 4 minutes.",
+    "instr_ru": "Прочитайте ситуацию. У вас 1 минута на подготовку. Затем ведите диалог с экзаменатором около 4 минут.",
+    "task_it": "Lei fa parte del consiglio direttivo di un'associazione culturale che organizza corsi, concerti e visite guidate. Il presidente (l'esaminatore) propone di sostituire la segreteria con un assistente virtuale basato sull'intelligenza artificiale, che risponda a email, telefonate e prenotazioni 24 ore su 24, e di non rinnovare il contratto alla segretaria part-time, che lavora per l'associazione da quindici anni. Lei ha forti perplessità. Esponga le sue obiezioni, ascolti le ragioni del presidente, chieda chiarimenti e cerchi di arrivare a un compromesso accettabile per entrambi.",
+    "task_en": "You are on the board of a cultural association that organises courses, concerts and guided tours. The president (the examiner) proposes to replace the office staff with an AI-based virtual assistant that answers emails, calls and bookings 24 hours a day, and not to renew the contract of the part-time secretary, who has worked for the association for fifteen years. You have serious doubts. Present your objections, listen to the president's reasons, ask for clarification and try to reach a compromise acceptable to both.",
+    "task_ru": "Вы входите в правление культурной ассоциации, которая организует курсы, концерты и экскурсии. Президент (экзаменатор) предлагает заменить секретариат виртуальным ассистентом на базе искусственного интеллекта, который будет круглосуточно отвечать на письма, звонки и бронирования, и не продлевать договор с секретарём на полставки, работающей в ассоциации пятнадцать лет. У вас серьёзные сомнения. Изложите свои возражения, выслушайте доводы президента, задайте уточняющие вопросы и постарайтесь прийти к компромиссу, приемлемому для обеих сторон.",
+    "prompts_it": [
+     "Ma lei si rende conto di quanto ci costa la segreteria ogni anno?",
+     "I nostri soci più giovani prenotano già tutto online: perché dovremmo restare indietro?",
+     "E se il sistema funzionasse benissimo? Ammetterebbe di essersi sbagliata?",
+     "Come pensa di giustificare davanti all'assemblea una spesa che si potrebbe evitare?",
+     "Quale soluzione concreta propone, allora?"
+    ],
+    "model_it": "Esaminatore: Come sa, i conti non tornano. Con l'assistente virtuale risparmieremmo quasi diecimila euro l'anno e saremmo raggiungibili giorno e notte.\nCandidata: Capisco la preoccupazione per il bilancio, e non sarò certo io a negare che ci sia un problema. Però mi lasci dire che la questione non è soltanto economica. Silvia lavora con noi da quindici anni: conosce i soci per nome, sa chi ha difficoltà a muoversi, chi va richiamato perché non usa la posta elettronica.\nEsaminatore: Ma i soci giovani prenotano già tutto online. Non possiamo restare indietro.\nCandidata: Su questo le do ragione, almeno in parte. Mi chiedo però quanti siano, in proporzione, i soci giovani. Da quello che vedo ai concerti, la maggioranza ha più di sessant'anni. Se a rispondere al telefono fosse una voce sintetica, temo che molti si sentirebbero tagliati fuori. Avete fatto una stima di quanti potremmo perdere?\nEsaminatore: Una stima precisa no, ma il sistema è molto intuitivo.\nCandidata: Non ne dubito. Tuttavia, prima di prendere una decisione irreversibile, proporrei una soluzione intermedia: introduciamo l'assistente per le prenotazioni online e per le domande più semplici, e nel frattempo riduciamo l'orario di Silvia invece di interrompere il rapporto. Lei potrebbe occuparsi dei casi più delicati e, perché no, aiutare i soci meno pratici a usare il nuovo sistema.\nEsaminatore: E se dopo sei mesi il sistema funzionasse perfettamente?\nCandidata: A quel punto ne riparleremmo, dati alla mano. Le chiedo soltanto di non dare per scontato il risultato. Se fossimo d'accordo su un periodo di prova, potremmo presentare all'assemblea una proposta condivisa, e credo che sarebbe accolta molto meglio.",
+    "phrases": [
+     {
+      "it": "Capisco la preoccupazione per…, però…",
+      "en": "I understand the concern about…, but…",
+      "ru": "Я понимаю обеспокоенность…, однако…"
+     },
+     {
+      "it": "non sarò certo io a negare che…",
+      "en": "I am certainly not the one to deny that…",
+      "ru": "уж точно не я стану отрицать, что…"
+     },
+     {
+      "it": "mi lasci dire che…",
+      "en": "let me say that…",
+      "ru": "позвольте мне сказать, что…"
+     },
+     {
+      "it": "Su questo le do ragione, almeno in parte",
+      "en": "On this I agree with you, at least partly",
+      "ru": "Тут я с вами согласна, по крайней мере отчасти"
+     },
+     {
+      "it": "Avete fatto una stima di…?",
+      "en": "Have you made an estimate of…?",
+      "ru": "Вы оценивали…?"
+     },
+     {
+      "it": "proporrei una soluzione intermedia",
+      "en": "I would propose a middle-ground solution",
+      "ru": "я бы предложила промежуточное решение"
+     },
+     {
+      "it": "dati alla mano",
+      "en": "with the figures in hand",
+      "ru": "опираясь на данные"
+     },
+     {
+      "it": "non dare per scontato…",
+      "en": "not to take… for granted",
+      "ru": "не считать… само собой разумеющимся"
+     },
+     {
+      "it": "una proposta condivisa",
+      "en": "a jointly agreed proposal",
+      "ru": "согласованное предложение"
+     },
+     {
+      "it": "sentirsi tagliati fuori",
+      "en": "to feel left out",
+      "ru": "чувствовать себя отрезанным, исключённым"
+     }
+    ],
+    "gloss": [
+     {
+      "w": "i conti non tornano",
+      "lemma": "i conti non tornano",
+      "en": "the numbers don't add up",
+      "ru": "концы с концами не сходятся"
+     },
+     {
+      "w": "tagliati fuori",
+      "lemma": "tagliare fuori",
+      "en": "to cut off, exclude",
+      "ru": "отрезать, исключить"
+     },
+     {
+      "w": "meno pratici",
+      "lemma": "pratico (di)",
+      "en": "less familiar with, less skilled",
+      "ru": "менее опытный, неумелый"
+     },
+     {
+      "w": "dati alla mano",
+      "lemma": "dati alla mano",
+      "en": "with data to back it up",
+      "ru": "с цифрами в руках"
+     },
+     {
+      "w": "dare per scontato",
+      "lemma": "dare per scontato",
+      "en": "to take for granted",
+      "ru": "принимать как должное"
+     }
+    ],
+    "skill": "orale",
+    "id": "m1ora2"
    }
   ]
  }

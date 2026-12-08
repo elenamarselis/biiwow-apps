@@ -2100,5 +2100,396 @@
   ],
   "skill": "scritta",
   "id": "scr017"
+ },
+ {
+  "type": "writing",
+  "title_it": "Relazione su un'indagine sulla mobilità di quartiere",
+  "title_en": "Report on a neighbourhood mobility survey",
+  "title_ru": "Отчёт об опросе о транспорте в районе",
+  "instr_it": "Legga attentamente la traccia. Poi scriva una relazione (da 200 a 250 parole).",
+  "instr_en": "Read the prompt carefully. Then write a report (200 to 250 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите отчёт (от 200 до 250 слов).",
+  "genre": "relazione",
+  "min_words": 200,
+  "max_words": 250,
+  "task_it": "Fa parte della Commissione Ambiente del Consiglio del Suo quartiere, che ha condotto un'indagine tra i residenti sulle loro abitudini di spostamento. Scriva una relazione destinata al Consiglio in cui:\n- illustra gli obiettivi e la metodologia dell'indagine;\n- presenta i risultati principali con alcuni dati;\n- segnala le criticità emerse;\n- formula proposte di intervento.\nOrganizzi il testo in sezioni con titoli.",
+  "task_en": "You sit on the Environment Committee of your neighbourhood council, which has carried out a survey of residents' travel habits. Write a report for the council in which you:\n- explain the aims and methodology of the survey;\n- present the main findings with some figures;\n- point out the problems that emerged;\n- put forward proposals for action.\nOrganise the text in sections with headings.",
+  "task_ru": "Вы входите в комиссию по экологии совета своего района, которая провела опрос жителей об их привычках передвижения. Напишите отчёт для совета, в котором вы:\n- излагаете цели и методологию опроса;\n- представляете основные результаты с цифрами;\n- указываете выявленные проблемы;\n- формулируете предложения по мерам.\nРазделите текст на разделы с заголовками.",
+  "checklist_en": [
+   "Task fulfilment: aims and method, key findings with figures, problems, proposals, all present and clearly separated.",
+   "Genre conventions: section headings, impersonal and objective presentation, data introduced with appropriate verbs (emerge, risulta, si attesta).",
+   "Organisation: logical order from premise to recommendations; proposals clearly derived from the findings.",
+   "Lexical range: report and survey vocabulary (campione, somministrare, intervistati, studio di fattibilità, esiti).",
+   "Accuracy: passive and si-constructions, concessive gerund ('pur non essendo'), congiuntivo in relative clauses ('che colleghi'), conditional for reported intentions.",
+   "Register: formal, administrative, impersonal; length 200-250 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: цели и метод, ключевые результаты с цифрами, проблемы, предложения — всё есть и чётко разделено.",
+   "Жанровые конвенции: заголовки разделов, безличное и объективное изложение, данные вводятся подходящими глаголами (emerge, risulta, si attesta).",
+   "Организация: логичный порядок от вступления к рекомендациям; предложения ясно вытекают из результатов.",
+   "Лексический диапазон: лексика отчётов и опросов (campione, somministrare, intervistati, studio di fattibilità, esiti).",
+   "Грамматическая точность: пассив и конструкции с si, уступительный герундий («pur non essendo»), congiuntivo в относительных придаточных («che colleghi»), condizionale для передачи намерений.",
+   "Регистр: формальный, административный, безличный; объём 200–250 слов."
+  ],
+  "model_it": "Relazione sull'indagine «Muoversi nel quartiere»\n\n1. Premessa e obiettivi\nLa presente relazione illustra gli esiti dell'indagine promossa dalla Commissione Ambiente tra settembre e ottobre, allo scopo di rilevare le abitudini di spostamento dei residenti e il loro grado di soddisfazione per l'offerta di trasporto esistente.\n\n2. Metodologia\nIl questionario, somministrato sia online sia in forma cartacea presso le farmacie e la biblioteca, è stato compilato da 412 residenti: un campione che, pur non essendo statisticamente rappresentativo, risulta equilibrato per fasce d'età e genere.\n\n3. Risultati principali\nDai dati emerge che il 58% degli intervistati utilizza l'auto privata per gli spostamenti quotidiani, anche quando il tragitto non supera i tre chilometri. Tra i motivi addotti prevalgono la scarsa frequenza degli autobus nelle ore serali (64%) e la percezione di insicurezza delle strade per chi si sposta in bicicletta (51%). Significativamente, quasi la metà degli automobilisti dichiara che rinuncerebbe volentieri all'auto in presenza di alternative affidabili.\n\n4. Criticità\nLe segnalazioni riguardano soprattutto l'assenza di una pista ciclabile che colleghi il quartiere alla stazione e i marciapiedi dissestati in prossimità delle scuole, giudicati pericolosi per anziani e bambini.\n\n5. Proposte\nAlla luce di quanto rilevato, la Commissione propone di: chiedere all'azienda di trasporto l'aumento delle corse serali; avviare uno studio di fattibilità per un collegamento ciclabile protetto con la stazione; istituire zone a 30 km/h nelle vie adiacenti agli istituti scolastici.\n\nSi raccomanda infine di ripetere l'indagine tra un anno, così da verificare l'efficacia degli interventi adottati.",
+  "phrases": [
+   {
+    "it": "La presente relazione illustra gli esiti di...",
+    "en": "This report sets out the results of...",
+    "ru": "В настоящем отчёте излагаются результаты..."
+   },
+   {
+    "it": "allo scopo di rilevare...",
+    "en": "with the aim of ascertaining...",
+    "ru": "с целью выявить..."
+   },
+   {
+    "it": "un campione che, pur non essendo statisticamente rappresentativo, risulta equilibrato",
+    "en": "a sample which, while not statistically representative, is well balanced",
+    "ru": "выборка, которая, хотя и не является статистически репрезентативной, сбалансирована"
+   },
+   {
+    "it": "Dai dati emerge che...",
+    "en": "The data show that...",
+    "ru": "Из данных следует, что..."
+   },
+   {
+    "it": "Tra i motivi addotti prevalgono...",
+    "en": "The most frequently cited reasons are...",
+    "ru": "Среди названных причин преобладают..."
+   },
+   {
+    "it": "Significativamente,...",
+    "en": "Significantly,...",
+    "ru": "Показательно, что..."
+   },
+   {
+    "it": "Le segnalazioni riguardano soprattutto...",
+    "en": "The reports mainly concern...",
+    "ru": "Жалобы касаются прежде всего..."
+   },
+   {
+    "it": "Alla luce di quanto rilevato, la Commissione propone di:",
+    "en": "In the light of these findings, the Committee proposes to:",
+    "ru": "В свете полученных данных комиссия предлагает:"
+   },
+   {
+    "it": "Si raccomanda infine di...",
+    "en": "Finally, it is recommended that...",
+    "ru": "Наконец, рекомендуется..."
+   },
+   {
+    "it": "così da verificare l'efficacia degli interventi adottati",
+    "en": "so as to check the effectiveness of the measures taken",
+    "ru": "чтобы проверить эффективность принятых мер"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "esiti",
+    "lemma": "esito",
+    "en": "results, outcomes",
+    "ru": "результаты, итоги"
+   },
+   {
+    "w": "rilevare",
+    "lemma": "rilevare",
+    "en": "to survey, to record",
+    "ru": "выявить, зафиксировать"
+   },
+   {
+    "w": "somministrato",
+    "lemma": "somministrare",
+    "en": "administered (a questionnaire)",
+    "ru": "проведённый (опрос), распространённый (анкета)"
+   },
+   {
+    "w": "addotti",
+    "lemma": "addurre",
+    "en": "cited, put forward",
+    "ru": "приведённые, выдвинутые"
+   },
+   {
+    "w": "dissestati",
+    "lemma": "dissestato",
+    "en": "damaged, uneven",
+    "ru": "разбитые, повреждённые"
+   },
+   {
+    "w": "studio di fattibilità",
+    "lemma": "studio di fattibilità",
+    "en": "feasibility study",
+    "ru": "технико-экономическое обоснование"
+   },
+   {
+    "w": "adiacenti",
+    "lemma": "adiacente",
+    "en": "adjacent",
+    "ru": "прилегающие"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr018"
+ },
+ {
+  "type": "writing",
+  "title_it": "Sintesi di un convegno sul benessere degli studenti",
+  "title_en": "Summary of a conference on student well-being",
+  "title_ru": "Резюме конференции о благополучии студентов",
+  "instr_it": "Legga attentamente la traccia. Poi scriva una sintesi (da 200 a 250 parole).",
+  "instr_en": "Read the prompt carefully. Then write a summary (200 to 250 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите резюме (от 200 до 250 слов).",
+  "genre": "sintesi / resoconto",
+  "min_words": 200,
+  "max_words": 250,
+  "task_it": "Ha partecipato, per conto dell'associazione studentesca di cui fa parte, a un convegno sul benessere psicologico degli studenti universitari. Scriva un resoconto per la newsletter dell'associazione in cui:\n- indica data, luogo e partecipanti;\n- sintetizza i principali interventi riportando dati e posizioni;\n- dà conto dei punti di accordo e di disaccordo emersi nel dibattito;\n- riferisce le conclusioni e aggiunge una breve valutazione personale.",
+  "task_en": "On behalf of the student association you belong to, you attended a conference on the psychological well-being of university students. Write an account for the association's newsletter in which you:\n- state the date, venue and participants;\n- summarise the main talks, reporting data and positions;\n- report the points of agreement and disagreement that emerged in the debate;\n- give the conclusions and add a brief personal assessment.",
+  "task_ru": "От имени студенческой ассоциации, в которую вы входите, вы участвовали в конференции о психологическом благополучии студентов. Напишите отчёт для рассылки ассоциации, в котором вы:\n- указываете дату, место и участников;\n- кратко излагаете основные выступления, приводя данные и позиции;\n- сообщаете о точках согласия и разногласия, выявившихся в дискуссии;\n- излагаете выводы и добавляете краткую личную оценку.",
+  "checklist_en": [
+   "Task fulfilment: date, venue and participants; main talks summarised with data; agreements and disagreements; conclusions and a short personal assessment.",
+   "Genre conventions: faithful, condensed reporting; speakers' positions attributed clearly; personal opinion kept separate and brief.",
+   "Cohesion: chronological order of the event signalled by connectives (in apertura, il successivo intervento, il convegno si è chiuso).",
+   "Lexical range: reporting verbs (ha sottolineato, ha messo in luce, hanno insistito, hanno espresso il timore) and academic vocabulary (relatrice, tavola rotonda, appelli).",
+   "Accuracy: indirect speech with concordanza dei tempi and congiuntivo ('come il fenomeno abbia radici', 'non basti'), passato prossimo for reporting.",
+   "Register: neutral-formal, informative; length 200-250 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: дата, место и участники; основные выступления изложены с данными; согласия и разногласия; выводы и краткая личная оценка.",
+   "Жанровые конвенции: точное сжатое изложение; позиции выступающих чётко атрибутированы; личное мнение отделено и кратко.",
+   "Связность: хронологический порядок мероприятия, обозначенный связками (in apertura, il successivo intervento, il convegno si è chiuso).",
+   "Лексический диапазон: глаголы передачи речи (ha sottolineato, ha messo in luce, hanno insistito, hanno espresso il timore) и академическая лексика (relatrice, tavola rotonda, appelli).",
+   "Грамматическая точность: косвенная речь с согласованием времён и congiuntivo («come il fenomeno abbia radici», «non basti»), passato prossimo для изложения.",
+   "Регистр: нейтрально-формальный, информативный; объём 200–250 слов."
+  ],
+  "model_it": "Studiare senza ansia? Resoconto del convegno sul benessere psicologico all'università\n\nSi è svolto il 20 novembre, nell'Aula Magna del nostro ateneo, il convegno dedicato al benessere psicologico degli studenti universitari, al quale hanno preso parte docenti, psicologi e rappresentanti degli studenti.\n\nIn apertura, la professoressa Anna Riva, psichiatra, ha presentato i risultati di un'indagine condotta su oltre tremila iscritti: circa uno studente su tre riferisce sintomi d'ansia persistenti, legati soprattutto alla pressione sui risultati e all'incertezza sul futuro lavorativo. La relatrice ha sottolineato come il fenomeno, pur essendosi aggravato dopo la pandemia, abbia radici ben precedenti.\n\nIl successivo intervento, a cura del dottor Marco Leoni, responsabile del servizio di counseling, ha messo in luce un dato preoccupante: le richieste di supporto sono triplicate in cinque anni, mentre il personale è rimasto invariato, con attese che superano ormai le sei settimane.\n\nPiù acceso il dibattito durante la tavola rotonda. Se tutti hanno concordato sulla necessità di potenziare i servizi psicologici, i rappresentanti degli studenti hanno insistito sul fatto che non basti curare i sintomi: occorrerebbe intervenire anche sulla didattica, evitando la sovrapposizione degli appelli e valorizzando la valutazione continua. Alcuni docenti hanno invece espresso il timore che ciò comporti un abbassamento degli standard.\n\nIl convegno si è chiuso con l'impegno del prorettore alla didattica a istituire un tavolo di lavoro permanente. Un esito apprezzabile, la cui efficacia andrà tuttavia verificata nei fatti.",
+  "phrases": [
+   {
+    "it": "Si è svolto il..., presso..., il convegno dedicato a...",
+    "en": "The conference on... was held on..., at...",
+    "ru": "... в ... состоялась конференция, посвящённая..."
+   },
+   {
+    "it": "al quale hanno preso parte...",
+    "en": "which was attended by...",
+    "ru": "в которой приняли участие..."
+   },
+   {
+    "it": "In apertura, X ha presentato i risultati di...",
+    "en": "Opening the proceedings, X presented the results of...",
+    "ru": "В начале X представила результаты..."
+   },
+   {
+    "it": "La relatrice ha sottolineato come... abbia...",
+    "en": "The speaker stressed that... has...",
+    "ru": "Докладчица подчеркнула, что..."
+   },
+   {
+    "it": "Il successivo intervento, a cura di..., ha messo in luce...",
+    "en": "The next talk, given by..., highlighted...",
+    "ru": "Следующее выступление, подготовленное..., высветило..."
+   },
+   {
+    "it": "Più acceso il dibattito durante...",
+    "en": "The debate was livelier during...",
+    "ru": "Более оживлённой была дискуссия во время..."
+   },
+   {
+    "it": "Se tutti hanno concordato su..., X hanno insistito sul fatto che...",
+    "en": "While everyone agreed on..., X insisted that...",
+    "ru": "Хотя все согласились с..., X настаивали на том, что..."
+   },
+   {
+    "it": "hanno espresso il timore che + congiuntivo",
+    "en": "expressed the fear that...",
+    "ru": "выразили опасение, что..."
+   },
+   {
+    "it": "Il convegno si è chiuso con l'impegno di... a...",
+    "en": "The conference closed with a commitment by... to...",
+    "ru": "Конференция завершилась обязательством... (сделать)..."
+   },
+   {
+    "it": "Un esito apprezzabile, la cui efficacia andrà tuttavia verificata nei fatti.",
+    "en": "A welcome outcome, though its effectiveness will need to be proved in practice.",
+    "ru": "Достойный итог, эффективность которого, однако, предстоит проверить на деле."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "riferisce",
+    "lemma": "riferire",
+    "en": "reports",
+    "ru": "сообщает"
+   },
+   {
+    "w": "relatrice",
+    "lemma": "relatore",
+    "en": "speaker (at a conference)",
+    "ru": "докладчица"
+   },
+   {
+    "w": "a cura del",
+    "lemma": "a cura di",
+    "en": "by, given by (of a talk)",
+    "ru": "подготовленный, проводимый (кем-то)"
+   },
+   {
+    "w": "ha messo in luce",
+    "lemma": "mettere in luce",
+    "en": "highlighted",
+    "ru": "высветил, выявил"
+   },
+   {
+    "w": "tavola rotonda",
+    "lemma": "tavola rotonda",
+    "en": "round-table discussion",
+    "ru": "круглый стол"
+   },
+   {
+    "w": "appelli",
+    "lemma": "appello",
+    "en": "exam sessions (university)",
+    "ru": "экзаменационные сессии (даты экзаменов)"
+   },
+   {
+    "w": "prorettore",
+    "lemma": "prorettore",
+    "en": "pro-vice-chancellor, deputy rector",
+    "ru": "проректор"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr019"
+ },
+ {
+  "type": "writing",
+  "title_it": "Relazione sullo spreco alimentare nella mensa scolastica",
+  "title_en": "Report on food waste in a school canteen",
+  "title_ru": "Отчёт о пищевых отходах в школьной столовой",
+  "instr_it": "Legga attentamente la traccia. Poi scriva una relazione (da 200 a 250 parole).",
+  "instr_en": "Read the prompt carefully. Then write a report (200 to 250 words).",
+  "instr_ru": "Внимательно прочитайте задание. Затем напишите отчёт (от 200 до 250 слов).",
+  "genre": "relazione",
+  "min_words": 200,
+  "max_words": 250,
+  "task_it": "Come membro della Commissione mensa di una scuola primaria, ha partecipato a un mese di monitoraggio degli avanzi nei refettori. Scriva una relazione per il Consiglio d'istituto in cui:\n- precisa l'oggetto e le finalità del monitoraggio;\n- descrive le modalità di rilevazione;\n- presenta e interpreta i risultati;\n- propone misure per ridurre lo spreco.\nOrganizzi il testo in sezioni con titoli.",
+  "task_en": "As a member of a primary school's canteen committee, you took part in a month of monitoring leftovers in the dining halls. Write a report for the school board in which you:\n- specify the subject and purpose of the monitoring;\n- describe how the data were collected;\n- present and interpret the results;\n- propose measures to reduce waste.\nOrganise the text in sections with headings.",
+  "task_ru": "Как член комиссии по питанию начальной школы, вы в течение месяца участвовали в мониторинге остатков еды в столовых. Напишите отчёт для школьного совета, в котором вы:\n- уточняете предмет и цели мониторинга;\n- описываете способы сбора данных;\n- представляете и интерпретируете результаты;\n- предлагаете меры по сокращению отходов.\nРазделите текст на разделы с заголовками.",
+  "checklist_en": [
+   "Task fulfilment: purpose, data-collection method, results with interpretation, concrete proposals, in sections with headings.",
+   "Genre conventions: impersonal style, figures introduced precisely, interpretation distinguished from raw data.",
+   "Organisation: proposals logically linked to the causes identified in the results.",
+   "Lexical range: vocabulary of school administration and food services (refettorio, avanzi, eccedenze, ditta di ristorazione, mandato).",
+   "Accuracy: congiuntivo after 'i dati suggeriscono che', passive and si-constructions, clitic 'ne' ('se ne registra'), infinitive lists after 'propone di'.",
+   "Register: formal, objective and administrative; length 200-250 words."
+  ],
+  "checklist_ru": [
+   "Выполнение задания: цель, метод сбора данных, результаты с интерпретацией, конкретные предложения, в разделах с заголовками.",
+   "Жанровые конвенции: безличный стиль, точно введённые цифры, интерпретация отделена от исходных данных.",
+   "Организация: предложения логически связаны с причинами, выявленными в результатах.",
+   "Лексический диапазон: лексика школьной администрации и общественного питания (refettorio, avanzi, eccedenze, ditta di ristorazione, mandato).",
+   "Грамматическая точность: congiuntivo после «i dati suggeriscono che», пассив и конструкции с si, клитика «ne» («se ne registra»), перечень инфинитивов после «propone di».",
+   "Регистр: формальный, объективный, административный; объём 200–250 слов."
+  ],
+  "model_it": "Relazione della Commissione mensa sul monitoraggio dello spreco alimentare\n\nOggetto e finalità\nSu mandato del Consiglio d'istituto, la Commissione mensa ha condotto nel mese di ottobre un monitoraggio degli avanzi nei refettori della scuola primaria, con l'obiettivo di quantificare lo spreco alimentare e individuarne le cause.\n\nModalità di rilevazione\nPer venti giorni consecutivi, due membri della Commissione hanno pesato, al termine di ciascun turno, il cibo rimasto nei piatti, distinguendo tra primo, secondo, contorno e frutta. Le rilevazioni sono state integrate da brevi interviste al personale e da un questionario rivolto agli alunni delle classi quarte e quinte.\n\nRisultati\nLo spreco medio si attesta intorno al 30% delle porzioni servite, con picchi superiori al 60% per le verdure cotte e i piatti a base di legumi. La frutta distribuita a fine pasto viene spesso lasciata intatta, mentre se ne registra un consumo assai maggiore quando è proposta come spuntino a metà mattina. Dai questionari emerge inoltre che molti bambini giudicano insufficiente il tempo per il pranzo, ridotto in alcuni turni a meno di venti minuti.\n\nProposte\nI dati suggeriscono che lo spreco dipenda non soltanto dai gusti degli alunni, ma anche da fattori organizzativi. La Commissione propone pertanto di: anticipare la distribuzione della frutta alla ricreazione; rivedere, d'intesa con la ditta di ristorazione, le ricette meno gradite; garantire almeno trenta minuti per turno; destinare le eccedenze a un'associazione caritativa del territorio.\n\nLa Commissione resta a disposizione per illustrare i dati in sede di Consiglio.",
+  "phrases": [
+   {
+    "it": "Su mandato del Consiglio d'istituto,...",
+    "en": "At the request of the school board,...",
+    "ru": "По поручению школьного совета..."
+   },
+   {
+    "it": "con l'obiettivo di quantificare... e individuarne le cause",
+    "en": "with the aim of quantifying... and identifying its causes",
+    "ru": "с целью количественно оценить... и выявить его причины"
+   },
+   {
+    "it": "Le rilevazioni sono state integrate da...",
+    "en": "The measurements were supplemented by...",
+    "ru": "Замеры были дополнены..."
+   },
+   {
+    "it": "si attesta intorno al 30%",
+    "en": "stands at around 30%",
+    "ru": "составляет около 30%"
+   },
+   {
+    "it": "con picchi superiori al 60% per...",
+    "en": "peaking at over 60% for...",
+    "ru": "с пиками свыше 60% для..."
+   },
+   {
+    "it": "se ne registra un consumo assai maggiore",
+    "en": "a much higher consumption of it is recorded",
+    "ru": "фиксируется гораздо большее его потребление"
+   },
+   {
+    "it": "I dati suggeriscono che... dipenda non soltanto da..., ma anche da...",
+    "en": "The data suggest that... depends not only on..., but also on...",
+    "ru": "Данные позволяют предположить, что... зависит не только от..., но и от..."
+   },
+   {
+    "it": "d'intesa con la ditta di ristorazione",
+    "en": "in agreement with the catering company",
+    "ru": "по согласованию с компанией общественного питания"
+   },
+   {
+    "it": "resta a disposizione per illustrare i dati in sede di Consiglio",
+    "en": "remains available to present the data at the board meeting",
+    "ru": "готова представить данные на заседании совета"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "Su mandato",
+    "lemma": "su mandato di",
+    "en": "at the behest of, mandated by",
+    "ru": "по поручению"
+   },
+   {
+    "w": "avanzi",
+    "lemma": "avanzo",
+    "en": "leftovers",
+    "ru": "остатки (еды)"
+   },
+   {
+    "w": "refettori",
+    "lemma": "refettorio",
+    "en": "dining halls",
+    "ru": "столовые (трапезные)"
+   },
+   {
+    "w": "si attesta",
+    "lemma": "attestarsi",
+    "en": "stands at, levels off at",
+    "ru": "держится на уровне"
+   },
+   {
+    "w": "picchi",
+    "lemma": "picco",
+    "en": "peaks",
+    "ru": "пики"
+   },
+   {
+    "w": "d'intesa con",
+    "lemma": "d'intesa con",
+    "en": "in agreement with",
+    "ru": "по согласованию с"
+   },
+   {
+    "w": "eccedenze",
+    "lemma": "eccedenza",
+    "en": "surpluses",
+    "ru": "излишки"
+   },
+   {
+    "w": "in sede di",
+    "lemma": "in sede di",
+    "en": "at, in the context of (a meeting)",
+    "ru": "в рамках, на (заседании)"
+   }
+  ],
+  "skill": "scritta",
+  "id": "scr020"
  }
 ]
