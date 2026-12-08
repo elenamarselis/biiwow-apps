@@ -176,3 +176,18 @@ jobs:
         run: |
           sleep 20
           curl -sSf "https://biiwow-portuguese-steps.pages.dev/?v=${{ github.sha }}" | grep -q bwlogo && echo "Portuguese Steps live: new build served"
+  italian-cils:
+    name: Italiano CILS C2
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ env.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: cils-c2/site
+          command: pages deploy . --project-name biiwow-italian-cils --branch main --commit-dirty=true
+      - name: Verify live
+        run: |
+          sleep 20
+          curl -sSf "https://biiwow-italian-cils.pages.dev/?v=${{ github.sha }}" | grep -q bwlogo && echo "Italiano CILS C2 live: new build served"
