@@ -848,5 +848,783 @@
   ],
   "note_en": "'Weggehen' can also mean going out in the evening: 'Am Samstag gehen wir weg.'",
   "note_ru": "«Weggehen» может также значить «пойти куда-нибудь вечером»: «Am Samstag gehen wir weg»."
+ },
+ {
+  "base": "gut",
+  "base_level": "A2",
+  "pos": "adjective",
+  "topic": "Describing things",
+  "topic_ru": "Описание",
+  "en": "good",
+  "ru": "хороший",
+  "base_ex": "Das Essen in dem Restaurant war wirklich gut.",
+  "base_ex_en": "The food in that restaurant was really good.",
+  "base_ex_ru": "Еда в этом ресторане была действительно хорошей.",
+  "colloquial": [
+   {
+    "it": "super",
+    "en": "great, super",
+    "ru": "супер, отличный",
+    "note_en": "Informal. Not declined: 'eine super Idee', 'Das war super!'",
+    "note_ru": "Разговорное. Не склоняется: «eine super Idee», «Das war super!»",
+    "ex": "Das war ein super Abend, danke!",
+    "ex_en": "That was a great evening, thanks!",
+    "ex_ru": "Это был отличный вечер, спасибо!"
+   },
+   {
+    "it": "klasse",
+    "en": "great, brilliant",
+    "ru": "классный, классно",
+    "note_en": "Informal, not declined: 'ein klasse Film', 'Das hast du klasse gemacht!'",
+    "note_ru": "Разговорное, не склоняется: «ein klasse Film», «Das hast du klasse gemacht!»",
+    "ex": "Du hast das wirklich klasse gemacht!",
+    "ex_en": "You did that really brilliantly!",
+    "ex_ru": "Ты это сделал просто классно!"
+   },
+   {
+    "it": "der Hammer",
+    "en": "amazing (or outrageous)",
+    "ru": "бомба, улёт (или возмутительно)",
+    "note_en": "Informal noun with the article: 'Das ist der Hammer!' Positive (amazing) or negative (outrageous) depending on context.",
+    "note_ru": "Разговорное существительное с артиклем: «Das ist der Hammer!» В зависимости от контекста — восторг или возмущение.",
+    "ex": "Das Konzert gestern war echt der Hammer!",
+    "ex_en": "The concert yesterday was totally amazing!",
+    "ex_ru": "Вчерашний концерт был просто улёт!"
+   }
+  ],
+  "elegant": [
+   {
+    "it": "hervorragend",
+    "en": "excellent, outstanding",
+    "ru": "превосходный",
+    "note_en": "Formal and frequent in evaluations and references: 'hervorragende Arbeit leisten'.",
+    "note_ru": "Официальное, частотно в оценках и характеристиках: «hervorragende Arbeit leisten».",
+    "ex": "Das Team hat hervorragende Arbeit geleistet.",
+    "ex_en": "The team has done outstanding work.",
+    "ex_ru": "Команда проделала превосходную работу."
+   },
+   {
+    "it": "ausgezeichnet",
+    "en": "excellent",
+    "ru": "отличный, превосходный",
+    "note_en": "Formal-neutral; also the participle of 'auszeichnen' (to award): 'ein ausgezeichneter Film' can mean an award-winning film.",
+    "note_ru": "Официально-нейтральное; также причастие от «auszeichnen» (награждать): «ein ausgezeichneter Film» может значить «удостоенный награды фильм».",
+    "ex": "Der Wein passt ausgezeichnet zum Fisch.",
+    "ex_en": "The wine goes excellently with the fish.",
+    "ex_ru": "Вино превосходно подходит к рыбе."
+   },
+   {
+    "it": "gelungen",
+    "en": "successful, well done",
+    "ru": "удачный",
+    "note_en": "For events, projects and works: 'eine gelungene Veranstaltung, Präsentation'.",
+    "note_ru": "О мероприятиях, проектах, работах: «eine gelungene Veranstaltung, Präsentation».",
+    "ex": "Vielen Dank für die gelungene Veranstaltung!",
+    "ex_en": "Thank you for the successful event!",
+    "ex_ru": "Спасибо за удачное мероприятие!"
+   }
+  ]
+ },
+ {
+  "base": "schlecht",
+  "base_level": "A2",
+  "pos": "adjective",
+  "topic": "Describing things",
+  "topic_ru": "Описание",
+  "en": "bad",
+  "ru": "плохой",
+  "base_ex": "Der Film war leider ziemlich schlecht.",
+  "base_ex_en": "Unfortunately the film was pretty bad.",
+  "base_ex_ru": "Фильм, к сожалению, был довольно плохим.",
+  "colloquial": [
+   {
+    "it": "mies",
+    "en": "lousy, rotten",
+    "ru": "паршивый, отвратный",
+    "note_en": "Informal. 'mies drauf sein' = to be in a bad mood.",
+    "note_ru": "Разговорное. «mies drauf sein» — быть в плохом настроении.",
+    "ex": "Das Wetter ist heute echt mies.",
+    "ex_en": "The weather is really lousy today.",
+    "ex_ru": "Погода сегодня просто паршивая."
+   },
+   {
+    "it": "grottenschlecht",
+    "en": "dreadful, terrible",
+    "ru": "ужасный, отвратительный",
+    "note_en": "Informal; the intensifier 'grotten-' is used almost only with 'schlecht'.",
+    "note_ru": "Разговорное; усилитель «grotten-» почти всегда сочетается только с «schlecht».",
+    "ex": "Der Service in dem Hotel war grottenschlecht.",
+    "ex_en": "The service in that hotel was dreadful.",
+    "ex_ru": "Обслуживание в этом отеле было ужасным."
+   },
+   {
+    "it": "unter aller Kanone",
+    "en": "dreadful, beneath contempt",
+    "ru": "ниже всякой критики",
+    "note_en": "Informal idiom, used only after 'sein': 'Das war unter aller Kanone.'",
+    "note_ru": "Разговорная идиома, только после «sein»: «Das war unter aller Kanone».",
+    "ex": "Seine Leistung im letzten Spiel war unter aller Kanone.",
+    "ex_en": "His performance in the last match was dreadful.",
+    "ex_ru": "Его игра в последнем матче была ниже всякой критики."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "mangelhaft",
+    "en": "deficient, poor",
+    "ru": "неудовлетворительный, с недостатками",
+    "note_en": "Formal; in Germany also the school grade 5 ('mangelhaft' = fail). Used for goods with defects: 'mangelhafte Ware'.",
+    "note_ru": "Официальное; в Германии также школьная оценка 5 («mangelhaft» — неудовлетворительно). О товаре с дефектами: «mangelhafte Ware».",
+    "ex": "Die Qualität der gelieferten Ware war mangelhaft.",
+    "ex_en": "The quality of the delivered goods was poor.",
+    "ex_ru": "Качество поставленного товара было неудовлетворительным."
+   },
+   {
+    "it": "unzureichend",
+    "en": "insufficient, inadequate",
+    "ru": "недостаточный",
+    "note_en": "Formal: 'unzureichende Informationen, Maßnahmen'.",
+    "note_ru": "Официальное: «unzureichende Informationen, Maßnahmen».",
+    "ex": "Die Maßnahmen der Regierung gelten als unzureichend.",
+    "ex_en": "The government's measures are considered inadequate.",
+    "ex_ru": "Меры правительства считаются недостаточными."
+   },
+   {
+    "it": "dürftig",
+    "en": "meagre, poor, thin",
+    "ru": "скудный, слабый",
+    "note_en": "Formal and slightly literary, for weak content or results: 'eine dürftige Begründung'. Often with 'ausfallen': 'Das Ergebnis fiel dürftig aus.'",
+    "note_ru": "Официальное, слегка книжное, о слабом содержании или результате: «eine dürftige Begründung». Часто с «ausfallen»: «Das Ergebnis fiel dürftig aus».",
+    "ex": "Die Begründung des Gerichts fiel eher dürftig aus.",
+    "ex_en": "The court's reasoning turned out rather thin.",
+    "ex_ru": "Обоснование суда оказалось довольно слабым."
+   }
+  ]
+ },
+ {
+  "base": "schön",
+  "base_level": "A2",
+  "pos": "adjective",
+  "topic": "Describing things",
+  "topic_ru": "Описание",
+  "en": "beautiful, nice",
+  "ru": "красивый, прекрасный",
+  "base_ex": "Ihr habt eine wirklich schöne Wohnung.",
+  "base_ex_en": "You have a really nice flat.",
+  "base_ex_ru": "У вас действительно красивая квартира.",
+  "colloquial": [
+   {
+    "it": "toll",
+    "en": "great, lovely",
+    "ru": "классный, чудесный",
+    "note_en": "Informal and very common for anything you like: 'eine tolle Aussicht, ein toller Abend'.",
+    "note_ru": "Разговорное и очень частотное обо всём, что нравится: «eine tolle Aussicht, ein toller Abend».",
+    "ex": "Ihr habt aber eine tolle Aussicht!",
+    "ex_en": "What a great view you have!",
+    "ex_ru": "Какой у вас чудесный вид!"
+   },
+   {
+    "it": "der Wahnsinn",
+    "en": "amazing, incredible",
+    "ru": "обалденно, с ума сойти",
+    "note_en": "Informal noun with the article: 'Die Aussicht ist der Wahnsinn!' Can also express shock: 'Das ist ja Wahnsinn!'",
+    "note_ru": "Разговорное существительное с артиклем: «Die Aussicht ist der Wahnsinn!» Может выражать и шок: «Das ist ja Wahnsinn!»",
+    "ex": "Der Sonnenuntergang am Meer war der Wahnsinn.",
+    "ex_en": "The sunset by the sea was incredible.",
+    "ex_ru": "Закат на море был обалденный."
+   },
+   {
+    "it": "schnuckelig",
+    "en": "cute, cosy (small things)",
+    "ru": "уютный, милый (о небольшом)",
+    "note_en": "Informal and affectionate, for small, cosy things: 'eine schnuckelige Wohnung, ein schnuckeliges Café'.",
+    "note_ru": "Разговорное, ласковое, о небольших уютных вещах: «eine schnuckelige Wohnung, ein schnuckeliges Café».",
+    "ex": "In der Altstadt gibt es ein schnuckeliges kleines Café.",
+    "ex_en": "There's a cute little café in the old town.",
+    "ex_ru": "В старом городе есть уютное маленькое кафе."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "reizvoll",
+    "en": "attractive, appealing",
+    "ru": "привлекательный, заманчивый",
+    "note_en": "Formal; for landscapes and tasks: 'eine reizvolle Landschaft, Aufgabe'.",
+    "note_ru": "Официальное; о пейзажах и задачах: «eine reizvolle Landschaft, Aufgabe».",
+    "ex": "Die Stelle ist fachlich sehr reizvoll.",
+    "ex_en": "The position is very appealing professionally.",
+    "ex_ru": "Эта должность очень привлекательна с профессиональной точки зрения."
+   },
+   {
+    "it": "ansprechend",
+    "en": "appealing, attractive (design, presentation)",
+    "ru": "привлекательный, приятный (об оформлении)",
+    "note_en": "Formal, typical of design and presentation: 'ansprechend gestaltet'.",
+    "note_ru": "Официальное, типично для оформления и подачи: «ansprechend gestaltet».",
+    "ex": "Die Broschüre ist sehr ansprechend gestaltet.",
+    "ex_en": "The brochure is very attractively designed.",
+    "ex_ru": "Брошюра оформлена очень привлекательно."
+   },
+   {
+    "it": "malerisch",
+    "en": "picturesque",
+    "ru": "живописный",
+    "note_en": "For places and views: 'ein malerisches Dorf'.",
+    "note_ru": "О местах и видах: «ein malerisches Dorf».",
+    "ex": "Das Dorf liegt malerisch an einem kleinen See.",
+    "ex_en": "The village lies picturesquely on a small lake.",
+    "ex_ru": "Деревня живописно расположена у небольшого озера."
+   }
+  ]
+ },
+ {
+  "base": "groß",
+  "base_level": "A2",
+  "pos": "adjective",
+  "topic": "Describing things",
+  "topic_ru": "Описание",
+  "en": "big, large",
+  "ru": "большой",
+  "base_ex": "Das ist ein großes Problem für uns.",
+  "base_ex_en": "That's a big problem for us.",
+  "base_ex_ru": "Это большая проблема для нас.",
+  "colloquial": [
+   {
+    "it": "riesig",
+    "en": "huge",
+    "ru": "огромный",
+    "note_en": "Neutral to informal; also an intensifier: 'Ich habe mich riesig gefreut.'",
+    "note_ru": "Нейтрально-разговорное; также усилитель: «Ich habe mich riesig gefreut».",
+    "ex": "Die neue Wohnung ist riesig.",
+    "ex_en": "The new flat is huge.",
+    "ex_ru": "Новая квартира огромная."
+   },
+   {
+    "it": "Riesen-",
+    "en": "huge, massive (prefix)",
+    "ru": "огромный, гигантский (приставка)",
+    "note_en": "Informal prefix added to nouns, written together: 'ein Riesenproblem, eine Riesenfreude'.",
+    "note_ru": "Разговорная приставка к существительным, пишется слитно: «ein Riesenproblem, eine Riesenfreude».",
+    "ex": "Das ist für uns ein Riesenproblem.",
+    "ex_en": "That's a massive problem for us.",
+    "ex_ru": "Для нас это огромная проблема."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "erheblich",
+    "en": "considerable, significant",
+    "ru": "значительный, существенный",
+    "note_en": "Formal; also an adverb with comparatives: 'erheblich teurer' (considerably more expensive).",
+    "note_ru": "Официальное; также наречие при сравнительной степени: «erheblich teurer» — значительно дороже.",
+    "ex": "Die Reparatur verursacht erhebliche Kosten.",
+    "ex_en": "The repair causes considerable costs.",
+    "ex_ru": "Ремонт влечёт за собой значительные расходы."
+   },
+   {
+    "it": "beträchtlich",
+    "en": "considerable",
+    "ru": "значительный, немалый",
+    "note_en": "Formal, for amounts and sizes: 'ein beträchtlicher Gewinn, Schaden'.",
+    "note_ru": "Официальное, о суммах и размерах: «ein beträchtlicher Gewinn, Schaden».",
+    "ex": "Das Unternehmen hat einen beträchtlichen Gewinn erzielt.",
+    "ex_en": "The company has made a considerable profit.",
+    "ex_ru": "Компания получила немалую прибыль."
+   },
+   {
+    "it": "umfangreich",
+    "en": "extensive, comprehensive",
+    "ru": "обширный, объёмный",
+    "note_en": "For volume and scope: 'umfangreiche Unterlagen, Kenntnisse, Erfahrungen'.",
+    "note_ru": "Об объёме и охвате: «umfangreiche Unterlagen, Kenntnisse, Erfahrungen».",
+    "ex": "Die Bewerberin verfügt über umfangreiche Erfahrungen im Vertrieb.",
+    "ex_en": "The applicant has extensive experience in sales.",
+    "ex_ru": "Кандидатка обладает обширным опытом в продажах."
+   }
+  ]
+ },
+ {
+  "base": "klein",
+  "base_level": "A2",
+  "pos": "adjective",
+  "topic": "Describing things",
+  "topic_ru": "Описание",
+  "en": "small, little",
+  "ru": "маленький",
+  "base_ex": "Wir haben nur ein kleines Problem mit dem Drucker.",
+  "base_ex_en": "We just have a small problem with the printer.",
+  "base_ex_ru": "У нас просто небольшая проблема с принтером.",
+  "colloquial": [
+   {
+    "it": "winzig",
+    "en": "tiny",
+    "ru": "крошечный",
+    "note_en": "Neutral to informal, for physical size: 'ein winziges Zimmer'.",
+    "note_ru": "Нейтрально-разговорное, о физическом размере: «ein winziges Zimmer».",
+    "ex": "Die Wohnung ist winzig, aber gemütlich.",
+    "ex_en": "The flat is tiny but cosy.",
+    "ex_ru": "Квартира крошечная, но уютная."
+   },
+   {
+    "it": "mickrig",
+    "en": "measly, puny",
+    "ru": "жалкий, мизерный",
+    "note_en": "Informal and disapproving: disappointingly small: 'ein mickriges Gehalt, eine mickrige Portion'.",
+    "note_ru": "Разговорное, с неодобрением: разочаровывающе маленький: «ein mickriges Gehalt, eine mickrige Portion».",
+    "ex": "Für so ein mickriges Gehalt arbeite ich nicht.",
+    "ex_en": "I'm not working for such a measly salary.",
+    "ex_ru": "За такую мизерную зарплату я работать не буду."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "geringfügig",
+    "en": "minor, slight",
+    "ru": "незначительный",
+    "note_en": "Formal: 'geringfügige Änderungen'. 'Eine geringfügige Beschäftigung' is a part-time mini-job.",
+    "note_ru": "Официальное: «geringfügige Änderungen». «Eine geringfügige Beschäftigung» — мини-джоб, подработка.",
+    "ex": "Wir haben nur geringfügige Änderungen am Text vorgenommen.",
+    "ex_en": "We have only made minor changes to the text.",
+    "ex_ru": "Мы внесли в текст лишь незначительные изменения."
+   },
+   {
+    "it": "gering",
+    "en": "low, small (amount, degree)",
+    "ru": "небольшой, низкий (о количестве)",
+    "note_en": "Formal, for amounts and degrees, not for physical size: 'ein geringer Betrag, geringe Chancen'.",
+    "note_ru": "Официальное, о количестве и степени, не о физическом размере: «ein geringer Betrag, geringe Chancen».",
+    "ex": "Die Chancen auf eine schnelle Einigung sind gering.",
+    "ex_en": "The chances of a quick agreement are slim.",
+    "ex_ru": "Шансы на быстрое соглашение невелики."
+   },
+   {
+    "it": "unerheblich",
+    "en": "insignificant, negligible",
+    "ru": "несущественный",
+    "note_en": "Formal; often 'für etwas unerheblich sein' (irrelevant to something).",
+    "note_ru": "Официальное; часто «für etwas unerheblich sein» — не иметь значения для чего-то.",
+    "ex": "Der Unterschied ist für das Ergebnis unerheblich.",
+    "ex_en": "The difference is negligible for the result.",
+    "ex_ru": "Для результата эта разница несущественна."
+   }
+  ]
+ },
+ {
+  "base": "wichtig",
+  "base_level": "A2",
+  "pos": "adjective",
+  "topic": "Describing things",
+  "topic_ru": "Описание",
+  "en": "important",
+  "ru": "важный",
+  "base_ex": "Es ist wichtig, pünktlich zu sein.",
+  "base_ex_en": "It's important to be on time.",
+  "base_ex_ru": "Важно быть пунктуальным.",
+  "colloquial": [
+   {
+    "it": "das A und O",
+    "en": "the be-all and end-all",
+    "ru": "самое главное, альфа и омега",
+    "note_en": "Neutral to informal fixed phrase with the article: 'Übung ist das A und O.'",
+    "note_ru": "Нейтрально-разговорное устойчивое выражение с артиклем: «Übung ist das A und O».",
+    "ex": "Beim Sprachenlernen ist regelmäßiges Üben das A und O.",
+    "ex_en": "When learning languages, regular practice is everything.",
+    "ex_ru": "В изучении языков регулярная практика — самое главное."
+   },
+   {
+    "it": "Hauptsache",
+    "en": "the main thing is",
+    "ru": "главное, что…",
+    "note_en": "Informal, at the start of the sentence followed by a comma and a clause: 'Hauptsache, du bist gesund!'",
+    "note_ru": "Разговорное, в начале предложения, после запятой — предложение: «Hauptsache, du bist gesund!»",
+    "ex": "Egal, wie spät es wird, Hauptsache, wir kommen heil an.",
+    "ex_en": "No matter how late it gets, the main thing is we arrive safely.",
+    "ex_ru": "Неважно, как поздно, главное, чтобы мы доехали целыми."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "wesentlich",
+    "en": "essential, substantial",
+    "ru": "существенный, основной",
+    "note_en": "Formal; 'im Wesentlichen' = essentially. As an adverb with comparatives it means 'much': 'wesentlich besser'.",
+    "note_ru": "Официальное; «im Wesentlichen» — в сущности. Как наречие при сравнительной степени значит «гораздо»: «wesentlich besser».",
+    "ex": "Die wesentlichen Punkte habe ich unten zusammengefasst.",
+    "ex_en": "I have summarised the essential points below.",
+    "ex_ru": "Основные моменты я кратко изложил ниже."
+   },
+   {
+    "it": "von großer Bedeutung",
+    "en": "of great importance",
+    "ru": "имеющий большое значение",
+    "note_en": "Formal, after 'sein'; the person or thing affected takes 'für' + accusative.",
+    "note_ru": "Официальное, после «sein»; для кого/чего — «für» + винительный.",
+    "ex": "Diese Entscheidung ist für die ganze Region von großer Bedeutung.",
+    "ex_en": "This decision is of great importance for the whole region.",
+    "ex_ru": "Это решение имеет большое значение для всего региона."
+   },
+   {
+    "it": "entscheidend",
+    "en": "crucial, decisive",
+    "ru": "решающий",
+    "note_en": "Neutral to formal; a typical sentence opener: 'Entscheidend ist, dass …' (the verb comes second).",
+    "note_ru": "Нейтрально-официальное; типичное начало фразы: «Entscheidend ist, dass …» (глагол на втором месте).",
+    "ex": "Entscheidend ist, dass wir rechtzeitig reagieren.",
+    "ex_en": "What is crucial is that we react in time.",
+    "ex_ru": "Решающее значение имеет то, чтобы мы среагировали вовремя."
+   }
+  ]
+ },
+ {
+  "base": "schwierig",
+  "base_level": "A2",
+  "pos": "adjective",
+  "topic": "Describing things",
+  "topic_ru": "Описание",
+  "en": "difficult",
+  "ru": "трудный, сложный",
+  "base_ex": "Die Prüfung war ziemlich schwierig.",
+  "base_ex_en": "The exam was pretty difficult.",
+  "base_ex_ru": "Экзамен был довольно трудным.",
+  "colloquial": [
+   {
+    "it": "knifflig",
+    "en": "tricky",
+    "ru": "каверзный, мудрёный",
+    "note_en": "Neutral to informal, for puzzles and problems that need some cleverness.",
+    "note_ru": "Нейтрально-разговорное, о задачах и головоломках, где нужна смекалка.",
+    "ex": "Die letzte Aufgabe war echt knifflig.",
+    "ex_en": "The last task was really tricky.",
+    "ex_ru": "Последнее задание было очень каверзным."
+   },
+   {
+    "it": "kein Zuckerschlecken",
+    "en": "no picnic, no walk in the park",
+    "ru": "не сахар, нелегко",
+    "note_en": "Informal idiom (literally 'no licking of sugar'), used after 'sein'.",
+    "note_ru": "Разговорная идиома (буквально «не облизывание сахара»), после «sein».",
+    "ex": "Die ersten Monate im neuen Job waren kein Zuckerschlecken.",
+    "ex_en": "The first months in the new job were no picnic.",
+    "ex_ru": "Первые месяцы на новой работе были не сахар."
+   },
+   {
+    "it": "happig",
+    "en": "steep, tough",
+    "ru": "крутой, жёсткий (о требованиях, ценах)",
+    "note_en": "Informal, for demands, prices and workloads that seem too much: 'Die Miete ist ganz schön happig.'",
+    "note_ru": "Разговорное, о требованиях, ценах, нагрузке, которые кажутся чрезмерными: «Die Miete ist ganz schön happig».",
+    "ex": "Das Pensum in diesem Kurs ist ganz schön happig.",
+    "ex_en": "The workload in this course is pretty tough.",
+    "ex_ru": "Нагрузка на этом курсе довольно жёсткая."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "anspruchsvoll",
+    "en": "demanding, challenging",
+    "ru": "требовательный, сложный",
+    "note_en": "Formal with a positive nuance: difficult because of high standards. Very common in job ads.",
+    "note_ru": "Официальное, с положительным оттенком: сложный из-за высоких требований. Очень часто в вакансиях.",
+    "ex": "Es handelt sich um eine anspruchsvolle Position mit viel Verantwortung.",
+    "ex_en": "It is a demanding position with a lot of responsibility.",
+    "ex_ru": "Речь идёт об ответственной должности с высокими требованиями."
+   },
+   {
+    "it": "heikel",
+    "en": "delicate, sensitive",
+    "ru": "щекотливый, деликатный",
+    "note_en": "For sensitive topics and situations. Declined forms drop the -e-: 'eine heikle Frage'.",
+    "note_ru": "О деликатных темах и ситуациях. При склонении выпадает -e-: «eine heikle Frage».",
+    "ex": "Das ist ein heikles Thema, das wir vorsichtig ansprechen sollten.",
+    "ex_en": "That's a sensitive topic that we should raise carefully.",
+    "ex_ru": "Это щекотливая тема, затрагивать её надо осторожно."
+   },
+   {
+    "it": "mühsam",
+    "en": "laborious, painstaking",
+    "ru": "трудоёмкий, утомительный",
+    "note_en": "Neutral to formal, about slow and tiring work. In writing often with 'sich gestalten': 'Die Suche gestaltet sich mühsam.'",
+    "note_ru": "Нейтрально-официальное, о медленной утомительной работе. В текстах часто с «sich gestalten»: «Die Suche gestaltet sich mühsam».",
+    "ex": "Die Suche nach Fachkräften gestaltet sich mühsam.",
+    "ex_en": "The search for skilled workers is proving laborious.",
+    "ex_ru": "Поиск специалистов оказывается делом трудоёмким."
+   }
+  ]
+ },
+ {
+  "base": "einfach",
+  "base_level": "A2",
+  "pos": "adjective",
+  "topic": "Describing things",
+  "topic_ru": "Описание",
+  "en": "easy, simple",
+  "ru": "лёгкий, простой",
+  "base_ex": "Die erste Übung ist ganz einfach.",
+  "base_ex_en": "The first exercise is very easy.",
+  "base_ex_ru": "Первое упражнение совсем лёгкое.",
+  "colloquial": [
+   {
+    "it": "kinderleicht",
+    "en": "dead easy",
+    "ru": "проще простого",
+    "note_en": "Neutral to informal; common in ads: 'kinderleicht zu bedienen' (very easy to use).",
+    "note_ru": "Нейтрально-разговорное; часто в рекламе: «kinderleicht zu bedienen» — очень просто в использовании.",
+    "ex": "Das neue Gerät ist kinderleicht zu bedienen.",
+    "ex_en": "The new device is dead easy to use.",
+    "ex_ru": "Новым прибором пользоваться проще простого."
+   },
+   {
+    "it": "ein Kinderspiel",
+    "en": "child's play",
+    "ru": "детская игра, пустяк",
+    "note_en": "Informal, with 'sein' and a dative person: 'Das war für sie ein Kinderspiel.' Noun: das Kinderspiel.",
+    "note_ru": "Разговорное, с «sein» и лицом в дательном: «Das war für sie ein Kinderspiel». Существительное: das Kinderspiel.",
+    "ex": "Für sie war die Prüfung ein Kinderspiel.",
+    "ex_en": "For her the exam was child's play.",
+    "ex_ru": "Для неё экзамен был пустяком."
+   },
+   {
+    "it": "easy",
+    "en": "easy",
+    "ru": "изи, легко",
+    "note_en": "Informal anglicism, especially among young people, only after 'sein' or as an adverb: 'Das schaffst du easy.'",
+    "note_ru": "Разговорный англицизм, особенно у молодёжи, только после «sein» или как наречие: «Das schaffst du easy».",
+    "ex": "Keine Panik, die Aufgabe ist easy.",
+    "ex_en": "Don't panic, the task is easy.",
+    "ex_ru": "Не паникуй, задание лёгкое."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "mühelos",
+    "en": "effortless(ly)",
+    "ru": "без труда, легко",
+    "note_en": "Neutral to formal; often as an adverb: 'etwas mühelos bewältigen'.",
+    "note_ru": "Нейтрально-официальное; часто как наречие: «etwas mühelos bewältigen».",
+    "ex": "Sie hat die Prüfung mühelos bestanden.",
+    "ex_en": "She passed the exam effortlessly.",
+    "ex_ru": "Она без труда сдала экзамен."
+   },
+   {
+    "it": "unkompliziert",
+    "en": "straightforward, uncomplicated",
+    "ru": "несложный, простой",
+    "note_en": "Neutral to formal, about procedures and people: 'Die Anmeldung erfolgt unkompliziert online.'",
+    "note_ru": "Нейтрально-официальное, о процедурах и людях: «Die Anmeldung erfolgt unkompliziert online».",
+    "ex": "Die Anmeldung erfolgt schnell und unkompliziert online.",
+    "ex_en": "Registration is quick and straightforward online.",
+    "ex_ru": "Регистрация проходит быстро и просто онлайн."
+   },
+   {
+    "it": "überschaubar",
+    "en": "manageable, limited",
+    "ru": "обозримый, небольшой",
+    "note_en": "Formal, for amounts of work, costs or risk that remain under control: 'Der Aufwand ist überschaubar.'",
+    "note_ru": "Официальное, об объёме работы, затратах или риске, которые остаются под контролем: «Der Aufwand ist überschaubar».",
+    "ex": "Der Aufwand für die Umstellung ist überschaubar.",
+    "ex_en": "The effort required for the changeover is manageable.",
+    "ex_ru": "Затраты на переход вполне обозримы."
+   }
+  ]
+ },
+ {
+  "base": "interessant",
+  "base_level": "A2",
+  "pos": "adjective",
+  "topic": "Describing things",
+  "topic_ru": "Описание",
+  "en": "interesting",
+  "ru": "интересный",
+  "base_ex": "Der Vortrag war sehr interessant.",
+  "base_ex_en": "The talk was very interesting.",
+  "base_ex_ru": "Доклад был очень интересным.",
+  "colloquial": [
+   {
+    "it": "spannend",
+    "en": "exciting, fascinating",
+    "ru": "захватывающий, интересный",
+    "note_en": "Neutral to informal and extremely frequent, also about work: 'ein spannendes Projekt'. Originally 'suspenseful' (a thriller).",
+    "note_ru": "Нейтрально-разговорное и очень частотное, в том числе о работе: «ein spannendes Projekt». Изначально — «напряжённый» (о триллере).",
+    "ex": "Das klingt nach einem spannenden Projekt!",
+    "ex_en": "That sounds like an exciting project!",
+    "ex_ru": "Звучит как интересный проект!"
+   },
+   {
+    "it": "cool",
+    "en": "cool",
+    "ru": "классно, круто",
+    "note_en": "Informal, used by all ages today.",
+    "note_ru": "Разговорное, сегодня используется людьми любого возраста.",
+    "ex": "Das klingt echt cool, erzähl mal mehr!",
+    "ex_en": "That sounds really cool, tell me more!",
+    "ex_ru": "Звучит очень круто, расскажи подробнее!"
+   }
+  ],
+  "elegant": [
+   {
+    "it": "aufschlussreich",
+    "en": "revealing, informative",
+    "ru": "содержательный, показательный",
+    "note_en": "Formal: information that helps you understand something: 'ein aufschlussreiches Gespräch'.",
+    "note_ru": "Официальное: о том, что помогает что-то понять: «ein aufschlussreiches Gespräch».",
+    "ex": "Das Gespräch mit den Kunden war äußerst aufschlussreich.",
+    "ex_en": "The conversation with the customers was extremely revealing.",
+    "ex_ru": "Разговор с клиентами оказался крайне показательным."
+   },
+   {
+    "it": "fesselnd",
+    "en": "gripping, captivating",
+    "ru": "захватывающий",
+    "note_en": "Neutral to elevated, for books, films and talks.",
+    "note_ru": "Нейтрально-книжное, о книгах, фильмах, выступлениях.",
+    "ex": "Der Roman ist von der ersten bis zur letzten Seite fesselnd.",
+    "ex_en": "The novel is gripping from the first to the last page.",
+    "ex_ru": "Роман захватывает с первой до последней страницы."
+   },
+   {
+    "it": "bemerkenswert",
+    "en": "remarkable, noteworthy",
+    "ru": "примечательный",
+    "note_en": "Formal; a typical sentence opener: 'Bemerkenswert ist, dass …' (the verb comes second).",
+    "note_ru": "Официальное; типичное начало фразы: «Bemerkenswert ist, dass …» (глагол на втором месте).",
+    "ex": "Bemerkenswert ist, dass die Zahl der Anmeldungen gestiegen ist.",
+    "ex_en": "It is remarkable that the number of registrations has risen.",
+    "ex_ru": "Примечательно, что число регистраций выросло."
+   }
+  ]
+ },
+ {
+  "base": "komisch",
+  "base_level": "A2",
+  "pos": "adjective",
+  "topic": "Describing things",
+  "topic_ru": "Описание",
+  "en": "strange, odd; funny",
+  "ru": "странный; смешной",
+  "base_ex": "Das ist komisch, gestern hat es noch funktioniert.",
+  "base_ex_en": "That's strange, it still worked yesterday.",
+  "base_ex_ru": "Странно, вчера всё ещё работало.",
+  "colloquial": [
+   {
+    "it": "schräg",
+    "en": "weird, quirky",
+    "ru": "чудной, странный",
+    "note_en": "Informal: 'ein schräger Typ', 'schräge Musik'. Literally 'slanted'.",
+    "note_ru": "Разговорное: «ein schräger Typ», «schräge Musik». Буквально «косой».",
+    "ex": "Er ist ein bisschen schräg, aber eigentlich sehr nett.",
+    "ex_en": "He's a bit weird, but actually very nice.",
+    "ex_ru": "Он немного чудной, но вообще очень милый."
+   },
+   {
+    "it": "abgefahren",
+    "en": "crazy, far-out",
+    "ru": "улётный, безумный",
+    "note_en": "Informal, mostly positive: unusual in an exciting way: 'eine abgefahrene Idee'.",
+    "note_ru": "Разговорное, чаще с восторгом: необычный в хорошем смысле: «eine abgefahrene Idee».",
+    "ex": "Die Ausstellung war total abgefahren.",
+    "ex_en": "The exhibition was totally far-out.",
+    "ex_ru": "Выставка была совершенно безумная."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "merkwürdig",
+    "en": "curious, peculiar",
+    "ru": "странный, удивительный",
+    "note_en": "Neutral to formal; 'merkwürdigerweise' = strangely enough.",
+    "note_ru": "Нейтрально-официальное; «merkwürdigerweise» — как ни странно.",
+    "ex": "Merkwürdigerweise hat niemand den Fehler bemerkt.",
+    "ex_en": "Strangely enough, nobody noticed the mistake.",
+    "ex_ru": "Как ни странно, ошибку никто не заметил."
+   },
+   {
+    "it": "befremdlich",
+    "en": "disconcerting, odd",
+    "ru": "странный, вызывающий недоумение",
+    "note_en": "Formal; it implies mild disapproval: 'Ich fand seine Reaktion befremdlich.'",
+    "note_ru": "Официальное; содержит лёгкое неодобрение: «Ich fand seine Reaktion befremdlich».",
+    "ex": "Ich fand seine Reaktion auf die Kritik etwas befremdlich.",
+    "ex_en": "I found his reaction to the criticism somewhat odd.",
+    "ex_ru": "Его реакция на критику показалась мне несколько странной."
+   },
+   {
+    "it": "eigenartig",
+    "en": "peculiar, strange",
+    "ru": "своеобразный, странный",
+    "note_en": "Neutral to formal; describes something unusual that is hard to explain: 'ein eigenartiges Gefühl'.",
+    "note_ru": "Нейтрально-официальное; о необычном, что трудно объяснить: «ein eigenartiges Gefühl».",
+    "ex": "Ich hatte ein eigenartiges Gefühl, als ich das Haus betrat.",
+    "ex_en": "I had a peculiar feeling when I entered the house.",
+    "ex_ru": "У меня было странное чувство, когда я вошёл в дом."
+   }
+  ],
+  "note_en": "'Komisch' means both 'strange' and 'funny'. In formal texts use 'merkwürdig' for 'strange' and 'witzig' or 'humorvoll' for 'funny'.",
+  "note_ru": "«Komisch» значит и «странный», и «смешной». В официальных текстах для «странный» используйте «merkwürdig», для «смешной» — «witzig» или «humorvoll»."
+ },
+ {
+  "base": "alt",
+  "base_level": "A2",
+  "pos": "adjective",
+  "topic": "Describing things",
+  "topic_ru": "Описание",
+  "en": "old",
+  "ru": "старый",
+  "base_ex": "Unser Computer ist schon ziemlich alt.",
+  "base_ex_en": "Our computer is already pretty old.",
+  "base_ex_ru": "Наш компьютер уже довольно старый.",
+  "colloquial": [
+   {
+    "it": "uralt",
+    "en": "ancient, ages old",
+    "ru": "древний, допотопный",
+    "note_en": "Neutral to informal intensifier: 'ein uraltes Handy', 'Der Witz ist uralt!'",
+    "note_ru": "Нейтрально-разговорный усилитель: «ein uraltes Handy», «Der Witz ist uralt!»",
+    "ex": "Den Witz kenne ich schon, der ist uralt!",
+    "ex_en": "I know that joke, it's ancient!",
+    "ex_ru": "Я знаю этот анекдот, он с бородой!"
+   },
+   {
+    "it": "von anno dazumal",
+    "en": "from the year dot, old-fashioned",
+    "ru": "допотопный, из прошлого века",
+    "note_en": "Informal and humorous, placed after the noun or after 'sein'.",
+    "note_ru": "Разговорное, шутливое, ставится после существительного или после «sein».",
+    "ex": "Die Möbel in der Ferienwohnung sind von anno dazumal.",
+    "ex_en": "The furniture in the holiday flat is from the year dot.",
+    "ex_ru": "Мебель в съёмной квартире — из прошлого века."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "veraltet",
+    "en": "outdated, obsolete",
+    "ru": "устаревший",
+    "note_en": "Neutral to formal, about technology, methods and data.",
+    "note_ru": "Нейтрально-официальное, о технике, методах, данных.",
+    "ex": "Die Software ist veraltet und muss ersetzt werden.",
+    "ex_en": "The software is outdated and needs to be replaced.",
+    "ex_ru": "Программа устарела, её нужно заменить."
+   },
+   {
+    "it": "überholt",
+    "en": "outdated, superseded (ideas)",
+    "ru": "устаревший, отживший (о взглядах)",
+    "note_en": "Formal, for ideas and views: 'längst überholt' (long outdated).",
+    "note_ru": "Официальное, о взглядах и представлениях: «längst überholt» — давно устарело.",
+    "ex": "Diese Vorstellung von Familie ist längst überholt.",
+    "ex_en": "This idea of the family is long outdated.",
+    "ex_ru": "Такое представление о семье давно устарело."
+   },
+   {
+    "it": "betagt",
+    "en": "elderly, aged",
+    "ru": "пожилой, преклонного возраста",
+    "note_en": "Formal and respectful, for people. Note that the comparative 'ein älterer Herr' politely means an elderly man, not 'older' than someone.",
+    "note_ru": "Официально-уважительное, о людях. Обратите внимание: сравнительная степень «ein älterer Herr» вежливо значит «пожилой мужчина», а не «старше кого-то».",
+    "ex": "Viele betagte Menschen leben allein.",
+    "ex_en": "Many elderly people live alone.",
+    "ex_ru": "Многие пожилые люди живут одни."
+   }
+  ]
  }
 ]
