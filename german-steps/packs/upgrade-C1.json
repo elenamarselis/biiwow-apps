@@ -2322,5 +2322,735 @@
     "ex_ru": "Я склонен согласиться с вашим предложением."
    }
   ]
+ },
+ {
+  "base": "aber",
+  "base_level": "A2",
+  "pos": "connector",
+  "topic": "Linking ideas",
+  "topic_ru": "Связки",
+  "en": "but",
+  "ru": "но",
+  "base_ex": "Das Hotel war schön, aber sehr teuer.",
+  "base_ex_en": "The hotel was nice but very expensive.",
+  "base_ex_ru": "Отель был красивый, но очень дорогой.",
+  "colloquial": [
+   {
+    "it": "nur",
+    "en": "only, except that",
+    "ru": "только, вот только",
+    "note_en": "Spoken substitute for 'aber' after a positive statement. As the first word of a clause it is followed by the verb: 'Das Hotel ist schön, nur ist es teuer.'",
+    "note_ru": "Разговорная замена «aber» после положительного высказывания. Если стоит в начале предложения, за ним идёт глагол: «Das Hotel ist schön, nur ist es teuer».",
+    "ex": "Ich würde gern mitkommen, nur habe ich leider keine Zeit.",
+    "ex_en": "I'd love to come along, only I don't have time.",
+    "ex_ru": "Я бы с удовольствием пошёл, вот только времени нет."
+   },
+   {
+    "it": "bloß",
+    "en": "only, but",
+    "ru": "только, но",
+    "note_en": "Informal synonym of 'nur' in this use, same word order: 'bloß habe ich …'",
+    "note_ru": "Разговорный синоним «nur» в этом значении, тот же порядок слов: «bloß habe ich …»",
+    "ex": "Die Idee ist gut, bloß fehlt uns das Geld dafür.",
+    "ex_en": "The idea is good, but we don't have the money for it.",
+    "ex_ru": "Идея хорошая, только денег на неё у нас нет."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "jedoch",
+    "en": "however",
+    "ru": "однако",
+    "note_en": "Formal. Either at the start with inversion ('Jedoch war es teuer') or after the verb ('Es war jedoch teuer'). Between adjectives it works like 'aber': 'schön, jedoch teuer'.",
+    "note_ru": "Официальное. Либо в начале с инверсией («Jedoch war es teuer»), либо после глагола («Es war jedoch teuer»). Между прилагательными работает как «aber»: «schön, jedoch teuer».",
+    "ex": "Das Angebot ist attraktiv, die Lieferzeit ist jedoch zu lang.",
+    "ex_en": "The offer is attractive; the delivery time, however, is too long.",
+    "ex_ru": "Предложение привлекательное, однако срок поставки слишком большой."
+   },
+   {
+    "it": "allerdings",
+    "en": "however, admittedly",
+    "ru": "впрочем, однако",
+    "note_en": "Neutral to formal adverb, softer than 'jedoch'; it adds a restriction. Standing alone, 'Allerdings!' means 'Indeed!'",
+    "note_ru": "Нейтрально-официальное наречие, мягче, чем «jedoch»; вводит оговорку. Отдельно «Allerdings!» значит «Ещё бы! Действительно!»",
+    "ex": "Der Plan klingt gut. Allerdings müssen wir noch die Kosten prüfen.",
+    "ex_en": "The plan sounds good. However, we still need to check the costs.",
+    "ex_ru": "План звучит хорошо. Впрочем, нам ещё нужно проверить расходы."
+   },
+   {
+    "it": "zwar … aber",
+    "en": "admittedly … but",
+    "ru": "хотя и … но",
+    "note_en": "Concession structure: 'zwar' in the first clause, 'aber' or 'doch' in the second. Very common in argumentative writing.",
+    "note_ru": "Уступительная конструкция: «zwar» в первой части, «aber» или «doch» во второй. Очень часто в аргументативных текстах.",
+    "ex": "Das Hotel war zwar schön, aber für unser Budget zu teuer.",
+    "ex_en": "Admittedly the hotel was nice, but it was too expensive for our budget.",
+    "ex_ru": "Отель, конечно, был красивый, но слишком дорогой для нашего бюджета."
+   }
+  ]
+ },
+ {
+  "base": "also",
+  "base_level": "A2",
+  "pos": "connector",
+  "topic": "Linking ideas",
+  "topic_ru": "Связки",
+  "en": "so, therefore",
+  "ru": "значит, итак, поэтому",
+  "base_ex": "Es regnet, also nehmen wir den Bus.",
+  "base_ex_en": "It's raining, so we'll take the bus.",
+  "base_ex_ru": "Идёт дождь, значит, поедем на автобусе.",
+  "colloquial": [
+   {
+    "it": "von daher",
+    "en": "so, that being the case",
+    "ru": "так что, поэтому",
+    "note_en": "Spoken, very common at the start of a conclusion; followed by the verb: 'Von daher passt das schon.'",
+    "note_ru": "Разговорное, очень частое в начале вывода; за ним идёт глагол: «Von daher passt das schon».",
+    "ex": "Ich habe morgen frei, von daher kann ich dir beim Umzug helfen.",
+    "ex_en": "I've got tomorrow off, so I can help you with the move.",
+    "ex_ru": "Завтра у меня выходной, так что я могу помочь тебе с переездом."
+   },
+   {
+    "it": "heißt",
+    "en": "which means, so",
+    "ru": "то есть, значит",
+    "note_en": "Informal short form of 'das heißt', often followed by a colon-like pause: 'Heißt: wir müssen früher los.'",
+    "note_ru": "Разговорное сокращение от «das heißt», часто с паузой: «Heißt: wir müssen früher los».",
+    "ex": "Der Zug fällt aus. Heißt: wir müssen früher losfahren.",
+    "ex_en": "The train's cancelled. Which means we have to leave earlier.",
+    "ex_ru": "Поезд отменили. Значит, нам надо выехать раньше."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "folglich",
+    "en": "consequently",
+    "ru": "следовательно",
+    "note_en": "Formal, a logical consequence; as the first element it is followed by the verb: 'Folglich müssen wir …'",
+    "note_ru": "Официальное, логическое следствие; в начале предложения за ним идёт глагол: «Folglich müssen wir …»",
+    "ex": "Die Nachfrage ist gesunken, folglich sinken auch die Preise.",
+    "ex_en": "Demand has fallen; consequently, prices are falling too.",
+    "ex_ru": "Спрос упал, следовательно, падают и цены."
+   },
+   {
+    "it": "demzufolge",
+    "en": "consequently, accordingly",
+    "ru": "следовательно, в соответствии с этим",
+    "note_en": "Formal and written, verb second: 'Demzufolge ist …'",
+    "note_ru": "Официально-письменное, глагол на втором месте: «Demzufolge ist …»",
+    "ex": "Die Unterlagen waren unvollständig; demzufolge wurde der Antrag abgelehnt.",
+    "ex_en": "The documents were incomplete; consequently, the application was rejected.",
+    "ex_ru": "Документы были неполными, и, соответственно, заявление отклонили."
+   },
+   {
+    "it": "somit",
+    "en": "thus, hence",
+    "ru": "таким образом",
+    "note_en": "Formal; it draws a conclusion: 'Somit ist klar, dass …'",
+    "note_ru": "Официальное; подводит итог: «Somit ist klar, dass …»",
+    "ex": "Alle haben zugestimmt, somit ist der Vorschlag angenommen.",
+    "ex_en": "Everyone has agreed; the proposal is thus accepted.",
+    "ex_ru": "Все согласились, таким образом, предложение принято."
+   }
+  ],
+  "note_en": "False friend: German 'also' means 'so, therefore'; English 'also' is 'auch'. As a connector it takes the verb next: 'also nehmen wir'.",
+  "note_ru": "«Also» по-немецки значит «итак, значит», а не английское «also» (тоже — «auch»). Как союзное слово требует глагола сразу после себя: «also nehmen wir»."
+ },
+ {
+  "base": "weil",
+  "base_level": "A2",
+  "pos": "connector",
+  "topic": "Linking ideas",
+  "topic_ru": "Связки",
+  "en": "because",
+  "ru": "потому что",
+  "base_ex": "Ich komme nicht, weil ich krank bin.",
+  "base_ex_en": "I'm not coming because I'm ill.",
+  "base_ex_ru": "Я не приду, потому что заболел.",
+  "colloquial": [
+   {
+    "it": "nämlich",
+    "en": "you see, because",
+    "ru": "дело в том, что; ведь",
+    "note_en": "Neutral to informal; it explains in a main clause and never stands first: 'Ich komme nicht, ich bin nämlich krank.'",
+    "note_ru": "Нейтрально-разговорное; объясняет в главном предложении и никогда не стоит на первом месте: «Ich komme nicht, ich bin nämlich krank».",
+    "ex": "Ich muss früher gehen, ich habe nämlich noch einen Termin.",
+    "ex_en": "I have to leave early, you see, I've got another appointment.",
+    "ex_ru": "Мне нужно уйти пораньше, у меня ведь ещё встреча."
+   },
+   {
+    "it": "schließlich",
+    "en": "after all",
+    "ru": "ведь, в конце концов",
+    "note_en": "In speech it justifies something with an obvious reason: 'Ich bin schließlich kein Kind mehr.'",
+    "note_ru": "В речи обосновывает очевидной причиной: «Ich bin schließlich kein Kind mehr».",
+    "ex": "Ich darf mich ruhig mal ausruhen, ich habe schließlich die ganze Woche gearbeitet.",
+    "ex_en": "I'm entitled to a rest, after all I've worked all week.",
+    "ex_ru": "Имею же я право отдохнуть, я ведь всю неделю работал."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "da",
+    "en": "as, since",
+    "ru": "так как",
+    "note_en": "Formal and verb-final like 'weil', typically at the start of the sentence when the reason is already known: 'Da ich krank bin, …'",
+    "note_ru": "Официальное, глагол в конце, как с «weil»; обычно в начале предложения, когда причина уже известна: «Da ich krank bin, …»",
+    "ex": "Da der Zug Verspätung hatte, kam ich zu spät zur Sitzung.",
+    "ex_en": "As the train was delayed, I was late for the meeting.",
+    "ex_ru": "Так как поезд опоздал, я опоздал на заседание."
+   },
+   {
+    "it": "aufgrund",
+    "en": "due to, owing to",
+    "ru": "из-за, вследствие",
+    "note_en": "Formal preposition with the genitive: 'aufgrund einer Erkrankung'. Also written 'auf Grund'.",
+    "note_ru": "Официальный предлог с родительным падежом: «aufgrund einer Erkrankung». Пишется также «auf Grund».",
+    "ex": "Aufgrund einer Erkrankung kann ich leider nicht teilnehmen.",
+    "ex_en": "Due to illness I am unfortunately unable to attend.",
+    "ex_ru": "По причине болезни я, к сожалению, не смогу принять участие."
+   },
+   {
+    "it": "zumal",
+    "en": "especially since",
+    "ru": "тем более что",
+    "note_en": "Formal, verb-final; it adds an extra reason: 'zumal es schon spät ist'.",
+    "note_ru": "Официальное, глагол в конце; добавляет дополнительную причину: «zumal es schon spät ist».",
+    "ex": "Wir sollten das Angebot annehmen, zumal der Preis sehr günstig ist.",
+    "ex_en": "We should accept the offer, especially since the price is very good.",
+    "ex_ru": "Нам стоит принять предложение, тем более что цена очень выгодная."
+   }
+  ],
+  "note_en": "'Weil' and 'da' send the verb to the end; 'denn' and 'nämlich' keep normal main-clause order.",
+  "note_ru": "После «weil» и «da» глагол уходит в конец; при «denn» и «nämlich» сохраняется порядок главного предложения."
+ },
+ {
+  "base": "auch",
+  "base_level": "A2",
+  "pos": "adverb",
+  "topic": "Linking ideas",
+  "topic_ru": "Связки",
+  "en": "also, too",
+  "ru": "тоже, также",
+  "base_ex": "Meine Schwester kommt auch mit.",
+  "base_ex_en": "My sister is coming along too.",
+  "base_ex_ru": "Моя сестра тоже поедет.",
+  "colloquial": [
+   {
+    "it": "dito",
+    "en": "ditto, same here",
+    "ru": "аналогично, я тоже",
+    "note_en": "Informal reply agreeing with what was just said: 'Ich bin müde.' – 'Dito.'",
+    "note_ru": "Разговорный ответ-согласие: «Ich bin müde». — «Dito».",
+    "ex": "Ich hab total Hunger. – Dito!",
+    "ex_en": "I'm starving. – Same here!",
+    "ex_ru": "Я ужасно голоден. — Я тоже!"
+   },
+   {
+    "it": "genauso",
+    "en": "just the same",
+    "ru": "точно так же",
+    "note_en": "Neutral to informal: 'Mir geht's genauso.' (I feel the same.)",
+    "note_ru": "Нейтрально-разговорное: «Mir geht's genauso» — у меня то же самое.",
+    "ex": "Du findest den Job stressig? Mir geht's genauso.",
+    "ex_en": "You find the job stressful? Same here.",
+    "ex_ru": "Тебе работа кажется напряжённой? У меня точно так же."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "ebenfalls",
+    "en": "likewise, as well",
+    "ru": "также, тоже",
+    "note_en": "Formal; also the polite reply to wishes: 'Schönes Wochenende!' – 'Danke, ebenfalls!'",
+    "note_ru": "Официальное; также вежливый ответ на пожелания: «Schönes Wochenende!» — «Danke, ebenfalls!»",
+    "ex": "Die Kosten für Energie sind ebenfalls gestiegen.",
+    "ex_en": "Energy costs have risen as well.",
+    "ex_ru": "Расходы на энергию также выросли."
+   },
+   {
+    "it": "ebenso",
+    "en": "likewise, just as",
+    "ru": "так же, равно как",
+    "note_en": "Formal; with an adjective at the start of the sentence: 'Ebenso wichtig ist …' (verb second).",
+    "note_ru": "Официальное; с прилагательным в начале предложения: «Ebenso wichtig ist …» (глагол на втором месте).",
+    "ex": "Ebenso wichtig ist eine gute Kommunikation im Team.",
+    "ex_en": "Good communication in the team is just as important.",
+    "ex_ru": "Не менее важна хорошая коммуникация в команде."
+   },
+   {
+    "it": "gleichermaßen",
+    "en": "equally, alike",
+    "ru": "в равной мере",
+    "note_en": "Formal; something applies to several groups in the same way.",
+    "note_ru": "Официальное; что-то относится к нескольким группам одинаково.",
+    "ex": "Die Regel gilt für alle Mitarbeiter gleichermaßen.",
+    "ex_en": "The rule applies equally to all employees.",
+    "ex_ru": "Правило распространяется на всех сотрудников в равной мере."
+   }
+  ]
+ },
+ {
+  "base": "dann",
+  "base_level": "A2",
+  "pos": "adverb",
+  "topic": "Linking ideas",
+  "topic_ru": "Связки",
+  "en": "then, after that",
+  "ru": "потом, затем",
+  "base_ex": "Zuerst essen wir, dann gehen wir spazieren.",
+  "base_ex_en": "First we'll eat, then we'll go for a walk.",
+  "base_ex_ru": "Сначала поедим, потом пойдём гулять.",
+  "colloquial": [
+   {
+    "it": "nachher",
+    "en": "later, afterwards",
+    "ru": "потом, позже",
+    "note_en": "Neutral to informal; about later today: 'Wir sehen uns nachher.' (See you later.)",
+    "note_ru": "Нейтрально-разговорное; о более позднем времени сегодня: «Wir sehen uns nachher» — увидимся позже.",
+    "ex": "Ich ruf dich nachher an, jetzt hab ich keine Zeit.",
+    "ex_en": "I'll call you later, I don't have time now.",
+    "ex_ru": "Я тебе потом позвоню, сейчас нет времени."
+   },
+   {
+    "it": "hinterher",
+    "en": "afterwards (looking back)",
+    "ru": "потом, задним числом",
+    "note_en": "Informal; often about hindsight: 'Hinterher ist man immer schlauer.' (Hindsight is a wonderful thing.)",
+    "note_ru": "Разговорное; часто о взгляде назад: «Hinterher ist man immer schlauer» — задним умом все крепки.",
+    "ex": "Hinterher ist man immer schlauer.",
+    "ex_en": "It's easy to be wise after the event.",
+    "ex_ru": "Задним умом все крепки."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "anschließend",
+    "en": "subsequently, afterwards",
+    "ru": "затем, после этого",
+    "note_en": "Formal-neutral, very common in programmes and instructions.",
+    "note_ru": "Официально-нейтральное, очень часто в программах и инструкциях.",
+    "ex": "Zuerst gibt es einen Vortrag, anschließend findet eine Diskussion statt.",
+    "ex_en": "First there is a talk, followed by a discussion.",
+    "ex_ru": "Сначала будет доклад, затем состоится обсуждение."
+   },
+   {
+    "it": "im Anschluss an",
+    "en": "following, after",
+    "ru": "по окончании, после",
+    "note_en": "Formal, with 'an' + accusative: 'im Anschluss an die Sitzung'.",
+    "note_ru": "Официальное, с «an» + винительный: «im Anschluss an die Sitzung».",
+    "ex": "Im Anschluss an den Vortrag gibt es einen kleinen Empfang.",
+    "ex_en": "Following the talk there will be a small reception.",
+    "ex_ru": "По окончании доклада состоится небольшой фуршет."
+   },
+   {
+    "it": "daraufhin",
+    "en": "thereupon, as a result",
+    "ru": "вслед за этим, в ответ на это",
+    "note_en": "Formal; it means 'after that and because of that': 'Daraufhin kündigte er.'",
+    "note_ru": "Официальное; значит «после этого и вследствие этого»: «Daraufhin kündigte er».",
+    "ex": "Die Firma erhielt zahlreiche Beschwerden und änderte daraufhin ihre Preise.",
+    "ex_en": "The company received numerous complaints and changed its prices as a result.",
+    "ex_ru": "Компания получила многочисленные жалобы и в ответ изменила цены."
+   }
+  ]
+ },
+ {
+  "base": "deshalb",
+  "base_level": "B1",
+  "pos": "connector",
+  "topic": "Linking ideas",
+  "topic_ru": "Связки",
+  "en": "that's why, for this reason",
+  "ru": "поэтому",
+  "base_ex": "Ich hatte keine Zeit, deshalb bin ich nicht gekommen.",
+  "base_ex_en": "I didn't have time, that's why I didn't come.",
+  "base_ex_ru": "У меня не было времени, поэтому я не пришёл.",
+  "colloquial": [
+   {
+    "it": "deswegen",
+    "en": "that's why",
+    "ru": "поэтому, из-за этого",
+    "note_en": "Everyday synonym of 'deshalb', same word order (verb next). Very frequent in speech.",
+    "note_ru": "Повседневный синоним «deshalb», тот же порядок слов (глагол сразу после). Очень частотно в речи.",
+    "ex": "Ich war krank, deswegen konnte ich nicht kommen.",
+    "ex_en": "I was ill, that's why I couldn't come.",
+    "ex_ru": "Я болел, поэтому не смог прийти."
+   },
+   {
+    "it": "drum",
+    "en": "that's why",
+    "ru": "вот и, поэтому",
+    "note_en": "Informal short form of 'darum', especially in the south: 'Drum sag ich's ja!' (That's what I'm saying!).",
+    "note_ru": "Разговорное сокращение от «darum», особенно на юге: «Drum sag ich's ja!» — я же говорю!",
+    "ex": "Der Laden war zu, drum hab ich nichts gekauft.",
+    "ex_en": "The shop was closed, so I didn't buy anything.",
+    "ex_ru": "Магазин был закрыт, вот я ничего и не купил."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "daher",
+    "en": "therefore, hence",
+    "ru": "поэтому, отсюда",
+    "note_en": "Neutral to formal, verb next: 'Daher ist es wichtig, …'",
+    "note_ru": "Нейтрально-официальное, глагол сразу после: «Daher ist es wichtig, …»",
+    "ex": "Die Nachfrage ist groß, daher empfehlen wir eine frühe Buchung.",
+    "ex_en": "Demand is high; we therefore recommend booking early.",
+    "ex_ru": "Спрос большой, поэтому мы рекомендуем бронировать заранее."
+   },
+   {
+    "it": "aus diesem Grund",
+    "en": "for this reason",
+    "ru": "по этой причине",
+    "note_en": "Formal and clear; verb next: 'Aus diesem Grund haben wir beschlossen, …'",
+    "note_ru": "Официальное и ясное; глагол сразу после: «Aus diesem Grund haben wir beschlossen, …»",
+    "ex": "Aus diesem Grund haben wir beschlossen, die Veranstaltung zu verschieben.",
+    "ex_en": "For this reason we have decided to postpone the event.",
+    "ex_ru": "По этой причине мы решили перенести мероприятие."
+   },
+   {
+    "it": "infolgedessen",
+    "en": "as a consequence",
+    "ru": "вследствие этого",
+    "note_en": "Formal and written, verb next. Related preposition: 'infolge' + genitive.",
+    "note_ru": "Официально-письменное, глагол сразу после. Родственный предлог: «infolge» + родительный.",
+    "ex": "Der Streik dauerte drei Tage; infolgedessen fielen zahlreiche Flüge aus.",
+    "ex_en": "The strike lasted three days; as a consequence, numerous flights were cancelled.",
+    "ex_ru": "Забастовка длилась три дня, вследствие этого были отменены многочисленные рейсы."
+   }
+  ]
+ },
+ {
+  "base": "trotzdem",
+  "base_level": "B1",
+  "pos": "connector",
+  "topic": "Linking ideas",
+  "topic_ru": "Связки",
+  "en": "nevertheless, still, anyway",
+  "ru": "всё равно, тем не менее",
+  "base_ex": "Es regnete, trotzdem gingen wir spazieren.",
+  "base_ex_en": "It was raining, but we went for a walk anyway.",
+  "base_ex_ru": "Шёл дождь, но мы всё равно пошли гулять.",
+  "colloquial": [
+   {
+    "it": "doch",
+    "en": "after all, still",
+    "ru": "всё-таки",
+    "note_en": "Stressed 'doch' in speech: something happened against expectations: 'Er ist doch gekommen!'",
+    "note_ru": "Ударное «doch» в речи: что-то произошло вопреки ожиданиям: «Er ist doch gekommen!»",
+    "ex": "Ich dachte, er hat keine Zeit, aber er ist doch gekommen.",
+    "ex_en": "I thought he had no time, but he came after all.",
+    "ex_ru": "Я думал, у него нет времени, но он всё-таки пришёл."
+   },
+   {
+    "it": "… hin oder her",
+    "en": "… or not, regardless of …",
+    "ru": "… не … , а …; несмотря на",
+    "note_en": "Informal pattern 'X hin oder her' at the start of the sentence: 'Regen hin oder her, wir gehen raus.'",
+    "note_ru": "Разговорная модель «X hin oder her» в начале предложения: «Regen hin oder her, wir gehen raus».",
+    "ex": "Regen hin oder her, wir gehen jetzt spazieren.",
+    "ex_en": "Rain or no rain, we're going for a walk now.",
+    "ex_ru": "Дождь не дождь, а мы идём гулять."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "dennoch",
+    "en": "nevertheless",
+    "ru": "тем не менее",
+    "note_en": "Formal synonym of 'trotzdem', verb next: 'Dennoch bleibt die Lage schwierig.'",
+    "note_ru": "Официальный синоним «trotzdem», глагол сразу после: «Dennoch bleibt die Lage schwierig».",
+    "ex": "Die Zahlen haben sich verbessert. Dennoch bleibt die Lage schwierig.",
+    "ex_en": "The figures have improved. Nevertheless, the situation remains difficult.",
+    "ex_ru": "Показатели улучшились. Тем не менее положение остаётся сложным."
+   },
+   {
+    "it": "nichtsdestotrotz",
+    "en": "nonetheless",
+    "ru": "тем не менее, несмотря ни на что",
+    "note_en": "Formal and very common despite its length; originally a playful blend of 'nichtsdestoweniger' and 'trotzdem'.",
+    "note_ru": "Официальное и очень частотное, несмотря на длину; изначально шутливое слияние «nichtsdestoweniger» и «trotzdem».",
+    "ex": "Das Projekt war teuer. Nichtsdestotrotz hat es sich gelohnt.",
+    "ex_en": "The project was expensive. Nonetheless, it was worth it.",
+    "ex_ru": "Проект был дорогим. Тем не менее он себя оправдал."
+   },
+   {
+    "it": "gleichwohl",
+    "en": "nevertheless, even so",
+    "ru": "тем не менее, однако",
+    "note_en": "Elevated and written, mostly in essays and academic texts.",
+    "note_ru": "Книжное, письменное, в основном в эссе и научных текстах.",
+    "ex": "Die Kritik ist berechtigt; gleichwohl sollte man die Erfolge nicht übersehen.",
+    "ex_en": "The criticism is justified; even so, the successes should not be overlooked.",
+    "ex_ru": "Критика обоснована, однако не стоит упускать из виду успехи."
+   }
+  ]
+ },
+ {
+  "base": "zuerst",
+  "base_level": "A2",
+  "pos": "adverb",
+  "topic": "Linking ideas",
+  "topic_ru": "Связки",
+  "en": "first, at first",
+  "ru": "сначала",
+  "base_ex": "Zuerst musst du dich anmelden.",
+  "base_ex_en": "First you have to register.",
+  "base_ex_ru": "Сначала тебе нужно зарегистрироваться.",
+  "colloquial": [
+   {
+    "it": "erst mal",
+    "en": "first (of all), for now",
+    "ru": "сначала, для начала",
+    "note_en": "Informal, from 'erst einmal': 'Erst mal einen Kaffee!'",
+    "note_ru": "Разговорное, от «erst einmal»: «Erst mal einen Kaffee!» — для начала кофе!",
+    "ex": "Jetzt trinken wir erst mal einen Kaffee.",
+    "ex_en": "First of all, let's have a coffee.",
+    "ex_ru": "Для начала выпьем кофе."
+   },
+   {
+    "it": "als Erstes",
+    "en": "first thing, the first thing",
+    "ru": "первым делом",
+    "note_en": "Neutral to informal; 'Erstes' is capitalised: 'Als Erstes rufe ich meine Mutter an.'",
+    "note_ru": "Нейтрально-разговорное; «Erstes» пишется с большой буквы: «Als Erstes rufe ich meine Mutter an».",
+    "ex": "Als Erstes mache ich morgens die Fenster auf.",
+    "ex_en": "The first thing I do in the morning is open the windows.",
+    "ex_ru": "Первым делом утром я открываю окна."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "zunächst",
+    "en": "first, initially",
+    "ru": "прежде всего, сначала",
+    "note_en": "Formal and very frequent in presentations: 'Zunächst möchte ich …'",
+    "note_ru": "Официальное, очень частотное в выступлениях: «Zunächst möchte ich …»",
+    "ex": "Zunächst möchte ich Ihnen das Team vorstellen.",
+    "ex_en": "First I'd like to introduce the team to you.",
+    "ex_ru": "Прежде всего я хотел бы представить вам команду."
+   },
+   {
+    "it": "in erster Linie",
+    "en": "primarily, first and foremost",
+    "ru": "в первую очередь",
+    "note_en": "Neutral to formal; it ranks importance, not time.",
+    "note_ru": "Нейтрально-официальное; указывает на важность, а не на время.",
+    "ex": "Das Angebot richtet sich in erster Linie an Studierende.",
+    "ex_en": "The offer is aimed primarily at students.",
+    "ex_ru": "Предложение адресовано в первую очередь студентам."
+   },
+   {
+    "it": "vorab",
+    "en": "beforehand, in advance",
+    "ru": "заранее, предварительно",
+    "note_en": "Formal, typical of emails: 'Vorab vielen Dank!' (Thanks in advance!).",
+    "note_ru": "Официальное, типично для писем: «Vorab vielen Dank!» — заранее спасибо!",
+    "ex": "Vorab möchte ich mich für die Verspätung entschuldigen.",
+    "ex_en": "First of all, I'd like to apologise for the delay.",
+    "ex_ru": "Прежде всего хочу извиниться за задержку."
+   }
+  ]
+ },
+ {
+  "base": "am Ende",
+  "base_level": "A2",
+  "pos": "phrase",
+  "topic": "Linking ideas",
+  "topic_ru": "Связки",
+  "en": "in the end, finally",
+  "ru": "в конце концов",
+  "base_ex": "Am Ende haben wir das Spiel doch gewonnen.",
+  "base_ex_en": "In the end we won the game after all.",
+  "base_ex_ru": "В конце концов мы всё-таки выиграли игру.",
+  "colloquial": [
+   {
+    "it": "im Endeffekt",
+    "en": "at the end of the day, in effect",
+    "ru": "в итоге, по сути",
+    "note_en": "Informal and very common in speech: 'Im Endeffekt ist es egal.'",
+    "note_ru": "Разговорное и очень частое: «Im Endeffekt ist es egal».",
+    "ex": "Im Endeffekt war die Reise teurer als geplant.",
+    "ex_en": "At the end of the day the trip was more expensive than planned.",
+    "ex_ru": "В итоге поездка оказалась дороже, чем планировалось."
+   },
+   {
+    "it": "unterm Strich",
+    "en": "when all is said and done, bottom line",
+    "ru": "в итоге, в сухом остатке",
+    "note_en": "Neutral to informal, from accounting (the line under the sum): 'Unterm Strich lohnt es sich.'",
+    "note_ru": "Нейтрально-разговорное, из бухгалтерии (черта под суммой): «Unterm Strich lohnt es sich».",
+    "ex": "Unterm Strich hat sich der Aufwand gelohnt.",
+    "ex_en": "When all is said and done, the effort paid off.",
+    "ex_ru": "В итоге затраты себя оправдали."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "schließlich",
+    "en": "finally, eventually",
+    "ru": "наконец, в конце концов",
+    "note_en": "Neutral to formal, the last step in a sequence: 'Schließlich einigten sie sich.'",
+    "note_ru": "Нейтрально-официальное, последний шаг в последовательности: «Schließlich einigten sie sich».",
+    "ex": "Nach langen Verhandlungen einigten sich die Parteien schließlich.",
+    "ex_en": "After long negotiations the parties finally reached an agreement.",
+    "ex_ru": "После долгих переговоров стороны наконец договорились."
+   },
+   {
+    "it": "letztlich",
+    "en": "ultimately",
+    "ru": "в конечном счёте",
+    "note_en": "Formal; it gives the decisive factor: 'Letztlich entscheidet der Preis.'",
+    "note_ru": "Официальное; указывает на решающий фактор: «Letztlich entscheidet der Preis».",
+    "ex": "Letztlich entscheidet der Kunde über den Erfolg eines Produkts.",
+    "ex_en": "Ultimately it is the customer who decides whether a product succeeds.",
+    "ex_ru": "В конечном счёте успех продукта определяет клиент."
+   },
+   {
+    "it": "letzten Endes",
+    "en": "in the final analysis",
+    "ru": "в конечном итоге",
+    "note_en": "Formal set phrase in the genitive.",
+    "note_ru": "Официальное устойчивое выражение в родительном падеже.",
+    "ex": "Letzten Endes geht es um die Zufriedenheit unserer Kunden.",
+    "ex_en": "In the final analysis it is about the satisfaction of our customers.",
+    "ex_ru": "В конечном итоге речь идёт об удовлетворённости наших клиентов."
+   }
+  ]
+ },
+ {
+  "base": "außerdem",
+  "base_level": "B1",
+  "pos": "connector",
+  "topic": "Linking ideas",
+  "topic_ru": "Связки",
+  "en": "besides, moreover",
+  "ru": "кроме того",
+  "base_ex": "Die Wohnung ist zu teuer, außerdem ist sie zu klein.",
+  "base_ex_en": "The flat is too expensive; besides, it's too small.",
+  "base_ex_ru": "Квартира слишком дорогая, кроме того, она слишком маленькая.",
+  "colloquial": [
+   {
+    "it": "noch dazu",
+    "en": "on top of that",
+    "ru": "к тому же, вдобавок",
+    "note_en": "Informal; adds something negative: 'Es war kalt und noch dazu hat es geregnet.'",
+    "note_ru": "Разговорное; добавляет ещё что-то неприятное: «Es war kalt und noch dazu hat es geregnet».",
+    "ex": "Es war kalt, und noch dazu hat es die ganze Zeit geregnet.",
+    "ex_en": "It was cold, and on top of that it rained the whole time.",
+    "ex_ru": "Было холодно, да к тому же всё время шёл дождь."
+   },
+   {
+    "it": "und überhaupt",
+    "en": "and anyway, and besides",
+    "ru": "да и вообще",
+    "note_en": "Informal, adds a final general argument, often in complaints.",
+    "note_ru": "Разговорное, добавляет последний общий довод, часто в жалобах.",
+    "ex": "Ich hab keine Lust, und überhaupt ist es schon zu spät.",
+    "ex_en": "I don't feel like it, and anyway it's already too late.",
+    "ex_ru": "Мне неохота, да и вообще уже слишком поздно."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "darüber hinaus",
+    "en": "furthermore, in addition",
+    "ru": "помимо этого, кроме того",
+    "note_en": "Formal; as the first element it takes the verb next: 'Darüber hinaus bieten wir …'",
+    "note_ru": "Официальное; в начале предложения за ним сразу идёт глагол: «Darüber hinaus bieten wir …»",
+    "ex": "Darüber hinaus bieten wir flexible Arbeitszeiten an.",
+    "ex_en": "In addition, we offer flexible working hours.",
+    "ex_ru": "Помимо этого, мы предлагаем гибкий график работы."
+   },
+   {
+    "it": "zudem",
+    "en": "moreover",
+    "ru": "к тому же, помимо того",
+    "note_en": "Formal and concise, frequent in written German.",
+    "note_ru": "Официальное и краткое, частотно в письменной речи.",
+    "ex": "Die Lage ist zentral, zudem ist die Miete günstig.",
+    "ex_en": "The location is central; moreover, the rent is low.",
+    "ex_ru": "Расположение центральное, к тому же аренда недорогая."
+   },
+   {
+    "it": "überdies",
+    "en": "moreover, besides",
+    "ru": "сверх того, к тому же",
+    "note_en": "Elevated and written.",
+    "note_ru": "Книжное, письменное.",
+    "ex": "Der Vorschlag ist teuer und überdies schwer umzusetzen.",
+    "ex_en": "The proposal is expensive and moreover difficult to implement.",
+    "ex_ru": "Предложение дорогое и к тому же трудно реализуемое."
+   }
+  ]
+ },
+ {
+  "base": "obwohl",
+  "base_level": "B1",
+  "pos": "connector",
+  "topic": "Linking ideas",
+  "topic_ru": "Связки",
+  "en": "although",
+  "ru": "хотя",
+  "base_ex": "Obwohl es kalt war, sind wir schwimmen gegangen.",
+  "base_ex_en": "Although it was cold, we went swimming.",
+  "base_ex_ru": "Хотя было холодно, мы пошли купаться.",
+  "colloquial": [
+   {
+    "it": "auch wenn",
+    "en": "even if, even though",
+    "ru": "даже если, хотя",
+    "note_en": "Neutral and very common in speech; verb-final like 'obwohl'.",
+    "note_ru": "Нейтральное и очень частое в речи; глагол в конце, как с «obwohl».",
+    "ex": "Auch wenn es schwerfällt, müssen wir ehrlich sein.",
+    "ex_en": "Even though it's hard, we have to be honest.",
+    "ex_ru": "Даже если это трудно, мы должны быть честными."
+   },
+   {
+    "it": "dabei",
+    "en": "and yet, although",
+    "ru": "а ведь, хотя",
+    "note_en": "Neutral to informal, in a main clause after the surprising fact: 'Er ist müde, dabei hat er zehn Stunden geschlafen.'",
+    "note_ru": "Нейтрально-разговорное, в главном предложении после удивительного факта: «Er ist müde, dabei hat er zehn Stunden geschlafen».",
+    "ex": "Sie hat die Prüfung nicht bestanden, dabei hat sie so viel gelernt.",
+    "ex_en": "She didn't pass the exam, and yet she studied so much.",
+    "ex_ru": "Она не сдала экзамен, а ведь так много занималась."
+   }
+  ],
+  "elegant": [
+   {
+    "it": "obgleich",
+    "en": "although",
+    "ru": "хотя, несмотря на то что",
+    "note_en": "Elevated and written, verb-final.",
+    "note_ru": "Книжное, письменное, глагол в конце.",
+    "ex": "Obgleich die Kritik berechtigt war, wurde sie ignoriert.",
+    "ex_en": "Although the criticism was justified, it was ignored.",
+    "ex_ru": "Хотя критика была обоснованной, её проигнорировали."
+   },
+   {
+    "it": "wenngleich",
+    "en": "although, albeit",
+    "ru": "хотя, хотя и",
+    "note_en": "Formal, verb-final; also before adjectives: 'ein kleiner, wenngleich wichtiger Schritt'.",
+    "note_ru": "Официальное, глагол в конце; также перед прилагательными: «ein kleiner, wenngleich wichtiger Schritt».",
+    "ex": "Das ist ein kleiner, wenngleich wichtiger Schritt.",
+    "ex_en": "This is a small, albeit important step.",
+    "ex_ru": "Это небольшой, хотя и важный шаг."
+   },
+   {
+    "it": "ungeachtet",
+    "en": "regardless of, despite",
+    "ru": "невзирая на",
+    "note_en": "Formal preposition with the genitive, often at the start of the sentence.",
+    "note_ru": "Официальный предлог с родительным падежом, часто в начале предложения.",
+    "ex": "Ungeachtet der Kritik hält die Regierung an ihrem Plan fest.",
+    "ex_en": "Despite the criticism, the government is sticking to its plan.",
+    "ex_ru": "Невзирая на критику, правительство придерживается своего плана."
+   }
+  ]
  }
 ]
