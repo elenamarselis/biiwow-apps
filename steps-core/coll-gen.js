@@ -11,10 +11,10 @@ const meet=(a,b)=>{for(const x of a)if(b.has(x))return true;return false;};
 const clash=(x,y)=>x.it===y.it||meet(parts(x.en),parts(y.en))||meet(parts(x.ru),parts(y.ru))||variants(x.it).some(v=>variants(y.it).some(w=>v.toLowerCase()===w.toLowerCase()));
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
 const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
-const ART=/^(il|lo|la|i|gli|le|un|uno|una|l'|un')\s*/i;
+const ARTS={it:"il|lo|la|i|gli|le|un|uno|una|l'|un'",fr:"le|la|les|l'|un|une|des",es:"el|la|los|las|un|una|unos|unas",de:"der|die|das|den|dem|ein|eine|einen",nl:"de|het|een|'n"};let ART=/^(il|lo|la|i|gli|le|un|uno|una|l'|un')\s*/i;
 function variants(it){const out=new Set();for(let p of String(it).split(/\s*\/\s*/)){p=p.replace(/[!?…]+$/,"").replace(/\.\.\.$/,"").trim();if(!p)continue;out.add(p);const na=p.replace(ART,"");if(na&&na!==p)out.add(na);}return [...out].filter(v=>v.length>=2).sort((a,b)=>b.length-a.length);}
 function findIn(ex,it){for(const v of variants(it)){const re=new RegExp("(^|[^\\p{L}'])("+esc(v)+")(?![\\p{L}])","iu");const m=ex.match(re);if(m){const at=m.index+m[1].length;return {at,len:m[2].length,txt:ex.substr(at,m[2].length)};}}return null;}
-module.exports=function gen(C,CATS){
+module.exports=function gen(C,CATS,LN){LN=LN||{en:"Italian",adv:"по-итальянски",code:"it"};ART=new RegExp("^("+(ARTS[LN.code]||ARTS.it)+")(?:(?<=['’])|(?=\\s))\\s*","i");
   const vocab=C.map(c=>({en:c.it,forms:c.it,ru:c.ru,gloss_en:c.en,example:c.ex,example_en:c.ex_en,example_ru:c.ex_ru,note_en:c.use_en,note_ru:c.use_ru,pos:"phrase",topic:CATS[c.cat].en,topic_ru:CATS[c.cat].ru,ipa:"",c}));
   // fill the gap
   const gap=[];C.forEach((c,i)=>{const f=c.ex&&findIn(c.ex,c.it);if(!f)return;gap.push({kind:"word",text:c.ex.slice(0,f.at)+"___"+c.ex.slice(f.at+f.len),answer:[f.txt],ref:c.it,clue_en:c.en,clue_ru:c.ru,tr_en:c.ex_en,tr_ru:c.ex_ru,explain_en:first(c.use_en),explain_ru:first(c.use_ru),id:"c"+String(i+1).padStart(3,"0")});});
@@ -26,7 +26,7 @@ module.exports=function gen(C,CATS){
     for(let i=0;i<5;i++){const x=next();const ds=others(x,3);if(ds.length<3)continue;const opts=shuf([x,...ds],r);
       ex.push({id:id(),type:"mc",q:`What does «${x.it}» mean?`,options:opts.map(o=>shortM(o.en)),answer:opts.indexOf(x),explain_en:`«${x.it}» = ${x.en}. ${first(x.use_en)}`,explain_ru:`«${x.it}» — ${x.ru}. ${first(x.use_ru)}`,ui:{ru:{q:`Что значит «${x.it}»?`,options:opts.map(o=>shortM(o.ru))}}});}
     for(let i=0;i<3;i++){const x=next();const ds=others(x,3);if(ds.length<3)continue;const opts=shuf([x,...ds],r);
-      ex.push({id:id(),type:"mc",q:`How do you say “${shortM(x.en)}” in colloquial Italian?`,options:opts.map(o=>o.it),answer:opts.indexOf(x),explain_en:`${x.it} = ${x.en}.`,explain_ru:`${x.it} — ${x.ru}.`,ui:{ru:{q:`Как сказать «${shortM(x.ru)}» по-итальянски разговорно?`}}});}
+      ex.push({id:id(),type:"mc",q:`How do you say “${shortM(x.en)}” in colloquial ${LN.en}?`,options:opts.map(o=>o.it),answer:opts.indexOf(x),explain_en:`${x.it} = ${x.en}.`,explain_ru:`${x.it} — ${x.ru}.`,ui:{ru:{q:`Как сказать «${shortM(x.ru)}» ${LN.adv} разговорно?`}}});}
     let cz=0;for(const x of pick){if(cz>=3)break;const f=x.ex&&findIn(x.ex,x.it);if(!f)continue;const ds=others(x,3);if(ds.length<3)continue;
       const up=/^\p{Lu}/u.test(f.txt);const art=ART.test(f.txt);const dv=ds.map(d=>{const v=variants(d.it)[0];return v&&(art?v:v.replace(ART,""));}).filter(Boolean).map(v=>up?cap(v):v.charAt(0).toLowerCase()+v.slice(1));const opts=shuf([f.txt,...dv.slice(0,3)],r);if(new Set(opts.map(o=>o.toLowerCase())).size<4)continue;const blank=x.ex.slice(0,f.at)+"___"+x.ex.slice(f.at+f.len);
       ex.push({id:id(),type:"mc",q:`${blank}  (“${shortM(x.en)}”)`,options:opts,answer:opts.indexOf(f.txt),explain_en:`${x.ex} — ${x.ex_en}`,explain_ru:`${x.ex} — ${x.ex_ru}`,ui:{ru:{q:`${blank}  («${shortM(x.ru)}»)`}}});cz++;}
