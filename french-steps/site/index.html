@@ -13,7 +13,7 @@
 <link rel="icon" href="icons/icon-192.png">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}</style>
 <script src="https://js.sentry-cdn.com/584d2ee122ed93030699d97f4912c975.min.js" crossorigin="anonymous"></script>
-<script>window.sentryOnLoad=function(){Sentry.init({release:"biiwow-french-steps@1797070817545",environment:"production",sendDefaultPii:false});};</script>
+<script>window.sentryOnLoad=function(){Sentry.init({release:"biiwow-french-steps@1797071658576",environment:"production",sendDefaultPii:false});};</script>
 <title>biiwow French Steps</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&display=swap">
@@ -992,6 +992,6 @@ Object.assign(EXTRA_VIEWS,{colloq:viewColl,upgrade:viewUpgrade});
   setInterval(place,2000);
 })();
 </script>
-<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
+<script>if("serviceWorker" in navigator){const had=!!navigator.serviceWorker.controller;let rl=false;const busy=()=>{try{return typeof S!=="undefined"&&S&&/^(play|ex|mock|gtest|ptest|gapplay|gap|mwpractice)$/.test(S.view||"");}catch(e){return false;}};const reload=()=>{if(rl)return;if(busy()){setTimeout(reload,3000);return;}rl=true;location.reload();};navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had)reload();});addEventListener("load",()=>navigator.serviceWorker.register("sw.js").then(r=>{const up=()=>r.update().catch(()=>{});document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")up();});setInterval(up,20*60*1000);}).catch(()=>{}));}</script>
 </body>
 </html>

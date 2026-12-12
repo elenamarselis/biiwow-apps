@@ -15,7 +15,7 @@
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}</style>
 <script>window.NS_CLOUD=true;</script>
 <script src="https://js.sentry-cdn.com/6877e7860f22d6b54ad1357100a123e3.min.js" crossorigin="anonymous"></script>
-<script>window.sentryOnLoad=function(){Sentry.init({release:"nine-scripts@1794737105517",environment:"production",sendDefaultPii:false});};</script>
+<script>window.sentryOnLoad=function(){Sentry.init({release:"nine-scripts@1797071674250",environment:"production",sendDefaultPii:false});};</script>
 <title>biiwow · Nine Scripts</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&display=swap">
@@ -1149,6 +1149,6 @@ function viewGResults(w){const T=S.test;if(!T||!T.summary){go("grammar");return;
   setInterval(place,2000);
 })();
 </script>
-<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
+<script>if("serviceWorker" in navigator){const had=!!navigator.serviceWorker.controller;let rl=false;const busy=()=>{try{return typeof S!=="undefined"&&S&&/^(play|ex|mock|gtest|ptest|gapplay|gap|mwpractice)$/.test(S.view||"");}catch(e){return false;}};const reload=()=>{if(rl)return;if(busy()){setTimeout(reload,3000);return;}rl=true;location.reload();};navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had)reload();});addEventListener("load",()=>navigator.serviceWorker.register("sw.js").then(r=>{const up=()=>r.update().catch(()=>{});document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")up();});setInterval(up,20*60*1000);}).catch(()=>{}));}</script>
 </body>
 </html>
