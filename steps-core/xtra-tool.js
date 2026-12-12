@@ -17,7 +17,7 @@ const SW={it:/\b(cazz|minchi|fott|stronz|coglion|vaffancul|merd|puttan|troi|figa
  fr:/((?<!\p{L})merd|putain|(?<!\p{L})putes?(?!\p{L})|connard|connasse|salop|encul|(?<!\p{L})niqu|chier|(?<!\p{L})fout|bordel|couill|(?<!\p{L})bite(?!\p{L})|chatte|ta gueule|branl|emmerd|(?<!\p{L})con(?!\p{L})|(?<!\p{L})conne(?!\p{L})|b[aâ]tard|(?<!\p{L})cul(?!\p{L})|bander)/iu,
  es:/(joder|jodid|(?<!\p{L})co[ñn]o(?!\p{L})|coj[oó]n|cabr[oó]n|hostia|(?<!\p{L})put[ao]s?(?!\p{L})|gilipoll|mierda|carajo|pendej|(?<!\p{L})ching|(?<!\p{L})verga|polla(?!\p{L})|follar|(?<!\p{L})culo|cagar|me cago|hijo de puta|maric|(?<!\p{L})concha(?!\p{L})|capullo|co[ñn]azo)/iu,
  de:/(schei[ßs]|\barsch|fick|fotze|wichs|\bhure|schlampe|verdammt|verflucht|kacke|pisse|schwanz|titten|leck mich|mist\b|scheiß)/i,
- nl:/(\bkut|klote|godver|verdomme|tering|kanker|tyfus|\blul|shit|eikel|\bhoer|kloot|\bpik\b|fuck|neuk|sodemieter|kolere|jezus|gadver|gatver)/i};
+ nl:/(\bkut|klote|godver|verdomme|(?<!\p{L})tering|kanker|tyfus|\blul|shit|eikel|\bhoer|kloot|\bpik\b|fuck|neuk|sodemieter|kolere|jezus|gadver|gatver)/iu};
 const SWEAR=SW[CODE]||SW.it;
 function vColl(x){const e=[];if(!it(x.it))e.push("it");if(!CATS.includes(x.cat))e.push("cat must be one of "+CATS.join("/"));if(!TYPES.includes(x.type))e.push("type must be one of "+TYPES.join("/"));if(!REG.includes(x.register))e.push("register must be "+REG.join("/"));
   if(!en(x.en))e.push("en");if(!ru(x.ru))e.push("ru");if(!en(x.use_en))e.push("use_en");if(!ru(x.use_ru))e.push("use_ru");if(!it(x.ex))e.push("ex (target language)");if(!en(x.ex_en))e.push("ex_en");if(!ru(x.ex_ru))e.push("ex_ru");
