@@ -6,11 +6,11 @@ Object.assign(T.ru,{mwTitle:"Мои слова",mwIntro:"Каждый ваш о�
   mwOpen:"Открыть мои слова",mwPractiseThese:n=>`Повторить их (${Math.min(n,20)})`,mwStartNew:n=>`Начать учить (${Math.min(n,20)})`,mwEmpty:"Здесь пока пусто.",mwStat:(c,w)=>`✓ ${c} · ✗ ${w}`,mwMore:n=>`и ещё ${n}…`,mwSearch:"Поиск…",mwLevelLine:(l,p,n)=>`выучено ${l} · повторить ${p} · не пройдено ${n}`});
 const mwGroup=w=>{const s=wstat(w);if(!s||!((s.correct||0)+(s.wrong||0)))return "new";return mastered(w)?"learned":"practice";};
 function mwBar(c){const tot=c.learned+c.practice+c.new||1;return el("div",{style:"display:flex;height:10px;border-radius:99px;overflow:hidden;background:var(--line);flex:1"},el("i",{style:"width:"+(c.learned/tot*100)+"%;background:var(--good)"}),el("i",{style:"width:"+(c.practice/tot*100)+"%;background:var(--gold)"}));}
-async function mwSummary(box){box.innerHTML="";box.append(el("span",{class:"muted small"},t("loading")));const vs=await Promise.all(LEVELS.map(vocabFor));box.innerHTML="";
-  LEVELS.forEach((L,i)=>{const v=vs[i];if(!v)return;const c={learned:0,practice:0,new:0};for(const w of v)c[mwGroup(w)]++;
-    box.append(el("button",{class:"game",style:"cursor:pointer;text-align:left",onclick:()=>{S.level=L;touch();go("mywords");}},el("div",{class:"row",style:"gap:10px;align-items:center"},el("span",{class:"tag"},L),mwBar(c)),el("span",{class:"small muted"},t("mwLevelLine",c.learned,c.practice,c.new))));});}
+async function mwSummary(box){box.innerHTML="";box.append(el("span",{class:"muted small"},t("loading")));const vs=await Promise.all(ALLLV.map(vocabFor));box.innerHTML="";
+  ALLLV.forEach((L,i)=>{const v=vs[i];if(!v)return;const c={learned:0,practice:0,new:0};for(const w of v)c[mwGroup(w)]++;
+    box.append(el("button",{class:"game",style:"cursor:pointer;text-align:left",onclick:()=>{S.level=L;touch();go("mywords");}},el("div",{class:"row",style:"gap:10px;align-items:center"},el("span",{class:"tag"},L==="COLL"?"💬 "+t("levelCOLL"):L),mwBar(c)),el("span",{class:"small muted"},t("mwLevelLine",c.learned,c.practice,c.new))));});}
 async function viewMyWords(w){const L=S.level;const tab=S.mwTab=S.mwTab||"practice";
-  w.append(el("div",{},el("p",{class:"eyebrow"},t("levelWord")+" "+L),el("h1",{},t("mwTitle")),el("p",{class:"muted"},t("mwIntro"))));
+  w.append(el("div",{},el("p",{class:"eyebrow"},lvTag(L)),el("h1",{},t("mwTitle")),el("p",{class:"muted"},t("mwIntro"))));
   const box=el("div",{class:"stack"},el("span",{class:"muted small"},t("loading")));w.append(box);const v=await vocabFor(L);if(S.view!=="mywords")return;box.innerHTML="";if(!v){box.append(el("div",{class:"card"},t("noVocab")));return;}
   const groups={learned:[],practice:[],new:[]};for(const x of v)groups[mwGroup(x)].push(x);
   groups.practice.sort((a,b)=>((wstat(b)||{}).wrong||0)-((wstat(a)||{}).wrong||0));
@@ -34,9 +34,9 @@ Object.assign(T.en,{offTitle:"Offline",offIntro:"Every level is saved on this de
 Object.assign(T.ru,{offTitle:"Без интернета",offIntro:"Все уровни автоматически сохраняются на этом устройстве, когда есть интернет, поэтому слова, грамматика и все игры работают без сети.",offSaved:"сохранён",offNot:"ещё не сохранён",offBtn:"Сохранить все уровни сейчас",offDone:"Все уровни сохранены на этом устройстве.",offWorking:"Сохраняем…",offNoNet:"Нет интернета: подключитесь один раз, чтобы сохранить остальные уровни."});
 const OFF_KINDS=["vocab","grammar","gap"];
 async function offHas(L){if(!("caches" in window))return null;try{for(const k of OFF_KINDS){const u=new URL("packs/"+k+"-"+L+".json",location.href).href;if(!(await caches.match(u)))return false;}return true;}catch(e){return null;}}
-async function offSaveAll(){if(!navigator.onLine)return false;for(const L of LEVELS)for(const k of OFF_KINDS){try{await fetch("packs/"+k+"-"+L+".json");}catch(e){}}return true;}
+async function offSaveAll(){if(!navigator.onLine)return false;for(const L of ALLLV)for(const k of OFF_KINDS){try{await fetch("packs/"+k+"-"+L+".json");}catch(e){}}return true;}
 async function offPanel(box){box.innerHTML="";const rows=el("div",{class:"row",style:"gap:8px;flex-wrap:wrap"});let all=true,unknown=false;
-  for(const L of LEVELS){const h=await offHas(L);if(h===null)unknown=true;if(!h)all=false;rows.append(el("span",{class:"tag "+(h?"good":"")},L+" · "+(h?"✓ "+t("offSaved"):t("offNot"))));}
+  for(const L of ALLLV){const h=await offHas(L);if(h===null)unknown=true;if(!h)all=false;rows.append(el("span",{class:"tag "+(h?"good":"")},(L==="COLL"?"💬":L)+" · "+(h?"✓ "+t("offSaved"):t("offNot"))));}
   const btn=el("button",{class:"btn"+(all?" ghost":" primary"),style:"align-self:flex-start",onclick:async()=>{btn.disabled=true;btn.textContent=t("offWorking");const ok=await offSaveAll();if(!ok)toast(t("offNoNet"),4000);offPanel(box);}},all?t("offDone"):t("offBtn"));
   box.append(el("p",{class:"muted small"},t("offIntro")),rows,unknown?null:btn);}
 {const _prog2=viewProgress;viewProgress=function(w){const r=_prog2(w);const box=el("div",{class:"card stack",style:"gap:8px"});const sec=section(t("offTitle"),box);const first=w.querySelectorAll("section")[1];if(first)first.before(sec);else w.append(sec);offPanel(box);return r;};}
@@ -55,6 +55,6 @@ async function appSanitize(doc){if(!doc||doc.app===LANG.code)return;const [vs,gs
     const days=new Set(doc.sessions.map(s=>dayKey(new Date(s.at))));if(!days.size){doc.streakDays=0;doc.lastDay=null;}}
   const pl=doc.placement;if(pl&&pl.app!==LANG.code){const ok=!pl.app&&LEVELS.includes(pl.level)&&(pl.miss||[]).length>0&&(pl.miss||[]).every(m=>m.kind==="w"?wids.has(m.id):gids.has(m.level+":"+m.sid));if(ok)pl.app=LANG.code;else delete doc.placement;}
   for(const s of doc.sessions||[])if(!s.app)s.app=LANG.code;doc.app=LANG.code;
-  if(S.doc===doc){if(!LEVELS.includes(S.level))S.level=LEVELS[0];touch();render();}}
+  if(S.doc===doc){if(!ALLLV.includes(S.level))S.level=LEVELS[0];touch();render();}}
 {const _act=activate;activate=function(doc,key,opts){const r=_act(doc,key,opts);setTimeout(()=>appSanitize(S.doc),0);return r;};}
 {const _touch=touch;touch=function(){if(S.doc&&S.doc.app===LANG.code)for(const s of S.doc.sessions||[])if(!s.app)s.app=LANG.code;return _touch();};}

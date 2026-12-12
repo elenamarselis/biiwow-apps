@@ -14,11 +14,11 @@ const gapN=s=>String(s||"").toLowerCase().replace(/[’`´]/g,"'").replace(/\s+/
 const gapLoose=s=>gapN(s).normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ß/g,"ss").replace(/đ/g,"dj").replace(/ł/g,"l");
 const gapKindLabel=k=>t({form:"gapForm",word:"gapWord",grammar:"gapGram"}[k]);
 async function viewGapSetup(w){const L=S.level;const cfg=S.gapCfg=S.gapCfg||{kind:"all",size:10};
-  w.append(el("div",{},el("p",{class:"eyebrow"},t("levelWord")+" "+L),el("h1",{},t("gapTitle")),el("p",{class:"muted"},t("gapIntro"))));
+  w.append(el("div",{},el("p",{class:"eyebrow"},lvTag(L)),el("h1",{},t("gapTitle")),el("p",{class:"muted"},t("gapIntro"))));
   const box=el("div",{class:"stack"},el("span",{class:"muted small"},t("loading")));w.append(box);const P=await gapFor(L);if(S.view!=="gap")return;box.innerHTML="";
   if(!P){box.append(el("div",{class:"card"},t("gapNone")));return;}
   const kinds=[["all","gapAll",null],["form","gapForm","gapFormD"],["word","gapWord","gapWordD"],["grammar","gapGram","gapGramD"]];
-  const kb=el("div",{class:"games"});const draw=()=>{kb.innerHTML="";for(const[k,lab,d]of kinds){const n=k==="all"?P.length:P.filter(x=>x.kind===k).length;kb.append(el("button",{class:"game","aria-pressed":cfg.kind===k?"true":"false",style:cfg.kind===k?"border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)":"",onclick:()=>{cfg.kind=k;draw();}},el("span",{class:"t"},t(lab)),d?el("span",{class:"d"},t(d)):null,el("span",{class:"muted small"},n)));}};draw();
+  const kb=el("div",{class:"games"});const draw=()=>{kb.innerHTML="";for(const[k,lab,d]of kinds){const n=k==="all"?P.length:P.filter(x=>x.kind===k).length;if(!n)continue;kb.append(el("button",{class:"game","aria-pressed":cfg.kind===k?"true":"false",style:cfg.kind===k?"border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)":"",onclick:()=>{cfg.kind=k;draw();}},el("span",{class:"t"},t(lab)),d?el("span",{class:"d"},t(d)):null,el("span",{class:"muted small"},n)));}};draw();
   const sz=el("div",{class:"row",style:"gap:8px;flex-wrap:wrap"});const drawSz=()=>{sz.innerHTML="";for(const n of[10,20,30])sz.append(el("button",{class:"btn"+(cfg.size===n?" primary":""),onclick:()=>{cfg.size=n;drawSz();}},String(n)));};drawSz();
   box.append(section(t("gapKind"),kb),section(t("gapSize"),sz),el("button",{class:"btn primary",style:"align-self:flex-start",onclick:()=>gapStart(L,P,cfg)},t("gapStart")));}
 function gapStart(L,P,cfg){const done=(S.doc.gapOk=S.doc.gapOk||{});let pool=P.filter(x=>cfg.kind==="all"||x.kind===cfg.kind);const fresh=shuffle(pool.filter(x=>!done[L+":"+x.id])),old=shuffle(pool.filter(x=>done[L+":"+x.id]));

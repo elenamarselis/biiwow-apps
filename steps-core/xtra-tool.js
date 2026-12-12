@@ -1,18 +1,26 @@
 // Extra content for a Steps app: the Colloquial module (packs/colloquial.json) and the "Say it better" chapters (packs/upgrade-C1.json, upgrade-C2.json).
+//   node steps-core/xtra-tool.js add cats <appdir> <file.json>         topics of the Colloquial level: {key:{en,ru,sum_en,sum_ru,rt_en,rt_ru,rb_en,rb_ru}} (first!)
 //   node steps-core/xtra-tool.js add colloquial <appdir> <file.json>   JSON array of colloquial entries
 //   node steps-core/xtra-tool.js add upgrade-C1 <appdir> <file.json>   JSON array of upgrade entries (or upgrade-C2)
 //   node steps-core/xtra-tool.js list <appdir>                        what is already there (to avoid repeats)
 //   node steps-core/xtra-tool.js check <appdir>
 const fs=require("fs"),path=require("path");const [,,cmd,kind,app,file]=process.argv;
-const CATS=["short","texting","people","fillers","verbs","phrases","bar","social","gestures","habits","regional"];
+const APPD=cmd==="check"||cmd==="list"?kind:app;let CODE="it";try{CODE=JSON.parse(fs.readFileSync(path.join(APPD,"config.json"),"utf8")).code;}catch(e){}
+const CATF=path.join(APPD||".","packs","colloquial-cats.json");const DEFCATS=["short","texting","people","fillers","verbs","phrases","bar","social","gestures","habits","regional"];
+const CATS=fs.existsSync(CATF)?Object.keys(JSON.parse(fs.readFileSync(CATF,"utf8"))):DEFCATS;
 const TYPES=["shortening","texting","word","expression","filler","verb","greeting","habit","gesture","regional"];
 const REG=["neutral","informal","very informal"];
 const cyr=s=>/[Ѐ-ӿ]/.test(s||"");const en=s=>typeof s==="string"&&s.trim()&&!cyr(s)&&!/\brussian\b/i.test(s);const ru=s=>typeof s==="string"&&cyr(s);
 const it=s=>typeof s==="string"&&s.trim()&&!cyr(s);
 const nz=s=>String(s||"").toLowerCase().replace(/[’]/g,"'").replace(/[!?.…]+$/,"").replace(/\s+/g," ").trim();
-const SWEAR=/\b(cazz|minchi|fott|stronz|coglion|vaffancul|merd|puttan|troi|figa\b|fica\b|figata|incazz|porco dio|madonna|culo|palle\b|sticazzi|cagare|cacare|scopare|zoccol|bastard|testa di)/i;
+const SW={it:/\b(cazz|minchi|fott|stronz|coglion|vaffancul|merd|puttan|troi|figa\b|fica\b|figata|incazz|porco dio|madonna|culo|palle\b|sticazzi|cagare|cacare|scopare|zoccol|bastard|testa di)/i,
+ fr:/(\bmerd|putain|\bputes?\b|connard|connasse|salop|encul|\bniqu|chier|\bfout|bordel|couill|\bbite\b|chatte|ta gueule|branl|emmerd|\bcon\b|\bconne\b|b[aâ]tard|\bcul\b|bander)/i,
+ es:/(joder|jodid|co[ñn]o\b|coj[oó]n|cabr[oó]n|hostia|\bput[ao]s?\b|gilipoll|mierda|carajo|pendej|ching|verga|polla\b|follar|\bculo|cagar|me cago|hijo de puta|maric|\bconcha\b|capullo|co[ñn]azo)/i,
+ de:/(schei[ßs]|\barsch|fick|fotze|wichs|\bhure|schlampe|verdammt|verflucht|kacke|pisse|schwanz|titten|leck mich|mist\b|scheiß)/i,
+ nl:/(\bkut|klote|godver|verdomme|tering|kanker|tyfus|\blul|shit|eikel|\bhoer|kloot|\bpik\b|fuck|neuk|sodemieter|kolere|jezus|gadver|gatver)/i};
+const SWEAR=SW[CODE]||SW.it;
 function vColl(x){const e=[];if(!it(x.it))e.push("it");if(!CATS.includes(x.cat))e.push("cat must be one of "+CATS.join("/"));if(!TYPES.includes(x.type))e.push("type must be one of "+TYPES.join("/"));if(!REG.includes(x.register))e.push("register must be "+REG.join("/"));
-  if(!en(x.en))e.push("en");if(!ru(x.ru))e.push("ru");if(!en(x.use_en))e.push("use_en");if(!ru(x.use_ru))e.push("use_ru");if(!it(x.ex))e.push("ex (Italian)");if(!en(x.ex_en))e.push("ex_en");if(!ru(x.ex_ru))e.push("ex_ru");
+  if(!en(x.en))e.push("en");if(!ru(x.ru))e.push("ru");if(!en(x.use_en))e.push("use_en");if(!ru(x.use_ru))e.push("use_ru");if(!it(x.ex))e.push("ex (target language)");if(!en(x.ex_en))e.push("ex_en");if(!ru(x.ex_ru))e.push("ex_ru");
   if(x.full!==undefined&&!it(x.full))e.push("full");if((x.lit_en||x.lit_ru)&&!(en(x.lit_en)&&ru(x.lit_ru)))e.push("lit_en+lit_ru together");if((x.origin_en||x.origin_ru)&&!(en(x.origin_en)&&ru(x.origin_ru)))e.push("origin_en+origin_ru together");
   if(x.region!==undefined&&!it(x.region))e.push("region");if(SWEAR.test([x.it,x.full,x.ex].join(" ")))e.push("no swearing or vulgar words");return e;}
 function vOpt(o,w){const e=[];if(!it(o.it))e.push(w+".it");if(!en(o.en))e.push(w+".en");if(!ru(o.ru))e.push(w+".ru");if(!en(o.note_en))e.push(w+".note_en");if(!ru(o.note_ru))e.push(w+".note_ru");if(!it(o.ex))e.push(w+".ex");if(!en(o.ex_en))e.push(w+".ex_en");if(!ru(o.ex_ru))e.push(w+".ex_ru");return e;}
@@ -22,7 +30,9 @@ function vUp(x){const e=[];if(!it(x.base))e.push("base");if(!["A2","B1","B2"].in
   if(SWEAR.test(JSON.stringify(x)))e.push("no swearing or vulgar words");return e;}
 const fp=k=>path.join(app,"packs",k+".json");const load=k=>fs.existsSync(fp(k))?JSON.parse(fs.readFileSync(fp(k),"utf8")):[];
 const LOCK=()=>path.join(app,"packs",".xlock");
-if(cmd==="add"){if(!(kind==="colloquial"||/^upgrade-C[12]$/.test(kind))){console.log("kind: colloquial | upgrade-C1 | upgrade-C2");process.exit(1);}
+if(cmd==="add"&&kind==="cats"){const o=JSON.parse(fs.readFileSync(file,"utf8"));const bad=[];const F=["en","sum_en","rt_en","rb_en"];for(const[k,v]of Object.entries(o)){if(!/^[a-z]+$/.test(k))bad.push(k+": key a-z");for(const f of F){if(!en(v[f]))bad.push(k+"."+f);if(!ru(v[f.replace("_en","_ru").replace(/^en$/,"ru")]))bad.push(k+"."+f.replace("_en","_ru").replace(/^en$/,"ru"));}}
+  if(Object.keys(o).length<6)bad.push("at least 6 categories");if(bad.length){console.log("REJECTED: "+bad.join("; "));process.exit(1);}fs.writeFileSync(path.join(app,"packs","colloquial-cats.json"),JSON.stringify(o,null,1));console.log("cats saved: "+Object.keys(o).join(", "));process.exit(0);}
+if(cmd==="add"){if(!(kind==="colloquial"||/^upgrade-C[12]$/.test(kind))){console.log("kind: cats | colloquial | upgrade-C1 | upgrade-C2");process.exit(1);}
   const items=JSON.parse(fs.readFileSync(file,"utf8"));for(let i=0;i<100;i++){try{fs.mkdirSync(LOCK());break;}catch(e){Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,200);}}
   try{const cur=load(kind);const bad=[];let n=0;
     const seen=kind==="colloquial"?new Set(cur.map(x=>nz(x.it))):new Set([...load("upgrade-C1"),...load("upgrade-C2")].map(x=>nz(x.base)));

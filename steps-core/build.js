@@ -7,7 +7,9 @@ const read=f=>fs.readFileSync(path.join(core,"src",f),"utf8");
 const head=read("head.html").replace("<title>biiwow English Steps</title>","<title>biiwow "+cfg.appName+"</title>");
 const body=read("body.html").replace("__APPNAME__",cfg.appName);
 const sentryTag=cfg.sentryDsn?'<script src="https://js.sentry-cdn.com/'+cfg.sentryDsn.split('//')[1].split('@')[0]+'.min.js" crossorigin="anonymous"></script>\n<script>window.sentryOnLoad=function(){Sentry.init({release:"'+cfg.slug+'@'+VERSION+'",environment:"production",sendDefaultPii:false});};</script>\n':'';
-const extras=fs.readdirSync(path.join(app,"packs")).filter(f=>/^(upgrade-C[12]|colloquial)\.json$/.test(f)).map(f=>f.replace(".json",""));
+const pk=f=>path.join(app,"packs",f);const nItems=f=>{try{return JSON.parse(fs.readFileSync(pk(f),"utf8")).length;}catch(e){return 0;}};
+// extra packs go live only when they are complete enough (content is written in batches)
+const extras=[];if(fs.existsSync(pk("colloquial-cats.json"))&&nItems("colloquial.json")>=150)extras.push("colloquial");for(const L of ["C1","C2"])if(nItems("upgrade-"+L+".json")>=30)extras.push("upgrade-"+L);
 const conf='<script>window.STEPS='+JSON.stringify({extras,code:cfg.code,bcp:cfg.bcp,appName:cfg.appName,levels:cfg.levels,en:cfg.en,ru:cfg.ru,hideSubtitle:!!cfg.hideSubtitle})+';</script>\n';
 const js=conf+read("app1.js")+(a2=>{const k=a2.lastIndexOf("(async()=>{");return a2.slice(0,k)+read("app3.js")+read("app4.js")+read("app5.js")+read("app6.js")+a2.slice(k);})(read("app2.js"));
 const inner=head+body+js;
@@ -25,5 +27,6 @@ self.addEventListener("fetch",e=>{const u=new URL(e.request.url);if(e.request.me
   e.respondWith(fetch(e.request).then(r=>{if(r.ok){const cp=r.clone();caches.open(V).then(c=>c.put(e.request,cp));}return r;}).catch(()=>caches.match(e.request).then(h=>h||caches.match("index.html"))));});`);
 fs.writeFileSync(path.join(site,"_worker.js"),fs.readFileSync(path.join(core,"worker.js"),"utf8").replace("__SENTRY_DSN__",cfg.sentryDsn||""));
 for(const f of fs.readdirSync(path.join(core,"icons")))fs.copyFileSync(path.join(core,"icons",f),path.join(site,"icons",f));
-let n=0;const packs=path.join(app,"packs");for(const f of fs.readdirSync(packs))if(/^((vocab|grammar|gap)-[ABC][12]|upgrade-C[12]|colloquial)\.json$/.test(f)){fs.copyFileSync(path.join(packs,f),path.join(site,"packs",f));n++;}
+let n=0;const packs=path.join(app,"packs");for(const f of fs.readdirSync(packs))if(/^((vocab|grammar|gap)-[ABC][12])\.json$/.test(f)||extras.includes(f.replace(".json",""))){fs.copyFileSync(path.join(packs,f),path.join(site,"packs",f));n++;}
+if(extras.includes("colloquial")){const G=require("./coll-gen.js")(JSON.parse(fs.readFileSync(path.join(packs,"colloquial.json"),"utf8")),JSON.parse(fs.readFileSync(path.join(packs,"colloquial-cats.json"),"utf8")));for(const k of ["vocab","grammar","gap"]){fs.writeFileSync(path.join(site,"packs",k+"-COLL.json"),JSON.stringify(G[k]));n++;}console.log("  COLL level: "+G.vocab.length+" words, "+G.grammar.sections.length+" tests / "+G.grammar.sections.reduce((a,s)=>a+s.exercises.length,0)+" questions, "+G.gap.length+" gap sentences");}
 console.log(cfg.appName+": preview.html "+(inner.length/1024).toFixed(0)+" KB; site/index.html "+(full.length/1024).toFixed(0)+" KB; packs copied: "+n);
