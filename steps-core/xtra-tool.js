@@ -14,8 +14,8 @@ const cyr=s=>/[Ѐ-ӿ]/.test(s||"");const en=s=>typeof s==="string"&&s.trim()&&!c
 const it=s=>typeof s==="string"&&s.trim()&&!cyr(s);
 const nz=s=>String(s||"").toLowerCase().replace(/[’]/g,"'").replace(/[!?.…]+$/,"").replace(/\s+/g," ").trim();
 const SW={it:/\b(cazz|minchi|fott|stronz|coglion|vaffancul|merd|puttan|troi|figa\b|fica\b|figata|incazz|porco dio|madonna|culo|palle\b|sticazzi|cagare|cacare|scopare|zoccol|bastard|testa di)/i,
- fr:/(\bmerd|putain|\bputes?\b|connard|connasse|salop|encul|\bniqu|chier|\bfout|bordel|couill|\bbite\b|chatte|ta gueule|branl|emmerd|\bcon\b|\bconne\b|b[aâ]tard|\bcul\b|bander)/i,
- es:/(joder|jodid|co[ñn]o\b|coj[oó]n|cabr[oó]n|hostia|\bput[ao]s?\b|gilipoll|mierda|carajo|pendej|ching|verga|polla\b|follar|\bculo|cagar|me cago|hijo de puta|maric|\bconcha\b|capullo|co[ñn]azo)/i,
+ fr:/((?<!\p{L})merd|putain|(?<!\p{L})putes?(?!\p{L})|connard|connasse|salop|encul|(?<!\p{L})niqu|chier|(?<!\p{L})fout|bordel|couill|(?<!\p{L})bite(?!\p{L})|chatte|ta gueule|branl|emmerd|(?<!\p{L})con(?!\p{L})|(?<!\p{L})conne(?!\p{L})|b[aâ]tard|(?<!\p{L})cul(?!\p{L})|bander)/iu,
+ es:/(joder|jodid|(?<!\p{L})co[ñn]o(?!\p{L})|coj[oó]n|cabr[oó]n|hostia|(?<!\p{L})put[ao]s?(?!\p{L})|gilipoll|mierda|carajo|pendej|(?<!\p{L})ching|(?<!\p{L})verga|polla(?!\p{L})|follar|(?<!\p{L})culo|cagar|me cago|hijo de puta|maric|(?<!\p{L})concha(?!\p{L})|capullo|co[ñn]azo)/iu,
  de:/(schei[ßs]|\barsch|fick|fotze|wichs|\bhure|schlampe|verdammt|verflucht|kacke|pisse|schwanz|titten|leck mich|mist\b|scheiß)/i,
  nl:/(\bkut|klote|godver|verdomme|tering|kanker|tyfus|\blul|shit|eikel|\bhoer|kloot|\bpik\b|fuck|neuk|sodemieter|kolere|jezus|gadver|gatver)/i};
 const SWEAR=SW[CODE]||SW.it;
