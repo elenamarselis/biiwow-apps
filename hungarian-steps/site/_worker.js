@@ -28,11 +28,44 @@ async function save(request,name,env){
   await env.PROGRESS.put(key,JSON.stringify({__auth:mine,doc}));
   return json({ok:true,updatedAt:doc.updatedAt||null});
 }
+/* ---------- teacher / helper access: the learner invites someone by a secret link; that person can read the progress and leave comments ---------- */
+const nameOf=name=>keyOf(name).slice(PREFIX.length);
+async function isOwner(request,name,env){const raw=await env.PROGRESS.get(keyOf(name));if(raw==null)return false;const v=unwrap(raw);const k=readKey(request);return !!(v&&v.auth&&k&&v.auth===k);}
+const tok=()=>{const a=new Uint8Array(18);crypto.getRandomValues(a);return [...a].map(x=>x.toString(16).padStart(2,"0")).join("");};
+const clip=(s,n)=>String(s==null?"":s).slice(0,n);
+async function listGet(env,k){try{return JSON.parse(await env.PROGRESS.get(k)||"[]");}catch(e){return [];}}
+async function share(request,env,parts){
+  const [,name,token]=parts;if(!env.PROGRESS)return json({error:"KV namespace PROGRESS is not bound"},503);
+  if(!(await isOwner(request,name,env)))return json({error:"not your profile"},401);
+  const LK="shares:"+nameOf(name);let list=await listGet(env,LK);
+  if(request.method==="GET")return json(list);
+  if(request.method==="POST"){let b;try{b=await request.json();}catch(e){return json({error:"invalid JSON"},400);}const email=clip(b.email,120).trim().toLowerCase();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))return json({error:"email"},400);
+    if(list.length>=20)return json({error:"too many"},400);const t=tok();const item={token:t,email,role:clip(b.role,40),at:Date.now()};
+    await env.PROGRESS.put("share:"+t,JSON.stringify({name:nameOf(name),email,learner:clip(b.learner,80),at:item.at}));list.push(item);await env.PROGRESS.put(LK,JSON.stringify(list));return json(item);}
+  if(request.method==="DELETE"&&token){list=list.filter(x=>x.token!==token);await env.PROGRESS.delete("share:"+token);await env.PROGRESS.put(LK,JSON.stringify(list));return json({ok:true});}
+  return json({error:"method"},405);}
+async function teach(request,env,parts){
+  const [,token,what]=parts;if(!env.PROGRESS)return json({error:"KV namespace PROGRESS is not bound"},503);
+  let sh;try{sh=JSON.parse(await env.PROGRESS.get("share:"+token)||"null");}catch(e){sh=null;}if(!sh)return json({error:"link not valid"},404);
+  const CK="comments:"+sh.name;
+  if(request.method==="GET"&&!what){const raw=await env.PROGRESS.get(PREFIX+sh.name);const v=raw==null?null:unwrap(raw);return json({learner:sh.learner,email:sh.email,doc:v?v.doc:null,comments:await listGet(env,CK)});}
+  if(request.method==="POST"&&what==="comment"){let b;try{b=await request.json();}catch(e){return json({error:"invalid JSON"},400);}const text=clip(b.text,4000).trim(),corr=clip(b.correction,20000);if(!text&&!corr)return json({error:"empty"},400);
+    const list=await listGet(env,CK);const c={id:tok().slice(0,12),at:Date.now(),by:clip(b.author,60)||sh.email,email:sh.email,target:clip(b.target,120),label:clip(b.label,200),text,correction:corr};list.push(c);while(list.length>300)list.shift();await env.PROGRESS.put(CK,JSON.stringify(list));return json(c);}
+  if(request.method==="DELETE"&&what==="comment"){const id=new URL(request.url).searchParams.get("id");const list=(await listGet(env,CK)).filter(c=>!(c.id===id&&c.email===sh.email));await env.PROGRESS.put(CK,JSON.stringify(list));return json({ok:true});}
+  return json({error:"method"},405);}
+async function comments(request,env,parts){
+  const [,name,id]=parts;if(!env.PROGRESS)return json({error:"KV namespace PROGRESS is not bound"},503);
+  if(!(await isOwner(request,name,env)))return json({error:"not your profile"},401);const CK="comments:"+nameOf(name);
+  if(request.method==="GET")return json(await listGet(env,CK));
+  if(request.method==="DELETE"&&id){await env.PROGRESS.put(CK,JSON.stringify((await listGet(env,CK)).filter(c=>c.id!==id)));return json({ok:true});}
+  return json({error:"method"},405);}
 export default {
   async fetch(request,env,ctx){
     const url=new URL(request.url);const m=url.pathname.match(/^\/api\/progress\/([^\/]+)\/?$/);
     if(m){const name=m[1];try{if(request.method==="GET")return await get(request,name,env);if(request.method==="PUT"||request.method==="POST")return await save(request,name,env);return json({error:"method"},405);}
       catch(err){const p=sentryReport(err,request);if(p&&ctx)ctx.waitUntil(p);return json({error:"server error"},500);}}
+    const routes=[[/^\/api\/share\/([^\/]+)(?:\/([0-9a-f]{36}))?\/?$/,share],[/^\/api\/teach\/([0-9a-f]{36})(?:\/(comment))?\/?$/,teach],[/^\/api\/comments\/([^\/]+)(?:\/([0-9a-f]{12}))?\/?$/,comments]];
+    for(const [re,fn] of routes){const mm=url.pathname.match(re);if(mm){try{return await fn(request,env,mm);}catch(err){const p=sentryReport(err,request);if(p&&ctx)ctx.waitUntil(p);return json({error:"server error"},500);}}}
     return env.ASSETS.fetch(request);
   }
 };

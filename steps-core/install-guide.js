@@ -92,7 +92,7 @@
     root.dataset.os=os;
   }
   function open(force){
-    if(root)return;if(!force&&(standalone||load()))return;
+    if(root)return;if(!force&&(standalone||load()||/[?&]teach=/.test(location.search)))return;
     if(!document.getElementById("bwi-css")){var st=document.createElement("style");st.id="bwi-css";st.textContent=css;document.head.appendChild(st);}
     lang=uiLang();root=document.createElement("div");root.id="bwi";document.body.appendChild(root);
     root.addEventListener("click",function(e){

@@ -11,7 +11,7 @@ const pk=f=>path.join(app,"packs",f);const nItems=f=>{try{return JSON.parse(fs.r
 // extra packs go live only when they are complete enough (content is written in batches)
 const extras=[];if(fs.existsSync(pk("colloquial-cats.json"))&&nItems("colloquial.json")>=150)extras.push("colloquial");for(const L of ["C1","C2"])if(nItems("upgrade-"+L+".json")>=30)extras.push("upgrade-"+L);
 const conf='<script>window.STEPS='+JSON.stringify({extras,code:cfg.code,bcp:cfg.bcp,appName:cfg.appName,levels:cfg.levels,en:cfg.en,ru:cfg.ru,hideSubtitle:!!cfg.hideSubtitle})+';</script>\n';
-const js=conf+read("app1.js")+(a2=>{const k=a2.lastIndexOf("(async()=>{");return a2.slice(0,k)+read("app3.js")+read("app4.js")+read("app5.js")+read("app6.js")+a2.slice(k);})(read("app2.js"));
+const js=conf+read("app1.js")+(a2=>{const k=a2.lastIndexOf("(async()=>{");return a2.slice(0,k)+read("app3.js")+read("app4.js")+read("app5.js")+read("app6.js")+read("app7.js")+a2.slice(k);})(read("app2.js"));
 const inner=head+body+js;
 fs.writeFileSync(path.join(app,"preview.html"),inner);
 const site=path.join(app,"site");fs.mkdirSync(path.join(site,"packs"),{recursive:true});fs.mkdirSync(path.join(site,"icons"),{recursive:true});

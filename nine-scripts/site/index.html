@@ -15,7 +15,7 @@
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}</style>
 <script>window.NS_CLOUD=true;</script>
 <script src="https://js.sentry-cdn.com/6877e7860f22d6b54ad1357100a123e3.min.js" crossorigin="anonymous"></script>
-<script>window.sentryOnLoad=function(){Sentry.init({release:"nine-scripts@1797071674250",environment:"production",sendDefaultPii:false});};</script>
+<script>window.sentryOnLoad=function(){Sentry.init({release:"nine-scripts@1797073548279",environment:"production",sendDefaultPii:false});};</script>
 <title>biiwow · Nine Scripts</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&display=swap">
@@ -1108,7 +1108,7 @@ function viewGResults(w){const T=S.test;if(!T||!T.summary){go("grammar");return;
     root.dataset.os=os;
   }
   function open(force){
-    if(root)return;if(!force&&(standalone||load()))return;
+    if(root)return;if(!force&&(standalone||load()||/[?&]teach=/.test(location.search)))return;
     if(!document.getElementById("bwi-css")){var st=document.createElement("style");st.id="bwi-css";st.textContent=css;document.head.appendChild(st);}
     lang=uiLang();root=document.createElement("div");root.id="bwi";document.body.appendChild(root);
     root.addEventListener("click",function(e){

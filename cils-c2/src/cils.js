@@ -176,7 +176,7 @@ const wcount=s=>String(s||"").trim().split(/\s+/).filter(Boolean).length;
 function renderWriting(area,x,opts){const c=cdoc();const mock=opts.mode==="mock";const key=(mock?"mock:":"")+x.id;
   area.append(el("div",{class:"card stack"},el("span",{class:"tag",style:"align-self:flex-start"},x.genre),glossText(x.task_it,x.gloss,{src:x.title_it}),el("p",{class:"muted small"},E(x,"task")),el("p",{class:"small",style:"font-weight:700"},t("wordsRange",x.min_words,x.max_words))));
   const ta=el("textarea",{rows:14,lang:"it",spellcheck:"false",style:"width:100%;font:inherit;padding:12px;border-radius:12px;border:1.5px solid var(--line)"});ta.value=c.drafts[key]||"";const cnt=el("span",{class:"small"});
-  const upd=()=>{const n=wcount(ta.value);cnt.textContent=t("words",n);cnt.style.color=n<x.min_words||n>x.max_words?"var(--bad)":"var(--good)";};let st;ta.oninput=()=>{upd();clearTimeout(st);st=setTimeout(()=>{cdoc().drafts[key]=ta.value;touch();},800);};upd();area.append(ta,cnt);
+  const upd=()=>{const n=wcount(ta.value);cnt.textContent=t("words",n);cnt.style.color=n<x.min_words||n>x.max_words?"var(--bad)":"var(--good)";};let st;ta.oninput=()=>{upd();clearTimeout(st);st=setTimeout(()=>{cdoc().drafts[key]=ta.value;touch();},800);};upd();area.append(ta,cnt);if(typeof tcFor==="function"){const tcs=tcFor("d:"+key);if(tcs.length)area.append(el("div",{class:"stack"},...tcs.map(c=>tcCommentCard(c))));}
   const ph=el("details",{class:"card"},el("summary",{style:"cursor:pointer;font-weight:800"},t("usefulPhrases")),...(x.phrases||[]).map(p=>el("div",{class:"small",style:"margin:4px 0"},el("b",{lang:"it"},p.it)," — ",UI==="ru"?p.ru:p.en)));
   const checks=(UI==="ru"?x.checklist_ru:x.checklist_en)||[];const ticks=checks.map(()=>false);const est=el("b",{});
   const sc=()=>{const n=ticks.filter(Boolean).length;const wc=wcount(ta.value);const len=wc>=x.min_words*0.9&&wc<=x.max_words*1.15?1:0.6;return Math.round(Math.min(20,(n/Math.max(1,checks.length))*20*len));};
@@ -269,4 +269,22 @@ async function cilsProgress(w){const c=cdoc();w.append(el("h1",{},t("progTitle")
 
 Object.assign(EXTRA_VIEWS,{practice:cilsPractice,module:cilsModule,ex:cilsEx,mocks:cilsMocks,mock:cilsMock,mockres:cilsMockRes,mywords:cilsMyWords,mwpractice:cilsMwPractice});
 viewHome=cilsHome;viewProgress=cilsProgress;
+/* teacher view (see app7.js): mock exams, exercises done, written texts with corrections */
+Object.assign(T.en,{tcExDone:"Exercises done",tcTexts:"Written texts",tcMockN:n=>`Mock exam ${n}`,tcPassed:"passed",tcNotPassed:"not passed yet"});
+Object.assign(T.ru,{tcExDone:"Выполненные упражнения",tcTexts:"Письменные работы",tcMockN:n=>`Пробный экзамен ${n}`,tcPassed:"сдан",tcNotPassed:"пока не сдан"});
+async function TEACH_SECTIONS(doc,box){const c=doc.cils||{};const ex=c.ex||{},drafts=c.drafts||{},mocks=c.mocks||{};const items=new Map();
+  for(const m of MODS){const P=await cilsPack(m);for(const x of P||[])items.set(x.id,x);}
+  for(const n of [1,2,3,4]){const P=await cilsPack("mock-"+n);if(P&&P.sections)for(const xs of Object.values(P.sections))for(const x of xs)items.set(x.id,x);}
+  const ttl=x=>x?(MOD_ICON[x.skill]||"")+" "+(x.title_it||x.id):"";
+  const mk=el("div",{class:"stack",style:"gap:6px"});for(const n of Object.keys(mocks).sort()){const r=mocks[n];if(!r||!r.done)continue;
+    mk.append(el("div",{class:"card stack",style:"gap:6px"},el("div",{class:"row between",style:"gap:8px;flex-wrap:wrap"},el("b",{},t("tcMockN",n)+" · "+(r.total!=null?r.total:"")+" · "+(r.pass?"✓ "+t("tcPassed"):t("tcNotPassed"))),el("span",{class:"muted small"},tcFmt(r.at))),
+      el("div",{class:"small muted"},MODS.map(m=>t("m_"+m)+" "+((r.scores||{})[m]!=null?(r.scores||{})[m]:"–")).join(" · ")),el("div",{class:"row"},tcBtn("mock:"+n,t("tcMockN",n)))));}
+  box.append(section("⏱ "+t("mocks"),mk.children.length?mk:el("p",{class:"muted"},t("tcNothing"))));
+  const tx=el("div",{class:"stack"});for(const [k,v] of Object.entries(drafts)){if(!String(v||"").trim())continue;const x=items.get(k.replace(/^mock:/,""));const label=(k.startsWith("mock:")?"⏱ ":"")+ttl(x);
+    tx.append(el("div",{class:"card stack",style:"gap:8px"},el("b",{},label),x?el("p",{class:"muted small",style:"margin:0"},E(x,"task")):null,el("div",{lang:"it",style:"white-space:pre-wrap;padding:10px 12px;border-radius:12px;border:1px solid var(--line)"},v),el("div",{class:"row between"},el("span",{class:"muted small"},t("words",wcount(v))),tcBtn("d:"+k,label,{correction:v}))));}
+  box.append(section("✍️ "+t("tcTexts"),tx.children.length?tx:el("p",{class:"muted"},t("tcNothing"))));
+  const done=Object.entries(ex).sort((a,b)=>(b[1].at||0)-(a[1].at||0));const el2=el("div",{class:"stack",style:"gap:6px"});
+  for(const [id,r] of done){const x=items.get(id);const label=ttl(x)||id;el2.append(el("div",{class:"card flat row between",style:"gap:8px;flex-wrap:wrap;padding:10px"},el("span",{},el("b",{},label),el("span",{class:"muted small"}," · "+(r.total?r.score+"/"+r.total:"✓")+" · "+tcFmt(r.at))),tcBtn("ex:"+id,label)));}
+  box.append(section("📚 "+t("tcExDone")+" · "+done.length,done.length?el2:el("p",{class:"muted"},t("tcNothing"))));
+  const sv=Object.values(c.saved||{});if(sv.length)box.append(section("★ "+t("tcSaved")+" · "+sv.length,el("div",{class:"card small"},sv.slice(0,60).map(v=>v.w||v.form).filter(Boolean).join(", "))));}
 {const _go=go;go=function(v,e){if(v!=="mock")clearInterval(S.mockTick);if(v!=="ex"&&v!=="mock")Player.stop();_go(v,e);};}
