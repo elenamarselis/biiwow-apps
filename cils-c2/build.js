@@ -31,5 +31,5 @@ self.addEventListener("fetch",e=>{const u=new URL(e.request.url);if(e.request.me
   e.respondWith(fetch(e.request).then(r=>{if(r.ok){const cp=r.clone();caches.open(V).then(c=>c.put(e.request,cp));}return r;}).catch(()=>caches.match(e.request,{ignoreSearch:true}).then(h=>h||caches.match("index.html"))));});`);
 fs.writeFileSync(path.join(site,"_worker.js"),fs.readFileSync(path.join(core,"worker.js"),"utf8").replace("__SENTRY_DSN__",cfg.sentryDsn||""));
 for(const f of fs.readdirSync(path.join(core,"icons")))fs.copyFileSync(path.join(core,"icons",f),path.join(site,"icons",f));
-let n=0;const packs=path.join(app,"packs");for(const f of fs.readdirSync(packs))if(/^(ascolto|lettura|strutture|scritta|orale|mock-[1-4])\.json$/.test(f)){fs.copyFileSync(path.join(packs,f),path.join(site,"packs",f));n++;}
+let n=0;const packs=path.join(app,"packs");for(const f of fs.readdirSync(packs))if(/^(ascolto|lettura|strutture|scritta|orale|expr|mock-[1-4])\.json$/.test(f)){fs.copyFileSync(path.join(packs,f),path.join(site,"packs",f));n++;}
 console.log(cfg.appName+": preview.html "+(inner.length/1024).toFixed(0)+" KB; site/index.html "+(full.length/1024).toFixed(0)+" KB; packs copied: "+n);
