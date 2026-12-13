@@ -13,16 +13,18 @@ const REG=["neutral","informal","very informal"];
 const cyr=s=>/[Ѐ-ӿ]/.test(s||"");const en=s=>typeof s==="string"&&s.trim()&&!cyr(s)&&!/\brussian\b/i.test(s);const ru=s=>typeof s==="string"&&cyr(s);
 const it=s=>typeof s==="string"&&s.trim()&&!cyr(s);
 const nz=s=>String(s||"").toLowerCase().replace(/[’]/g,"'").replace(/[!?.…]+$/,"").replace(/\s+/g," ").trim();
-const SW={it:/\b(cazz|minchi|fott|stronz|coglion|vaffancul|merd|puttan|troi|figa\b|fica\b|figata|incazz|porco dio|madonna|culo|palle\b|sticazzi|cagare|cacare|scopare|zoccol|bastard|testa di)/i,
+const SW={it:/\b(cazz|minchi|fott|stronz|coglion|vaffancul|merd|puttan|troi|figa\b|fica\b|figata|incazz|porco dio|culo|palle\b|sticazzi|cagare|cacare|scopare|zoccol|bastard|testa di)/i,
  fr:/((?<!\p{L})merd|putain|(?<!\p{L})putes?(?!\p{L})|connard|connasse|salop|encul|(?<!\p{L})niqu|chier|(?<!\p{L})fout|bordel|couill|(?<!\p{L})bite(?!\p{L})|chatte|ta gueule|branl|emmerd|(?<!\p{L})con(?!\p{L})|(?<!\p{L})conne(?!\p{L})|b[aâ]tard|(?<!\p{L})cul(?!\p{L})|bander)/iu,
  es:/(joder|jodid|(?<!\p{L})co[ñn]o(?!\p{L})|coj[oó]n|cabr[oó]n|hostia|(?<!\p{L})put[ao]s?(?!\p{L})|gilipoll|mierda|carajo|pendej|(?<!\p{L})ching|(?<!\p{L})verga|polla(?!\p{L})|follar|(?<!\p{L})culo|cagar|me cago|hijo de puta|maric|(?<!\p{L})concha(?!\p{L})|capullo|co[ñn]azo)/iu,
- de:/(schei[ßs]|\barsch|fick|fotze|wichs|\bhure|schlampe|verdammt|verflucht|kacke|pisse|schwanz|titten|leck mich|mist\b|scheiß)/i,
- nl:/(\bkut|klote|godver|verdomme|(?<!\p{L})tering|kanker|tyfus|\blul|shit|eikel|\bhoer|kloot|\bpik\b|fuck|neuk|sodemieter|kolere|jezus|gadver|gatver)/iu};
+ de:/(schei[ßs]|\barsch|fick|fotze|wichs|\bhure|schlampe|kacke|pisse|schwanz|titten|leck mich|scheiß)/i,
+ nl:/(\bkut|klote|godver|verdomme|(?<!\p{L})tering|kanker|tyfus|\blul|shit|eikel|\bhoer|kloot|\bpik\b|fuck|neuk|sodemieter|kolere)/iu};
+// mild everyday exclamations: allowed, but only when the item is marked "mild": true (the app then shows the tag "mild exclamation")
+const MILD={it:/\b(madonna)\b/i,de:/\b(mist|verdammt|verflucht)\b/i,nl:/\b(jezus|gadver|gatver)\b/i}[CODE]||null;
 const SWEAR=SW[CODE]||SW.it;
 function vColl(x){const e=[];if(!it(x.it))e.push("it");if(!CATS.includes(x.cat))e.push("cat must be one of "+CATS.join("/"));if(!TYPES.includes(x.type))e.push("type must be one of "+TYPES.join("/"));if(!REG.includes(x.register))e.push("register must be "+REG.join("/"));
   if(!en(x.en))e.push("en");if(!ru(x.ru))e.push("ru");if(!en(x.use_en))e.push("use_en");if(!ru(x.use_ru))e.push("use_ru");if(!it(x.ex))e.push("ex (target language)");if(!en(x.ex_en))e.push("ex_en");if(!ru(x.ex_ru))e.push("ex_ru");
   if(x.full!==undefined&&!it(x.full))e.push("full");if((x.lit_en||x.lit_ru)&&!(en(x.lit_en)&&ru(x.lit_ru)))e.push("lit_en+lit_ru together");if((x.origin_en||x.origin_ru)&&!(en(x.origin_en)&&ru(x.origin_ru)))e.push("origin_en+origin_ru together");
-  if(x.region!==undefined&&!it(x.region))e.push("region");if(SWEAR.test([x.it,x.full,x.ex].join(" ")))e.push("no swearing or vulgar words");return e;}
+  if(x.region!==undefined&&!it(x.region))e.push("region");if(SWEAR.test([x.it,x.full,x.ex].join(" ")))e.push("no swearing or vulgar words");if(MILD&&MILD.test([x.it,x.full,x.ex].join(" "))&&x.mild!==true)e.push('mild exclamation: add "mild": true');if(x.mild!==undefined&&x.mild!==true)e.push("mild must be true or absent");return e;}
 function vOpt(o,w){const e=[];if(!it(o.it))e.push(w+".it");if(!en(o.en))e.push(w+".en");if(!ru(o.ru))e.push(w+".ru");if(!en(o.note_en))e.push(w+".note_en");if(!ru(o.note_ru))e.push(w+".note_ru");if(!it(o.ex))e.push(w+".ex");if(!en(o.ex_en))e.push(w+".ex_en");if(!ru(o.ex_ru))e.push(w+".ex_ru");return e;}
 function vUp(x){const e=[];if(!it(x.base))e.push("base");if(!["A2","B1","B2"].includes(x.base_level))e.push("base_level A2/B1/B2");if(!["verb","adjective","noun","adverb","connector","phrase"].includes(x.pos))e.push("pos");
   if(!en(x.topic))e.push("topic (English)");if(!ru(x.topic_ru))e.push("topic_ru");if(!en(x.en))e.push("en");if(!ru(x.ru))e.push("ru");if(!it(x.base_ex))e.push("base_ex");if(!en(x.base_ex_en))e.push("base_ex_en");if(!ru(x.base_ex_ru))e.push("base_ex_ru");
