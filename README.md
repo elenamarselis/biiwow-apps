@@ -12,6 +12,16 @@ Two biiwow learning apps, each a static site plus a Cloudflare Pages worker (`si
 | Italian Steps (A1–C2) | `italian-steps/` | https://biiwow-italian-steps.pages.dev |
 | French Steps (A1–C2) | `french-steps/` | https://biiwow-french-steps.pages.dev |
 
+## App links never change
+
+People save and install these links, so every app address must keep working, for good:
+
+- `https://biiwow.com/language-english/`, `-serbian/`, `-hungarian/`, `-spanish/`, `-italian/`, `-french/`, `-german/`, `-dutch/`, `-portuguese/`, `-scripts/`, `https://biiwow.com/languages/`
+- `https://biiwow.com/language-italian-cils/` (Italiano CILS C2), even while it is not listed on the Languages page
+- every `https://<project>.pages.dev` address
+
+Do not rename paths or Pages projects, and do not remove a path from `router/worker.js` (the `biiwow-language-router` Worker). Hiding an app means removing its card from the Languages page only.
+
 ## Build
 
 All "Steps" apps (English, Serbian, Hungarian, Spanish) share one code base in `steps-core/`; each app folder holds a `config.json` (language, levels, names), its `packs/` and the built `site/`.

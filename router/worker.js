@@ -2,7 +2,7 @@
 const MAP={
   "language-english":"biiwow-english-steps.pages.dev","language-serbian":"biiwow-serbian-steps.pages.dev",
   "language-hungarian":"biiwow-hungarian-steps.pages.dev","language-spanish":"biiwow-spanish-steps.pages.dev",
-  "language-italian":"biiwow-italian-steps.pages.dev","language-french":"biiwow-french-steps.pages.dev",
+  "language-italian":"biiwow-italian-steps.pages.dev","language-italian-cils":"biiwow-italian-cils.pages.dev","language-french":"biiwow-french-steps.pages.dev",
   "language-german":"biiwow-german-steps.pages.dev","language-dutch":"biiwow-dutch-steps.pages.dev",
   "language-portuguese":"biiwow-portuguese-steps.pages.dev","language-scripts":"nine-scripts.pages.dev",
   "languages":"biiwow-languages.pages.dev"};
