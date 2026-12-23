@@ -17,7 +17,7 @@ Two biiwow learning apps, each a static site plus a Cloudflare Pages worker (`si
 People save and install these links, so every app address must keep working, for good:
 
 - `https://biiwow.com/language-english/`, `-serbian/`, `-hungarian/`, `-spanish/`, `-italian/`, `-french/`, `-german/`, `-dutch/`, `-portuguese/`, `-scripts/`, `https://biiwow.com/languages/`
-- `https://biiwow.com/language-italian-cils/` (Italiano CILS C2), even while it is not listed on the Languages page
+- `https://biiwow.com/language-italian-c2/` (Italian C2 exam preparation; the name "CILS" is never shown to users, Lena 2026-12-23) and its old address `https://biiwow.com/language-italian-cils/`
 - every `https://<project>.pages.dev` address
 
 Do not rename paths or Pages projects, and do not remove a path from `router/worker.js` (the `biiwow-language-router` Worker). Hiding an app means removing its card from the Languages page only.

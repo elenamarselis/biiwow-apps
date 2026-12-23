@@ -190,4 +190,4 @@ jobs:
       - name: Verify live
         run: |
           sleep 20
-          curl -sSf "https://biiwow-italian-cils.pages.dev/?v=${{ github.sha }}" | grep -q bwlogo && echo "Italiano CILS C2 live: new build served"
+          curl -sSf "https://biiwow-italian-cils.pages.dev/?v=${{ github.sha }}" | grep -q bwlogo && echo "Italian C2 exam preparation live: new build served"

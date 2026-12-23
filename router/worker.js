@@ -2,12 +2,12 @@
 const MAP={
   "language-english":"biiwow-english-steps.pages.dev","language-serbian":"biiwow-serbian-steps.pages.dev",
   "language-hungarian":"biiwow-hungarian-steps.pages.dev","language-spanish":"biiwow-spanish-steps.pages.dev",
-  "language-italian":"biiwow-italian-steps.pages.dev","language-italian-cils":"biiwow-italian-cils.pages.dev","language-french":"biiwow-french-steps.pages.dev",
+  "language-italian":"biiwow-italian-steps.pages.dev","language-italian-cils":"biiwow-italian-cils.pages.dev","language-italian-c2":"biiwow-italian-cils.pages.dev","language-french":"biiwow-french-steps.pages.dev",
   "language-german":"biiwow-german-steps.pages.dev","language-dutch":"biiwow-dutch-steps.pages.dev",
   "language-portuguese":"biiwow-portuguese-steps.pages.dev","language-scripts":"nine-scripts.pages.dev",
   "languages":"biiwow-languages.pages.dev"};
 export default{async fetch(req){
-  const u=new URL(req.url);const m=/^\/([a-z-]+)(\/.*)?$/.exec(u.pathname);const host=m&&MAP[m[1]];
+  const u=new URL(req.url);const m=/^\/([a-z0-9-]+)(\/.*)?$/.exec(u.pathname);const host=m&&MAP[m[1]];
   if(!host)return fetch(req);
   const prefix="/"+m[1];
   if(!m[2]){u.pathname=prefix+"/";return Response.redirect(u.toString(),301);}
